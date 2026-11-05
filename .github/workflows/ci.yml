@@ -1,0 +1,35 @@
+name: CI
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+      - name: Dependencies
+        run: flutter pub get
+      - name: Analyze
+        run: flutter analyze
+      - name: Test
+        run: flutter test
+      - name: Validate wiki JSON (schema)
+        run: |
+          python3 - <<'PY'
+          import json, glob, sys
+          ok = True
+          for f in glob.glob('assets/poisons/*.json'):
+              d = json.load(open(f, encoding='utf-8'))
+              for t in d.get('toxins', []):
+                  for k in ('id', 'name', 'category', 'firstAid', 'source'):
+                      if not t.get(k):
+                          print(f'{f}: {t.get("id","?")} thiếu {k}'); ok = False
+          sys.exit(0 if ok else 1)
+          PY
