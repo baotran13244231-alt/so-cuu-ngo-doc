@@ -109,6 +109,29 @@ Toàn bộ màu/kích thước lấy từ `lib/ui/theme.dart` (token của bộ 
 
 `codemagic.yaml` có sẵn workflow `ios-release`: build `flutter analyze` + `flutter test` + `flutter build ios --release --no-codesign`, đóng gói `.ipa` để cài qua Diawi/TestFlight. Cần: repo trên GitHub + tài khoản Codemagic + App Store Connect API key (nếu muốn ký để phát hành). Có Mac thì chạy trực tiếp: `flutter build ios --release`.
 
+## Widget màn hình chính (Android)
+
+Sau khi cài APK:
+
+1. Giữ lâu màn hình chính → **Widgets** → tìm **Sơ cứu ngộ độc** → kéo ra.
+2. Widget có 3 nút: **GỌI 115** (mở thẳng dialer, không cần mở app), **Khai triệu chứng**, **Sơ cứu theo chất** (mở app đúng màn).
+
+Kỹ thuật: `PoisonHelpWidgetProvider.kt` + `res/layout/widget_poisonhelp.xml`; nút 115 dùng `ACTION_DIAL` nên **không cần quyền CALL_PHONE**; 2 nút còn lại gửi `route` qua `MethodChannel("poisonhelp/widget")`, Flutter xử lý trong `lib/main.dart` (cold start qua `getInitialRoute`, app đang chạy qua `route`).
+
+## Bản web (desktop/máy tính)
+
+```bash
+flutter build web --release
+python -m http.server 8080 -d build/web
+# mở http://localhost:8080
+```
+
+Hoặc host thư mục `build/web` lên Vercel/Netlify/GitHub Pages.
+
+**Giới hạn cần biết:** trên trình duyệt nút gọi 115 không mở dialer (máy tính không có), và API key nằm trong JS nên ai mở DevTools cũng đọc được. Web chỉ dùng để demo/xem giao diện; sản phẩm chính vẫn là APK (và iOS).
+
+Gemini REST đã kiểm CORS: `Access-Control-Allow-Origin` trả đúng origin → chat chạy được trên web.
+
 ## Nguyên tắc an toàn
 
 - Mọi màn hình chính đều có disclaimer: app hỗ trợ sơ cứu, **không thay thế bác sĩ**.

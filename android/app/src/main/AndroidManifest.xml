@@ -1,4 +1,9 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Chat Gemini cần mạng; connectivity_plus cần đọc trạng thái mạng.
+         Flutter chỉ khai báo INTERNET ở manifest debug, nên bản release
+         phải tự khai báo ở đây, nếu không mọi request đều thất bại. -->
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
     <application
         android:label="Sơ cứu ngộ độc"
         android:name="${applicationName}"
@@ -30,6 +35,18 @@
         <meta-data
             android:name="flutterEmbedding"
             android:value="2" />
+
+        <receiver
+            android:name=".PoisonHelpWidgetProvider"
+            android:exported="true"
+            android:label="Sơ cứu ngộ độc">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_poisonhelp_info" />
+        </receiver>
     </application>
     <!-- Required to query activities that can process text, see:
          https://developer.android.com/training/package-visibility and

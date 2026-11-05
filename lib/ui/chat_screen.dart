@@ -85,13 +85,13 @@ class _ChatScreenState extends State<ChatScreen> {
     final q = raw.trim();
     if (q.isEmpty || _sending) return;
 
-    // Chặn sớm khi offline — không gọi mạng, không treo UI.
+    // connectivity_plus có thể báo sai (VPN, captive portal, thiếu quyền).
+    // Chỉ dùng làm gợi ý: vẫn thử gọi, lỗi mạng thật sẽ do `ask` báo về.
     final online = await GeminiService.isOnline();
-    if (!online) {
-      _snack('Không có mạng. Mở nhóm câu hỏi khác hoặc gọi 115.');
-      return;
-    }
     if (!mounted) return;
+    if (!online) {
+      _snack('Có vẻ đang mất mạng — vẫn thử gửi câu hỏi…');
+    }
 
     final history = <Map<String, String>>[];
     for (final m in _messages) {
