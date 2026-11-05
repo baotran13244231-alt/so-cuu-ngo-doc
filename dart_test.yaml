@@ -1,0 +1,6 @@
+# Test gọi API thật (Gemini) cần mạng + key → mặc định skip để CI không phụ thuộc mạng.
+# Chạy tay:
+#   flutter test test/gemini_live_test.dart --run-skipped --dart-define=GEMINI_API_KEY=<key>
+tags:
+  live:
+    skip: "cần mạng + GEMINI_API_KEY; chạy với --run-skipped"

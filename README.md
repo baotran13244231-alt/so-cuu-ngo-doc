@@ -120,17 +120,31 @@ Kỹ thuật: `PoisonHelpWidgetProvider.kt` + `res/layout/widget_poisonhelp.xml`
 
 ## Bản web (desktop/máy tính)
 
+File `.env` **không được đóng gói** vào bản web, nên key phải truyền lúc build:
+
 ```bash
-flutter build web --release
+flutter build web --release --dart-define=GEMINI_API_KEY=<key_thật>
 python -m http.server 8080 -d build/web
-# mở http://localhost:8080
+# mở http://localhost:8080  (BẮT BUỘC qua http:// — mở index.html bằng file:// sẽ trắng trang)
 ```
 
 Hoặc host thư mục `build/web` lên Vercel/Netlify/GitHub Pages.
 
-**Giới hạn cần biết:** trên trình duyệt nút gọi 115 không mở dialer (máy tính không có), và API key nằm trong JS nên ai mở DevTools cũng đọc được. Web chỉ dùng để demo/xem giao diện; sản phẩm chính vẫn là APK (và iOS).
+**Giới hạn cần biết:** trên trình duyệt nút gọi 115 không mở dialer (máy tính không có), và key nằm trong JS nên ai mở DevTools cũng đọc được. Web chỉ dùng để demo/xem giao diện; sản phẩm chính vẫn là APK (và iOS).
 
 Gemini REST đã kiểm CORS: `Access-Control-Allow-Origin` trả đúng origin → chat chạy được trên web.
+
+## Kiểm thử
+
+```bash
+flutter test                                        # 38 test offline
+# test gọi API thật (cần mạng + key):
+flutter test test/gemini_live_test.dart --run-skipped --dart-define=GEMINI_API_KEY=<key>
+```
+
+Test live kiểm đúng lỗi từng gặp: model Gemini 3 là model suy luận, phải đặt
+`thinkingConfig.thinkingBudget = 0` — nếu không, phần "suy nghĩ" ăn hết
+`maxOutputTokens` và câu trả lời bị cắt sau khoảng 1,5 dòng.
 
 ## Nguyên tắc an toàn
 

@@ -209,13 +209,21 @@ class GeminiService {
       ],
       'generationConfig': const {
         'temperature': 0.2,
-        'maxOutputTokens': 512,
+        // Gemini 3 là model suy luận: nếu không tắt thinking, phần "suy nghĩ"
+        // ăn hết token và câu trả lời bị cắt sau ~1,5 dòng.
+        'maxOutputTokens': 1024,
+        'thinkingConfig': {'thinkingBudget': 0},
       },
     };
   }
 
-  /// Đọc key từ `.env`; chưa nạp dotenv hoặc thiếu key → chuỗi rỗng.
+  /// Key nhúng lúc build: `--dart-define=GEMINI_API_KEY=...`.
+  /// Bắt buộc với bản web vì file `.env` không được đóng gói vào build web.
+  static const String _definedKey = String.fromEnvironment('GEMINI_API_KEY');
+
+  /// Đọc key: ưu tiên dart-define, sau đó `.env` (Android/iOS/desktop).
   static String _readKey() {
+    if (_definedKey.trim().isNotEmpty) return _definedKey.trim();
     try {
       return (dotenv.maybeGet('GEMINI_API_KEY') ?? '').trim();
     } catch (_) {

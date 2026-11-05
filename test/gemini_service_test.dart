@@ -174,7 +174,10 @@ void main() {
       expect((body['safetySettings'] as List).length, 4);
       final gen = body['generationConfig'] as Map;
       expect(gen['temperature'], 0.2);
-      expect(gen['maxOutputTokens'], 512);
+      expect(gen['maxOutputTokens'], 1024);
+      // Gemini 3 là model suy luận: phải tắt thinking, nếu không phần "suy nghĩ"
+      // ăn hết token và câu trả lời bị cắt sau ~1,5 dòng.
+      expect((gen['thinkingConfig'] as Map)['thinkingBudget'], 0);
     });
   });
 
