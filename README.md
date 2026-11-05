@@ -70,13 +70,34 @@ tools/sync_wiki.py          Google Docs (.txt) -> JSON
 |---|---|---|
 | M0 | Khung dự án, toolchain, git | xong |
 | M1 | Models + schema JSON + repo | xong, có test |
-| M2 | Trang chủ + Thư viện | đang làm |
-| M3 | Khẩn cấp + gọi 115 + lưu ca | đang làm |
-| M4 | Chẩn đoán triệu chứng (TDD) | đang làm |
-| M5 | Chat Gemini | đang làm |
-| M6 | Lịch sử + Cài đặt | đang làm |
+| M2 | Trang chủ + Thư viện | xong |
+| M3 | Khẩn cấp + gọi 115 + lưu ca | xong |
+| M4 | Chẩn đoán triệu chứng (TDD) | xong, có test |
+| M5 | Chat Gemini | xong (chưa có key thật để thử) |
+| M6 | Lịch sử + Cài đặt | xong |
 | M7 | Pipeline wiki Docs → JSON | xong, có test |
-| M8 | Build release APK/iOS | chưa |
+| M8 | Build release | APK xong · iOS chờ máy Mac |
+
+## Cài bản APK
+
+File build: `build/app/outputs/flutter-apk/app-release.apk` (bản copy: `D:\Applications\task\dist\PoisonHelp-1.0.0.apk`).
+
+1. Chép file sang điện thoại Android (USB / Google Drive / Zalo).
+2. Mở file → cho phép "Cài đặt từ nguồn không xác định".
+3. Cài và mở. Nếu báo "Ứng dụng chưa được cài đặt": gỡ bản cũ cùng package `vn.tvu.poisonhelp.poison_help` rồi cài lại.
+
+APK ký bằng keystore `android/app/upload-keystore.jks` (mật khẩu ở `android/key.properties`, **không commit**). Giữ 2 file này cẩn thận — mất keystore là không cập nhật được app đã cài.
+
+## Chat Gemini
+
+`.env` hiện chỉ là placeholder. Điền key thật (https://aistudio.google.com/app/apikey) rồi build lại:
+
+```bash
+printf 'GEMINI_API_KEY=<key_thật>\n' > .env
+flutter build apk --release
+```
+
+Không có key thì phần chat báo "chưa cấu hình", các phần sơ cứu/chẩn đoán vẫn chạy bình thường (offline).
 
 ## Nguyên tắc an toàn
 
