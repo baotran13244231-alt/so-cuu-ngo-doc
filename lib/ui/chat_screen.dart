@@ -4,6 +4,7 @@ import 'package:provider/provider.dart';
 import '../data/models.dart';
 import '../data/poison_repo.dart';
 import '../logic/gemini_service.dart';
+import 'theme.dart';
 
 /// Câu gợi ý mở đầu — bấm là gửi luôn.
 const List<String> kChatSuggestions = [
@@ -149,7 +150,8 @@ class _ChatScreenState extends State<ChatScreen> {
                   ? _EmptyState(onPick: _send)
                   : ListView.builder(
                       controller: _scroll,
-                      padding: const EdgeInsets.fromLTRB(12, 12, 12, 4),
+                      padding: const EdgeInsets.fromLTRB(
+                          AppSpace.screen, 14, AppSpace.screen, 4),
                       itemCount: _messages.length + (_sending ? 1 : 0),
                       itemBuilder: (context, i) {
                         if (i == _messages.length) {
@@ -173,6 +175,7 @@ class _ChatScreenState extends State<ChatScreen> {
   }
 }
 
+/// Dải miễn trừ warnBg đầu màn — luôn hiện, không phụ thuộc trạng thái chat.
 class _Disclaimer extends StatelessWidget {
   final ThemeData theme;
 
@@ -182,22 +185,20 @@ class _Disclaimer extends StatelessWidget {
   Widget build(BuildContext context) {
     return Container(
       width: double.infinity,
-      color: theme.colorScheme.secondaryContainer,
-      padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
+      color: AppColors.warnBg,
+      padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 10),
       child: Row(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Icon(
-            Icons.info_outline,
-            size: 18,
-            color: theme.colorScheme.onSecondaryContainer,
-          ),
+          const Icon(Icons.info_outline, size: 16, color: AppColors.warnInk),
           const SizedBox(width: 8),
           Expanded(
             child: Text(
               kChatDisclaimer,
-              style: theme.textTheme.bodySmall?.copyWith(
-                color: theme.colorScheme.onSecondaryContainer,
+              style: const TextStyle(
+                fontSize: 11.5,
+                height: 1.35,
+                color: AppColors.warnInk,
               ),
             ),
           ),
@@ -214,43 +215,55 @@ class _EmptyState extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final theme = Theme.of(context);
     return ListView(
-      padding: const EdgeInsets.all(24),
+      padding: const EdgeInsets.fromLTRB(AppSpace.screen, 28, AppSpace.screen, 24),
       children: [
-        const SizedBox(height: 24),
-        Icon(
-          Icons.health_and_safety_outlined,
-          size: 56,
-          color: theme.colorScheme.primary,
+        Center(
+          child: Container(
+            width: 56,
+            height: 56,
+            decoration: const BoxDecoration(
+              color: AppColors.infoBg,
+              shape: BoxShape.circle,
+            ),
+            child: const Icon(Icons.health_and_safety_outlined,
+                size: 28, color: AppColors.info),
+          ),
         ),
-        const SizedBox(height: 12),
-        Text(
+        const SizedBox(height: 14),
+        const Text(
           'Hỏi nhanh về ngộ độc',
           textAlign: TextAlign.center,
-          style: theme.textTheme.titleLarge,
+          style: AppText.title,
         ),
-        const SizedBox(height: 8),
-        Text(
+        const SizedBox(height: 6),
+        const Text(
           'Ví dụ: uống nhầm hóa chất, trẻ ăn nhầm lá cây, quá liều thuốc. '
           'Nếu đang nguy kịch, hãy gọi 115 trước.',
           textAlign: TextAlign.center,
-          style: theme.textTheme.bodyMedium,
+          style: AppText.bodyMuted,
         ),
-        const SizedBox(height: 24),
+        const SizedBox(height: 22),
         for (final s in kChatSuggestions)
           Padding(
             padding: const EdgeInsets.only(bottom: 8),
             child: OutlinedButton(
               onPressed: () => onPick(s),
               style: OutlinedButton.styleFrom(
-                padding: const EdgeInsets.symmetric(
-                  horizontal: 16,
-                  vertical: 14,
-                ),
+                padding:
+                    const EdgeInsets.symmetric(horizontal: 16, vertical: 14),
                 alignment: Alignment.centerLeft,
+                backgroundColor: AppColors.surface,
+                shape: RoundedRectangleBorder(
+                  borderRadius: BorderRadius.circular(AppRadius.button),
+                ),
               ),
-              child: Text(s, style: const TextStyle(fontSize: 16)),
+              child: Text(
+                s,
+                maxLines: 2,
+                overflow: TextOverflow.ellipsis,
+                style: const TextStyle(fontSize: 13.5, color: AppColors.ink2),
+              ),
             ),
           ),
       ],
@@ -267,17 +280,27 @@ class _SuggestionRow extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return SizedBox(
-      height: 48,
+      height: 44,
       child: ListView.separated(
         scrollDirection: Axis.horizontal,
-        padding: const EdgeInsets.symmetric(horizontal: 12),
+        padding: const EdgeInsets.symmetric(horizontal: AppSpace.screen),
         itemCount: kChatSuggestions.length,
         separatorBuilder: (_, index) => const SizedBox(width: 8),
         itemBuilder: (context, i) {
           final s = kChatSuggestions[i];
-          return ActionChip(
-            label: Text(s),
-            onPressed: enabled ? () => onPick(s) : null,
+          return Center(
+            child: ActionChip(
+              label: Text(s),
+              onPressed: enabled ? () => onPick(s) : null,
+              backgroundColor: AppColors.surface,
+              side: const BorderSide(color: AppColors.line),
+              shape: const StadiumBorder(),
+              labelStyle: const TextStyle(
+                fontSize: 12,
+                fontWeight: FontWeight.w500,
+                color: AppColors.ink2,
+              ),
+            ),
           );
         },
       ),
@@ -292,39 +315,29 @@ class _Bubble extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final theme = Theme.of(context);
     final isUser = message.isUser;
-    final bg = isUser
-        ? theme.colorScheme.primary
-        : theme.colorScheme.surfaceContainerHighest;
-    final fg = isUser ? theme.colorScheme.onPrimary : theme.colorScheme.onSurface;
 
     return Align(
       alignment: isUser ? Alignment.centerRight : Alignment.centerLeft,
       child: Container(
-        constraints: const BoxConstraints(maxWidth: 340),
+        constraints: const BoxConstraints(maxWidth: 320),
         margin: const EdgeInsets.symmetric(vertical: 4),
         padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 10),
         decoration: BoxDecoration(
-          color: bg,
+          color: isUser ? AppColors.ink : AppColors.surface,
+          border: isUser ? null : Border.all(color: AppColors.line),
           borderRadius: BorderRadius.only(
-            topLeft: const Radius.circular(16),
-            topRight: const Radius.circular(16),
-            bottomLeft: Radius.circular(isUser ? 16 : 4),
-            bottomRight: Radius.circular(isUser ? 4 : 16),
+            topLeft: const Radius.circular(AppRadius.card),
+            topRight: const Radius.circular(AppRadius.card),
+            bottomLeft: Radius.circular(isUser ? AppRadius.card : 4),
+            bottomRight: Radius.circular(isUser ? 4 : AppRadius.card),
           ),
         ),
-        child: Row(
-          mainAxisSize: MainAxisSize.min,
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            Flexible(
-              child: SelectableText(
-                message.text,
-                style: TextStyle(fontSize: 16, height: 1.4, color: fg),
-              ),
-            ),
-          ],
+        child: SelectableText(
+          message.text,
+          style: isUser
+              ? const TextStyle(fontSize: 14, height: 1.45, color: Colors.white)
+              : AppText.body,
         ),
       ),
     );
@@ -336,20 +349,23 @@ class _TypingBubble extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final theme = Theme.of(context);
     return Align(
       alignment: Alignment.centerLeft,
       child: Container(
         margin: const EdgeInsets.symmetric(vertical: 4),
         padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
         decoration: BoxDecoration(
-          color: theme.colorScheme.surfaceContainerHighest,
-          borderRadius: BorderRadius.circular(16),
+          color: AppColors.surface,
+          border: Border.all(color: AppColors.line),
+          borderRadius: BorderRadius.circular(AppRadius.card),
         ),
         child: const SizedBox(
-          width: 18,
-          height: 18,
-          child: CircularProgressIndicator(strokeWidth: 2),
+          width: 16,
+          height: 16,
+          child: CircularProgressIndicator(
+            strokeWidth: 2,
+            color: AppColors.info,
+          ),
         ),
       ),
     );
@@ -371,12 +387,11 @@ class _InputBar extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final theme = Theme.of(context);
     return Container(
-      padding: const EdgeInsets.fromLTRB(12, 4, 12, 8),
-      decoration: BoxDecoration(
-        color: theme.colorScheme.surface,
-        border: Border(top: BorderSide(color: theme.dividerColor)),
+      padding: const EdgeInsets.fromLTRB(AppSpace.screen, 8, AppSpace.screen, 12),
+      decoration: const BoxDecoration(
+        color: AppColors.surface,
+        border: Border(top: BorderSide(color: AppColors.line)),
       ),
       child: Row(
         crossAxisAlignment: CrossAxisAlignment.end,
@@ -389,25 +404,49 @@ class _InputBar extends StatelessWidget {
               maxLines: 4,
               textInputAction: TextInputAction.send,
               onSubmitted: (_) => onSend(),
-              style: const TextStyle(fontSize: 16),
-              decoration: const InputDecoration(
+              style: AppText.body,
+              decoration: InputDecoration(
                 hintText: 'Nhập câu hỏi của bạn…',
-                border: OutlineInputBorder(),
                 isDense: true,
-                contentPadding: EdgeInsets.symmetric(
-                  horizontal: 12,
-                  vertical: 12,
+                contentPadding:
+                    const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
+                fillColor: AppColors.canvas,
+                filled: true,
+                border: OutlineInputBorder(
+                  borderRadius: BorderRadius.circular(24),
+                  borderSide: const BorderSide(color: AppColors.line),
+                ),
+                enabledBorder: OutlineInputBorder(
+                  borderRadius: BorderRadius.circular(24),
+                  borderSide: const BorderSide(color: AppColors.line),
+                ),
+                focusedBorder: OutlineInputBorder(
+                  borderRadius: BorderRadius.circular(24),
+                  borderSide: const BorderSide(color: AppColors.info, width: 1.6),
                 ),
               ),
             ),
           ),
           const SizedBox(width: 8),
-          IconButton.filled(
-            onPressed: sending ? null : onSend,
-            tooltip: 'Gửi câu hỏi',
-            iconSize: 24,
-            padding: const EdgeInsets.all(12),
-            icon: const Icon(Icons.send),
+          SizedBox(
+            width: 44,
+            height: 44,
+            child: Material(
+              color: sending ? AppColors.neutral : AppColors.info,
+              shape: const CircleBorder(),
+              child: InkWell(
+                onTap: sending ? null : onSend,
+                customBorder: const CircleBorder(),
+                child: Tooltip(
+                  message: 'Gửi câu hỏi',
+                  child: Icon(
+                    Icons.send,
+                    size: 20,
+                    color: sending ? AppColors.muted : Colors.white,
+                  ),
+                ),
+              ),
+            ),
           ),
         ],
       ),

@@ -26,6 +26,10 @@ abstract final class AppColors {
   static const infoBg = Color(0xFFEBF1FA);
 
   static const neutral = Color(0xFFEEF0F3);
+
+  /// Mũi tên/đường kẻ phụ, viền nét đứt của trạng thái rỗng.
+  static const chevron = Color(0xFFB6BDC8);
+  static const dashed = Color(0xFFD9DEE6);
 }
 
 abstract final class AppRadius {

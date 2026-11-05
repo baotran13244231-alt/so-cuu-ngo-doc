@@ -265,7 +265,7 @@ class _HomeScreenState extends State<HomeScreen> {
                 ),
               ),
               const Icon(Icons.chevron_right,
-                  size: 20, color: Color(0xFFB6BDC8)),
+                  size: 20, color: AppColors.chevron),
             ],
           ),
         ),

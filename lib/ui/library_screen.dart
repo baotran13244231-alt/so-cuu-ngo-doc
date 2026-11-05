@@ -4,6 +4,7 @@ import 'package:provider/provider.dart';
 import '../data/models.dart';
 import '../data/poison_repo.dart';
 import 'library_detail_screen.dart';
+import 'theme.dart';
 
 /// Thư viện chất độc: tìm kiếm + nhóm theo danh mục.
 class LibraryScreen extends StatefulWidget {
@@ -36,16 +37,29 @@ class _LibraryScreenState extends State<LibraryScreen> {
       body: Column(
         children: [
           Padding(
-            padding: const EdgeInsets.all(12),
-            child: TextField(
-              controller: _q,
-              style: const TextStyle(fontSize: 17),
-              decoration: const InputDecoration(
-                hintText: 'Tìm tên chất độc...',
-                border: OutlineInputBorder(),
-                prefixIcon: Icon(Icons.search),
+            padding:
+                const EdgeInsets.fromLTRB(AppSpace.screen, 4, AppSpace.screen, 4),
+            child: SizedBox(
+              height: 48,
+              child: TextField(
+                controller: _q,
+                textAlignVertical: TextAlignVertical.center,
+                style: const TextStyle(
+                  fontSize: 14,
+                  fontWeight: FontWeight.w500,
+                  color: AppColors.ink,
+                ),
+                decoration: const InputDecoration(
+                  hintText: 'Tìm tên chất độc...',
+                  isDense: true,
+                  contentPadding: EdgeInsets.only(right: 16),
+                  prefixIcon:
+                      Icon(Icons.search, size: 20, color: AppColors.muted),
+                  prefixIconConstraints:
+                      BoxConstraints(minWidth: 44, minHeight: 44),
+                ),
+                onChanged: (_) => setState(() {}),
               ),
-              onChanged: (_) => setState(() {}),
             ),
           ),
           Expanded(
@@ -54,60 +68,137 @@ class _LibraryScreenState extends State<LibraryScreen> {
                 : list.isEmpty
                     ? Center(
                         child: Padding(
-                          padding: const EdgeInsets.all(24),
+                          padding: const EdgeInsets.all(AppSpace.section),
                           child: Text(
                             'Không tìm thấy chất độc nào khớp "${_q.text}".',
                             textAlign: TextAlign.center,
-                            style: const TextStyle(fontSize: 16),
+                            style: AppText.bodyMuted.copyWith(fontSize: 13.5),
                           ),
                         ),
                       )
                     : ListView(
-                        children: groups.entries.map((e) {
-                          return Column(
-                            crossAxisAlignment: CrossAxisAlignment.start,
-                            children: [
-                              Padding(
-                                padding:
-                                    const EdgeInsets.fromLTRB(16, 12, 16, 4),
-                                child: Text(
-                                  e.key,
-                                  style: const TextStyle(
-                                    fontWeight: FontWeight.bold,
-                                    fontSize: 17,
-                                  ),
-                                ),
-                              ),
-                              ...e.value.map(
-                                (t) => ListTile(
-                                  leading: const Icon(
-                                    Icons.warning_amber,
-                                    color: Color(0xFFB3261E),
-                                  ),
-                                  title: Text(
-                                    t.name,
-                                    style: const TextStyle(fontSize: 17),
-                                  ),
-                                  subtitle: Text(
-                                    'Nguồn: ${t.source}',
-                                    style: const TextStyle(fontSize: 14),
-                                  ),
-                                  onTap: () => Navigator.push(
-                                    context,
-                                    MaterialPageRoute(
-                                      builder: (_) =>
-                                          LibraryDetailScreen(toxin: t),
-                                    ),
-                                  ),
-                                ),
-                              ),
-                            ],
-                          );
-                        }).toList(),
+                        padding: const EdgeInsets.only(bottom: AppSpace.section),
+                        children: [
+                          for (final e in groups.entries) ...[
+                            SectionLabel(e.key),
+                            for (final t in e.value) _row(t),
+                          ],
+                        ],
                       ),
           ),
         ],
       ),
     );
+  }
+
+  Widget _row(Toxin t) {
+    final bg = switch (t.severity) {
+      Severity.nhe => AppColors.safeBg,
+      Severity.nang => AppColors.warnBg,
+      Severity.nguyhip => AppColors.dangerBg,
+    };
+    final fg = switch (t.severity) {
+      Severity.nhe => AppColors.safe,
+      Severity.nang => AppColors.warnInk,
+      Severity.nguyhip => AppColors.danger,
+    };
+
+    return Padding(
+      padding: const EdgeInsets.fromLTRB(AppSpace.screen, 0, AppSpace.screen, 8),
+      child: Card(
+        child: InkWell(
+          borderRadius: BorderRadius.circular(AppRadius.card),
+          onTap: () => Navigator.push(
+            context,
+            MaterialPageRoute(builder: (_) => LibraryDetailScreen(toxin: t)),
+          ),
+          child: SizedBox(
+            height: 62,
+            child: Padding(
+              padding: const EdgeInsets.symmetric(horizontal: 12),
+              child: Row(
+                children: [
+                  Container(
+                    width: 36,
+                    height: 36,
+                    decoration: BoxDecoration(
+                      color: bg,
+                      borderRadius: BorderRadius.circular(11),
+                    ),
+                    child: Icon(Icons.warning_amber_rounded,
+                        size: 18, color: fg),
+                  ),
+                  const SizedBox(width: 12),
+                  Expanded(
+                    child: Column(
+                      mainAxisAlignment: MainAxisAlignment.center,
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Text(
+                          t.name,
+                          maxLines: 1,
+                          overflow: TextOverflow.ellipsis,
+                          style: const TextStyle(
+                            fontSize: 14,
+                            fontWeight: FontWeight.w600,
+                            color: AppColors.ink,
+                            height: 1.25,
+                          ),
+                        ),
+                        const SizedBox(height: 3),
+                        Text(
+                          'Nguồn: ${t.source}',
+                          maxLines: 1,
+                          overflow: TextOverflow.ellipsis,
+                          style: const TextStyle(
+                            fontSize: 11.5,
+                            color: AppColors.muted,
+                            height: 1.2,
+                          ),
+                        ),
+                      ],
+                    ),
+                  ),
+                  const SizedBox(width: 8),
+                  Container(
+                    height: 20,
+                    padding: const EdgeInsets.symmetric(horizontal: 8),
+                    alignment: Alignment.center,
+                    decoration: BoxDecoration(
+                      color: bg,
+                      borderRadius: BorderRadius.circular(AppRadius.pill),
+                    ),
+                    child: Text(
+                      _severityLabel(t.severity),
+                      maxLines: 1,
+                      style: TextStyle(
+                        fontSize: 10,
+                        fontWeight: FontWeight.w600,
+                        color: fg,
+                        height: 1.1,
+                      ),
+                    ),
+                  ),
+                  const SizedBox(width: 4),
+                  const Icon(Icons.chevron_right,
+                      size: 18, color: AppColors.chevron),
+                ],
+              ),
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+String _severityLabel(Severity s) {
+  switch (s) {
+    case Severity.nhe:
+      return 'Nhẹ';
+    case Severity.nang:
+      return 'Nặng';
+    case Severity.nguyhip:
+      return 'Nguy hiểm';
   }
 }

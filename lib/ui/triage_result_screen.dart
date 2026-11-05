@@ -8,6 +8,7 @@ import '../data/models.dart';
 import '../widgets/disclaimer_banner.dart';
 import '../widgets/primary_button.dart';
 import 'library_detail_screen.dart';
+import 'theme.dart';
 
 /// Nhắc miễn trừ bắt buộc của màn kết quả khai triệu chứng.
 const kTriageDisclaimer =
@@ -106,63 +107,75 @@ class _TriageResultScreenState extends State<TriageResultScreen> {
   Color _severityColor(Severity s) {
     switch (s) {
       case Severity.nhe:
-        return const Color(0xFF0E7168);
+        return AppColors.safe;
       case Severity.nang:
-        return const Color(0xFF1F5FA8);
+        return AppColors.warnInk;
       case Severity.nguyhip:
-        return const Color(0xFFB3261E);
+        return AppColors.danger;
     }
   }
 
   @override
   Widget build(BuildContext context) {
     final r = widget.result;
+    final hasBanner = r.needsEmergency;
 
     return Scaffold(
-      appBar: AppBar(title: const Text('Kết quả khai triệu chứng'), centerTitle: true),
+      appBar:
+          AppBar(title: const Text('Kết quả khai triệu chứng'), centerTitle: true),
       body: SafeArea(
+        bottom: false,
         child: ListView(
-          padding: const EdgeInsets.all(16),
+          padding: const EdgeInsets.only(bottom: 28),
           children: [
-            if (r.needsEmergency) ...[
-              _emergencyBanner(),
-              const SizedBox(height: 16),
-            ],
-            Text(
+            if (hasBanner) _emergencyBanner(),
+            if (hasBanner)
+              Padding(
+                padding: const EdgeInsets.fromLTRB(
+                    AppSpace.screen, 16, AppSpace.screen, 0),
+                child: PrimaryButton(
+                  label: 'GỌI 115 NGAY',
+                  color: AppColors.danger,
+                  icon: Icons.emergency,
+                  onTap: _call115,
+                ),
+              ),
+            SectionLabel(
               r.candidates.isEmpty
                   ? 'Chưa khớp chất độc nào'
                   : 'Chất nghi ngờ nhiều khả năng nhất',
-              style: const TextStyle(fontSize: 20, fontWeight: FontWeight.bold),
             ),
-            const SizedBox(height: 12),
-            if (r.candidates.isEmpty)
-              _emptyCard()
-            else
-              for (var i = 0; i < r.candidates.length; i++) ...[
-                _candidateCard(r.candidates[i], r.scores[i]),
-                const SizedBox(height: 12),
-              ],
-            const SizedBox(height: 8),
-            _disclaimerCard(),
-            const SizedBox(height: 16),
-            SizedBox(
-              height: 72,
-              width: double.infinity,
-              child: OutlinedButton.icon(
-                onPressed: _saving ? null : _saveCase,
-                style: OutlinedButton.styleFrom(
-                  shape: RoundedRectangleBorder(
-                    borderRadius: BorderRadius.circular(16),
+            Padding(
+              padding: const EdgeInsets.symmetric(horizontal: AppSpace.screen),
+              child: Column(
+                children: [
+                  if (r.candidates.isEmpty)
+                    _emptyCard()
+                  else
+                    for (var i = 0; i < r.candidates.length; i++) ...[
+                      _candidateCard(r.candidates[i], r.scores[i]),
+                      const SizedBox(height: AppSpace.gap),
+                    ],
+                  const SizedBox(height: 4),
+                  _disclaimerCard(),
+                  const SizedBox(height: AppSpace.gap),
+                  SizedBox(
+                    height: 52,
+                    width: double.infinity,
+                    child: OutlinedButton.icon(
+                      onPressed: _saving ? null : _saveCase,
+                      icon: Icon(_saved ? Icons.check : Icons.save_outlined,
+                          size: 20),
+                      label: Text(
+                        _saved ? 'Đã lưu ca' : 'Lưu ca',
+                        style: const TextStyle(
+                            fontSize: 14.5, fontWeight: FontWeight.w500),
+                      ),
+                    ),
                   ),
-                ),
-                icon: Icon(_saved ? Icons.check : Icons.save_outlined, size: 26),
-                label: Text(
-                  _saved ? 'Đã lưu ca' : 'Lưu ca',
-                  style: const TextStyle(fontSize: 20),
-                ),
+                ],
               ),
             ),
-            const SizedBox(height: 16),
           ],
         ),
       ),
@@ -170,164 +183,193 @@ class _TriageResultScreenState extends State<TriageResultScreen> {
   }
 
   Widget _emergencyBanner() {
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.stretch,
-      children: [
-        Container(
-          padding: const EdgeInsets.all(16),
-          decoration: BoxDecoration(
-            color: const Color(0xFFB3261E),
-            borderRadius: BorderRadius.circular(16),
+    return Container(
+      width: double.infinity,
+      color: AppColors.danger,
+      padding: const EdgeInsets.fromLTRB(20, 18, 20, 18),
+      child: Row(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Container(
+            width: 40,
+            height: 40,
+            decoration: BoxDecoration(
+              color: Colors.white.withValues(alpha: 0.16),
+              shape: BoxShape.circle,
+            ),
+            child: const Icon(Icons.warning_amber_rounded,
+                color: Colors.white, size: 22),
           ),
-          child: const Row(
+          const SizedBox(width: 14),
+          const Expanded(
+            child: Text(
+              'CẢNH BÁO: Bạn đã khai triệu chứng NGUY HIỂM.\n'
+              'Cần cấp cứu ngay, đừng chờ xem kết quả.',
+              style: TextStyle(
+                color: Colors.white,
+                fontSize: 15.5,
+                fontWeight: FontWeight.w600,
+                height: 1.4,
+              ),
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+
+  Widget _emptyCard() {
+    return Container(
+      width: double.infinity,
+      padding: const EdgeInsets.all(16),
+      decoration: BoxDecoration(
+        color: AppColors.surface,
+        borderRadius: BorderRadius.circular(AppRadius.card),
+        border: Border.all(color: AppColors.line),
+      ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Row(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Icon(Icons.warning_amber_rounded, color: Colors.white, size: 36),
-              SizedBox(width: 12),
-              Expanded(
-                child: Text(
-                  'CẢNH BÁO: Bạn đã khai triệu chứng NGUY HIỂM.\n'
-                  'Cần cấp cứu ngay, đừng chờ xem kết quả.',
-                  style: TextStyle(
-                    color: Colors.white,
-                    fontSize: 19,
-                    fontWeight: FontWeight.bold,
-                    height: 1.35,
+              Container(
+                width: 36,
+                height: 36,
+                decoration: BoxDecoration(
+                  color: AppColors.neutral,
+                  borderRadius: BorderRadius.circular(AppRadius.button),
+                ),
+                child: const Icon(Icons.search_off,
+                    size: 20, color: AppColors.ink2),
+              ),
+              const SizedBox(width: 12),
+              const Expanded(
+                child: Padding(
+                  padding: EdgeInsets.only(top: 2),
+                  child: Text(
+                    'Không chất nào trong wiki khớp các triệu chứng này.',
+                    style: AppText.heading,
                   ),
                 ),
               ),
             ],
           ),
-        ),
-        const SizedBox(height: 12),
-        PrimaryButton(
-          label: 'GỌI 115 NGAY',
-          color: const Color(0xFFB3261E),
-          icon: Icons.emergency,
-          onTap: _call115,
-        ),
-      ],
-    );
-  }
-
-  Widget _emptyCard() {
-    return Card(
-      color: const Color(0xFFF6F7F9),
-      child: const Padding(
-        padding: EdgeInsets.all(16),
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            Row(
-              children: [
-                Icon(Icons.search_off, size: 28),
-                SizedBox(width: 8),
-                Expanded(
-                  child: Text(
-                    'Không chất nào trong wiki khớp các triệu chứng này.',
-                    style: TextStyle(fontSize: 17, fontWeight: FontWeight.bold),
-                  ),
-                ),
-              ],
-            ),
-            SizedBox(height: 8),
-            Text(
-              'Không có nghĩa là an toàn: nhiều chất chưa có trong dữ liệu. '
-              'Hãy gọi 115 hoặc đến cơ sở y tế gần nhất nếu nạn nhân mệt, '
-              'khó thở, co giật hoặc hôn mê.',
-              style: TextStyle(fontSize: 16, height: 1.35),
-            ),
-          ],
-        ),
+          const SizedBox(height: 10),
+          const Text(
+            'Không có nghĩa là an toàn: nhiều chất chưa có trong dữ liệu. '
+            'Hãy gọi 115 hoặc đến cơ sở y tế gần nhất nếu nạn nhân mệt, '
+            'khó thở, co giật hoặc hôn mê.',
+            style: AppText.body,
+          ),
+        ],
       ),
     );
   }
 
   Widget _candidateCard(Toxin t, double score) {
     final percent = (score * 100).round().clamp(0, 100);
+    final tone = _severityColor(t.severity);
 
-    return Card(
-      child: Padding(
-        padding: const EdgeInsets.all(16),
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            Row(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Expanded(
-                  child: Text(
-                    t.name,
-                    style: const TextStyle(
-                      fontSize: 22,
-                      fontWeight: FontWeight.bold,
-                    ),
-                  ),
-                ),
-                Text(
-                  '$percent%',
-                  style: const TextStyle(
-                    fontSize: 26,
-                    fontWeight: FontWeight.bold,
-                    color: Color(0xFFB3261E),
-                  ),
-                ),
-              ],
-            ),
-            const SizedBox(height: 6),
-            Row(
-              children: [
-                Chip(
-                  label: Text(_severityLabel(t.severity)),
-                  backgroundColor:
-                      _severityColor(t.severity).withValues(alpha: 0.12),
-                  labelStyle: TextStyle(
-                    color: _severityColor(t.severity),
-                    fontWeight: FontWeight.bold,
-                    fontSize: 15,
-                  ),
-                  avatar: Icon(
-                    Icons.report_problem_outlined,
-                    size: 20,
-                    color: _severityColor(t.severity),
-                  ),
-                ),
-                const SizedBox(width: 8),
-                Expanded(
-                  child: Text(
-                    t.category,
-                    style: const TextStyle(fontSize: 15),
-                    overflow: TextOverflow.ellipsis,
-                  ),
-                ),
-              ],
-            ),
-            const SizedBox(height: 8),
-            SizedBox(
-              height: 56,
-              width: double.infinity,
-              child: FilledButton.icon(
-                onPressed: () => Navigator.of(context).push(
-                  MaterialPageRoute(
-                    builder: (_) => LibraryDetailScreen(toxin: t),
-                  ),
-                ),
-                style: FilledButton.styleFrom(
-                  backgroundColor: const Color(0xFF0E7168),
-                  foregroundColor: Colors.white,
-                  shape: RoundedRectangleBorder(
-                    borderRadius: BorderRadius.circular(12),
-                  ),
-                ),
-                icon: const Icon(Icons.healing, size: 24),
-                label: const Text(
-                  'Xem sơ cứu',
-                  style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold),
+    return Container(
+      padding: const EdgeInsets.all(14),
+      decoration: BoxDecoration(
+        color: AppColors.surface,
+        borderRadius: BorderRadius.circular(AppRadius.card),
+        border: Border.all(color: AppColors.line),
+      ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Row(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Expanded(
+                child: Text(
+                  t.name,
+                  maxLines: 2,
+                  overflow: TextOverflow.ellipsis,
+                  style: AppText.heading,
                 ),
               ),
+              const SizedBox(width: 8),
+              Text(
+                '$percent%',
+                style: TextStyle(
+                  fontSize: 20,
+                  fontWeight: FontWeight.w700,
+                  color: tone,
+                  height: 1.2,
+                ),
+              ),
+            ],
+          ),
+          const SizedBox(height: 10),
+          ClipRRect(
+            borderRadius: BorderRadius.circular(AppRadius.pill),
+            child: LinearProgressIndicator(
+              value: percent / 100,
+              minHeight: 6,
+              backgroundColor: AppColors.neutral,
+              valueColor: AlwaysStoppedAnimation<Color>(tone),
             ),
-          ],
-        ),
+          ),
+          const SizedBox(height: 10),
+          Row(
+            children: [
+              Container(
+                padding: const EdgeInsets.symmetric(horizontal: 9, vertical: 4),
+                decoration: BoxDecoration(
+                  color: tone.withValues(alpha: 0.12),
+                  borderRadius: BorderRadius.circular(AppRadius.pill),
+                ),
+                child: Text(
+                  _severityLabel(t.severity),
+                  style: TextStyle(
+                    fontSize: 11,
+                    fontWeight: FontWeight.w600,
+                    color: tone,
+                    height: 1.2,
+                  ),
+                ),
+              ),
+              const SizedBox(width: 8),
+              Expanded(
+                child: Text(
+                  t.category,
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
+                  style: AppText.small,
+                ),
+              ),
+            ],
+          ),
+          const SizedBox(height: 12),
+          SizedBox(
+            height: 44,
+            width: double.infinity,
+            child: FilledButton.icon(
+              onPressed: () => Navigator.of(context).push(
+                MaterialPageRoute(
+                  builder: (_) => LibraryDetailScreen(toxin: t),
+                ),
+              ),
+              style: FilledButton.styleFrom(
+                backgroundColor: AppColors.safe,
+                foregroundColor: Colors.white,
+                minimumSize: const Size(0, 44),
+                shape: RoundedRectangleBorder(
+                  borderRadius: BorderRadius.circular(AppRadius.button),
+                ),
+              ),
+              icon: const Icon(Icons.healing, size: 18),
+              label: const Text(
+                'Xem sơ cứu',
+                style: TextStyle(fontSize: 13.5, fontWeight: FontWeight.w600),
+              ),
+            ),
+          ),
+        ],
       ),
     );
   }
@@ -339,22 +381,21 @@ class _TriageResultScreenState extends State<TriageResultScreen> {
         Container(
           padding: const EdgeInsets.all(12),
           decoration: BoxDecoration(
-            color: const Color(0xFFFBEDEB),
+            color: AppColors.warnBg,
             borderRadius: BorderRadius.circular(12),
           ),
-          child: const Row(
+          child: Row(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Icon(Icons.info_outline, color: Color(0xFF7B1D17)),
-              SizedBox(width: 8),
+              const Icon(Icons.info_outline, size: 18, color: AppColors.warnInk),
+              const SizedBox(width: 8),
               Expanded(
                 child: Text(
                   kTriageDisclaimer,
-                  style: TextStyle(
-                    fontSize: 15,
+                  style: const TextStyle(
+                    fontSize: 12.5,
                     height: 1.4,
-                    color: Color(0xFF7B1D17),
-                    fontWeight: FontWeight.bold,
+                    color: AppColors.warnInk,
                   ),
                 ),
               ),

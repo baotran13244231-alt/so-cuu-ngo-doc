@@ -8,6 +8,7 @@ import '../data/poison_repo.dart';
 import '../widgets/call_script.dart';
 import '../widgets/disclaimer_banner.dart';
 import '../widgets/primary_button.dart';
+import 'theme.dart';
 
 String _fmt(DateTime d) {
   String two(int v) => v.toString().padLeft(2, '0');
@@ -125,71 +126,121 @@ class _EmergencyScreenState extends State<EmergencyScreen> {
     final list = repo.search(_q.text);
     return Scaffold(
       appBar: AppBar(title: const Text('Sơ cứu khẩn cấp')),
-      body: Column(
-        children: [
-          const Padding(
-            padding: EdgeInsets.fromLTRB(12, 12, 12, 0),
-            child: DisclaimerBanner(),
-          ),
-          Padding(
-            padding: const EdgeInsets.all(12),
-            child: TextField(
-              controller: _q,
-              style: const TextStyle(fontSize: 17),
-              decoration: const InputDecoration(
-                hintText: 'Gõ tên chất độc...',
-                border: OutlineInputBorder(),
-                prefixIcon: Icon(Icons.search),
+      body: SafeArea(
+        bottom: false,
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            const Padding(
+              padding: EdgeInsets.fromLTRB(AppSpace.screen, 4, AppSpace.screen, 0),
+              child: DisclaimerBanner(),
+            ),
+            Padding(
+              padding:
+                  const EdgeInsets.fromLTRB(AppSpace.screen, 12, AppSpace.screen, 0),
+              child: TextField(
+                controller: _q,
+                style: AppText.body,
+                decoration: const InputDecoration(
+                  hintText: 'Gõ tên chất độc...',
+                  prefixIcon: Icon(Icons.search, size: 20, color: AppColors.muted),
+                  isDense: true,
+                ),
+                onChanged: (_) => setState(() {}),
               ),
-              onChanged: (_) => setState(() {}),
             ),
-          ),
-          Expanded(
-            child: !repo.loaded
-                ? const Center(child: CircularProgressIndicator())
-                : list.isEmpty
-                    ? const Center(
-                        child: Padding(
-                          padding: EdgeInsets.all(24),
-                          child: Text(
-                            'Không tìm thấy chất độc này. Bạn vẫn gọi 115 được ở trang chính.',
-                            textAlign: TextAlign.center,
-                            style: TextStyle(fontSize: 16),
+            Expanded(
+              child: !repo.loaded
+                  ? const Center(
+                      child: CircularProgressIndicator(color: AppColors.info),
+                    )
+                  : list.isEmpty
+                      ? const Center(
+                          child: Padding(
+                            padding: EdgeInsets.all(24),
+                            child: Text(
+                              'Không tìm thấy chất độc này. Bạn vẫn gọi 115 được ở trang chính.',
+                              textAlign: TextAlign.center,
+                              style: AppText.bodyMuted,
+                            ),
                           ),
+                        )
+                      : ListView.separated(
+                          padding: const EdgeInsets.fromLTRB(
+                              AppSpace.screen, 12, AppSpace.screen, 8),
+                          itemCount: list.length,
+                          separatorBuilder: (_, __) => const SizedBox(height: 8),
+                          itemBuilder: (_, i) => _toxinTile(list[i]),
                         ),
-                      )
-                    : ListView(
-                        children: list
-                            .map(
-                              (x) => ListTile(
-                                leading: const Icon(
-                                  Icons.warning,
-                                  color: Color(0xFFB3261E),
-                                ),
-                                title: Text(
-                                  x.name,
-                                  style: const TextStyle(fontSize: 17),
-                                ),
-                                subtitle: Text(
-                                  x.category,
-                                  style: const TextStyle(fontSize: 14),
-                                ),
-                                onTap: () => setState(() => _toxin = x),
-                              ),
-                            )
-                            .toList(),
-                      ),
-          ),
-          Padding(
-            padding: const EdgeInsets.all(12),
-            child: PrimaryButton(
-              label: 'GỌI 115 NGAY',
-              color: const Color(0xFFB3261E),
-              icon: Icons.emergency,
-              onTap: _call115,
             ),
+            Padding(
+              padding: const EdgeInsets.fromLTRB(
+                  AppSpace.screen, 4, AppSpace.screen, AppSpace.screen),
+              child: PrimaryButton(
+                label: 'GỌI 115 NGAY',
+                color: AppColors.danger,
+                icon: Icons.emergency,
+                onTap: _call115,
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+
+  Widget _toxinTile(Toxin x) {
+    return Material(
+      color: AppColors.surface,
+      borderRadius: BorderRadius.circular(AppRadius.card),
+      child: InkWell(
+        onTap: () => setState(() => _toxin = x),
+        borderRadius: BorderRadius.circular(AppRadius.card),
+        child: Container(
+          constraints: const BoxConstraints(minHeight: 64),
+          padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 10),
+          decoration: BoxDecoration(
+            borderRadius: BorderRadius.circular(AppRadius.card),
+            border: Border.all(color: AppColors.line),
           ),
-        ],
+          child: Row(
+            children: [
+              Container(
+                width: 36,
+                height: 36,
+                decoration: BoxDecoration(
+                  color: AppColors.dangerBg,
+                  borderRadius: BorderRadius.circular(AppRadius.button),
+                ),
+                child: const Icon(Icons.warning_amber_rounded,
+                    size: 20, color: AppColors.danger),
+              ),
+              const SizedBox(width: 12),
+              Expanded(
+                child: Column(
+                  mainAxisAlignment: MainAxisAlignment.center,
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(
+                      x.name,
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
+                      style: AppText.heading,
+                    ),
+                    const SizedBox(height: 2),
+                    Text(
+                      x.category,
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
+                      style: AppText.small,
+                    ),
+                  ],
+                ),
+              ),
+              const Icon(Icons.chevron_right, size: 20, color: AppColors.chevron),
+            ],
+          ),
+        ),
       ),
     );
   }
@@ -205,147 +256,203 @@ class _EmergencyScreenState extends State<EmergencyScreen> {
         ),
       ),
       body: ListView(
-        padding: const EdgeInsets.all(16),
+        padding: const EdgeInsets.fromLTRB(
+            AppSpace.screen, 4, AppSpace.screen, AppSpace.screen),
         children: [
           PrimaryButton(
             label: 'GỌI 115 NGAY',
-            color: const Color(0xFFB3261E),
+            color: AppColors.danger,
             icon: Icons.emergency,
             onTap: _call115,
           ),
-          const SizedBox(height: 12),
+          const SizedBox(height: AppSpace.gap),
           CallScript(
             toxinName: t.name,
             exposureTime: _exposureTime == null ? null : _fmt(_exposureTime!),
             symptoms: t.earlySymptoms.take(3).toList(),
           ),
-          const SizedBox(height: 12),
-          Card(
-            child: Padding(
-              padding: const EdgeInsets.all(12),
-              child: Row(
-                children: [
-                  const Icon(Icons.access_time),
-                  const SizedBox(width: 8),
-                  Expanded(
-                    child: Text(
-                      _exposureTime == null
-                          ? 'Chưa ghi thời gian tiếp xúc'
-                          : 'Tiếp xúc: ${_fmt(_exposureTime!)}',
-                      style: const TextStyle(fontSize: 16),
-                    ),
-                  ),
-                  TextButton(
-                    onPressed: _pickTime,
-                    child: const Text(
-                      'Chọn giờ',
-                      style: TextStyle(fontSize: 16),
-                    ),
-                  ),
-                ],
-              ),
-            ),
-          ),
-          const SizedBox(height: 12),
+          const SizedBox(height: AppSpace.gap),
+          _exposureCard(),
+          const SizedBox(height: AppSpace.gap),
           _Section(
             title: 'SƠ CỨU NGAY',
             icon: Icons.healing,
             items: t.firstAid,
-            color: const Color(0xFF1F5FA8),
+            color: AppColors.safe,
+            numbered: true,
           ),
-          if (t.avoid.isNotEmpty)
+          if (t.avoid.isNotEmpty) ...[
+            const SizedBox(height: AppSpace.gap),
             _Section(
               title: 'TUYỆT ĐỐI TRÁNH',
               icon: Icons.dangerous,
               items: t.avoid,
-              color: const Color(0xFFB3261E),
+              color: AppColors.danger,
+              tint: AppColors.dangerBg,
             ),
-          if (t.severeSymptoms.isNotEmpty)
+          ],
+          if (t.severeSymptoms.isNotEmpty) ...[
+            const SizedBox(height: AppSpace.gap),
             _Section(
               title: 'TRIỆU CHỨNG NGHIÊM TRỌNG',
               icon: Icons.warning_amber,
               items: t.severeSymptoms,
-              color: const Color(0xFFB3261E),
+              color: AppColors.warnInk,
+              tint: AppColors.warnBg,
             ),
-          const SizedBox(height: 8),
-          FilledButton.icon(
-            onPressed: _saveCase,
-            style: FilledButton.styleFrom(
-              minimumSize: const Size.fromHeight(56),
-            ),
-            icon: const Icon(Icons.save),
-            label: const Text(
-              'Lưu ca này vào lịch sử',
-              style: TextStyle(fontSize: 17),
+          ],
+          const SizedBox(height: AppSpace.gap),
+          SizedBox(
+            height: 56,
+            width: double.infinity,
+            child: OutlinedButton.icon(
+              onPressed: _saveCase,
+              icon: const Icon(Icons.save_outlined, size: 20),
+              label: const Text(
+                'Lưu ca này vào lịch sử',
+                style: TextStyle(fontSize: 14.5, fontWeight: FontWeight.w600),
+              ),
             ),
           ),
-          const SizedBox(height: 12),
+          const SizedBox(height: AppSpace.gap),
           const DisclaimerBanner(),
-          const SizedBox(height: 24),
+        ],
+      ),
+    );
+  }
+
+  Widget _exposureCard() {
+    return Container(
+      padding: const EdgeInsets.fromLTRB(12, 10, 8, 10),
+      decoration: BoxDecoration(
+        color: AppColors.surface,
+        borderRadius: BorderRadius.circular(AppRadius.card),
+        border: Border.all(color: AppColors.line),
+      ),
+      child: Row(
+        children: [
+          Container(
+            width: 36,
+            height: 36,
+            decoration: BoxDecoration(
+              color: AppColors.infoBg,
+              borderRadius: BorderRadius.circular(AppRadius.button),
+            ),
+            child: const Icon(Icons.access_time, size: 20, color: AppColors.info),
+          ),
+          const SizedBox(width: 12),
+          Expanded(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                const Text('THỜI GIAN TIẾP XÚC', style: AppText.label),
+                const SizedBox(height: 2),
+                Text(
+                  _exposureTime == null
+                      ? 'Chưa ghi thời gian tiếp xúc'
+                      : 'Tiếp xúc: ${_fmt(_exposureTime!)}',
+                  style: AppText.body,
+                ),
+              ],
+            ),
+          ),
+          TextButton(
+            onPressed: _pickTime,
+            style: TextButton.styleFrom(
+              minimumSize: const Size(0, 44),
+              padding: const EdgeInsets.symmetric(horizontal: 12),
+            ),
+            child: const Text(
+              'Chọn giờ',
+              style: TextStyle(fontSize: 13.5, fontWeight: FontWeight.w600),
+            ),
+          ),
         ],
       ),
     );
   }
 }
 
+/// Card mục nội dung: checklist sơ cứu (số tròn safeBg) hoặc danh sách tránh.
 class _Section extends StatelessWidget {
   final String title;
   final IconData icon;
   final List<String> items;
   final Color color;
+  final bool numbered;
+  final Color? tint;
 
   const _Section({
     required this.title,
     required this.icon,
     required this.items,
     required this.color,
+    this.numbered = false,
+    this.tint,
   });
 
   @override
   Widget build(BuildContext context) {
-    return Card(
-      child: Padding(
-        padding: const EdgeInsets.all(12),
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            Row(
-              children: [
-                Icon(icon, color: color, size: 22),
-                const SizedBox(width: 8),
-                Expanded(
-                  child: Text(
-                    title,
-                    style: TextStyle(
-                      fontWeight: FontWeight.bold,
-                      color: color,
-                      fontSize: 17,
+    final bg = tint ?? AppColors.surface;
+    return Container(
+      padding: const EdgeInsets.fromLTRB(14, 14, 14, 12),
+      decoration: BoxDecoration(
+        color: bg,
+        borderRadius: BorderRadius.circular(AppRadius.card),
+        border: Border.all(color: tint == null ? AppColors.line : bg),
+      ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Row(
+            children: [
+              Icon(icon, size: 16, color: color),
+              const SizedBox(width: 6),
+              Expanded(child: Text(title, style: AppText.label)),
+            ],
+          ),
+          const SizedBox(height: 10),
+          for (var i = 0; i < items.length; i++)
+            Padding(
+              padding: EdgeInsets.only(bottom: i == items.length - 1 ? 0 : 10),
+              child: Row(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  if (numbered)
+                    Container(
+                      width: 22,
+                      height: 22,
+                      alignment: Alignment.center,
+                      decoration: const BoxDecoration(
+                        color: AppColors.safeBg,
+                        shape: BoxShape.circle,
+                      ),
+                      child: Text(
+                        '${i + 1}',
+                        style: const TextStyle(
+                          fontSize: 11.5,
+                          fontWeight: FontWeight.w700,
+                          color: AppColors.safe,
+                          height: 1,
+                        ),
+                      ),
+                    )
+                  else
+                    Container(
+                      width: 6,
+                      height: 6,
+                      margin: const EdgeInsets.only(top: 7),
+                      decoration: BoxDecoration(
+                        color: color,
+                        shape: BoxShape.circle,
+                      ),
                     ),
-                  ),
-                ),
-              ],
-            ),
-            const SizedBox(height: 6),
-            ...items.map(
-              (s) => Padding(
-                padding: const EdgeInsets.symmetric(vertical: 3),
-                child: Row(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Padding(
-                      padding: const EdgeInsets.only(top: 7),
-                      child: Icon(Icons.circle, size: 8, color: color),
-                    ),
-                    const SizedBox(width: 8),
-                    Expanded(
-                      child: Text(s, style: const TextStyle(fontSize: 16)),
-                    ),
-                  ],
-                ),
+                  const SizedBox(width: 10),
+                  Expanded(child: Text(items[i], style: AppText.body)),
+                ],
               ),
             ),
-          ],
-        ),
+        ],
       ),
     );
   }

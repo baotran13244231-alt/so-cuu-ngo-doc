@@ -4,6 +4,7 @@ import 'package:url_launcher/url_launcher.dart';
 import '../data/models.dart';
 import '../widgets/disclaimer_banner.dart';
 import 'emergency_screen.dart';
+import 'theme.dart';
 
 /// Chi tiết một chất độc — Sơ cứu đặt lên đầu vì đó là thứ cần nhất.
 class LibraryDetailScreen extends StatelessWidget {
@@ -68,115 +69,193 @@ class LibraryDetailScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: Text(toxin.name)),
+      appBar: AppBar(),
       body: ListView(
-        padding: const EdgeInsets.all(16),
+        padding: const EdgeInsets.only(bottom: 28),
         children: [
-          Text(
-            toxin.name,
-            style: const TextStyle(fontSize: 24, fontWeight: FontWeight.bold),
+          Padding(
+            padding: const EdgeInsets.fromLTRB(AppSpace.screen, 4, AppSpace.screen, 0),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(
+                  toxin.name,
+                  maxLines: 2,
+                  overflow: TextOverflow.ellipsis,
+                  style: AppText.title,
+                ),
+                const SizedBox(height: 4),
+                Text(
+                  '${toxin.category} • Mức độ: $_severityLabel',
+                  style: const TextStyle(fontSize: 12.5, color: AppColors.muted),
+                ),
+                if (_routeLabel.isNotEmpty) ...[
+                  const SizedBox(height: 2),
+                  Text(
+                    'Đường tiếp xúc: $_routeLabel',
+                    style:
+                        const TextStyle(fontSize: 12.5, color: AppColors.muted),
+                  ),
+                ],
+                const SizedBox(height: 12),
+                Container(
+                  padding:
+                      const EdgeInsets.symmetric(horizontal: 10, vertical: 5),
+                  decoration: BoxDecoration(
+                    color: AppColors.infoBg,
+                    borderRadius: BorderRadius.circular(AppRadius.pill),
+                  ),
+                  child: Text(
+                    'Nguồn: ${toxin.source}',
+                    maxLines: 1,
+                    overflow: TextOverflow.ellipsis,
+                    style: const TextStyle(
+                      fontSize: 10.5,
+                      fontWeight: FontWeight.w500,
+                      color: AppColors.info,
+                    ),
+                  ),
+                ),
+                if (toxin.description.isNotEmpty) ...[
+                  const SizedBox(height: 14),
+                  Text(
+                    toxin.description,
+                    style: AppText.body.copyWith(color: AppColors.ink2),
+                  ),
+                ],
+              ],
+            ),
           ),
-          const SizedBox(height: 4),
-          Text(
-            '${toxin.category} • Mức độ: $_severityLabel',
-            style: const TextStyle(fontSize: 15, color: Color(0xFF3B4352)),
+          const SizedBox(height: 16),
+          Padding(
+            padding: const EdgeInsets.symmetric(horizontal: AppSpace.screen),
+            child: Column(
+              children: [
+                FilledButton.icon(
+                  onPressed: () => _call115(context),
+                  style: FilledButton.styleFrom(
+                    backgroundColor: AppColors.danger,
+                    foregroundColor: Colors.white,
+                    minimumSize: const Size.fromHeight(56),
+                    shape: RoundedRectangleBorder(
+                      borderRadius: BorderRadius.circular(AppRadius.button),
+                    ),
+                  ),
+                  icon: const Icon(Icons.emergency, size: 20),
+                  label: const Text(
+                    'GỌI 115 NGAY',
+                    style: TextStyle(
+                      fontSize: 16.5,
+                      fontWeight: FontWeight.w700,
+                      letterSpacing: 0.2,
+                    ),
+                  ),
+                ),
+                const SizedBox(height: 8),
+                OutlinedButton.icon(
+                  onPressed: () => Navigator.push(
+                    context,
+                    MaterialPageRoute(
+                      builder: (_) => EmergencyScreen(initialToxin: toxin),
+                    ),
+                  ),
+                  style: OutlinedButton.styleFrom(
+                    minimumSize: const Size.fromHeight(52),
+                    foregroundColor: AppColors.ink,
+                    backgroundColor: AppColors.surface,
+                  ),
+                  icon: const Icon(Icons.healing_outlined, size: 20),
+                  label: const Text(
+                    'Sơ cứu theo chất này',
+                    style: TextStyle(
+                      fontSize: 14.5,
+                      fontWeight: FontWeight.w600,
+                      color: AppColors.ink,
+                    ),
+                  ),
+                ),
+              ],
+            ),
           ),
-          if (_routeLabel.isNotEmpty) ...[
-            const SizedBox(height: 2),
-            Text(
-              'Đường tiếp xúc: $_routeLabel',
-              style: const TextStyle(fontSize: 15, color: Color(0xFF3B4352)),
-            ),
-          ],
-          const SizedBox(height: 8),
-          if (toxin.description.isNotEmpty)
-            Text(toxin.description, style: const TextStyle(fontSize: 16)),
-          const SizedBox(height: 12),
-          FilledButton.icon(
-            onPressed: () => _call115(context),
-            style: FilledButton.styleFrom(
-              backgroundColor: const Color(0xFFB3261E),
-              foregroundColor: Colors.white,
-              minimumSize: const Size.fromHeight(56),
-            ),
-            icon: const Icon(Icons.emergency),
-            label: const Text('GỌI 115 NGAY', style: TextStyle(fontSize: 18)),
-          ),
-          const SizedBox(height: 8),
-          OutlinedButton.icon(
-            onPressed: () => Navigator.push(
-              context,
-              MaterialPageRoute(
-                builder: (_) => EmergencyScreen(initialToxin: toxin),
-              ),
-            ),
-            style: OutlinedButton.styleFrom(
-              minimumSize: const Size.fromHeight(56),
-            ),
-            icon: const Icon(Icons.healing),
-            label: const Text(
-              'Sơ cứu theo chất này',
-              style: TextStyle(fontSize: 17),
-            ),
-          ),
-          const SizedBox(height: 12),
           _Section(
             title: 'SƠ CỨU NGAY',
             icon: Icons.healing,
-            color: const Color(0xFF1F5FA8),
+            color: AppColors.info,
+            numbered: true,
             items: toxin.firstAid,
             emptyText: 'Chưa có hướng dẫn sơ cứu cho chất này.',
           ),
           if (toxin.avoid.isNotEmpty)
             _Section(
               title: 'TUYỆT ĐỐI TRÁNH',
-              icon: Icons.dangerous,
-              color: const Color(0xFFB3261E),
+              icon: Icons.close,
+              color: AppColors.danger,
               items: toxin.avoid,
             ),
           if (toxin.earlySymptoms.isNotEmpty)
             _Section(
               title: 'TRIỆU CHỨNG SỚM',
               icon: Icons.sick,
-              color: const Color(0xFF1F5FA8),
+              color: AppColors.info,
               items: toxin.earlySymptoms,
             ),
           if (toxin.severeSymptoms.isNotEmpty)
             _Section(
               title: 'TRIỆU CHỨNG NẶNG',
-              icon: Icons.warning_amber,
-              color: const Color(0xFFB3261E),
+              icon: Icons.warning_amber_rounded,
+              color: AppColors.danger,
               items: toxin.severeSymptoms,
             ),
-          Card(
-            child: ListTile(
-              leading: const Icon(Icons.medication, color: Color(0xFF0E7168)),
-              title: const Text(
-                'Giải độc',
-                style: TextStyle(fontWeight: FontWeight.bold, fontSize: 17),
-              ),
-              subtitle: Text(
-                toxin.antidote.isEmpty ? 'Chưa ghi thông tin giải độc.' : toxin.antidote,
-                style: const TextStyle(fontSize: 16),
+          const SectionLabel('Giải độc'),
+          Padding(
+            padding: const EdgeInsets.symmetric(horizontal: AppSpace.screen),
+            child: Card(
+              child: Padding(
+                padding: const EdgeInsets.all(14),
+                child: Row(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Container(
+                      width: 32,
+                      height: 32,
+                      decoration: BoxDecoration(
+                        color: AppColors.safeBg,
+                        borderRadius: BorderRadius.circular(11),
+                      ),
+                      child: const Icon(Icons.medication_outlined,
+                          size: 17, color: AppColors.safe),
+                    ),
+                    const SizedBox(width: 12),
+                    Expanded(
+                      child: Text(
+                        toxin.antidote.isEmpty
+                            ? 'Chưa ghi thông tin giải độc.'
+                            : toxin.antidote,
+                        style: const TextStyle(
+                          fontSize: 13,
+                          height: 1.45,
+                          color: AppColors.ink,
+                        ),
+                      ),
+                    ),
+                  ],
+                ),
               ),
             ),
           ),
-          Card(
-            child: ListTile(
-              leading: const Icon(Icons.menu_book_outlined),
-              title: const Text(
-                'Nguồn',
-                style: TextStyle(fontWeight: FontWeight.bold, fontSize: 17),
-              ),
-              subtitle: Text(
-                toxin.source,
-                style: const TextStyle(fontSize: 16),
-              ),
+          const SizedBox(height: 14),
+          Padding(
+            padding: const EdgeInsets.symmetric(horizontal: AppSpace.screen),
+            child: Text(
+              'Nguồn: ${toxin.source}',
+              style: const TextStyle(fontSize: 10.5, color: AppColors.muted),
             ),
           ),
-          const SizedBox(height: 8),
-          const DisclaimerBanner(),
-          const SizedBox(height: 24),
+          const SizedBox(height: 16),
+          const Padding(
+            padding: EdgeInsets.symmetric(horizontal: AppSpace.screen),
+            child: DisclaimerBanner(),
+          ),
         ],
       ),
     );
@@ -189,6 +268,7 @@ class _Section extends StatelessWidget {
   final Color color;
   final List<String> items;
   final String? emptyText;
+  final bool numbered;
 
   const _Section({
     required this.title,
@@ -196,57 +276,140 @@ class _Section extends StatelessWidget {
     required this.color,
     required this.items,
     this.emptyText,
+    this.numbered = false,
   });
+
+  bool get _isDanger => color == AppColors.danger;
 
   @override
   Widget build(BuildContext context) {
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        SectionLabel(title),
+        Padding(
+          padding: const EdgeInsets.symmetric(horizontal: AppSpace.screen),
+          child: _isDanger ? _filledCard() : _plainCard(),
+        ),
+      ],
+    );
+  }
+
+  Widget _filledCard() {
+    return Container(
+      width: double.infinity,
+      padding: const EdgeInsets.all(14),
+      decoration: BoxDecoration(
+        color: AppColors.dangerBg,
+        borderRadius: BorderRadius.circular(AppRadius.button),
+      ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          if (items.isEmpty)
+            Text(
+              emptyText ?? 'Chưa có thông tin.',
+              style: const TextStyle(fontSize: 12.5, color: AppColors.dangerInk),
+            )
+          else
+            ...items.map(
+              (s) => Padding(
+                padding: const EdgeInsets.symmetric(vertical: 3),
+                child: Row(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Padding(
+                      padding: const EdgeInsets.only(top: 2),
+                      child: Icon(icon, size: 14, color: AppColors.dangerInk),
+                    ),
+                    const SizedBox(width: 8),
+                    Expanded(
+                      child: Text(
+                        s,
+                        style: const TextStyle(
+                          fontSize: 12.5,
+                          height: 1.45,
+                          fontWeight: FontWeight.w500,
+                          color: AppColors.dangerInk,
+                        ),
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+            ),
+        ],
+      ),
+    );
+  }
+
+  Widget _plainCard() {
     return Card(
       child: Padding(
-        padding: const EdgeInsets.all(12),
+        padding: const EdgeInsets.fromLTRB(14, 12, 14, 12),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            Row(
-              children: [
-                Icon(icon, color: color, size: 22),
-                const SizedBox(width: 8),
-                Expanded(
-                  child: Text(
-                    title,
-                    style: TextStyle(
-                      fontWeight: FontWeight.bold,
-                      color: color,
-                      fontSize: 17,
-                    ),
-                  ),
-                ),
-              ],
-            ),
-            const SizedBox(height: 6),
             if (items.isEmpty)
               Text(
                 emptyText ?? 'Chưa có thông tin.',
-                style: const TextStyle(fontSize: 16),
+                style: const TextStyle(fontSize: 12.5, color: AppColors.muted),
               )
             else
-              ...items.map(
-                (s) => Padding(
-                  padding: const EdgeInsets.symmetric(vertical: 3),
-                  child: Row(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      Padding(
-                        padding: const EdgeInsets.only(top: 7),
-                        child: Icon(Icons.circle, size: 8, color: color),
+              ...items.asMap().entries.map(
+                    (e) => Padding(
+                      padding: const EdgeInsets.symmetric(vertical: 4),
+                      child: Row(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          if (numbered) ...[
+                            Container(
+                              width: 20,
+                              height: 20,
+                              alignment: Alignment.center,
+                              decoration: const BoxDecoration(
+                                color: AppColors.safeBg,
+                                shape: BoxShape.circle,
+                              ),
+                              child: Text(
+                                '${e.key + 1}',
+                                style: const TextStyle(
+                                  fontSize: 10,
+                                  fontWeight: FontWeight.w700,
+                                  color: AppColors.safe,
+                                  height: 1,
+                                ),
+                              ),
+                            ),
+                            const SizedBox(width: 10),
+                          ] else ...[
+                            Padding(
+                              padding: const EdgeInsets.only(top: 7),
+                              child: Container(
+                                width: 5,
+                                height: 5,
+                                decoration: const BoxDecoration(
+                                  color: AppColors.ink2,
+                                  shape: BoxShape.circle,
+                                ),
+                              ),
+                            ),
+                            const SizedBox(width: 10),
+                          ],
+                          Expanded(
+                            child: Text(
+                              e.value,
+                              style: const TextStyle(
+                                fontSize: 12.5,
+                                height: 1.5,
+                                color: AppColors.ink,
+                              ),
+                            ),
+                          ),
+                        ],
                       ),
-                      const SizedBox(width: 8),
-                      Expanded(
-                        child: Text(s, style: const TextStyle(fontSize: 16)),
-                      ),
-                    ],
+                    ),
                   ),
-                ),
-              ),
           ],
         ),
       ),

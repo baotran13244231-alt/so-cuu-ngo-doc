@@ -5,6 +5,7 @@ import 'package:provider/provider.dart';
 import '../data/models.dart';
 import '../data/poison_repo.dart';
 import '../logic/triage.dart';
+import 'theme.dart';
 import 'triage_result_screen.dart';
 
 /// M4 — Màn khai triệu chứng từng bước (offline, không gọi AI).
@@ -142,9 +143,16 @@ class _TriageWizardScreenState extends State<TriageWizardScreen> {
       child: Column(
         mainAxisSize: MainAxisSize.min,
         children: [
-          CircularProgressIndicator(),
+          SizedBox(
+            width: 22,
+            height: 22,
+            child: CircularProgressIndicator(
+              strokeWidth: 2.4,
+              color: AppColors.info,
+            ),
+          ),
           SizedBox(height: 16),
-          Text('Đang chuẩn bị câu hỏi...', style: TextStyle(fontSize: 18)),
+          Text('Đang chuẩn bị câu hỏi...', style: AppText.bodyMuted),
         ],
       ),
     );
@@ -153,30 +161,36 @@ class _TriageWizardScreenState extends State<TriageWizardScreen> {
   Widget _buildStep() {
     final q = _current;
     final chosen = _choices[q.id];
+    final step = _index + 1;
+    final total = _questions.length;
 
     return Padding(
-      padding: const EdgeInsets.all(16),
+      padding: const EdgeInsets.fromLTRB(AppSpace.screen, 8, AppSpace.screen, 12),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          Text(
-            'Bước ${_index + 1}/${_questions.length}',
-            style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w600),
+          Row(
+            children: [
+              Text(
+                'Bước $step/$total',
+                style: AppText.label.copyWith(letterSpacing: 0.4),
+              ),
+              const Spacer(),
+              Text('$total câu', style: AppText.label.copyWith(letterSpacing: 0.4)),
+            ],
           ),
           const SizedBox(height: 8),
           ClipRRect(
-            borderRadius: BorderRadius.circular(8),
+            borderRadius: BorderRadius.circular(AppRadius.pill),
             child: LinearProgressIndicator(
-              value: (_index + 1) / _questions.length,
-              minHeight: 10,
-              backgroundColor: const Color(0xFFE4E7EC),
+              value: total == 0 ? 0 : step / total,
+              minHeight: 4,
+              backgroundColor: AppColors.neutral,
+              valueColor: const AlwaysStoppedAnimation<Color>(AppColors.info),
             ),
           ),
           const SizedBox(height: 24),
-          Text(
-            q.text,
-            style: const TextStyle(fontSize: 24, fontWeight: FontWeight.bold),
-          ),
+          Text(q.text, style: AppText.title),
           const SizedBox(height: 20),
           Expanded(
             child: SingleChildScrollView(
@@ -190,7 +204,7 @@ class _TriageWizardScreenState extends State<TriageWizardScreen> {
               padding: EdgeInsets.only(bottom: 8),
               child: Text(
                 'Đang dùng bộ câu hỏi mặc định.',
-                style: TextStyle(fontSize: 13, color: Color(0xFF6B6B6B)),
+                style: AppText.small,
               ),
             ),
           _buildNavBar(q, chosen),
@@ -205,15 +219,16 @@ class _TriageWizardScreenState extends State<TriageWizardScreen> {
         _BigAnswerButton(
           label: 'CÓ',
           icon: Icons.check_circle_outline,
-          color: const Color(0xFFB3261E),
+          color: AppColors.info,
           selected: value == true,
+          filled: true,
           onTap: () => _answerYesNo(q, true),
         ),
-        const SizedBox(height: 16),
+        const SizedBox(height: AppSpace.gap),
         _BigAnswerButton(
           label: 'KHÔNG',
           icon: Icons.cancel_outlined,
-          color: const Color(0xFF0E7168),
+          color: AppColors.ink,
           selected: value == false,
           onTap: () => _answerYesNo(q, false),
         ),
@@ -228,11 +243,35 @@ class _TriageWizardScreenState extends State<TriageWizardScreen> {
       child: Column(
         children: [
           for (final opt in q.options)
-            Card(
-              color: chosen == opt ? const Color(0xFFEBF1FA) : null,
-              child: RadioListTile<String>(
-                value: opt,
-                title: Text(opt, style: const TextStyle(fontSize: 20)),
+            Padding(
+              padding: const EdgeInsets.only(bottom: 8),
+              child: Material(
+                color: chosen == opt ? AppColors.infoBg : AppColors.surface,
+                borderRadius: BorderRadius.circular(AppRadius.button),
+                child: Container(
+                  decoration: BoxDecoration(
+                    borderRadius: BorderRadius.circular(AppRadius.button),
+                    border: Border.all(
+                      color: chosen == opt ? AppColors.info : AppColors.line,
+                    ),
+                  ),
+                  child: RadioListTile<String>(
+                    value: opt,
+                    activeColor: AppColors.info,
+                    contentPadding:
+                        const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
+                    shape: RoundedRectangleBorder(
+                      borderRadius: BorderRadius.circular(AppRadius.button),
+                    ),
+                    title: Text(
+                      opt,
+                      style: AppText.body.copyWith(
+                        fontWeight:
+                            chosen == opt ? FontWeight.w600 : FontWeight.w500,
+                      ),
+                    ),
+                  ),
+                ),
               ),
             ),
         ],
@@ -245,38 +284,31 @@ class _TriageWizardScreenState extends State<TriageWizardScreen> {
       children: [
         Expanded(
           child: SizedBox(
-            height: 72,
+            height: 52,
             child: OutlinedButton(
               onPressed: _back,
-              style: OutlinedButton.styleFrom(
-                shape: RoundedRectangleBorder(
-                  borderRadius: BorderRadius.circular(16),
-                ),
+              child: const Text(
+                'Quay lại',
+                style: TextStyle(fontSize: 14.5, fontWeight: FontWeight.w500),
               ),
-              child: const Text('Quay lại', style: TextStyle(fontSize: 20)),
             ),
           ),
         ),
         if (q.isChoice) ...[
-          const SizedBox(width: 12),
+          const SizedBox(width: AppSpace.gap),
           Expanded(
             child: SizedBox(
-              height: 72,
+              height: 52,
               child: FilledButton(
                 onPressed: chosen == null ? null : _advance,
-                style: FilledButton.styleFrom(
-                  backgroundColor: const Color(0xFF1F5FA8),
-                  foregroundColor: Colors.white,
-                  shape: RoundedRectangleBorder(
-                    borderRadius: BorderRadius.circular(16),
-                  ),
-                ),
                 child: Text(
                   _isLast ? 'XEM KẾT QUẢ' : 'Tiếp tục',
                   textAlign: TextAlign.center,
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
                   style: const TextStyle(
-                    fontSize: 20,
-                    fontWeight: FontWeight.bold,
+                    fontSize: 14.5,
+                    fontWeight: FontWeight.w600,
                   ),
                 ),
               ),
@@ -288,13 +320,15 @@ class _TriageWizardScreenState extends State<TriageWizardScreen> {
   }
 }
 
-/// Nút trả lời lớn (88dp, chữ 24sp) — bấm được khi tay đang run.
+/// Nút trả lời lớn — bấm được khi tay đang run.
+/// `filled` = nút chính (CÓ), còn lại là nút viền (KHÔNG).
 class _BigAnswerButton extends StatelessWidget {
   final String label;
   final IconData icon;
   final Color color;
   final bool selected;
   final VoidCallback onTap;
+  final bool filled;
 
   const _BigAnswerButton({
     required this.label,
@@ -302,29 +336,44 @@ class _BigAnswerButton extends StatelessWidget {
     required this.color,
     required this.selected,
     required this.onTap,
+    this.filled = false,
   });
 
   @override
   Widget build(BuildContext context) {
+    final shape = RoundedRectangleBorder(
+      borderRadius: BorderRadius.circular(AppRadius.button),
+    );
+    const textStyle = TextStyle(fontSize: 15.5, fontWeight: FontWeight.w600);
+
     return SizedBox(
       width: double.infinity,
-      height: 88,
-      child: FilledButton.icon(
-        onPressed: onTap,
-        style: FilledButton.styleFrom(
-          backgroundColor: selected ? color : color.withValues(alpha: 0.12),
-          foregroundColor: selected ? Colors.white : color,
-          side: BorderSide(color: color, width: selected ? 3 : 2),
-          shape: RoundedRectangleBorder(
-            borderRadius: BorderRadius.circular(16),
-          ),
-        ),
-        icon: Icon(icon, size: 32),
-        label: Text(
-          label,
-          style: const TextStyle(fontSize: 24, fontWeight: FontWeight.bold),
-        ),
-      ),
+      height: 56,
+      child: filled
+          ? FilledButton.icon(
+              onPressed: onTap,
+              style: FilledButton.styleFrom(
+                backgroundColor: color,
+                foregroundColor: Colors.white,
+                shape: shape,
+              ),
+              icon: Icon(icon, size: 20),
+              label: Text(label, style: textStyle),
+            )
+          : OutlinedButton.icon(
+              onPressed: onTap,
+              style: OutlinedButton.styleFrom(
+                backgroundColor: selected ? AppColors.neutral : AppColors.surface,
+                foregroundColor: AppColors.ink,
+                side: BorderSide(
+                  color: selected ? AppColors.ink2 : AppColors.line,
+                  width: selected ? 1.6 : 1,
+                ),
+                shape: shape,
+              ),
+              icon: Icon(icon, size: 20),
+              label: Text(label, style: textStyle),
+            ),
     );
   }
 }
