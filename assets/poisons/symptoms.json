@@ -4,50 +4,151 @@
       "id": "route",
       "text": "Đường tiếp xúc?",
       "type": "choice",
-      "options": ["Ăn/uống", "Da", "Mắt", "Hô hấp"],
+      "options": [
+        "Ăn/uống",
+        "Da",
+        "Mắt",
+        "Hô hấp"
+      ],
       "mapsTo": []
     },
     {
       "id": "vomiting",
       "text": "Có nôn hoặc buồn nôn không?",
       "type": "yesno",
-      "mapsTo": ["nôn", "buồn nôn"]
+      "mapsTo": [
+        "nôn",
+        "buồn nôn"
+      ]
     },
     {
       "id": "breath",
       "text": "Có khó thở hoặc ho không?",
       "type": "yesno",
-      "mapsTo": ["khó thở", "ho"]
+      "mapsTo": [
+        "khó thở",
+        "ho"
+      ]
     },
     {
       "id": "burn",
       "text": "Có bỏng rát ở da hoặc mắt không?",
       "type": "yesno",
-      "mapsTo": ["bỏng rát miệng", "sặc"]
+      "mapsTo": [
+        "bỏng rát miệng",
+        "sặc"
+      ]
     },
     {
       "id": "eyes",
       "text": "Có chảy nước mắt không?",
       "type": "yesno",
-      "mapsTo": ["chảy nước mắt"]
+      "mapsTo": [
+        "chảy nước mắt"
+      ]
     },
     {
       "id": "sweat",
       "text": "Có đổ mồ hôi nhiều hoặc mệt lả không?",
       "type": "yesno",
-      "mapsTo": ["đổ mồ hôi", "mệt mỏi"]
+      "mapsTo": [
+        "đổ mồ hôi",
+        "mệt mỏi"
+      ]
     },
     {
       "id": "jaundice",
       "text": "Có vàng da không?",
       "type": "yesno",
-      "mapsTo": ["vàng da"]
+      "mapsTo": [
+        "vàng da"
+      ]
     },
     {
       "id": "drowsy",
       "text": "Có ngủ lịm hoặc hôn mê không?",
       "type": "yesno",
-      "mapsTo": ["hôn mê"]
+      "mapsTo": [
+        "hôn mê"
+      ]
+    },
+    {
+      "id": "abd_pain",
+      "text": "Có đau bụng hoặc đau quặn bụng không?",
+      "type": "yesno",
+      "mapsTo": [
+        "đau bụng",
+        "đau bụng dữ dội",
+        "đau bụng quặn"
+      ]
+    },
+    {
+      "id": "seizure",
+      "text": "Có co giật, run rẩy hoặc giật cơ không?",
+      "type": "yesno",
+      "mapsTo": [
+        "co giật",
+        "co giật từng cơn tái diễn",
+        "giật bó cơ"
+      ]
+    },
+    {
+      "id": "numb",
+      "text": "Có tê môi, tê lưỡi hoặc tê tay chân không?",
+      "type": "yesno",
+      "mapsTo": [
+        "tê quanh môi",
+        "tê lưỡi",
+        "tê đầu chi",
+        "tê bì",
+        "tê ran ở miệng"
+      ]
+    },
+    {
+      "id": "dizzy",
+      "text": "Có chóng mặt hoặc choáng không?",
+      "type": "yesno",
+      "mapsTo": [
+        "chóng mặt",
+        "choáng"
+      ]
+    },
+    {
+      "id": "hypotension",
+      "text": "Có ngất hoặc tụt huyết áp không?",
+      "type": "yesno",
+      "mapsTo": [
+        "ngất",
+        "tụt huyết áp"
+      ]
+    },
+    {
+      "id": "confusion",
+      "text": "Có lú lẫn, kích động hoặc nói nhảm không?",
+      "type": "yesno",
+      "mapsTo": [
+        "lú lẫn",
+        "kích động",
+        "rối loạn ý thức"
+      ]
+    },
+    {
+      "id": "diarrhea",
+      "text": "Có tiêu chảy không?",
+      "type": "yesno",
+      "mapsTo": [
+        "tiêu chảy",
+        "tiêu chảy nhiều"
+      ]
+    },
+    {
+      "id": "secretions",
+      "text": "Có chảy nhiều nước bọt hoặc đờm dãi không?",
+      "type": "yesno",
+      "mapsTo": [
+        "chảy nước bọt",
+        "tăng tiết nước bọt"
+      ]
     }
   ]
 }

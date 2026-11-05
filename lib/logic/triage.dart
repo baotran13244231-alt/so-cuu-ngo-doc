@@ -17,6 +17,10 @@ class TriageEngine {
   /// - triệu chứng **nặng** khớp và được trả lời "có"  → +2 (nguy hiểm hơn)
   /// - triệu chứng **sớm** của chất đó bị trả lời "không" → -0.5
   ///
+  /// So khớp theo **cụm từ** chứ không phải chuỗi tuyệt đối: câu trả lời
+  /// "co giật" khớp với wiki ghi "co giật từng cơn tái diễn". Nhờ vậy wiki
+  /// mô tả chi tiết (258 cách viết khác nhau) vẫn dùng được với 16 câu hỏi.
+  ///
   /// Điểm chia cho `early.length + severe.length` để chất có ít triệu chứng
   /// không bị xếp sau chất liệt kê dài dòng. Chỉ giữ chất có điểm > 0.
   ///
@@ -27,20 +31,20 @@ class TriageEngine {
   /// `needsEmergency` = có bất kỳ triệu chứng **nặng** nào trong toàn wiki
   /// được trả lời "có".
   TriageResult run(List<TriageAnswer> answers) {
-    final yes = answers.where((a) => a.yes).map((a) => a.symptomId).toSet();
-    final no = answers.where((a) => !a.yes).map((a) => a.symptomId).toSet();
-    final severeVocab = _vocab(toxins.map((t) => t.severeSymptoms));
+    final yes = answers.where((a) => a.yes).map((a) => a.symptomId).toList();
+    final no = answers.where((a) => !a.yes).map((a) => a.symptomId).toList();
+    final severeAll = toxins.expand((t) => t.severeSymptoms).toList();
 
     final scored = <MapEntry<Toxin, double>>[];
     for (final t in toxins) {
-      final earlyV = _vocab([t.earlySymptoms]).intersection(yes);
-      final severeV = _vocab([t.severeSymptoms]).intersection(yes);
-      if (earlyV.isEmpty && severeV.isEmpty) continue;
-      final contradicts = _vocab([t.earlySymptoms]).intersection(no).length;
+      final earlyHits = t.earlySymptoms.where((s) => _hit(s, yes)).length;
+      final severeHits = t.severeSymptoms.where((s) => _hit(s, yes)).length;
+      if (earlyHits == 0 && severeHits == 0) continue;
+      final contradicts = t.earlySymptoms.where((s) => _hit(s, no)).length;
       final denom = t.earlySymptoms.length + t.severeSymptoms.length;
       final score = denom == 0
           ? 0.0
-          : (earlyV.length + 2.0 * severeV.length - 0.5 * contradicts) / denom;
+          : (earlyHits + 2.0 * severeHits - 0.5 * contradicts) / denom;
       if (score > 0) scored.add(MapEntry(t, score));
     }
 
@@ -49,12 +53,26 @@ class TriageEngine {
     return TriageResult(
       List<Toxin>.unmodifiable(scored.map((e) => e.key)),
       List<double>.unmodifiable(scored.map((e) => e.value)),
-      yes.intersection(severeVocab).isNotEmpty,
+      severeAll.any((s) => _hit(s, yes)),
     );
   }
 
-  Set<String> _vocab(Iterable<List<String>> lists) =>
-      lists.expand((l) => l).map(slugify).toSet();
+  /// Một triệu chứng trong wiki được coi là khớp khi **tập từ** của nó và của
+  /// câu trả lời lồng nhau (vd `co_giật` ⊂ `co_giật_từng_cơn_tái_diễn`),
+  /// hoặc trùng nhau.
+  bool _hit(String symptom, List<String> answered) {
+    final st = _tokens(symptom);
+    if (st.isEmpty) return false;
+    for (final a in answered) {
+      final at = _tokens(a);
+      if (at.isEmpty) continue;
+      if (st.containsAll(at) || at.containsAll(st)) return true;
+    }
+    return false;
+  }
+
+  Set<String> _tokens(String s) =>
+      slugify(s).split('_').where((w) => w.isNotEmpty).toSet();
 }
 
 /// Slug triệu chứng: viết thường, gộp khoảng trắng thành `_`.

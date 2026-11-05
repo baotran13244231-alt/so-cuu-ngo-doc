@@ -138,13 +138,21 @@ void main() {
       await tester.pumpAndSettle();
     }
 
-    await answer('CÓ'); // nôn / buồn nôn
-    await answer('KHÔNG'); // khó thở / ho
-    await answer('KHÔNG'); // bỏng rát / sặc
-    await answer('KHÔNG'); // chảy nước mắt
-    await answer('KHÔNG'); // đổ mồ hôi
-    await answer('CÓ'); // vàng da
-    await answer('CÓ'); // hôn mê → màn kết quả
+    await answer('CÓ');
+    // Trả lời các câu còn lại theo nội dung câu hỏi cho tới khi ra màn kết quả.
+    for (var i = 0; i < 25; i++) {
+      if (find.text('GỌI 115 NGAY').evaluate().isNotEmpty) break;
+      if (find.text('CÓ').evaluate().isEmpty) break;
+      final texts = tester
+          .widgetList<Text>(find.byType(Text))
+          .map((t) => t.data ?? '')
+          .join(' ')
+          .toLowerCase();
+      final wantYes = texts.contains('nôn') ||
+          texts.contains('vàng da') ||
+          texts.contains('hôn mê');
+      await answer(wantYes ? 'CÓ' : 'KHÔNG');
+    }
 
     expect(find.text('GỌI 115 NGAY'), findsOneWidget);
     expect(find.textContaining('PARACETAMOL'), findsOneWidget);
