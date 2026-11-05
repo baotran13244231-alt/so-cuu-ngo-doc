@@ -1,0 +1,53 @@
+{
+  "questions": [
+    {
+      "id": "route",
+      "text": "Đường tiếp xúc?",
+      "type": "choice",
+      "options": ["Ăn/uống", "Da", "Mắt", "Hô hấp"],
+      "mapsTo": []
+    },
+    {
+      "id": "vomiting",
+      "text": "Có nôn hoặc buồn nôn không?",
+      "type": "yesno",
+      "mapsTo": ["nôn", "buồn nôn"]
+    },
+    {
+      "id": "breath",
+      "text": "Có khó thở hoặc ho không?",
+      "type": "yesno",
+      "mapsTo": ["khó thở", "ho"]
+    },
+    {
+      "id": "burn",
+      "text": "Có bỏng rát ở da hoặc mắt không?",
+      "type": "yesno",
+      "mapsTo": ["bỏng rát miệng", "sặc"]
+    },
+    {
+      "id": "eyes",
+      "text": "Có chảy nước mắt không?",
+      "type": "yesno",
+      "mapsTo": ["chảy nước mắt"]
+    },
+    {
+      "id": "sweat",
+      "text": "Có đổ mồ hôi nhiều hoặc mệt lả không?",
+      "type": "yesno",
+      "mapsTo": ["đổ mồ hôi", "mệt mỏi"]
+    },
+    {
+      "id": "jaundice",
+      "text": "Có vàng da không?",
+      "type": "yesno",
+      "mapsTo": ["vàng da"]
+    },
+    {
+      "id": "drowsy",
+      "text": "Có ngủ lịm hoặc hôn mê không?",
+      "type": "yesno",
+      "mapsTo": ["hôn mê"]
+    }
+  ]
+}
