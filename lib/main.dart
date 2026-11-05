@@ -5,6 +5,7 @@ import 'package:provider/provider.dart';
 import 'data/history_service.dart';
 import 'data/poison_repo.dart';
 import 'ui/home_screen.dart';
+import 'ui/theme.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -29,10 +30,7 @@ class PoisonHelpApp extends StatelessWidget {
       child: MaterialApp(
         title: 'Sơ cứu ngộ độc',
         debugShowCheckedModeBanner: false,
-        theme: ThemeData(
-          useMaterial3: true,
-          colorScheme: ColorScheme.fromSeed(seedColor: const Color(0xFFB71C1C)),
-        ),
+        theme: buildAppTheme(),
         home: const HomeScreen(),
       ),
     );

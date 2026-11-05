@@ -20,8 +20,14 @@ const Duration kGeminiTimeout = Duration(seconds: 30);
 ///
 /// Mọi lỗi đều trả về chuỗi tiếng Việt — không bao giờ ném exception ra UI.
 class GeminiService {
-  static const String model = 'gemini-2.0-flash';
-  static const String endpoint =
+  /// Danh sách model ưu tiên → dự phòng. Google khai tử gemini-2.0-flash
+  /// (giờ trả 404) nên tên model phải sửa được ở một chỗ duy nhất này.
+  static const List<String> models = <String>[
+    'gemini-3-flash-preview',
+    'gemini-3.1-flash-lite-preview',
+  ];
+
+  static String endpointFor(String model) =>
       'https://generativelanguage.googleapis.com/v1beta/models/$model:generateContent';
 
   /// Từ khóa tiếng Việt quá ngắn/phổ biến, không dùng để dò chất độc.
@@ -238,49 +244,58 @@ class GeminiService {
       ),
     );
 
-    for (var attempt = 0; attempt <= kMaxRetries; attempt++) {
-      final isLast = attempt == kMaxRetries;
-      try {
-        final res = await http
-            .post(
-              Uri.parse('$endpoint?key=$key'),
-              headers: const {'Content-Type': 'application/json'},
-              body: body,
-            )
-            .timeout(kGeminiTimeout);
+    for (final model in models) {
+      for (var attempt = 0; attempt <= kMaxRetries; attempt++) {
+        final isLastTry = model == models.last && attempt == kMaxRetries;
+        try {
+          final res = await http
+              .post(
+                Uri.parse('${endpointFor(model)}?key=$key'),
+                headers: const {'Content-Type': 'application/json'},
+                body: body,
+              )
+              .timeout(kGeminiTimeout);
 
-        if (res.statusCode == 200) {
-          return _parseAnswer(res.body);
+          if (res.statusCode == 200) {
+            return _parseAnswer(res.body);
+          }
+          if (res.statusCode == 404) {
+            break; // model bị gỡ/đổi tên → thử model kế tiếp
+          }
+          if (res.statusCode == 429) {
+            return 'Đang quá giới hạn câu hỏi. Vui lòng đợi khoảng 1 phút '
+                'rồi hỏi lại.';
+          }
+          if (res.statusCode == 400 || res.statusCode == 403) {
+            return 'API key Gemini không hợp lệ hoặc chưa bật quyền '
+                '(mã ${res.statusCode}). Kiểm tra lại tệp .env.';
+          }
+          if (res.statusCode >= 500 && !isLastTry) {
+            await Future<void>.delayed(Duration(seconds: 1 << attempt));
+            continue;
+          }
+          if (res.statusCode >= 500) {
+            break; // model đang quá tải → thử model dự phòng
+          }
+          return 'Dịch vụ tạm thời lỗi (mã ${res.statusCode}). '
+              'Thử lại sau hoặc dùng phần sơ cứu offline.';
+        } on TimeoutException {
+          if (!isLastTry) {
+            await Future<void>.delayed(Duration(seconds: 1 << attempt));
+            continue;
+          }
+          break;
+        } catch (_) {
+          if (!isLastTry) {
+            await Future<void>.delayed(Duration(seconds: 1 << attempt));
+            continue;
+          }
+          return 'Không gửi được câu hỏi. Kiểm tra kết nối mạng rồi thử lại.';
         }
-        if (res.statusCode == 429) {
-          return 'Đang quá giới hạn câu hỏi. Vui lòng đợi khoảng 1 phút '
-              'rồi hỏi lại.';
-        }
-        if (res.statusCode == 400 || res.statusCode == 403) {
-          return 'API key Gemini không hợp lệ hoặc chưa bật quyền '
-              '(mã ${res.statusCode}). Kiểm tra lại tệp .env.';
-        }
-        if (!isLast && res.statusCode >= 500) {
-          await Future<void>.delayed(Duration(seconds: 1 << attempt));
-          continue;
-        }
-        return 'Dịch vụ tạm thời lỗi (mã ${res.statusCode}). '
-            'Thử lại sau hoặc dùng phần sơ cứu offline.';
-      } on TimeoutException {
-        if (!isLast) {
-          await Future<void>.delayed(Duration(seconds: 1 << attempt));
-          continue;
-        }
-        return 'Máy chủ phản hồi quá lâu. Kiểm tra mạng rồi hỏi lại.';
-      } catch (_) {
-        if (!isLast) {
-          await Future<void>.delayed(Duration(seconds: 1 << attempt));
-          continue;
-        }
-        return 'Không gửi được câu hỏi. Kiểm tra kết nối mạng rồi thử lại.';
       }
     }
-    return 'Không gửi được câu hỏi. Kiểm tra kết nối mạng rồi thử lại.';
+    return 'Trợ lý đang quá tải hoặc model tạm ngưng. Thử lại sau ít phút; '
+        'phần sơ cứu offline vẫn dùng bình thường.';
   }
 
   /// Bóc text từ response; rỗng/bị chặn → câu thông báo tiếng Việt.

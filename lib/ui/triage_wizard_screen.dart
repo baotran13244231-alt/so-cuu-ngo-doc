@@ -169,7 +169,7 @@ class _TriageWizardScreenState extends State<TriageWizardScreen> {
             child: LinearProgressIndicator(
               value: (_index + 1) / _questions.length,
               minHeight: 10,
-              backgroundColor: const Color(0xFFE0E0E0),
+              backgroundColor: const Color(0xFFE4E7EC),
             ),
           ),
           const SizedBox(height: 24),
@@ -205,7 +205,7 @@ class _TriageWizardScreenState extends State<TriageWizardScreen> {
         _BigAnswerButton(
           label: 'CÓ',
           icon: Icons.check_circle_outline,
-          color: const Color(0xFFC62828),
+          color: const Color(0xFFB3261E),
           selected: value == true,
           onTap: () => _answerYesNo(q, true),
         ),
@@ -213,7 +213,7 @@ class _TriageWizardScreenState extends State<TriageWizardScreen> {
         _BigAnswerButton(
           label: 'KHÔNG',
           icon: Icons.cancel_outlined,
-          color: const Color(0xFF2E7D32),
+          color: const Color(0xFF0E7168),
           selected: value == false,
           onTap: () => _answerYesNo(q, false),
         ),
@@ -229,7 +229,7 @@ class _TriageWizardScreenState extends State<TriageWizardScreen> {
         children: [
           for (final opt in q.options)
             Card(
-              color: chosen == opt ? const Color(0xFFE3F2FD) : null,
+              color: chosen == opt ? const Color(0xFFEBF1FA) : null,
               child: RadioListTile<String>(
                 value: opt,
                 title: Text(opt, style: const TextStyle(fontSize: 20)),
@@ -265,7 +265,7 @@ class _TriageWizardScreenState extends State<TriageWizardScreen> {
               child: FilledButton(
                 onPressed: chosen == null ? null : _advance,
                 style: FilledButton.styleFrom(
-                  backgroundColor: const Color(0xFFE65100),
+                  backgroundColor: const Color(0xFF1F5FA8),
                   foregroundColor: Colors.white,
                   shape: RoundedRectangleBorder(
                     borderRadius: BorderRadius.circular(16),

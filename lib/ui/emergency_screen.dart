@@ -164,7 +164,7 @@ class _EmergencyScreenState extends State<EmergencyScreen> {
                               (x) => ListTile(
                                 leading: const Icon(
                                   Icons.warning,
-                                  color: Color(0xFFB71C1C),
+                                  color: Color(0xFFB3261E),
                                 ),
                                 title: Text(
                                   x.name,
@@ -184,7 +184,7 @@ class _EmergencyScreenState extends State<EmergencyScreen> {
             padding: const EdgeInsets.all(12),
             child: PrimaryButton(
               label: 'GỌI 115 NGAY',
-              color: const Color(0xFFB71C1C),
+              color: const Color(0xFFB3261E),
               icon: Icons.emergency,
               onTap: _call115,
             ),
@@ -209,7 +209,7 @@ class _EmergencyScreenState extends State<EmergencyScreen> {
         children: [
           PrimaryButton(
             label: 'GỌI 115 NGAY',
-            color: const Color(0xFFB71C1C),
+            color: const Color(0xFFB3261E),
             icon: Icons.emergency,
             onTap: _call115,
           ),
@@ -251,21 +251,21 @@ class _EmergencyScreenState extends State<EmergencyScreen> {
             title: 'SƠ CỨU NGAY',
             icon: Icons.healing,
             items: t.firstAid,
-            color: const Color(0xFF01579B),
+            color: const Color(0xFF1F5FA8),
           ),
           if (t.avoid.isNotEmpty)
             _Section(
               title: 'TUYỆT ĐỐI TRÁNH',
               icon: Icons.dangerous,
               items: t.avoid,
-              color: const Color(0xFFB71C1C),
+              color: const Color(0xFFB3261E),
             ),
           if (t.severeSymptoms.isNotEmpty)
             _Section(
               title: 'TRIỆU CHỨNG NGHIÊM TRỌNG',
               icon: Icons.warning_amber,
               items: t.severeSymptoms,
-              color: const Color(0xFFB71C1C),
+              color: const Color(0xFFB3261E),
             ),
           const SizedBox(height: 8),
           FilledButton.icon(

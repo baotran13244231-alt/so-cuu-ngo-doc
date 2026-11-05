@@ -79,13 +79,13 @@ class LibraryDetailScreen extends StatelessWidget {
           const SizedBox(height: 4),
           Text(
             '${toxin.category} • Mức độ: $_severityLabel',
-            style: const TextStyle(fontSize: 15, color: Color(0xFF444444)),
+            style: const TextStyle(fontSize: 15, color: Color(0xFF3B4352)),
           ),
           if (_routeLabel.isNotEmpty) ...[
             const SizedBox(height: 2),
             Text(
               'Đường tiếp xúc: $_routeLabel',
-              style: const TextStyle(fontSize: 15, color: Color(0xFF444444)),
+              style: const TextStyle(fontSize: 15, color: Color(0xFF3B4352)),
             ),
           ],
           const SizedBox(height: 8),
@@ -95,7 +95,7 @@ class LibraryDetailScreen extends StatelessWidget {
           FilledButton.icon(
             onPressed: () => _call115(context),
             style: FilledButton.styleFrom(
-              backgroundColor: const Color(0xFFB71C1C),
+              backgroundColor: const Color(0xFFB3261E),
               foregroundColor: Colors.white,
               minimumSize: const Size.fromHeight(56),
             ),
@@ -123,7 +123,7 @@ class LibraryDetailScreen extends StatelessWidget {
           _Section(
             title: 'SƠ CỨU NGAY',
             icon: Icons.healing,
-            color: const Color(0xFF01579B),
+            color: const Color(0xFF1F5FA8),
             items: toxin.firstAid,
             emptyText: 'Chưa có hướng dẫn sơ cứu cho chất này.',
           ),
@@ -131,26 +131,26 @@ class LibraryDetailScreen extends StatelessWidget {
             _Section(
               title: 'TUYỆT ĐỐI TRÁNH',
               icon: Icons.dangerous,
-              color: const Color(0xFFB71C1C),
+              color: const Color(0xFFB3261E),
               items: toxin.avoid,
             ),
           if (toxin.earlySymptoms.isNotEmpty)
             _Section(
               title: 'TRIỆU CHỨNG SỚM',
               icon: Icons.sick,
-              color: const Color(0xFFE65100),
+              color: const Color(0xFF1F5FA8),
               items: toxin.earlySymptoms,
             ),
           if (toxin.severeSymptoms.isNotEmpty)
             _Section(
               title: 'TRIỆU CHỨNG NẶNG',
               icon: Icons.warning_amber,
-              color: const Color(0xFFB71C1C),
+              color: const Color(0xFFB3261E),
               items: toxin.severeSymptoms,
             ),
           Card(
             child: ListTile(
-              leading: const Icon(Icons.medication, color: Color(0xFF00695C)),
+              leading: const Icon(Icons.medication, color: Color(0xFF0E7168)),
               title: const Text(
                 'Giải độc',
                 style: TextStyle(fontWeight: FontWeight.bold, fontSize: 17),

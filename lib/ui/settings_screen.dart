@@ -21,7 +21,7 @@ class SettingsScreen extends StatelessWidget {
         padding: const EdgeInsets.all(12),
         children: [
           const ListTile(
-            leading: Icon(Icons.medical_services, color: Color(0xFFB71C1C)),
+            leading: Icon(Icons.medical_services, color: Color(0xFFB3261E)),
             title: Text(
               'PoisonHelp — Sơ cứu ngộ độc',
               style: TextStyle(fontWeight: FontWeight.bold, fontSize: 17),

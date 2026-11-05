@@ -106,11 +106,11 @@ class _TriageResultScreenState extends State<TriageResultScreen> {
   Color _severityColor(Severity s) {
     switch (s) {
       case Severity.nhe:
-        return const Color(0xFF2E7D32);
+        return const Color(0xFF0E7168);
       case Severity.nang:
-        return const Color(0xFFE65100);
+        return const Color(0xFF1F5FA8);
       case Severity.nguyhip:
-        return const Color(0xFFB71C1C);
+        return const Color(0xFFB3261E);
     }
   }
 
@@ -176,7 +176,7 @@ class _TriageResultScreenState extends State<TriageResultScreen> {
         Container(
           padding: const EdgeInsets.all(16),
           decoration: BoxDecoration(
-            color: const Color(0xFFB71C1C),
+            color: const Color(0xFFB3261E),
             borderRadius: BorderRadius.circular(16),
           ),
           child: const Row(
@@ -202,7 +202,7 @@ class _TriageResultScreenState extends State<TriageResultScreen> {
         const SizedBox(height: 12),
         PrimaryButton(
           label: 'GỌI 115 NGAY',
-          color: const Color(0xFFB71C1C),
+          color: const Color(0xFFB3261E),
           icon: Icons.emergency,
           onTap: _call115,
         ),
@@ -212,7 +212,7 @@ class _TriageResultScreenState extends State<TriageResultScreen> {
 
   Widget _emptyCard() {
     return Card(
-      color: const Color(0xFFF5F5F5),
+      color: const Color(0xFFF6F7F9),
       child: const Padding(
         padding: EdgeInsets.all(16),
         child: Column(
@@ -269,7 +269,7 @@ class _TriageResultScreenState extends State<TriageResultScreen> {
                   style: const TextStyle(
                     fontSize: 26,
                     fontWeight: FontWeight.bold,
-                    color: Color(0xFFB71C1C),
+                    color: Color(0xFFB3261E),
                   ),
                 ),
               ],
@@ -313,7 +313,7 @@ class _TriageResultScreenState extends State<TriageResultScreen> {
                   ),
                 ),
                 style: FilledButton.styleFrom(
-                  backgroundColor: const Color(0xFF00695C),
+                  backgroundColor: const Color(0xFF0E7168),
                   foregroundColor: Colors.white,
                   shape: RoundedRectangleBorder(
                     borderRadius: BorderRadius.circular(12),
@@ -339,13 +339,13 @@ class _TriageResultScreenState extends State<TriageResultScreen> {
         Container(
           padding: const EdgeInsets.all(12),
           decoration: BoxDecoration(
-            color: const Color(0xFFFFEBEE),
+            color: const Color(0xFFFBEDEB),
             borderRadius: BorderRadius.circular(12),
           ),
           child: const Row(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Icon(Icons.info_outline, color: Color(0xFF8E1010)),
+              Icon(Icons.info_outline, color: Color(0xFF7B1D17)),
               SizedBox(width: 8),
               Expanded(
                 child: Text(
@@ -353,7 +353,7 @@ class _TriageResultScreenState extends State<TriageResultScreen> {
                   style: TextStyle(
                     fontSize: 15,
                     height: 1.4,
-                    color: Color(0xFF7F0F0F),
+                    color: Color(0xFF7B1D17),
                     fontWeight: FontWeight.bold,
                   ),
                 ),

@@ -112,7 +112,7 @@ class HistoryScreen extends StatelessWidget {
                   contentPadding: const EdgeInsets.symmetric(vertical: 8),
                   leading: const Icon(
                     Icons.medical_information,
-                    color: Color(0xFFB71C1C),
+                    color: Color(0xFFB3261E),
                   ),
                   title: Text(
                     c.summary,

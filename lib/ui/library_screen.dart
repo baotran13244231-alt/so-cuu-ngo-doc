@@ -82,7 +82,7 @@ class _LibraryScreenState extends State<LibraryScreen> {
                                 (t) => ListTile(
                                   leading: const Icon(
                                     Icons.warning_amber,
-                                    color: Color(0xFFB71C1C),
+                                    color: Color(0xFFB3261E),
                                   ),
                                   title: Text(
                                     t.name,
