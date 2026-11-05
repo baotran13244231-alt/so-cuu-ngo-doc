@@ -1,0 +1,138 @@
+{
+  "toxins": [
+    {
+      "id": "xu-tri-chung",
+      "name": "Xử trí chung khi nghi ngộ độc",
+      "category": "Nguyên tắc chung",
+      "aliases": [
+        "sơ cứu ngộ độc",
+        "cấp cứu ngộ độc",
+        "nghi ngộ độc",
+        "ngộ độc cấp",
+        "xử trí ban đầu"
+      ],
+      "description": "Khung xử trí ban đầu cho mọi ca nghi ngộ độc, áp dụng trước khi biết chính xác chất độc. Ưu tiên an toàn người cứu, ngừng phơi nhiễm, gọi 115 và hồi sức chức năng sống.",
+      "routes": [
+        "anuong",
+        "hohap",
+        "da",
+        "mat",
+        "tiem"
+      ],
+      "earlySymptoms": [],
+      "severeSymptoms": [],
+      "firstAid": [
+        "Bảo đảm an toàn hiện trường trước — không để người sơ cứu thành nạn nhân thứ hai",
+        "Ngừng phơi nhiễm — đưa nạn nhân ra khỏi nguồn độc đến nơi thoáng khí nếu làm được an toàn",
+        "Gọi 115 hoặc trung tâm chống độc — báo tên sản phẩm/hoạt chất/thời điểm/đường tiếp xúc/triệu chứng và bệnh nền nếu biết",
+        "Đánh giá ABC ngay — đường thở (A)/hô hấp (B)/tuần hoàn (C) — hỗ trợ oxy và thông khí nếu suy hô hấp",
+        "Đánh giá D và E — tri giác/đồng tử/co giật/đường huyết — tìm dấu vết phơi nhiễm và mùi và bao bì",
+        "Không trì hoãn can thiệp sống còn để hoàn tất hỏi bệnh hoặc chờ xét nghiệm",
+        "Giữ lại bao bì/nhãn/vỏ thuốc hoặc ảnh sản phẩm hoặc mẫu thức ăn/dịch nôn — không nếm hay ngửi mẫu",
+        "Khi đã có triệu chứng nặng thì ưu tiên hồi sức chức năng sống và thuốc giải độc cần thiết trước các biện pháp chống độc khác",
+        "Chỉ dùng thuốc giải độc đặc hiệu khi có chỉ định của nhân viên y tế"
+      ],
+      "avoid": [
+        "Tự gây nôn",
+        "Tự rửa dạ dày",
+        "Dùng acid hoặc kiềm để trung hòa hóa chất đã nuốt",
+        "Tự cho than hoạt",
+        "Cho uống sữa hoặc dầu ăn",
+        "Cho uống rượu",
+        "Tự dùng thuốc giải độc",
+        "Cho người bất tỉnh uống bất cứ thứ gì",
+        "Chạm tay trần vào hóa chất hoặc chất nôn hoặc quần áo nhiễm độc",
+        "Vào khu vực khí độc hoặc hầm giếng hoặc phòng kín để cứu người khi không có bảo hộ và huấn luyện",
+        "Nếm hoặc ngửi mẫu để nhận diện chất độc"
+      ],
+      "antidote": "",
+      "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
+      "severity": "nang"
+    },
+    {
+      "id": "khu-nhiem",
+      "name": "Khử nhiễm theo đường tiếp xúc",
+      "category": "Nguyên tắc chung",
+      "aliases": [
+        "khử nhiễm",
+        "khử độc",
+        "hạn chế hấp thu",
+        "tẩy độc",
+        "sơ cứu theo đường tiếp xúc"
+      ],
+      "description": "Cách khử nhiễm và hạn chế hấp thu theo từng đường phơi nhiễm. Thủ thuật đường tiêu hóa chỉ do nhân viên y tế quyết định.",
+      "routes": [
+        "hohap",
+        "da",
+        "mat",
+        "anuong"
+      ],
+      "earlySymptoms": [],
+      "severeSymptoms": [],
+      "firstAid": [
+        "Hô hấp — đưa nạn nhân khỏi vùng độc đến nơi thoáng khí và bảo đảm an toàn cho người cứu hộ",
+        "Hô hấp — hỗ trợ hô hấp và cho oxy theo tình trạng",
+        "Da — cởi bỏ quần áo nhiễm độc",
+        "Da — rửa da bằng nhiều nước và xà phòng phù hợp",
+        "Da — người cứu hộ tránh tiếp xúc thứ cấp và dùng quy trình khử nhiễm riêng với hóa chất đặc biệt",
+        "Mắt — rửa liên tục bằng nước hoặc nước muối sinh lý NaCl 0.9%",
+        "Mắt — sau khi rửa thì đánh giá chuyên khoa mắt",
+        "Tiêu hóa — không tự gây nôn thường quy — đặc biệt tránh khi giảm tri giác hoặc co giật hoặc nguy cơ sặc hoặc đã uống chất ăn mòn và hydrocarbon",
+        "Tiêu hóa — than hoạt chỉ dùng khi chất độc hấp phụ được và đường thở phù hợp — không hiệu quả với alcohol hoặc kim loại hoặc chất ăn mòn",
+        "Tiêu hóa — rửa dạ dày không phải thủ thuật thường quy — chỉ cân nhắc ở ca chọn lọc có nguy cơ nghiêm trọng và đường thở đã được bảo vệ",
+        "Tiêu hóa — không trung hòa acid-kiềm tại nhà — thủ thuật khử nhiễm do nhân viên y tế hoặc toxicologist quyết định"
+      ],
+      "avoid": [
+        "Tự gây nôn thường quy",
+        "Tự rửa dạ dày tại nhà",
+        "Tự dùng than hoạt tại nhà",
+        "Trung hòa acid-kiềm tại nhà",
+        "Can thiệp gây sặc hoặc làm tổn thương thêm",
+        "Chạm tay trần vào chất nôn hoặc quần áo nhiễm độc"
+      ],
+      "antidote": "",
+      "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
+      "severity": "nang"
+    },
+    {
+      "id": "thuoc-giai-thuong-gap",
+      "name": "Thuốc giải độc thường gặp",
+      "category": "Nguyên tắc chung",
+      "aliases": [
+        "thuốc giải độc",
+        "antidote",
+        "giải độc",
+        "bảng thuốc giải"
+      ],
+      "description": "Bảng đối chiếu nhanh độc chất với thuốc hoặc biện pháp đặc hiệu. Không nêu liều, không tự dùng tại nhà.",
+      "routes": [
+        "anuong",
+        "hohap",
+        "tiem"
+      ],
+      "earlySymptoms": [],
+      "severeSymptoms": [],
+      "firstAid": [
+        "Paracetamol → N-acetylcysteine (NAC)",
+        "Opioid → naloxone kèm hỗ trợ thông khí",
+        "Phospho hữu cơ → atropine (oxime theo chỉ định)",
+        "Methanol → fomepizole hoặc ethanol (lọc máu khi cần)",
+        "Cyanide → hydroxocobalamin hoặc phác đồ giải độc thích hợp — cấp cứu tức thì và không chờ xét nghiệm nếu nghi ngờ cao",
+        "CO → oxy 100% (cân nhắc oxy cao áp)",
+        "Methemoglobin → methylene blue ở ca phù hợp (lưu ý G6PD)",
+        "Rắn độc → huyết thanh kháng nọc đúng loại khi có chỉ định",
+        "Thuốc giải độc không thay thế hồi sức hỗ trợ — theo dõi tái phát độc tính và biến chứng",
+        "Không tự dùng thuốc giải độc tại nhà — chỉ dùng theo chỉ định của nhân viên y tế"
+      ],
+      "avoid": [
+        "Tự mua hoặc tự dùng NAC thay cho cấp cứu",
+        "Tự pha hoặc dùng bộ thuốc giải cyanid tại nhà",
+        "Dùng ethanol để giải độc",
+        "Chờ xác nhận xét nghiệm mới xử trí khi nghi ngờ cyanide cao"
+      ],
+      "antidote": "Thuốc giải độc không thay thế hồi sức hỗ trợ và chỉ dùng theo chỉ định của nhân viên y tế.",
+      "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
+      "severity": "nguyhip"
+    }
+  ]
+}

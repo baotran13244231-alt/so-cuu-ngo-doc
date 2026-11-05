@@ -44,44 +44,6 @@
       "antidote": "",
       "source": "Giáo trình Độc chất học, ĐH Y Dược TP.HCM",
       "severity": "nang"
-    },
-    {
-      "id": "paracetamol",
-      "name": "Paracetamol quá liều",
-      "category": "Thuốc",
-      "aliases": [
-        "acetaminophen",
-        "panadol",
-        "efferalgan"
-      ],
-      "description": "Thuốc giảm đau hạ sốt; quá liều gây hoại tử gan cấp.",
-      "routes": [
-        "anuong"
-      ],
-      "earlySymptoms": [
-        "buồn nôn",
-        "nôn",
-        "đổ mồ hôi",
-        "mệt mỏi"
-      ],
-      "severeSymptoms": [
-        "vàng da",
-        "đau hạ sườn phải",
-        "hôn mê",
-        "xuất huyết"
-      ],
-      "firstAid": [
-        "Ghi nhớ tổng liều và thời gian đã uống",
-        "Đưa ngay viện trong 8 giờ đầu để truyền giải độc",
-        "Mang vỏ thuốc còn lại theo"
-      ],
-      "avoid": [
-        "Uống thêm thuốc giảm đau khác",
-        "Chờ triệu chứng mới đi viện"
-      ],
-      "antidote": "N-acetylcystein (do bác sĩ chỉ định)",
-      "source": "Giáo trình Dược lý học, Bộ Y tế",
-      "severity": "nang"
     }
   ]
 }

@@ -1,0 +1,605 @@
+{
+  "toxins": [
+    {
+      "id": "clo-huu-co",
+      "name": "Clo hữu cơ (DDT / lindan / cyclodien)",
+      "category": "Thuốc bảo vệ thực vật",
+      "aliases": [
+        "DDT",
+        "lindan",
+        "cyclodien",
+        "thuốc trừ sâu clo hữu cơ"
+      ],
+      "description": "Nhóm thuốc trừ sâu clo hữu cơ kích thích hệ thần kinh; một số chất bền trong môi trường và tích lũy trong mô mỡ.",
+      "routes": [
+        "da",
+        "hohap",
+        "anuong",
+        "mat"
+      ],
+      "earlySymptoms": [
+        "buồn nôn",
+        "nôn",
+        "tiêu chảy",
+        "đau đầu",
+        "kích động",
+        "run"
+      ],
+      "severeSymptoms": [
+        "co giật",
+        "liệt thần kinh",
+        "suy hô hấp",
+        "trụy tuần hoàn",
+        "tổn thương gan thận",
+        "rối loạn huyết học"
+      ],
+      "firstAid": [
+        "Ra khỏi vùng phơi nhiễm ngay",
+        "Cởi bỏ quần áo nhiễm bẩn và để riêng trong túi kín",
+        "Rửa da bằng nước và xà phòng khi làm được an toàn",
+        "Rửa mắt bằng nước sạch nếu bị bắn vào mắt",
+        "Gọi 115 hoặc đưa ngay tới cơ sở y tế",
+        "Mang nhãn sản phẩm theo nếu lấy được an toàn"
+      ],
+      "avoid": [
+        "Dùng dầu sữa hoặc rượu để giải độc",
+        "Tự gây nôn",
+        "Chờ triệu chứng nặng mới đi viện"
+      ],
+      "antidote": "",
+      "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
+      "severity": "nang"
+    },
+    {
+      "id": "phospho-huu-co",
+      "name": "Phospho hữu cơ (thuốc trừ sâu ức chế cholinesterase)",
+      "category": "Thuốc bảo vệ thực vật",
+      "aliases": [
+        "lân hữu cơ",
+        "organophosphate",
+        "thuốc trừ sâu ức chế cholinesterase",
+        "hội chứng cholinergic"
+      ],
+      "description": "Nhóm thuốc trừ sâu ức chế acetylcholinesterase gây hội chứng cholinergic; dấu hiệu đặc trưng là tăng tiết và co đồng tử.",
+      "routes": [
+        "da",
+        "hohap",
+        "anuong",
+        "mat"
+      ],
+      "earlySymptoms": [
+        "tăng tiết nước bọt",
+        "chảy nước mắt",
+        "vã mồ hôi",
+        "tăng tiết dịch phế quản",
+        "co đồng tử (đồng tử co nhỏ)",
+        "co thắt phế quản",
+        "nhịp tim chậm",
+        "nôn",
+        "tiêu chảy",
+        "giật bó cơ"
+      ],
+      "severeSymptoms": [
+        "yếu cơ",
+        "liệt cơ hô hấp",
+        "tăng tiết phế quản nặng",
+        "lo âu",
+        "lú lẫn",
+        "co giật",
+        "hôn mê"
+      ],
+      "firstAid": [
+        "Người cứu hộ mang phương tiện bảo hộ và tránh chạm thuốc hoặc dịch nôn",
+        "Đưa người bệnh ra khỏi vùng phun tới nơi thoáng khí",
+        "Cởi bỏ quần áo nhiễm bẩn và đóng gói riêng",
+        "Rửa da bằng nước và xà phòng khi làm được an toàn",
+        "Hút dịch tiết và hỗ trợ đường thở ngay khi có thể",
+        "Gọi 115 và nói rõ nghi ngộ độc phospho hữu cơ"
+      ],
+      "avoid": [
+        "Tự tiêm atropin hoặc pralidoxime",
+        "Để người cứu hộ tiếp xúc trực tiếp thuốc và chất nôn",
+        "Chờ hết tăng tiết mới đưa đi viện"
+      ],
+      "antidote": "Atropin theo đáp ứng lâm sàng và oxime (ví dụ pralidoxime) do bác sĩ tại cơ sở y tế quyết định",
+      "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
+      "severity": "nguyhip"
+    },
+    {
+      "id": "carbamat",
+      "name": "Carbamat",
+      "category": "Thuốc bảo vệ thực vật",
+      "aliases": [
+        "carbofuran",
+        "carbamate",
+        "thuốc trừ sâu carbamat"
+      ],
+      "description": "Nhóm thuốc trừ sâu ức chế cholinesterase gây hội chứng cholinergic; diễn tiến và vai trò oxime khác phospho hữu cơ nên phải đánh giá từng chất.",
+      "routes": [
+        "da",
+        "hohap",
+        "anuong"
+      ],
+      "earlySymptoms": [
+        "tăng tiết dịch",
+        "co đồng tử",
+        "co thắt phế quản",
+        "nôn",
+        "tiêu chảy",
+        "nhịp tim bất thường"
+      ],
+      "severeSymptoms": [
+        "giật bó cơ",
+        "yếu cơ",
+        "rối loạn tri giác",
+        "suy hô hấp"
+      ],
+      "firstAid": [
+        "Đưa người bệnh ra khỏi vùng phơi nhiễm",
+        "Khử nhiễm da bằng nước và xà phòng khi làm được an toàn",
+        "Cởi bỏ quần áo nhiễm và để riêng trong bao kín",
+        "Gọi 115 hoặc đưa ngay tới cơ sở y tế",
+        "Mang nhãn hoạt chất theo để bác sĩ xác định thuốc"
+      ],
+      "avoid": [
+        "Tự xử trí tại nhà",
+        "Tự gây nôn",
+        "Mặc định giống hệt phospho hữu cơ rồi chờ đợi"
+      ],
+      "antidote": "Atropin khi có hội chứng muscarin rõ theo chỉ định bác sĩ; oxime cân nhắc tùy hoạt chất",
+      "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
+      "severity": "nang"
+    },
+    {
+      "id": "nereistoxin",
+      "name": "Nereistoxin và dẫn xuất (cartap)",
+      "category": "Thuốc bảo vệ thực vật",
+      "aliases": [
+        "cartap",
+        "nereistoxine",
+        "thuốc trừ sâu cartap"
+      ],
+      "description": "Nhóm thuốc bảo vệ thực vật gây biểu hiện thần kinh – cơ; không mặc định gây hội chứng ức chế cholinesterase.",
+      "routes": [
+        "anuong",
+        "hohap",
+        "da",
+        "mat"
+      ],
+      "earlySymptoms": [
+        "buồn nôn",
+        "nôn",
+        "đau bụng",
+        "tiêu chảy",
+        "đau đầu",
+        "chóng mặt",
+        "mệt",
+        "tê bì",
+        "yếu cơ",
+        "đi đứng không vững",
+        "kích ứng da mắt hoặc đường hô hấp"
+      ],
+      "severeSymptoms": [
+        "co giật",
+        "rối loạn ý thức",
+        "suy hô hấp",
+        "rối loạn tuần hoàn"
+      ],
+      "firstAid": [
+        "Đưa người bệnh ra nơi thoáng khí nếu việc này an toàn cho người sơ cứu",
+        "Tránh chạm trực tiếp hóa chất và quần áo nhiễm bẩn",
+        "Rửa vùng da hoặc mắt bằng nhiều nước sạch khi làm được an toàn",
+        "Cởi bỏ quần áo nhiễm và để riêng trong bao kín",
+        "Gọi 115 hoặc trung tâm chống độc ngay",
+        "Mang nhãn hoặc ảnh bao bì theo"
+      ],
+      "avoid": [
+        "Gây nôn",
+        "Cho uống sữa rượu dầu hoặc thuốc",
+        "Coi đây là ngộ độc ức chế cholinesterase điển hình"
+      ],
+      "antidote": "",
+      "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
+      "severity": "nang"
+    },
+    {
+      "id": "phosphua-nhom-kem",
+      "name": "Phosphua nhôm / phosphua kẽm (kẽm phosphid)",
+      "category": "Thuốc diệt chuột",
+      "aliases": [
+        "kẽm phosphid",
+        "zinc phosphide",
+        "aluminium phosphide",
+        "phosphine",
+        "bả chuột viên"
+      ],
+      "description": "Chế phẩm diệt sinh vật gây hại giải phóng khí phosphine khi gặp độ ẩm hoặc môi trường acid; gây độc tim mạch và nhiều cơ quan, nguy hiểm cả cho người cứu hộ.",
+      "routes": [
+        "anuong",
+        "hohap",
+        "da"
+      ],
+      "earlySymptoms": [
+        "buồn nôn",
+        "nôn",
+        "đau bụng",
+        "tiêu chảy",
+        "ho",
+        "tức ngực",
+        "đau đầu",
+        "chóng mặt"
+      ],
+      "severeSymptoms": [
+        "tụt huyết áp",
+        "nhịp tim bất thường",
+        "viêm cơ tim",
+        "suy tim",
+        "khó thở",
+        "phù phổi",
+        "suy hô hấp",
+        "lú lẫn",
+        "co giật",
+        "hôn mê",
+        "toan chuyển hóa",
+        "rối loạn điện giải",
+        "sốc",
+        "suy đa cơ quan"
+      ],
+      "firstAid": [
+        "Không bước vào kho hoặc phòng kín nghi có khí phosphine",
+        "Gọi 115 và báo rõ nghi phosphua nhôm hoặc kẽm để chuẩn bị phương tiện bảo hộ",
+        "Chỉ đưa người bệnh ra khi lực lượng được huấn luyện xác nhận an toàn",
+        "Không nghiền làm ướt đốt hoặc mở bao chứa hóa chất",
+        "Không gây nôn và không cho ăn uống",
+        "Tránh để người thân chạm vào quần áo hoặc chất nôn"
+      ],
+      "avoid": [
+        "Tự thu gom chất nôn trong không gian kín",
+        "Gây nôn",
+        "Cho uống nước hoặc sữa",
+        "Dựa vào mùi để loại trừ khí phosphine"
+      ],
+      "antidote": "",
+      "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
+      "severity": "nguyhip"
+    },
+    {
+      "id": "natri-fluoroacetate",
+      "name": "Natri fluoroacetate / fluoroacetamide",
+      "category": "Thuốc diệt chuột",
+      "aliases": [
+        "fluoroacetamide",
+        "hợp chất fluor hữu cơ",
+        "bả chuột fluor"
+      ],
+      "description": "Hợp chất fluor hữu cơ từng dùng trong một số chế phẩm diệt chuột; độc tính rất cao, gây rối loạn chuyển hóa năng lượng, co giật và loạn nhịp.",
+      "routes": [
+        "anuong",
+        "hohap",
+        "da"
+      ],
+      "earlySymptoms": [
+        "buồn nôn",
+        "nôn",
+        "đau bụng",
+        "bồn chồn",
+        "lú lẫn",
+        "kích động",
+        "hồi hộp"
+      ],
+      "severeSymptoms": [
+        "co giật",
+        "hôn mê",
+        "nhịp tim bất thường",
+        "tụt huyết áp",
+        "suy tuần hoàn",
+        "khó thở",
+        "suy hô hấp",
+        "hạ đường huyết",
+        "rối loạn điện giải"
+      ],
+      "firstAid": [
+        "Gọi 115 hoặc đưa tới bệnh viện ngay khi nghi nuốt phải",
+        "Không gây nôn và không cho uống sữa rượu dầu hoặc thuốc",
+        "Không tự rửa dạ dày hoặc dùng than hoạt",
+        "Nếu đang co giật hoặc lơ mơ thì không cho gì vào miệng",
+        "Bảo đảm khu vực xung quanh an toàn cho người bệnh",
+        "Giữ lại nhãn hoặc ảnh bao bì nếu lấy được an toàn"
+      ],
+      "avoid": [
+        "Tự dùng chất được quảng cáo là giải độc",
+        "Chờ triệu chứng nặng mới cấp cứu",
+        "Cho ăn uống khi đang co giật hoặc rối loạn ý thức"
+      ],
+      "antidote": "",
+      "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
+      "severity": "nguyhip"
+    },
+    {
+      "id": "strychnin",
+      "name": "Strychnin",
+      "category": "Thuốc diệt chuột",
+      "aliases": [
+        "strychnine",
+        "mã tiền",
+        "thuốc diệt chuột strychnin"
+      ],
+      "description": "Chất gây co cứng và co giật cơ toàn thân từng cơn; cơn dễ khởi phát khi bị kích thích bởi ánh sáng hoặc tiếng động.",
+      "routes": [
+        "anuong",
+        "hohap",
+        "da"
+      ],
+      "earlySymptoms": [
+        "cứng hàm",
+        "co cứng cơ lưng và các chi",
+        "cơ thể ưỡn cong",
+        "vã mồ hôi",
+        "mạch nhanh",
+        "huyết áp tăng",
+        "dễ bị kích thích"
+      ],
+      "severeSymptoms": [
+        "co giật từng cơn tái diễn",
+        "thở nông",
+        "tím tái",
+        "tăng thân nhiệt",
+        "tiêu cơ vân",
+        "suy thận cấp",
+        "suy hô hấp",
+        "hôn mê"
+      ],
+      "firstAid": [
+        "Gọi 115 ngay khi nghi ngộ độc",
+        "Đưa người bệnh ra khỏi nguồn phơi nhiễm nếu làm được an toàn",
+        "Giữ môi trường yên tĩnh và hạn chế tiếng động ánh sáng mạnh và đụng chạm",
+        "Không ghì giữ người bệnh và không nhét vật vào miệng",
+        "Không cho ăn uống và không tự gây nôn hoặc rửa dạ dày",
+        "Theo dõi hô hấp và hồi sức nếu đã được huấn luyện"
+      ],
+      "avoid": [
+        "Ghì giữ người bệnh",
+        "Nhét vật vào miệng",
+        "Gây nôn",
+        "Kích thích bằng ánh sáng hoặc tiếng động mạnh"
+      ],
+      "antidote": "",
+      "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
+      "severity": "nguyhip"
+    },
+    {
+      "id": "khang-vitamin-k",
+      "name": "Chất kháng vitamin K (warfarin / bả chuột chống đông)",
+      "category": "Thuốc diệt chuột",
+      "aliases": [
+        "warfarin",
+        "thuốc chống đông",
+        "bả chuột chống đông",
+        "thuốc diệt chuột chống đông"
+      ],
+      "description": "Nhóm thuốc diệt chuột chống đông gây rối loạn đông máu; triệu chứng thường xuất hiện muộn, có thể sau vài ngày.",
+      "routes": [
+        "anuong",
+        "da"
+      ],
+      "earlySymptoms": [
+        "dễ bầm tím",
+        "mảng xuất huyết dưới da",
+        "chảy máu cam",
+        "chảy máu chân răng",
+        "chảy máu kéo dài"
+      ],
+      "severeSymptoms": [
+        "tiểu ra máu",
+        "phân đen hoặc có máu",
+        "rong kinh",
+        "đau đầu dữ dội",
+        "chóng mặt",
+        "yếu liệt",
+        "rối loạn ý thức",
+        "xuất huyết tiêu hóa",
+        "xuất huyết nội tạng",
+        "tụt huyết áp",
+        "sốc mất máu"
+      ],
+      "firstAid": [
+        "Gọi 115 hoặc tới cơ sở y tế ngay khi nghi nuốt nhầm bả chuột chống đông",
+        "Không chờ xuất hiện triệu chứng mới đi khám",
+        "Ép gạc sạch trực tiếp lên vị trí chảy máu ngoài da",
+        "Không tự gây nôn",
+        "Không tự uống vitamin K hoặc thuốc cầm máu",
+        "Mang bao bì hoặc danh sách thuốc đang dùng"
+      ],
+      "avoid": [
+        "Chờ chảy máu mới đi khám",
+        "Tự uống vitamin K",
+        "Tự gây nôn"
+      ],
+      "antidote": "Vitamin K và chế phẩm máu tùy mức độ chảy máu do bác sĩ tại bệnh viện quyết định",
+      "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
+      "severity": "nang"
+    },
+    {
+      "id": "paraquat",
+      "name": "Paraquat",
+      "category": "Thuốc diệt cỏ",
+      "aliases": [
+        "gramoxone",
+        "thuốc diệt cỏ paraquat",
+        "chất diệt cỏ tiếp xúc"
+      ],
+      "description": "Hoạt chất diệt cỏ độc tính cao; gây tổn thương phổi tiến triển và xơ hóa phổi cùng tổn thương nhiều cơ quan, tiên lượng nặng.",
+      "routes": [
+        "anuong",
+        "hohap",
+        "da"
+      ],
+      "earlySymptoms": [
+        "đau rát miệng họng",
+        "loét niêm mạc",
+        "buồn nôn",
+        "nôn",
+        "đau bụng",
+        "tiêu chảy",
+        "ho"
+      ],
+      "severeSymptoms": [
+        "khó thở",
+        "giảm oxy máu",
+        "xơ hóa phổi",
+        "tiểu ít",
+        "suy thận",
+        "rối loạn chức năng gan",
+        "mệt lả",
+        "tụt huyết áp",
+        "suy đa cơ quan"
+      ],
+      "firstAid": [
+        "Gọi 115 hoặc tới khoa cấp cứu ngay khi nghi tiếp xúc dù chưa có triệu chứng",
+        "Tránh tiếp xúc trực tiếp chế phẩm và chất nôn",
+        "Khử nhiễm da hoặc mắt bằng nhiều nước chỉ khi làm được an toàn",
+        "Không gây nôn và không cho uống bất cứ chất gì",
+        "Không tự dùng oxy than hoạt hoặc chất giải độc tại nhà",
+        "Mang nhãn hoặc ảnh sản phẩm tới bệnh viện"
+      ],
+      "avoid": [
+        "Dựa vào việc chưa khó thở để loại trừ ngộ độc",
+        "Gây nôn",
+        "Cho uống nước hoặc sữa",
+        "Tự thở oxy nồng độ cao khi không có thiếu oxy"
+      ],
+      "antidote": "",
+      "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
+      "severity": "nguyhip"
+    },
+    {
+      "id": "24-d",
+      "name": "2,4-D / 2,4,5-T (thuốc diệt cỏ phenoxy)",
+      "category": "Thuốc diệt cỏ",
+      "aliases": [
+        "thuốc diệt cỏ phenoxy",
+        "trừ cỏ lá rộng",
+        "24D"
+      ],
+      "description": "Nhóm thuốc diệt cỏ phenoxy gồm 2,4-D và 2,4,5-T; gây kích ứng da, nuốt phải gây triệu chứng tiêu hóa và thần kinh.",
+      "routes": [
+        "da",
+        "mat",
+        "anuong",
+        "hohap"
+      ],
+      "earlySymptoms": [
+        "kích ứng da",
+        "nôn",
+        "đau bụng",
+        "tiêu chảy",
+        "mệt",
+        "buồn ngủ"
+      ],
+      "severeSymptoms": [
+        "rối loạn cơ",
+        "rối loạn tim mạch",
+        "tổn thương gan thận",
+        "suy hô hấp"
+      ],
+      "firstAid": [
+        "Cởi bỏ quần áo nhiễm bẩn",
+        "Rửa da và mắt bằng nhiều nước sạch",
+        "Tránh để người khác tiếp xúc thứ cấp với quần áo và chất nôn",
+        "Không gây nôn nếu đã nuốt phải",
+        "Không tự rửa dạ dày hoặc cho than hoạt",
+        "Liên hệ cấp cứu hoặc trung tâm chống độc"
+      ],
+      "avoid": [
+        "Gây nôn",
+        "Tự rửa dạ dày",
+        "Tự cho than hoạt"
+      ],
+      "antidote": "",
+      "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
+      "severity": "nang"
+    },
+    {
+      "id": "dioxin",
+      "name": "Dioxin",
+      "category": "Thuốc diệt cỏ",
+      "aliases": [
+        "TCDD",
+        "chất da cam",
+        "dioxin trong thuốc diệt cỏ"
+      ],
+      "description": "Chất bền tan trong lipid và tích lũy trong cơ thể; gây đột biến và ung thư, tác hại môi trường kéo dài.",
+      "routes": [
+        "da",
+        "anuong",
+        "hohap"
+      ],
+      "earlySymptoms": [],
+      "severeSymptoms": [
+        "đột biến",
+        "ung thư"
+      ],
+      "firstAid": [
+        "Cởi bỏ quần áo nhiễm bẩn",
+        "Rửa da và mắt bằng nhiều nước sạch",
+        "Tránh để người khác tiếp xúc thứ cấp với quần áo nhiễm",
+        "Không gây nôn nếu đã nuốt phải",
+        "Không tự rửa dạ dày hoặc cho than hoạt",
+        "Liên hệ cấp cứu hoặc trung tâm chống độc"
+      ],
+      "avoid": [
+        "Gây nôn",
+        "Tự rửa dạ dày",
+        "Tự cho than hoạt"
+      ],
+      "antidote": "",
+      "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
+      "severity": "nang"
+    },
+    {
+      "id": "dnoc",
+      "name": "DNOC",
+      "category": "Thuốc diệt cỏ",
+      "aliases": [
+        "dinitro-ortho-cresol",
+        "thuốc diệt cỏ DNOC",
+        "thuốc diệt cỏ gây sốt"
+      ],
+      "description": "Thuốc diệt cỏ gây vã mồ hôi, khát và tim yếu; trường hợp nặng có sốt cao, khó thở và rối loạn tri giác.",
+      "routes": [
+        "da",
+        "hohap",
+        "anuong"
+      ],
+      "earlySymptoms": [
+        "vã mồ hôi",
+        "khát",
+        "mệt",
+        "tim yếu",
+        "tụt huyết áp"
+      ],
+      "severeSymptoms": [
+        "sốt cao",
+        "khó thở",
+        "loạn nhịp",
+        "rối loạn tri giác"
+      ],
+      "firstAid": [
+        "Cởi bỏ quần áo nhiễm bẩn",
+        "Rửa da và mắt bằng nhiều nước sạch",
+        "Tránh để người khác tiếp xúc thứ cấp với quần áo nhiễm",
+        "Không gây nôn nếu đã nuốt phải",
+        "Không tự rửa dạ dày hoặc cho than hoạt",
+        "Liên hệ cấp cứu hoặc trung tâm chống độc"
+      ],
+      "avoid": [
+        "Gây nôn",
+        "Tự rửa dạ dày",
+        "Tự cho than hoạt"
+      ],
+      "antidote": "",
+      "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
+      "severity": "nang"
+    }
+  ]
+}
