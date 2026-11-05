@@ -1,0 +1,43 @@
+{
+  "toxins": [
+    {
+      "id": "cloramin",
+      "name": "Cloramin B / nước tẩy clo",
+      "category": "Hóa chất gia dụng",
+      "aliases": ["chloramine", "tẩy trắng", "bleach"],
+      "description": "Chất tẩy rửa phổ biến; gây bỏng ăn/da, hơi khí kích ứng hô hấp.",
+      "routes": ["anuong", "da", "mat", "hohap"],
+      "earlySymptoms": ["bỏng rát miệng", "nôn", "sặc", "ho", "chảy nước mắt"],
+      "severeSymptoms": ["khó thở", "mất tiếng", "ho ra máu", "đau bụng dữ dội", "hôn mê"],
+      "firstAid": [
+        "Nếu dính da: xả ngay nước sạch 15–20 phút.",
+        "Nếu dính mắt: rửa mắt nước sạch liên tục 15 phút rồi đến viện.",
+        "Nếu uống: KHÔNG gây nôn, cho uống một ít nước để loãng (nếu tỉnh).",
+        "Gọi 115 hoặc đưa ngay cơ sở y tế."
+      ],
+      "avoid": ["Gây nôn", "Uống giấm/chanh trung hòa", "Uống nước khi hôn mê"],
+      "antidote": "",
+      "source": "Giáo trình Độc chất học, ĐH Y Dược TP.HCM",
+      "severity": "nang"
+    },
+    {
+      "id": "paracetamol",
+      "name": "Paracetamol quá liều",
+      "category": "Thuốc",
+      "aliases": ["acetaminophen", "panadol", "efferalgan"],
+      "description": "Thuốc giảm đau hạ sốt; quá liều gây hoại tử gan cấp.",
+      "routes": ["anuong"],
+      "earlySymptoms": ["buồn nôn", "nôn", "đổ mồ hôi", "mệt mỏi"],
+      "severeSymptoms": ["vàng da", "đau hạ sườn phải", "hôn mê", "xuất huyết"],
+      "firstAid": [
+        "Ghi nhớ tổng liều và thời gian đã uống.",
+        "Đưa ngay viện trong 8 giờ đầu để truyền giải độc.",
+        "Mang vỏ thuốc còn lại theo."
+      ],
+      "avoid": ["Uống thêm thuốc giảm đau khác", "Chờ triệu chứng mới đi viện"],
+      "antidote": "N-acetylcystein (do bác sĩ chỉ định)",
+      "source": "Giáo trình Dược lý học, Bộ Y tế",
+      "severity": "nang"
+    }
+  ]
+}

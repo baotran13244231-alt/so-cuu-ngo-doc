@@ -1,0 +1,9 @@
+{
+  "version": "2026-11-05",
+  "files": [
+    {"file": "plants.json", "label": "Thực vật"},
+    {"file": "chemicals.json", "label": "Hóa chất"},
+    {"file": "drugs.json", "label": "Thuốc"},
+    {"file": "foods.json", "label": "Thức ăn"}
+  ]
+}
