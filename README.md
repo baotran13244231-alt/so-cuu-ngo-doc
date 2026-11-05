@@ -2,6 +2,18 @@
 
 Ứng dụng di động (Android + iOS) hỗ trợ xử lý ngộ độc: **một chạm gọi 115**, tra cứu sơ cứu theo chất độc, khai triệu chứng để khoanh vùng chất độc (chạy hoàn toàn offline), tra cứu wiki độc học, và hỏi đáp thêm với trợ lý AI khi có mạng.
 
+**Tính năng an toàn (đợt 2):**
+
+- **Chặn gây nôn** tự động với acid/kiềm/dung môi/chất tẩy — banner đỏ nằm trên mọi bước sơ cứu.
+- **Danh bạ khẩn cấp** offline: 115 + trung tâm chống độc (Bạch Mai, Chợ Rẫy, Cần Thơ) + người thân; mỗi số có `sourceUrl` và bị test chặn nếu thiếu nguồn.
+- **Đính ảnh** chai thuốc/lá cây/tổn thương vào ca bệnh.
+- **Xuất phiếu PDF A5** (font Việt nhúng) để đưa nhân viên y tế, chia sẻ hoặc in.
+- **Phiên "Đang sơ cứu"**: checklist từng bước, chặn thoát nhầm, tự lưu ca.
+- **Đồng hồ đếm ngược** 15 phút cho rửa mắt/da: rung nhắc mỗi phút, giữ sáng màn hình.
+- **SMS soạn sẵn** cho người thân (không cần internet, không tự gửi).
+- **Widget 3×3 & 4×2** + **Quick Settings tile "Gọi 115"**.
+- **Nhập bằng giọng nói** ở ô hỏi trợ lý AI (máy không hỗ trợ thì tự ẩn).
+
 > Đồ án lớp. Nội dung y tế do đội wiki biên soạn và có ghi nguồn từng chất.
 
 ## Yêu cầu môi trường
@@ -113,10 +125,12 @@ Toàn bộ màu/kích thước lấy từ `lib/ui/theme.dart` (token của bộ 
 
 Sau khi cài APK:
 
-1. Giữ lâu màn hình chính → **Widgets** → tìm **Sơ cứu ngộ độc** → kéo ra.
-2. Widget có 3 nút: **GỌI 115** (mở thẳng dialer, không cần mở app), **Khai triệu chứng**, **Sơ cứu theo chất** (mở app đúng màn).
+1. Giữ lâu màn hình chính → **Widgets** → tìm **Sơ cứu ngộ độc**.
+   - Widget **3×3**: GỌI 115 / Khai triệu chứng / Sơ cứu theo chất.
+   - Widget **4×2**: hiện **ca gần nhất** (tên chất + giờ) + 3 nút 115 / Khai triệu chứng / Mở app.
+2. **Quick Settings tile**: kéo thanh thông báo → bút chì/Sửa → kéo tile **"Gọi 115"** vào. Bấm là mở thẳng dialer 115.
 
-Kỹ thuật: `PoisonHelpWidgetProvider.kt` + `res/layout/widget_poisonhelp.xml`; nút 115 dùng `ACTION_DIAL` nên **không cần quyền CALL_PHONE**; 2 nút còn lại gửi `route` qua `MethodChannel("poisonhelp/widget")`, Flutter xử lý trong `lib/main.dart` (cold start qua `getInitialRoute`, app đang chạy qua `route`).
+Widget 4×2 đọc ca gần nhất từ `SharedPreferences` (key `flutter.poisonhelp_last_case`) do Flutter ghi sau mỗi lần lưu ca; `MainActivity.refreshWidgets()` vẽ lại cả hai widget qua `AppWidgetManager`.
 
 ## Bản web (desktop/máy tính)
 

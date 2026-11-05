@@ -1,4 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="widget_desc">Gọi 115 và sơ cứu nhanh từ màn hình chính</string>
+    <string name="widget_desc_wide">Ca gần nhất + gọi 115 nhanh (4x2)</string>
+    <string name="tile_label">Gọi 115</string>
 </resources>

@@ -1,8 +1,10 @@
+import 'dart:async';
 import 'dart:convert';
 
 import 'package:flutter/foundation.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import 'home_widget.dart';
 import 'models.dart';
 
 /// Lưu các ca phơi nhiễm vào shared_preferences (offline, không analytics).
@@ -48,7 +50,11 @@ class HistoryService extends ChangeNotifier {
     } catch (_) {
       // Đã có trong bộ nhớ; chỉ không ghi được xuống đĩa.
     }
+    // Widget màn hình chính hiện ca gần nhất (Android).
+    // Không await: cập nhật widget là phụ, không được làm chậm phản hồi UI.
+    unawaited(HomeWidgetBridge.pushLastCase(formatWidgetLabel(c)));
   }
+
 
   Future<void> remove(String id) async {
     _cases.removeWhere((c) => c.id == id);

@@ -4,6 +4,7 @@ import 'package:provider/provider.dart';
 import '../data/models.dart';
 import '../data/poison_repo.dart';
 import '../logic/gemini_service.dart';
+import '../widgets/mic_button.dart';
 import 'theme.dart';
 
 /// Câu gợi ý mở đầu — bấm là gửi luôn.
@@ -428,6 +429,14 @@ class _InputBar extends StatelessWidget {
             ),
           ),
           const SizedBox(width: 8),
+          MicButton(
+            onText: (text) {
+              controller.text = text;
+              controller.selection =
+                  TextSelection.collapsed(offset: text.length);
+              focus.requestFocus();
+            },
+          ),
           SizedBox(
             width: 44,
             height: 44,
