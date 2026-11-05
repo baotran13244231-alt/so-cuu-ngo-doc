@@ -54,3 +54,4 @@ app.*.map.json
 android/key.properties
 android/app/upload-keystore.jks
 tools/raw/
+tools/raw_source/
