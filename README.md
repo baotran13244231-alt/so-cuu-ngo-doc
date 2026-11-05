@@ -90,7 +90,7 @@ APK ký bằng keystore `android/app/upload-keystore.jks` (mật khẩu ở `and
 
 ## Chat Gemini
 
-`.env` hiện chỉ là placeholder. Điền key thật (https://aistudio.google.com/app/apikey) rồi build lại:
+Key nằm trong `.env` (đã gitignore). Model dùng: `gemini-3-flash-preview`, dự phòng `gemini-3.1-flash-lite-preview` — danh sách ở `GeminiService.models`; Google gỡ model cũ (`gemini-2.0-flash` trả 404) nên khi API đổi tên chỉ cần sửa một chỗ này.
 
 ```bash
 printf 'GEMINI_API_KEY=<key_thật>\n' > .env
@@ -98,6 +98,16 @@ flutter build apk --release
 ```
 
 Không có key thì phần chat báo "chưa cấu hình", các phần sơ cứu/chẩn đoán vẫn chạy bình thường (offline).
+
+## Giao diện
+
+Toàn bộ màu/kích thước lấy từ `lib/ui/theme.dart` (token của bộ Figma `docchat/design/figma/00-design-system.svg`): nền `#F6F7F9`, card trắng viền `#E4E7EC` bo 16, đỏ `#B3261E` chỉ dùng cho cấp cứu/115, vàng `#8A5B00`/`#FFF6E2` cho cảnh báo, ngọc `#0E7168` cho an toàn, xanh `#1F5FA8` cho hành động thường. Thang chữ 26/20/16/14/12/10.5, lề 20, nhịp 8pt.
+
+**Không hard-code màu trong màn hình** — thêm màu mới thì bổ sung vào `AppColors` rồi dùng lại.
+
+## Build iOS (không cần máy Mac)
+
+`codemagic.yaml` có sẵn workflow `ios-release`: build `flutter analyze` + `flutter test` + `flutter build ios --release --no-codesign`, đóng gói `.ipa` để cài qua Diawi/TestFlight. Cần: repo trên GitHub + tài khoản Codemagic + App Store Connect API key (nếu muốn ký để phát hành). Có Mac thì chạy trực tiếp: `flutter build ios --release`.
 
 ## Nguyên tắc an toàn
 
