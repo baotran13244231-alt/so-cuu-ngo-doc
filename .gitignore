@@ -55,3 +55,6 @@ android/key.properties
 android/app/upload-keystore.jks
 tools/raw/
 tools/raw_source/
+
+# Kế hoạch nội bộ (không đưa vào repo nộp bài)
+.hermes/

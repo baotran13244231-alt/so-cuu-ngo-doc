@@ -4,6 +4,7 @@ import 'package:url_launcher/url_launcher.dart';
 
 import '../data/poison_repo.dart';
 import 'chat_screen.dart';
+import 'emergency_contacts_screen.dart';
 import 'emergency_screen.dart';
 import 'history_screen.dart';
 import 'library_screen.dart';
@@ -164,6 +165,15 @@ class _HomeScreenState extends State<HomeScreen> {
             ),
           ],
         ),
+        const SizedBox(height: 12),
+        _bigCard(
+          icon: Icons.phone_in_talk_outlined,
+          tint: AppColors.danger,
+          tintBg: AppColors.dangerBg,
+          title: 'DANH BẠ KHẨN CẤP',
+          subtitle: 'Chống độc · bệnh viện · người thân',
+          onTap: () => _push(const EmergencyContactsScreen()),
+        ),
         const SizedBox(height: 18),
         _disclaimer(),
       ],
@@ -221,6 +231,8 @@ class _HomeScreenState extends State<HomeScreen> {
               () => _push(const EmergencyScreen())),
           _railItem(Icons.menu_book_outlined, 'Tra cứu chất độc',
               () => _push(const LibraryScreen())),
+          _railItem(Icons.phone_in_talk_outlined, 'Danh bạ khẩn cấp',
+              () => _push(const EmergencyContactsScreen())),
           _railItem(Icons.forum_outlined, 'Hỏi trợ lý AI',
               () => _push(const ChatScreen())),
           _railItem(Icons.history, 'Lịch sử ca',

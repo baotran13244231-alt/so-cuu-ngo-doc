@@ -25,16 +25,7 @@ class HistoryService extends ChangeNotifier {
       for (final s in raw) {
         try {
           final j = json.decode(s) as Map<String, dynamic>;
-          _cases.add(
-            ExposureCase(
-              id: j['id'] as String? ?? '',
-              created:
-                  DateTime.tryParse(j['created'] as String? ?? '') ??
-                      DateTime.now(),
-              toxinId: j['toxinId'] as String?,
-              summary: j['summary'] as String? ?? '',
-            ),
-          );
+          _cases.add(ExposureCase.fromJson(j));
         } catch (_) {
           // Bỏ qua bản ghi hỏng, không làm sập lịch sử còn lại.
         }
@@ -81,14 +72,5 @@ class HistoryService extends ChangeNotifier {
     }
   }
 
-  List<String> _encode() => _cases
-      .map(
-        (c) => json.encode({
-          'id': c.id,
-          'created': c.created.toIso8601String(),
-          'toxinId': c.toxinId,
-          'summary': c.summary,
-        }),
-      )
-      .toList();
+  List<String> _encode() => _cases.map((c) => json.encode(c.toJson())).toList();
 }

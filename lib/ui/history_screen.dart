@@ -4,6 +4,7 @@ import 'package:provider/provider.dart';
 import '../data/history_service.dart';
 import '../data/models.dart';
 import '../data/poison_repo.dart';
+import '../export/case_share.dart';
 import 'library_detail_screen.dart';
 import 'theme.dart';
 
@@ -209,6 +210,27 @@ class HistoryScreen extends StatelessWidget {
                       style: TextStyle(fontSize: 10.5, color: AppColors.muted),
                     ),
                   ),
+                IconButton(
+                  tooltip: 'Xuất phiếu PDF',
+                  iconSize: 18,
+                  padding: EdgeInsets.zero,
+                  constraints:
+                      const BoxConstraints.tightFor(width: 32, height: 32),
+                  visualDensity: VisualDensity.compact,
+                  icon: const Icon(Icons.ios_share, color: AppColors.info),
+                  onPressed: () async {
+                    try {
+                      await shareCase(c);
+                    } catch (_) {
+                      if (context.mounted) {
+                        ScaffoldMessenger.of(context).showSnackBar(
+                          const SnackBar(
+                              content: Text('Không tạo được phiếu PDF.')),
+                        );
+                      }
+                    }
+                  },
+                ),
                 IconButton(
                   tooltip: 'Xóa ca này',
                   iconSize: 18,

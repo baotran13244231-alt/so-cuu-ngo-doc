@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "verifiedOn": "2026-11-06",
+  "note": "Mọi số đều có sourceUrl. Thêm số mới bắt buộc kèm sourceUrl, nếu không test sẽ fail.",
+  "contacts": [
+    {
+      "id": "capcuu115",
+      "name": "Cấp cứu 115",
+      "phone": "115",
+      "kind": "capcuu",
+      "note": "Toàn quốc · miễn phí · 24/7",
+      "sourceUrl": "http://ttcapcuu115.medinet.gov.vn/"
+    },
+    {
+      "id": "chongdoc-bachmai",
+      "name": "Trung tâm Chống độc — BV Bạch Mai",
+      "phone": "02438693731",
+      "kind": "chongdoc",
+      "note": "Hà Nội · máy lẻ 6821 · giờ hành chính",
+      "sourceUrl": "https://www.chongdoc.org.vn/"
+    },
+    {
+      "id": "chongdoc-choray",
+      "name": "BV Chợ Rẫy — Phòng khám Chống độc",
+      "phone": "02838554137",
+      "kind": "chongdoc",
+      "note": "TP.HCM · tổng đài, xin máy phòng khám Chống độc",
+      "sourceUrl": "http://www.choray.vn/"
+    },
+    {
+      "id": "chongdoc-cantho",
+      "name": "BV ĐK Trung ương Cần Thơ — Hồi sức tích cực & Chống độc",
+      "phone": "02923821287",
+      "kind": "chongdoc",
+      "note": "Cần Thơ · giờ hành chính · 0901 215 115",
+      "sourceUrl": "https://bvtwct.vn/hoi-suc-tich-cuc-chong-doc/"
+    }
+  ]
+}

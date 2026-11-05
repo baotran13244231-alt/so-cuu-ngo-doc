@@ -1,9 +1,17 @@
+import 'dart:io';
+
+import 'package:flutter/foundation.dart' show kIsWeb;
 import 'package:flutter/material.dart';
+import 'package:image_picker/image_picker.dart';
 import 'package:provider/provider.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 import '../data/history_service.dart';
+import '../data/case_images.dart';
+import 'first_aid/session_screen.dart';
 import '../data/models.dart';
+import '../logic/contraindication.dart';
+import '../widgets/no_vomit_banner.dart';
 import '../data/poison_repo.dart';
 import '../widgets/call_script.dart';
 import '../widgets/disclaimer_banner.dart';
@@ -29,6 +37,8 @@ class _EmergencyScreenState extends State<EmergencyScreen> {
   late Toxin? _toxin = widget.initialToxin;
   DateTime? _exposureTime;
   final _q = TextEditingController();
+  final List<String> _draftImages = []; // đường dẫn tạm, lưu thật khi bấm Lưu ca
+  final _picker = ImagePicker();
 
   @override
   void dispose() {
@@ -93,13 +103,26 @@ class _EmergencyScreenState extends State<EmergencyScreen> {
     final t = _toxin;
     if (t == null) return;
     final timeText = _exposureTime == null ? 'chưa rõ' : _fmt(_exposureTime!);
+    final id = DateTime.now().microsecondsSinceEpoch.toString();
+    final saved = <String>[];
+    for (final path in _draftImages) {
+      try {
+        saved.add(await CaseImages.save(path, id));
+      } catch (_) {
+        // Ảnh lỗi thì bỏ, ca vẫn lưu.
+      }
+    }
+    if (!mounted) return;
     try {
       await context.read<HistoryService>().add(
             ExposureCase(
-              id: DateTime.now().microsecondsSinceEpoch.toString(),
+              id: id,
               created: DateTime.now(),
               toxinId: t.id,
+              toxinName: t.name,
               summary: 'Khẩn cấp: ${t.name}. Tiếp xúc lúc $timeText.',
+              symptoms: t.earlySymptoms.take(5).toList(),
+              images: saved,
             ),
           );
       if (!mounted) return;
@@ -273,7 +296,27 @@ class _EmergencyScreenState extends State<EmergencyScreen> {
           ),
           const SizedBox(height: AppSpace.gap),
           _exposureCard(),
+          if (!kIsWeb) ...[
+            const SizedBox(height: AppSpace.gap),
+            _evidenceCard(),
+          ],
           const SizedBox(height: AppSpace.gap),
+          PrimaryButton(
+            label: 'BẮT ĐẦU SƠ CỨU TỪNG BƯỚC',
+            color: AppColors.safe,
+            icon: Icons.checklist_rtl,
+            onTap: () => Navigator.push(
+              context,
+              MaterialPageRoute(
+                  builder: (_) => FirstAidSessionScreen(toxin: t)),
+            ),
+          ),
+          const SizedBox(height: AppSpace.gap),
+          if (noInduceVomitingReason(t) != null)
+            NoVomitBanner(
+              reason: noInduceVomitingReason(t)!,
+              margin: const EdgeInsets.only(bottom: 12),
+            ),
           _Section(
             title: 'SƠ CỨU NGAY',
             icon: Icons.healing,
@@ -316,6 +359,114 @@ class _EmergencyScreenState extends State<EmergencyScreen> {
           ),
           const SizedBox(height: AppSpace.gap),
           const DisclaimerBanner(),
+        ],
+      ),
+    );
+  }
+
+  Future<void> _addImage(ImageSource source) async {
+    try {
+      final f = await _picker.pickImage(source: source, imageQuality: 82, maxWidth: 1600);
+      if (f == null) return;
+      setState(() => _draftImages.add(f.path));
+    } catch (_) {
+      if (!mounted) return;
+      ScaffoldMessenger.of(context).showSnackBar(
+        const SnackBar(content: Text('Không mở được camera/thư viện ảnh.')),
+      );
+    }
+  }
+
+  /// Ảnh chai thuốc / lá cây / tổn thương — bằng chứng cho nhân viên y tế.
+  Widget _evidenceCard() {
+    return Container(
+      padding: const EdgeInsets.all(12),
+      decoration: BoxDecoration(
+        color: AppColors.surface,
+        borderRadius: BorderRadius.circular(AppRadius.card),
+        border: Border.all(color: AppColors.line),
+      ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Row(
+            children: [
+              const Icon(Icons.photo_camera_outlined,
+                  size: 18, color: AppColors.ink2),
+              const SizedBox(width: 8),
+              const Expanded(
+                child: Text('ẢNH ĐÍNH KÈM (chai thuốc, lá cây, tổn thương)',
+                    style: AppText.label),
+              ),
+              Text('${_draftImages.length}',
+                  style: const TextStyle(fontSize: 12, color: AppColors.muted)),
+            ],
+          ),
+          const SizedBox(height: 10),
+          if (_draftImages.isNotEmpty)
+            SizedBox(
+              height: 72,
+              child: ListView.separated(
+                scrollDirection: Axis.horizontal,
+                itemCount: _draftImages.length,
+                separatorBuilder: (_, __) => const SizedBox(width: 8),
+                itemBuilder: (_, i) => Stack(
+                  children: [
+                    ClipRRect(
+                      borderRadius: BorderRadius.circular(10),
+                      child: Image.file(
+                        File(_draftImages[i]),
+                        width: 72,
+                        height: 72,
+                        fit: BoxFit.cover,
+                        errorBuilder: (_, __, ___) => Container(
+                          width: 72,
+                          height: 72,
+                          color: AppColors.neutral,
+                          child: const Icon(Icons.broken_image, size: 20),
+                        ),
+                      ),
+                    ),
+                    Positioned(
+                      top: 0,
+                      right: 0,
+                      child: GestureDetector(
+                        onTap: () => setState(() => _draftImages.removeAt(i)),
+                        child: Container(
+                          padding: const EdgeInsets.all(2),
+                          decoration: const BoxDecoration(
+                            color: Colors.black54,
+                            shape: BoxShape.circle,
+                          ),
+                          child: const Icon(Icons.close,
+                              size: 13, color: Colors.white),
+                        ),
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+            ),
+          const SizedBox(height: 8),
+          Row(
+            children: [
+              Expanded(
+                child: OutlinedButton.icon(
+                  onPressed: () => _addImage(ImageSource.camera),
+                  icon: const Icon(Icons.photo_camera, size: 18),
+                  label: const Text('Chụp'),
+                ),
+              ),
+              const SizedBox(width: 8),
+              Expanded(
+                child: OutlinedButton.icon(
+                  onPressed: () => _addImage(ImageSource.gallery),
+                  icon: const Icon(Icons.photo_library_outlined, size: 18),
+                  label: const Text('Thư viện'),
+                ),
+              ),
+            ],
+          ),
         ],
       ),
     );

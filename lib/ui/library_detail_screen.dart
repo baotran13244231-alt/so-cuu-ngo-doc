@@ -2,6 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 import '../data/models.dart';
+import '../logic/contraindication.dart';
+import '../widgets/no_vomit_banner.dart';
 import '../widgets/disclaimer_banner.dart';
 import 'emergency_screen.dart';
 import 'theme.dart';
@@ -177,6 +179,8 @@ class LibraryDetailScreen extends StatelessWidget {
               ],
             ),
           ),
+          if (noInduceVomitingReason(toxin) != null)
+            NoVomitBanner(reason: noInduceVomitingReason(toxin)!),
           _Section(
             title: 'SƠ CỨU NGAY',
             icon: Icons.healing,

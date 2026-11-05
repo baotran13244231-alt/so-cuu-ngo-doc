@@ -28,6 +28,9 @@ class Toxin {
   final String source;
   final Severity severity;
 
+  /// true = TUYỆT ĐỐI không gây nôn cho chất này (acid/kiềm/dung môi...).
+  final bool neverInduceVomiting;
+
   const Toxin({
     required this.id,
     required this.name,
@@ -42,6 +45,7 @@ class Toxin {
     required this.antidote,
     required this.source,
     required this.severity,
+    this.neverInduceVomiting = false,
   });
 
   /// Parse dung sai: thiếu trường tùy chọn → mặc định, KHÔNG ném exception.
@@ -84,6 +88,7 @@ class Toxin {
       severity: parseSeverity(
         j['severity'] is String ? j['severity'] as String : null,
       ),
+      neverInduceVomiting: j['neverInduceVomiting'] == true,
     );
   }
 }
@@ -110,12 +115,61 @@ class ExposureCase {
   final String id;
   final DateTime created;
   final String? toxinId;
+  final String toxinName;
+
+  /// Tóm tắt một dòng, hiện trong danh sách lịch sử.
   final String summary;
+
+  /// Triệu chứng người dùng khai / ghi nhận được.
+  final List<String> symptoms;
+
+  /// Các bước sơ cứu đã làm (từ checklist "Đang sơ cứu").
+  final List<String> firstAidDone;
+
+  /// Tên file ảnh trong `<appDocs>/case_images/` — KHÔNG lưu đường dẫn tuyệt đối.
+  final List<String> images;
+
+  final String notes;
 
   const ExposureCase({
     required this.id,
     required this.created,
     this.toxinId,
+    this.toxinName = '',
     required this.summary,
+    this.symptoms = const [],
+    this.firstAidDone = const [],
+    this.images = const [],
+    this.notes = '',
   });
+
+  /// Parse dung sai: ca lưu từ bản cũ (chỉ 4 trường) vẫn đọc được.
+  factory ExposureCase.fromJson(Map<String, dynamic> j) {
+    List<String> strList(Object? v) => List<String>.unmodifiable(
+          List<String>.from(v is List ? v.whereType<String>() : const []),
+        );
+    return ExposureCase(
+      id: j['id'] as String? ?? '',
+      created: DateTime.tryParse(j['created'] as String? ?? '') ?? DateTime.now(),
+      toxinId: j['toxinId'] as String?,
+      toxinName: j['toxinName'] as String? ?? '',
+      summary: j['summary'] as String? ?? '',
+      symptoms: strList(j['symptoms']),
+      firstAidDone: strList(j['firstAidDone']),
+      images: strList(j['images']),
+      notes: j['notes'] as String? ?? '',
+    );
+  }
+
+  Map<String, dynamic> toJson() => {
+        'id': id,
+        'created': created.toIso8601String(),
+        'toxinId': toxinId,
+        'toxinName': toxinName,
+        'summary': summary,
+        'symptoms': symptoms,
+        'firstAidDone': firstAidDone,
+        'images': images,
+        'notes': notes,
+      };
 }

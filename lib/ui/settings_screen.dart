@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
 import '../data/poison_repo.dart';
+import 'emergency_contacts_screen.dart';
 import '../widgets/disclaimer_banner.dart';
 import 'theme.dart';
 
@@ -37,6 +38,23 @@ class SettingsScreen extends StatelessWidget {
               ),
               child: Column(
                 children: [
+                  Material(
+                    color: Colors.transparent,
+                    child: ListTile(
+                      leading: const Icon(Icons.phone_in_talk_outlined,
+                          color: AppColors.danger),
+                      title: const Text('Danh bạ khẩn cấp'),
+                      subtitle:
+                          const Text('115 · trung tâm chống độc · người thân'),
+                      trailing: const Icon(Icons.chevron_right, size: 20),
+                      onTap: () => Navigator.push(
+                        context,
+                        MaterialPageRoute(
+                            builder: (_) => const EmergencyContactsScreen()),
+                      ),
+                    ),
+                  ),
+                  const Divider(height: 1),
                   _row(
                     icon: Icons.dataset,
                     title: 'Phiên bản dữ liệu wiki',
