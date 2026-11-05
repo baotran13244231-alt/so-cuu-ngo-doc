@@ -89,6 +89,18 @@ class _PoisonHelpAppState extends State<PoisonHelpApp> {
         title: 'Sơ cứu ngộ độc',
         debugShowCheckedModeBanner: false,
         theme: buildAppTheme(),
+        // Web/desktop: chữ to hơn 12% — đọc ở khoảng cách xa màn hình vẫn rõ.
+        builder: (context, child) {
+          final wide = MediaQuery.sizeOf(context).width >=
+              HomeScreen.wideBreakpoint;
+          return MediaQuery(
+            data: MediaQuery.of(context).copyWith(
+              textScaler:
+                  wide ? const TextScaler.linear(1.12) : TextScaler.noScaling,
+            ),
+            child: child ?? const SizedBox.shrink(),
+          );
+        },
         home: const HomeScreen(),
       ),
     );

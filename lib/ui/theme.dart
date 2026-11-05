@@ -66,6 +66,17 @@ abstract final class AppText {
       letterSpacing: 0.9);
   static const button = TextStyle(
       fontSize: 15.5, fontWeight: FontWeight.w600, color: Colors.white);
+
+  // --- Thang chữ cho bố cục rộng (web/desktop >= 900px) -------------------
+  static const displayWide = TextStyle(
+      fontSize: 34, fontWeight: FontWeight.w700, color: AppColors.ink, height: 1.15);
+  static const bodyMutedWide = TextStyle(
+      fontSize: 15, fontWeight: FontWeight.w400, color: AppColors.muted, height: 1.55);
+  static const eyebrow = TextStyle(
+      fontSize: 11.5,
+      fontWeight: FontWeight.w600,
+      color: AppColors.muted,
+      letterSpacing: 1.4);
 }
 
 ThemeData buildAppTheme() {
@@ -166,11 +177,19 @@ ThemeData buildAppTheme() {
 /// Nhãn mục in hoa nhỏ (design system: caption 10.5 / letter-spacing 0.9).
 class SectionLabel extends StatelessWidget {
   final String text;
-  const SectionLabel(this.text, {super.key});
+
+  /// Bố cục rộng đã có padding riêng của pane → truyền `EdgeInsets.zero`.
+  final EdgeInsetsGeometry padding;
+
+  const SectionLabel(
+    this.text, {
+    super.key,
+    this.padding = const EdgeInsets.fromLTRB(20, 22, 20, 10),
+  });
 
   @override
   Widget build(BuildContext context) => Padding(
-        padding: const EdgeInsets.fromLTRB(20, 22, 20, 10),
+        padding: padding,
         child: Text(text.toUpperCase(), style: AppText.label),
       );
 }

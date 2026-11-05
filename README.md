@@ -120,6 +120,8 @@ Kỹ thuật: `PoisonHelpWidgetProvider.kt` + `res/layout/widget_poisonhelp.xml`
 
 ## Bản web (desktop/máy tính)
 
+Giao diện web dùng **bố cục hai khung khi màn ≥ 900px**: rail trái (thương hiệu, nút 115 lớn, điều hướng, cảnh báo) + pane phải cuộn được, chữ phóng 1,12× cho dễ đọc. Dưới 900px tự trở về một cột như điện thoại (`HomeScreen.wideBreakpoint`).
+
 File `.env` **không được đóng gói** vào bản web, nên key phải truyền lúc build:
 
 ```bash
