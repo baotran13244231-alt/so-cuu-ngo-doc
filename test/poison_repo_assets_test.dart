@@ -9,7 +9,7 @@ void main() {
     await repo.load();
 
     expect(repo.loaded, isTrue);
-    expect(repo.dataVersion, '2026-11-05');
+    expect(repo.dataVersion, matches(RegExp(r'^\d{4}-\d{2}-\d{2}$')));
     expect(repo.all.length, 44);
     expect(repo.all.map((t) => t.id), containsAll([
       'cloramin',

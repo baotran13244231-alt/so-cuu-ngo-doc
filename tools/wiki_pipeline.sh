@@ -1,11 +1,15 @@
 #!/usr/bin/env bash
-# Pipeline wiki PoisonHelp: pull (Google Doc) -> sync (txt -> json) -> publish --check.
+# Pipeline wiki PoisonHelp — doc -> app, tự động hoàn toàn:
+#   1. pull   Google Doc  -> tools/raw/_google_doc.txt
+#   2. split  tách theo "## danh mục" -> tools/raw/<stem>.txt
+#   3. sync   txt -> assets/poisons/*.json (dừng nếu có lỗi)
+#   4. publish --check (hoặc --publish DIR để ghi bundle)
 #
-# KHÔNG deploy. KHÔNG git add/commit. Người duyệt phải xem nội dung y tế trước
-# khi phát hành bundle.
+# Dùng:
+#   bash tools/wiki_pipeline.sh
+#   bash tools/wiki_pipeline.sh --publish "D:/Applications/task/dist/site-deploy/wiki"
 #
-# Dùng: bash tools/wiki_pipeline.sh
-# Env: PYTHON_BIN=python3   (mặc định tự dò python3 -> python)
+# KHÔNG deploy, KHÔNG git commit — nội dung y tế phải có người duyệt.
 set -euo pipefail
 
 cd "$(dirname "${BASH_SOURCE[0]}")/.."
@@ -21,24 +25,30 @@ else
   exit 1
 fi
 
-RAW=tools/raw
+PUBLISH_DIR=""
+if [[ "${1:-}" == "--publish" ]]; then
+  PUBLISH_DIR="${2:?thiếu thư mục đích sau --publish}"
+fi
+
 step() { printf '\n=== %s ===\n' "$1"; }
 
 echo "pipeline: $(date '+%Y-%m-%d %H:%M:%S %z') · python: $("$PY" --version 2>&1)"
 
-step "1/3 pull_wiki.py — tải Google Doc"
-# Doc là 1 file thô; sync_wiki.py bỏ qua mọi tên bắt đầu bằng "_",
-# nên bản dump này không lẫn vào dữ liệu chất.
+step "1/4 pull_wiki.py — tải Google Doc"
 "$PY" tools/pull_wiki.py
 
-step "2/3 sync_wiki.py — txt -> assets/poisons/*.json"
-if ! compgen -G "$RAW/[!_]*.txt" >/dev/null; then
-  echo "[FAIL] $RAW không có file .txt nguồn nào — cần tách doc thủ công theo tools/template_wiki.md" >&2
-  exit 1
-fi
+step "2/4 split_doc.py — tách thành tools/raw/<danh mục>.txt"
+"$PY" tools/split_doc.py
+
+step "3/4 sync_wiki.py — txt -> assets/poisons/*.json"
 "$PY" tools/sync_wiki.py
 
-step "3/3 publish_wiki.py --check — kiểm tra bundle"
-"$PY" tools/publish_wiki.py --check
+step "4/4 publish_wiki.py — kiểm tra / đóng gói"
+if [[ -n "$PUBLISH_DIR" ]]; then
+  "$PY" tools/publish_wiki.py --out "$PUBLISH_DIR" --min-app 1.1.0 --stamp
+  echo "[ok] bundle ghi vào $PUBLISH_DIR"
+else
+  "$PY" tools/publish_wiki.py --check
+fi
 
 printf '\n[PIPELINE OK] Không deploy, không commit — chờ người duyệt nội dung y tế.\n'

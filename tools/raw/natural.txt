@@ -1,9 +1,5 @@
-# Độc chất tự nhiên
+## Độc chất tự nhiên
 
-Danh mục các độc chất có nguồn gốc tự nhiên: nấm độc, lá ngón, khoai tây mọc mầm, dị ứng dứa, rắn độc cắn, ong đốt, mật cá, cá nóc và nọc cóc.
-Phần mở đầu này bị script bỏ qua — ghi chú nội bộ cho đội biên tập.
-
-## Thực vật
 
 ### Ngộ độc nấm độc
 - id: nam-doc
@@ -12,11 +8,11 @@ Phần mở đầu này bị script bỏ qua — ghi chú nội bộ cho đội 
 - routes: anuong
 - severity: nguyhip
 - source: Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)
-- antidote:
 - earlySymptoms: buồn nôn, nôn, đau bụng, tiêu chảy, mất nước, chóng mặt
 - severeSymptoms: lú lẫn, kích động, ảo giác, co giật, rối loạn ý thức, men gan tăng, vàng da, rối loạn đông máu, suy gan, tiểu ít, suy thận
 - firstAid: Đưa người đã ăn nấm nghi độc đến bệnh viện ngay mà không chờ triệu chứng xuất hiện, Giữ lại ảnh hoặc phần nấm/thức ăn còn lại trong vật chứa riêng và tránh tiếp xúc trực tiếp, Mang phần nấm và thông tin bữa ăn đến cơ sở y tế, Không tự gây nôn và không tự dùng than hoạt hay thuốc giải độc tại nhà, Nếu nhiều người cùng ăn thì tất cả những người đã ăn cần được tư vấn và đánh giá y tế kể cả khi chưa có triệu chứng, Gọi 115 nếu co giật hoặc lơ mơ hoặc khó thở
 - avoid: Chờ triệu chứng xuất hiện mới đi viện, Nếm thử nấm để nhận diện, Tự gây nôn, Tự dùng than hoạt tại nhà, Tin vào màu sắc/hình dạng/mùi vị hay việc côn trùng ăn nấm để kết luận nấm an toàn
+
 
 ### Ngộ độc lá ngón
 - id: la-ngon
@@ -25,11 +21,11 @@ Phần mở đầu này bị script bỏ qua — ghi chú nội bộ cho đội 
 - routes: anuong
 - severity: nguyhip
 - source: Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)
-- antidote:
 - earlySymptoms: buồn nôn, nôn, đau bụng, chóng mặt, đau đầu, yếu cơ, mệt lả, rối loạn phối hợp vận động
 - severeSymptoms: co giật, rối loạn ý thức, khó thở, liệt cơ hô hấp, tụt huyết áp, rối loạn nhịp tim, suy hô hấp
 - firstAid: Gọi 115 hoặc đưa đến khoa cấp cứu ngay kể cả khi người bệnh còn tỉnh, Giữ lại mẫu cây hoặc ảnh cây để hỗ trợ nhận diện nhưng không nếm thử, Nếu người bệnh lơ mơ hoặc co giật hoặc nuốt khó thì không cho bất cứ thứ gì vào miệng, Đặt người bệnh nằm nghiêng nếu còn tự thở và bảo đảm an toàn, Không tự gây nôn và không dùng mẹo dân gian hay tự cho uống thuốc, Theo dõi sát ý thức và hô hấp trong khi chờ cấp cứu
 - avoid: Tự gây nôn, Cho ăn uống khi người bệnh lơ mơ hoặc co giật, Dùng mẹo dân gian, Tự cho uống thuốc, Nếm thử lá cây để nhận diện
+
 
 ### Ngộ độc khoai tây mọc mầm hoặc chuyển xanh
 - id: khoai-tay-moc-mam
@@ -38,11 +34,11 @@ Phần mở đầu này bị script bỏ qua — ghi chú nội bộ cho đội 
 - routes: anuong
 - severity: nang
 - source: Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)
-- antidote:
 - earlySymptoms: buồn nôn, nôn, đau bụng, tiêu chảy, đau đầu, chóng mặt, mệt mỏi
 - severeSymptoms: lú lẫn, yếu cơ, rối loạn thần kinh, rối loạn nhịp tim, suy giảm ý thức
 - firstAid: Ngừng ăn và bỏ phần khoai tây nghi ngờ cùng phần đã chế biến từ củ hư hoặc mọc mầm, Liên hệ cơ sở y tế hoặc đến cấp cứu nếu đã ăn và có triệu chứng, Gọi 115 nếu nôn nhiều hoặc lơ mơ hoặc co giật hoặc khó thở, Không tự gây nôn và không tự dùng thuốc cầm tiêu chảy hay thuốc giải độc khi chưa có hướng dẫn, Giữ lại thông tin về thực phẩm và thời điểm ăn để cung cấp cho nhân viên y tế, Theo dõi sát tri giác và nhịp tim trong khi chờ cấp cứu
 - avoid: Tiếp tục dùng phần khoai đã chế biến từ củ hư hoặc mọc mầm, Tự gây nôn, Tự dùng thuốc cầm tiêu chảy, Tự dùng thuốc giải độc
+
 
 ### Dị ứng dứa
 - id: di-ung-dua
@@ -57,7 +53,6 @@ Phần mở đầu này bị script bỏ qua — ghi chú nội bộ cho đội 
 - firstAid: Ngừng ăn dứa và tránh tiếp xúc thêm, Nếu chỉ kích ứng nhẹ thì súc miệng bằng nước sạch và theo dõi, Đi khám nếu triệu chứng kéo dài hoặc tăng lên, Gọi 115 ngay nếu sưng lưỡi hoặc sưng họng hoặc khó thở hoặc khàn tiếng hoặc choáng, Dùng bút adrenalin theo kế hoạch cấp cứu đã được hướng dẫn nếu có và không trì hoãn gọi cấp cứu, Không tự gây nôn và không tự dùng thuốc khi người bệnh khó nuốt hoặc lơ mơ
 - avoid: Tự thử ăn lại dứa để kiểm tra, Trì hoãn gọi 115 vì chưa thấy biểu hiện ngoài da, Tự gây nôn, Tự dùng thuốc khi người bệnh khó nuốt hoặc lơ mơ
 
-## Động vật
 
 ### Rắn độc cắn
 - id: ran-doc-can
@@ -72,6 +67,7 @@ Phần mở đầu này bị script bỏ qua — ghi chú nội bộ cho đội 
 - firstAid: Đưa nạn nhân ra khỏi khu vực có rắn và trấn an, Để chi bị cắn bất động tương đối, Tháo nhẫn hoặc vòng hoặc vật bó chặt trước khi sưng tăng, Ghi nhớ thời điểm bị cắn và chụp ảnh con rắn từ khoảng cách an toàn nếu thuận tiện, Gọi 115 hoặc đưa đến bệnh viện ngay kể cả khi chưa có triệu chứng rõ, Hạn chế vận động và theo dõi sát hô hấp cùng tri giác trên đường đi
 - avoid: Garô, Rạch vết thương, Hút nọc, Chườm đá, Đắp lá hoặc thuốc, Xoa bóp vết cắn, Cố bắt hoặc giết rắn
 
+
 ### Ong đốt
 - id: ong-dot
 - aliases: ong mật, ong vò vẽ, ong bắp cày, sốc phản vệ do ong
@@ -85,6 +81,7 @@ Phần mở đầu này bị script bỏ qua — ghi chú nội bộ cho đội 
 - firstAid: Rời khỏi khu vực có ong để tránh bị đốt thêm, Nếu còn ngòi cắm thì gạt nhẹ để loại bỏ sớm và không bóp ép túi nọc, Rửa vùng đốt bằng nước sạch và có thể chườm mát bên ngoài, Gọi 115 ngay nếu khó thở hoặc sưng lưỡi hoặc sưng họng hoặc choáng hoặc ngất hoặc nổi mề đay toàn thân, Dùng bút adrenalin theo hướng dẫn đã được dạy nếu có và không trì hoãn cấp cứu, Đưa người bị nhiều vết đốt đi đánh giá y tế khẩn cấp
 - avoid: Bóp ép túi nọc, Cố gắng lấy ngòi bằng cách nặn, Tự cho thuốc uống khi người bệnh khó nuốt hoặc lơ mơ hoặc khó thở, Trì hoãn gọi 115
 
+
 ### Ngộ độc mật cá trắm/cá trôi
 - id: mat-ca-tram-ca-troi
 - aliases: mật cá trắm, mật cá trôi, mật cá mè, nuốt mật cá
@@ -92,11 +89,11 @@ Phần mở đầu này bị script bỏ qua — ghi chú nội bộ cho đội 
 - routes: anuong
 - severity: nang
 - source: Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)
-- antidote:
 - earlySymptoms: buồn nôn, nôn, đau bụng, tiêu chảy, mệt lả, chóng mặt, đau vùng hông lưng, tiểu ít
 - severeSymptoms: vàng da, nước tiểu sẫm màu, suy thận cấp, rối loạn điện giải, toan chuyển hóa, suy đa cơ quan
 - firstAid: Ngừng sử dụng mật cá và không ăn hoặc uống phần còn lại, Đến bệnh viện ngay kể cả khi chưa có triệu chứng vì tổn thương có thể xuất hiện muộn, Mang theo thông tin hoặc mẫu thực phẩm còn lại được bảo quản an toàn nếu có, Không tự gây nôn, Không uống rượu hoặc thuốc nam hoặc thuốc lợi tiểu, Theo dõi lượng nước tiểu và màu nước tiểu để báo cho nhân viên y tế
 - avoid: Tự gây nôn, Uống rượu, Dùng thuốc nam, Dùng thuốc lợi tiểu, Dùng mật cá theo kinh nghiệm dân gian, Chờ triệu chứng mới đi viện
+
 
 ### Ngộ độc cá nóc (tetrodotoxin)
 - id: ca-noc-tetrodotoxin
@@ -111,6 +108,7 @@ Phần mở đầu này bị script bỏ qua — ghi chú nội bộ cho đội 
 - firstAid: Gọi 115 và đưa đến bệnh viện ngay khi nghi ngờ ăn cá nóc, Không để người bệnh tự đi lại, Theo dõi sát ý thức và hô hấp trong khi chờ trợ giúp, Không cho ăn uống nếu người bệnh tê lưỡi hoặc nuốt khó hoặc nôn hoặc lơ mơ, Không tự gây nôn, Gọi 115 ngay nếu người bệnh yếu cơ tăng nhanh hoặc thở yếu
 - avoid: Để người bệnh tự đi lại, Cho ăn uống khi tê lưỡi hoặc nuốt khó, Tự gây nôn, Chờ hết tê mới đi viện, Tin rằng chế biến kỹ là loại bỏ được độc tố
 
+
 ### Ngộ độc nọc cóc
 - id: noc-coc
 - aliases: nọc cóc, ăn thịt cóc, tuyến cóc, ngộ độc cóc
@@ -118,7 +116,6 @@ Phần mở đầu này bị script bỏ qua — ghi chú nội bộ cho đội 
 - routes: anuong, da
 - severity: nguyhip
 - source: Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)
-- antidote:
 - earlySymptoms: buồn nôn, nôn, đau bụng, chóng mặt, mệt, rối loạn ý thức, hồi hộp, choáng
 - severeSymptoms: rối loạn nhịp tim, tụt huyết áp, co giật, ngất, rối loạn dẫn truyền tim, ngừng tuần hoàn
 - firstAid: Gọi 115 hoặc đến bệnh viện ngay khi nghi ngờ ăn phải độc tố cóc, Ngừng ăn và giữ lại thông tin về món ăn cùng phần còn lại nếu có, Không tự gây nôn và không dùng mẹo dân gian, Không tự dùng thuốc điều trị rối loạn nhịp, Nếu người bệnh ngất hoặc không thở bình thường thì gọi 115 và làm theo hướng dẫn của tổng đài, Người đã được huấn luyện có thể thực hiện hồi sức tim phổi

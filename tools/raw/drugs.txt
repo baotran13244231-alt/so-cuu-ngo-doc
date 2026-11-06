@@ -1,9 +1,5 @@
-# Thuốc tân dược — wiki PoisonHelp
+## Thuốc
 
-Danh mục thuốc tân dược, biên tập từ tài liệu nhóm 11/2026 (mục 4.1).
-Nội dung chỉ mang tính tham khảo, không thay thế chẩn đoán của nhân viên y tế.
-
-## Thuốc tân dược
 
 ### Barbiturat
 - id: barbiturat
@@ -11,11 +7,11 @@ Nội dung chỉ mang tính tham khảo, không thay thế chẩn đoán của n
 - routes: anuong
 - severity: nguyhip
 - source: Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)
-- antidote:
 - earlySymptoms: buồn ngủ tăng dần, giảm phản xạ, thở chậm và nông, hạ thân nhiệt, đồng tử giãn nhưng còn phản xạ ánh sáng
 - severeSymptoms: mất phản xạ gân xương và giác mạc, giảm thông khí, hạ huyết áp, trụy tuần hoàn, hôn mê, suy thận cấp
 - firstAid: Gọi 115 hoặc đưa ngay đến cơ sở y tế, Bảo đảm đường thở thông thoáng và theo dõi nhịp thở, Không tự gây nôn và không tự cho uống than hoạt, Mang theo vỏ thuốc cùng các thuốc đã dùng, Tại bệnh viện bác sĩ cân nhắc than hoạt hoặc lọc máu theo từng trường hợp
 - avoid: Tự gây nôn, Tự cho uống than hoạt tại nhà, Uống thêm rượu hoặc thuốc an thần khác, Chờ triệu chứng nặng mới đi viện
+
 
 ### Benzodiazepin
 - id: benzodiazepin
@@ -29,17 +25,18 @@ Nội dung chỉ mang tính tham khảo, không thay thế chẩn đoán của n
 - firstAid: Gọi 115 hoặc đưa người bệnh đến cơ sở y tế ngay, Nếu bất tỉnh nhưng còn thở bình thường thì đặt nằm nghiêng an toàn và theo dõi liên tục, Nếu không thở bình thường thì làm theo hướng dẫn của tổng đài cấp cứu và hồi sức nếu đã được huấn luyện, Không gây nôn và không cho ăn uống, Mang theo vỏ thuốc và các chất đã dùng kèm
 - avoid: Tự gây nôn, Cho ăn uống khi đang lơ mơ, Tự dùng flumazenil, Để người bệnh một mình
 
+
 ### Rotundin
 - id: rotundin
 - description: Thuốc an thần; ngộ độc gây giảm tri giác và suy hô hấp, xử trí chủ yếu là hỗ trợ và theo dõi.
 - routes: anuong
 - severity: nang
 - source: Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)
-- antidote:
 - earlySymptoms: buồn ngủ, chóng mặt, lơ mơ, giảm tỉnh táo
 - severeSymptoms: giảm tri giác sâu, hôn mê, suy giảm hô hấp, bất thường điện tâm đồ - kéo dài khoảng QTc
 - firstAid: Gọi 115 hoặc đến bệnh viện ngay nếu lơ mơ nhiều hoặc khó đánh thức, Nếu bất tỉnh nhưng còn thở bình thường thì đặt nằm nghiêng an toàn và theo dõi hô hấp, Không gây nôn và không cho ăn uống, Không tự xử trí bằng thuốc tại nhà, Mang theo vỏ thuốc và tên chế phẩm đã dùng
 - avoid: Tự gây nôn, Cho ăn uống khi đang lơ mơ, Uống thêm rượu hoặc thuốc an thần khác, Tự dùng thuốc giải độc tại nhà
+
 
 ### Paracetamol
 - id: paracetamol

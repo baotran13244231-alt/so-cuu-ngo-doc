@@ -3,7 +3,7 @@
     {
       "id": "nam-doc",
       "name": "Ngộ độc nấm độc",
-      "category": "Thực vật",
+      "category": "Độc chất tự nhiên",
       "aliases": [
         "nấm hoang dại",
         "nấm rừng",
@@ -57,7 +57,7 @@
     {
       "id": "la-ngon",
       "name": "Ngộ độc lá ngón",
-      "category": "Thực vật",
+      "category": "Độc chất tự nhiên",
       "aliases": [
         "cây lá ngón",
         "dây lá ngón",
@@ -109,7 +109,7 @@
     {
       "id": "khoai-tay-moc-mam",
       "name": "Ngộ độc khoai tây mọc mầm hoặc chuyển xanh",
-      "category": "Thực vật",
+      "category": "Độc chất tự nhiên",
       "aliases": [
         "khoai tây mọc mầm",
         "khoai tây xanh",
@@ -157,7 +157,7 @@
     {
       "id": "di-ung-dua",
       "name": "Dị ứng dứa",
-      "category": "Thực vật",
+      "category": "Độc chất tự nhiên",
       "aliases": [
         "dị ứng thơm",
         "dị ứng trái thơm",
@@ -212,7 +212,7 @@
     {
       "id": "ran-doc-can",
       "name": "Rắn độc cắn",
-      "category": "Động vật",
+      "category": "Độc chất tự nhiên",
       "aliases": [
         "rắn cắn",
         "nọc rắn",
@@ -270,7 +270,7 @@
     {
       "id": "ong-dot",
       "name": "Ong đốt",
-      "category": "Động vật",
+      "category": "Độc chất tự nhiên",
       "aliases": [
         "ong mật",
         "ong vò vẽ",
@@ -329,7 +329,7 @@
     {
       "id": "mat-ca-tram-ca-troi",
       "name": "Ngộ độc mật cá trắm/cá trôi",
-      "category": "Động vật",
+      "category": "Độc chất tự nhiên",
       "aliases": [
         "mật cá trắm",
         "mật cá trôi",
@@ -381,7 +381,7 @@
     {
       "id": "ca-noc-tetrodotoxin",
       "name": "Ngộ độc cá nóc (tetrodotoxin)",
-      "category": "Động vật",
+      "category": "Độc chất tự nhiên",
       "aliases": [
         "cá nóc",
         "tetrodotoxin",
@@ -434,7 +434,7 @@
     {
       "id": "noc-coc",
       "name": "Ngộ độc nọc cóc",
-      "category": "Động vật",
+      "category": "Độc chất tự nhiên",
       "aliases": [
         "nọc cóc",
         "ăn thịt cóc",

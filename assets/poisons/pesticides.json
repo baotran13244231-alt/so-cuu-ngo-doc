@@ -3,7 +3,7 @@
     {
       "id": "clo-huu-co",
       "name": "Clo hữu cơ (DDT / lindan / cyclodien)",
-      "category": "Thuốc bảo vệ thực vật",
+      "category": "Thuốc BVTV & diệt chuột",
       "aliases": [
         "DDT",
         "lindan",
@@ -53,7 +53,7 @@
     {
       "id": "phospho-huu-co",
       "name": "Phospho hữu cơ (thuốc trừ sâu ức chế cholinesterase)",
-      "category": "Thuốc bảo vệ thực vật",
+      "category": "Thuốc BVTV & diệt chuột",
       "aliases": [
         "lân hữu cơ",
         "organophosphate",
@@ -108,7 +108,7 @@
     {
       "id": "carbamat",
       "name": "Carbamat",
-      "category": "Thuốc bảo vệ thực vật",
+      "category": "Thuốc BVTV & diệt chuột",
       "aliases": [
         "carbofuran",
         "carbamate",
@@ -153,7 +153,7 @@
     {
       "id": "nereistoxin",
       "name": "Nereistoxin và dẫn xuất (cartap)",
-      "category": "Thuốc bảo vệ thực vật",
+      "category": "Thuốc BVTV & diệt chuột",
       "aliases": [
         "cartap",
         "nereistoxine",
@@ -205,7 +205,7 @@
     {
       "id": "phosphua-nhom-kem",
       "name": "Phosphua nhôm / phosphua kẽm (kẽm phosphid)",
-      "category": "Thuốc diệt chuột",
+      "category": "Thuốc BVTV & diệt chuột",
       "aliases": [
         "kẽm phosphid",
         "zinc phosphide",
@@ -266,7 +266,7 @@
     {
       "id": "natri-fluoroacetate",
       "name": "Natri fluoroacetate / fluoroacetamide",
-      "category": "Thuốc diệt chuột",
+      "category": "Thuốc BVTV & diệt chuột",
       "aliases": [
         "fluoroacetamide",
         "hợp chất fluor hữu cơ",
@@ -318,7 +318,7 @@
     {
       "id": "strychnin",
       "name": "Strychnin",
-      "category": "Thuốc diệt chuột",
+      "category": "Thuốc BVTV & diệt chuột",
       "aliases": [
         "strychnine",
         "mã tiền",
@@ -370,7 +370,7 @@
     {
       "id": "khang-vitamin-k",
       "name": "Chất kháng vitamin K (warfarin / bả chuột chống đông)",
-      "category": "Thuốc diệt chuột",
+      "category": "Thuốc BVTV & diệt chuột",
       "aliases": [
         "warfarin",
         "thuốc chống đông",
@@ -422,7 +422,7 @@
     {
       "id": "paraquat",
       "name": "Paraquat",
-      "category": "Thuốc diệt cỏ",
+      "category": "Thuốc BVTV & diệt chuột",
       "aliases": [
         "gramoxone",
         "thuốc diệt cỏ paraquat",
@@ -475,7 +475,7 @@
     {
       "id": "24-d",
       "name": "2,4-D / 2,4,5-T (thuốc diệt cỏ phenoxy)",
-      "category": "Thuốc diệt cỏ",
+      "category": "Thuốc BVTV & diệt chuột",
       "aliases": [
         "thuốc diệt cỏ phenoxy",
         "trừ cỏ lá rộng",
@@ -522,7 +522,7 @@
     {
       "id": "dioxin",
       "name": "Dioxin",
-      "category": "Thuốc diệt cỏ",
+      "category": "Thuốc BVTV & diệt chuột",
       "aliases": [
         "TCDD",
         "chất da cam",
@@ -559,7 +559,7 @@
     {
       "id": "dnoc",
       "name": "DNOC",
-      "category": "Thuốc diệt cỏ",
+      "category": "Thuốc BVTV & diệt chuột",
       "aliases": [
         "dinitro-ortho-cresol",
         "thuốc diệt cỏ DNOC",

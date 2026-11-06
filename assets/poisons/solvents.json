@@ -3,7 +3,7 @@
     {
       "id": "cyanid",
       "name": "Cyanid (HCN và các muối cyanid)",
-      "category": "Dung môi & chất gây nghiện",
+      "category": "Dung môi, khí, kim loại",
       "aliases": [
         "cyanide",
         "axit xyanhydric",
@@ -55,7 +55,7 @@
     {
       "id": "ethanol",
       "name": "Ethanol (ngộ độc rượu)",
-      "category": "Dung môi & chất gây nghiện",
+      "category": "Dung môi, khí, kim loại",
       "aliases": [
         "rượu etylic",
         "cồn",
@@ -108,7 +108,7 @@
     {
       "id": "methanol",
       "name": "Methanol (cồn công nghiệp)",
-      "category": "Dung môi & chất gây nghiện",
+      "category": "Dung môi, khí, kim loại",
       "aliases": [
         "methyl alcohol",
         "cồn công nghiệp",
@@ -159,7 +159,7 @@
     {
       "id": "opioid",
       "name": "Thuốc phiện và opioid",
-      "category": "Dung môi & chất gây nghiện",
+      "category": "Dung môi, khí, kim loại",
       "aliases": [
         "thuốc phiện",
         "heroin",
@@ -209,7 +209,7 @@
     {
       "id": "cocain-amphetamin",
       "name": "Cocain và amphetamin / MDMA",
-      "category": "Dung môi & chất gây nghiện",
+      "category": "Dung môi, khí, kim loại",
       "aliases": [
         "cocain",
         "amphetamin",
@@ -264,7 +264,7 @@
     {
       "id": "atropin",
       "name": "Atropin và alcaloid kháng muscarin",
-      "category": "Dung môi & chất gây nghiện",
+      "category": "Dung môi, khí, kim loại",
       "aliases": [
         "cà độc dược",
         "datura",
@@ -317,7 +317,7 @@
     {
       "id": "aconitin",
       "name": "Aconitin (phụ tử và cây Aconitum)",
-      "category": "Dung môi & chất gây nghiện",
+      "category": "Dung môi, khí, kim loại",
       "aliases": [
         "phụ tử",
         "ô đầu",
@@ -366,7 +366,7 @@
     {
       "id": "co",
       "name": "Carbon monoxide (CO)",
-      "category": "Khí độc",
+      "category": "Dung môi, khí, kim loại",
       "aliases": [
         "carbon monoxide",
         "khí than",
@@ -420,7 +420,7 @@
     {
       "id": "nox",
       "name": "Nitrogen oxides (NOx: NO và NO₂)",
-      "category": "Khí độc",
+      "category": "Dung môi, khí, kim loại",
       "aliases": [
         "nitrogen oxides",
         "NO",
@@ -473,7 +473,7 @@
     {
       "id": "methemoglobin",
       "name": "Chất gây methemoglobin",
-      "category": "Khí độc",
+      "category": "Dung môi, khí, kim loại",
       "aliases": [
         "metHb",
         "methemoglobin",
@@ -526,7 +526,7 @@
     {
       "id": "chi",
       "name": "Chì (Pb)",
-      "category": "Kim loại nặng",
+      "category": "Dung môi, khí, kim loại",
       "aliases": [
         "lead",
         "Pb",
@@ -577,7 +577,7 @@
     {
       "id": "arsen",
       "name": "Arsen (As)",
-      "category": "Kim loại nặng",
+      "category": "Dung môi, khí, kim loại",
       "aliases": [
         "arsenic",
         "As",
@@ -629,7 +629,7 @@
     {
       "id": "thuy-ngan",
       "name": "Thủy ngân (Hg)",
-      "category": "Kim loại nặng",
+      "category": "Dung môi, khí, kim loại",
       "aliases": [
         "mercury",
         "Hg",
@@ -687,7 +687,7 @@
     {
       "id": "acid-vo-co",
       "name": "Acid vô cơ ăn mòn",
-      "category": "Acid & kiềm ăn mòn",
+      "category": "Dung môi, khí, kim loại",
       "aliases": [
         "acid sulfuric",
         "acid nitric",
@@ -745,7 +745,7 @@
     {
       "id": "kiem-an-mon",
       "name": "Kiềm ăn mòn",
-      "category": "Acid & kiềm ăn mòn",
+      "category": "Dung môi, khí, kim loại",
       "aliases": [
         "NaOH",
         "KOH",

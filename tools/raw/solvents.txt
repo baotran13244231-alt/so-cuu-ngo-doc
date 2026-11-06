@@ -1,9 +1,5 @@
-# Dung môi, chất gây nghiện, khí độc, kim loại nặng, acid và kiềm ăn mòn
+## Dung môi, khí, kim loại
 
-Bản biên tập từ tài liệu nhóm (11/2026), dùng cho mục tra cứu khẩn cấp của app PoisonHelp.
-Nội dung chỉ gồm dữ kiện có trong nguồn; không nêu liều thuốc.
-
-## Dung môi & chất gây nghiện
 
 ### Cyanid (HCN và các muối cyanid)
 - id: cyanid
@@ -18,6 +14,7 @@ Nội dung chỉ gồm dữ kiện có trong nguồn; không nêu liều thuốc
 - firstAid: Gọi 115 và báo nghi ngộ độc cyanid, Chỉ tiếp cận khi đã có phương tiện bảo hộ và đưa nạn nhân ra khỏi vùng nhiễm, Không chạm trực tiếp vào quần áo hoặc dịch tiết nhiễm độc, Cởi bỏ quần áo nhiễm và rửa da bằng nhiều nước sạch, Hỗ trợ đường thở và cho thở oxy nếu có, Đưa ngay cơ sở y tế để dùng thuốc giải độc
 - avoid: Tự pha hoặc dùng bộ thuốc giải độc cyanid tại nhà, Chạm trực tiếp vào dịch tiết của nạn nhân, Chờ triệu chứng nặng mới đi viện
 
+
 ### Ethanol (ngộ độc rượu)
 - id: ethanol
 - aliases: rượu etylic, cồn, alcohol, ngộ độc rượu, rượu mạnh
@@ -25,11 +22,11 @@ Nội dung chỉ gồm dữ kiện có trong nguồn; không nêu liều thuốc
 - routes: anuong, hohap
 - severity: nang
 - source: Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)
-- antidote:
 - earlySymptoms: nói nhiều, mất ức chế, giảm phối hợp vận động, đi loạng choạng, rung giật nhãn cầu, buồn nôn, nôn
 - severeSymptoms: ngủ gà, hôn mê, mất phản xạ bảo vệ đường thở, thở chậm, hạ thân nhiệt, hạ đường huyết, tụt huyết áp, suy hô hấp
 - firstAid: Đặt nạn nhân ở tư thế an toàn nếu còn tỉnh và không có chấn thương, Gọi cấp cứu nếu lơ mơ hoặc bất tỉnh và tuyệt đối không cho uống, Không để người say một mình, Theo dõi đường thở và nhịp thở liên tục, Báo nhân viên y tế về lượng và thời điểm uống cùng chất uống kèm, Đưa đi viện để kiểm tra đường huyết và điện giải
 - avoid: Để người say một mình, Cố làm tỉnh bằng cà phê, Tắm lạnh hoặc ép vận động, Cho ăn uống khi lơ mơ
+
 
 ### Methanol (cồn công nghiệp)
 - id: methanol
@@ -44,6 +41,7 @@ Nội dung chỉ gồm dữ kiện có trong nguồn; không nêu liều thuốc
 - firstAid: Cấp cứu ngay cả khi chưa có triệu chứng rõ, Ghi nhớ nguồn rượu hoặc dung môi và thời gian đã uống, Mang theo chai rượu hoặc dung môi còn lại, Không tự gây nôn, Báo nhân viên y tế nghi ngộ độc methanol để xử trí kịp, Không chờ triệu chứng mắt xuất hiện
 - avoid: Tự dùng ethanol để giải độc, Tự gây nôn, Chờ tự hết, Chờ đến khi nhìn mờ mới đi cấp cứu
 
+
 ### Thuốc phiện và opioid
 - id: opioid
 - aliases: thuốc phiện, heroin, morphin, ma túy, fentanyl, opioid tổng hợp
@@ -57,6 +55,7 @@ Nội dung chỉ gồm dữ kiện có trong nguồn; không nêu liều thuốc
 - firstAid: Gọi 115 ngay, Hỗ trợ hô hấp và thông khí là ưu tiên, Cho dùng naloxone theo hướng dẫn nếu có sẵn, Không để nạn nhân một mình, Không cho ăn uống khi lơ mơ, Theo dõi sát vì tác dụng giải độc có thể ngắn hơn tác dụng của thuốc
 - avoid: Để nạn nhân một mình, Cho ăn uống khi lơ mơ, Dùng thuốc hoặc chất không rõ nguồn gốc
 
+
 ### Cocain và amphetamin / MDMA
 - id: cocain-amphetamin
 - aliases: cocain, amphetamin, MDMA, ecstasy, ma túy đá, chất kích thích
@@ -64,11 +63,11 @@ Nội dung chỉ gồm dữ kiện có trong nguồn; không nêu liều thuốc
 - routes: hohap, anuong, tiem
 - severity: nang
 - source: Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)
-- antidote:
 - earlySymptoms: kích động, bồn chồn, mất ngủ, giãn đồng tử, vã mồ hôi, tim đập nhanh, tăng huyết áp
 - severeSymptoms: tăng thân nhiệt, đau ngực, loạn nhịp, co giật, hoang tưởng, rối loạn tâm thần, đột quỵ, tiêu cơ vân
 - firstAid: Gọi 115, Giảm ánh sáng và tiếng ồn quanh nạn nhân, Theo dõi thân nhiệt và nhịp tim, Làm mát cơ thể nếu thân nhiệt tăng cao, Không giữ chặt hoặc trói nạn nhân đang kích động, Đưa đi viện để xử trí co giật và biến chứng tim mạch
 - avoid: Tự dùng thuốc an thần, Tự dùng thuốc tim mạch, Để nạn nhân một mình khi đang kích động, Ủ ấm hoặc để nơi nóng
+
 
 ### Atropin và alcaloid kháng muscarin
 - id: atropin
@@ -83,6 +82,7 @@ Nội dung chỉ gồm dữ kiện có trong nguồn; không nêu liều thuốc
 - firstAid: Ngừng ngay việc ăn hoặc uống nghi ngờ, Gọi 115, Đưa nạn nhân đến nơi thoáng mát, Theo dõi tri giác và nhịp tim, Mang theo mẫu cây hoặc phần cây đã ăn, Không tự gây nôn
 - avoid: Tự gây nôn, Tự dùng thuốc an thần, Phơi nắng hoặc ủ ấm, Cho uống thêm nước khi đã lú lẫn
 
+
 ### Aconitin (phụ tử và cây Aconitum)
 - id: aconitin
 - aliases: phụ tử, ô đầu, aconitum, củ ấu tàu, thuốc nam chứa aconitin
@@ -90,13 +90,11 @@ Nội dung chỉ gồm dữ kiện có trong nguồn; không nêu liều thuốc
 - routes: anuong
 - severity: nguyhip
 - source: Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)
-- antidote:
 - earlySymptoms: tê ran ở miệng, tê lưỡi, tê đầu chi, dị cảm, chóng mặt, buồn nôn, nôn
 - severeSymptoms: hạ thân nhiệt, tụt huyết áp, rối loạn nhịp tim nguy hiểm, suy hô hấp, ngừng tuần hoàn
 - firstAid: Gọi cấp cứu ngay, Cho nạn nhân nằm yên và tránh vận động, Theo dõi mạch và nhịp thở liên tục, Mang theo mẫu dược liệu hoặc thang thuốc đã dùng, Không tự dùng thêm thuốc nam, Đưa đi viện để theo dõi tim mạch liên tục
 - avoid: Tự dùng thêm thuốc nam, Tự uống chất gọi là giải độc tại nhà, Chờ hết tê mới đi viện, Ép nạn nhân vận động
 
-## Khí độc
 
 ### Carbon monoxide (CO)
 - id: co
@@ -111,6 +109,7 @@ Nội dung chỉ gồm dữ kiện có trong nguồn; không nêu liều thuốc
 - firstAid: Mở cửa và tắt nguồn đốt nếu làm được an toàn, Chỉ vào vùng nhiễm khi đã có bảo hộ và huấn luyện, Đưa nạn nhân ra nơi thoáng khí, Gọi 115 ngay, Cho thở oxy nồng độ cao nếu có, Đưa đi viện kể cả khi đã tỉnh táo
 - avoid: Vào phòng kín để cứu người khi không có bảo hộ, Tin vào chỉ số SpO₂ bình thường, Đốt than hoặc lò sưởi trong phòng kín, Ngủ lại trong phòng có nguồn đốt
 
+
 ### Nitrogen oxides (NOx: NO và NO₂)
 - id: nox
 - aliases: nitrogen oxides, NO, NO2, khí nitơ, hơi acid nitric, khói hàn
@@ -118,11 +117,11 @@ Nội dung chỉ gồm dữ kiện có trong nguồn; không nêu liều thuốc
 - routes: hohap
 - severity: nang
 - source: Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)
-- antidote:
 - earlySymptoms: ho, khó thở, đau ngực, khàn tiếng, nhức đầu, buồn nôn, mệt
 - severeSymptoms: viêm phổi, co thắt phế quản, giảm oxy máu, phù phổi, tím tái, suy hô hấp, rối loạn tri giác, trụy tuần hoàn
 - firstAid: Đưa nạn nhân ra khỏi khu vực nhiễm khí, Gọi 115, Cho thở oxy và hỗ trợ hô hấp theo tình trạng, Theo dõi sát vì tổn thương phổi có thể xuất hiện muộn, Đưa đi viện để đánh giá phù phổi, Khai báo nghề nghiệp và thời gian phơi nhiễm
 - avoid: Quay lại khu vực nhiễm khí để cứu người khi không có trang bị chuyên dụng, Coi nhẹ khi thấy đỡ ho, Tự dùng thuốc giãn phế quản, Về nhà ngay sau khi hết triệu chứng
+
 
 ### Chất gây methemoglobin
 - id: methemoglobin
@@ -137,7 +136,6 @@ Nội dung chỉ gồm dữ kiện có trong nguồn; không nêu liều thuốc
 - firstAid: Gọi 115 hoặc đưa ngay đến cơ sở cấp cứu, Đưa nạn nhân ra khỏi khu vực nhiễm độc nếu làm được an toàn, Cởi bỏ quần áo nhiễm bẩn khi an toàn, Rửa vùng da tiếp xúc bằng nhiều nước, Không tự gây nôn và không tự dùng thuốc giải độc, Theo dõi hô hấp và ý thức trong khi chờ cấp cứu
 - avoid: Tự gây nôn, Tự dùng methylene blue, Chạm trực tiếp vào hóa chất dính trên da nạn nhân, Cho uống khi đã rối loạn ý thức
 
-## Kim loại nặng
 
 ### Chì (Pb)
 - id: chi
@@ -152,6 +150,7 @@ Nội dung chỉ gồm dữ kiện có trong nguồn; không nêu liều thuốc
 - firstAid: Ngừng phơi nhiễm ngay, Tìm và loại bỏ nguồn chì trong nhà hoặc nơi làm việc, Rửa tay và vệ sinh nhà bằng khăn ẩm thay vì quét khô, Đưa đến cơ sở y tế để định lượng chì máu, Mang theo vật hoặc mẫu nghi chứa chì, Không tự dùng thuốc chelat
 - avoid: Tự dùng thuốc chelat, Hút bụi khô hoặc quét bụi sơn chì, Cho trẻ chơi ở khu vực có bụi sơn cũ, Ăn uống tại nơi làm việc có bụi chì
 
+
 ### Arsen (As)
 - id: arsen
 - aliases: arsenic, As, thạch tín, asen, arsen vô cơ
@@ -164,6 +163,7 @@ Nội dung chỉ gồm dữ kiện có trong nguồn; không nêu liều thuốc
 - severeSymptoms: tụt huyết áp, rối loạn nhịp, tổn thương gan, tổn thương thận, tổn thương thần kinh, thay đổi sắc tố da, dày sừng lòng bàn tay và bàn chân, thiếu máu
 - firstAid: Ngừng phơi nhiễm ngay, Gọi 115 nếu nôn nhiều hoặc li bì, Bù nước bằng dung dịch oresol nếu còn tỉnh, Giữ ấm và theo dõi nhịp tim, Mang theo mẫu nước hoặc thực phẩm nghi nhiễm, Đưa đi viện để xét nghiệm arsen nước tiểu
 - avoid: Tự dùng thuốc chelat, Tự gây nôn khi đã nôn nhiều, Uống nước giếng nghi nhiễm chưa được xét nghiệm, Chờ đỡ đau bụng mới đi viện
+
 
 ### Thủy ngân (Hg)
 - id: thuy-ngan
@@ -178,7 +178,6 @@ Nội dung chỉ gồm dữ kiện có trong nguồn; không nêu liều thuốc
 - firstAid: Đưa nạn nhân ra khỏi vùng có hơi thủy ngân, Gọi 115 nếu khó thở hoặc đau ngực, Cởi bỏ quần áo nhiễm và rửa da bằng nhiều nước, Mở cửa thông khí và không hút bụi thủy ngân tràn, Thu gom thủy ngân theo hướng dẫn môi trường hoặc y tế, Đưa đi viện để đánh giá hô hấp và thận
 - avoid: Hút bụi hoặc quét thủy ngân đổ tràn bằng dụng cụ gia đình, Tự dùng BAL, Đun nóng hoặc đốt thủy ngân, Mang thai mà ăn nhiều cá lớn ăn thịt nghi nhiễm
 
-## Acid & kiềm ăn mòn
 
 ### Acid vô cơ ăn mòn
 - id: acid-vo-co
@@ -192,6 +191,7 @@ Nội dung chỉ gồm dữ kiện có trong nguồn; không nêu liều thuốc
 - severeSymptoms: nôn ra máu, thủng đường tiêu hóa, sốc, suy hô hấp, phù phổi, bỏng và loét da, tổn thương giác mạc, giảm thị lực, hạ calci và rối loạn nhịp khi ngộ độc HF
 - firstAid: Cởi bỏ ngay quần áo nhiễm và rửa da bằng nhiều nước sạch, Rửa mắt liên tục bằng nước sạch ít nhất 15 phút, Nếu hít phải thì đưa ra nơi thoáng khí và gọi 115, Nếu nuốt phải thì KHÔNG gây nôn và KHÔNG cho uống chất trung hòa, Không tự rửa dạ dày và không cho uống thêm bất kỳ chất nào, Đưa ngay cơ sở y tế để đánh giá bỏng và biến chứng
 - avoid: Gây nôn, Trung hòa bằng kiềm hoặc bằng nước vôi, Tự rửa dạ dày, Cho uống sữa hoặc nước chanh, Chờ đỡ đau mới đi viện
+
 
 ### Kiềm ăn mòn
 - id: kiem-an-mon

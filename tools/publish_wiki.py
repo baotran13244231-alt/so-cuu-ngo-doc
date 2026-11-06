@@ -31,6 +31,8 @@ def main() -> int:
     ap.add_argument("--out", default=str(ROOT / "dist" / "wiki"))
     ap.add_argument("--min-app", default="1.1.0")
     ap.add_argument("--check", action="store_true", help="chỉ kiểm tra")
+    ap.add_argument("--stamp", action="store_true",
+                    help="cập nhật index.json version = hôm nay trước khi đóng gói")
     args = ap.parse_args()
 
     idx_path = POISONS / "index.json"
@@ -38,6 +40,13 @@ def main() -> int:
         fail("không thấy assets/poisons/index.json")
 
     index = json.loads(idx_path.read_text(encoding="utf-8"))
+    if args.stamp:
+        today = datetime.now().strftime("%Y-%m-%d")
+        if index.get("version") != today:
+            index["version"] = today
+            body = json.dumps(index, ensure_ascii=False, indent=2) + "\n"
+            idx_path.write_text(body, encoding="utf-8")
+            print(f"[stamp] index.json version = {today}")
     version = index.get("version", "")
     if not version:
         fail("index.json thiếu version")
