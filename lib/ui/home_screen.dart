@@ -10,6 +10,7 @@ import 'history_screen.dart';
 import 'library_screen.dart';
 import 'settings_screen.dart';
 import 'theme.dart';
+import 'widgets/wiki_update_tile.dart';
 import 'triage_wizard_screen.dart';
 
 /// Trang chủ theo design system Figma.
@@ -93,6 +94,7 @@ class _HomeScreenState extends State<HomeScreen> {
         _header(),
         const SizedBox(height: 18),
         _hero115(),
+        const WikiUpdateChip(),
         const SectionLabel('Bạn đang cần gì?'),
         _bigCard(
           icon: Icons.psychology_outlined,
@@ -336,6 +338,7 @@ class _HomeScreenState extends State<HomeScreen> {
 
   List<Widget> _wideContent(PoisonRepo repo) {
     return [
+      const WikiUpdateChip(),
       const Text('Bạn đang cần gì?', style: AppText.displayWide),
       const SizedBox(height: 8),
       const Text(

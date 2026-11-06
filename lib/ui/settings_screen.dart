@@ -3,6 +3,7 @@ import 'package:provider/provider.dart';
 
 import '../data/poison_repo.dart';
 import 'emergency_contacts_screen.dart';
+import 'widgets/wiki_update_tile.dart';
 import '../widgets/disclaimer_banner.dart';
 import 'theme.dart';
 
@@ -55,11 +56,12 @@ class SettingsScreen extends StatelessWidget {
                     ),
                   ),
                   const Divider(height: 1),
-                  _row(
-                    icon: Icons.dataset,
-                    title: 'Phiên bản dữ liệu wiki',
-                    value: '$version\nSố chất độc hiện có: ${repo.all.length}. '
-                        'Cập nhật app để nhận nội dung mới.',
+                  Material(
+                    color: Colors.transparent,
+                    child: Padding(
+                      padding: const EdgeInsets.fromLTRB(16, 14, 16, 14),
+                      child: const WikiUpdateTile(),
+                    ),
                   ),
                   const Divider(height: 1),
                   _row(

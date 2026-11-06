@@ -1,10 +1,13 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_dotenv/flutter_dotenv.dart';
+import 'package:http/http.dart' as http;
 import 'package:provider/provider.dart';
 
 import 'data/history_service.dart';
 import 'data/poison_repo.dart';
+import 'data/wiki_source.dart';
+import 'data/wiki_updater.dart';
 import 'ui/emergency_screen.dart';
 import 'ui/home_screen.dart';
 import 'ui/theme.dart';
@@ -20,11 +23,32 @@ Future<void> main() async {
   } catch (_) {
     // Thiếu .env → app vẫn chạy được (chỉ mất tính năng chat online).
   }
-  runApp(const PoisonHelpApp());
+
+  // Nguồn dữ liệu: bản tải về trên đĩa (nếu có) → asset đi kèm app.
+  WikiUpdater? updater;
+  WikiSource source = const AssetWikiSource();
+  try {
+    final root = await WikiUpdater.defaultRoot();
+    updater = WikiUpdater(client: http.Client(), root: root);
+    await updater.init();
+    source = await WikiUpdater.resolveSource(root);
+  } catch (_) {
+    // Không đọc được thư mục dữ liệu → dùng asset, app vẫn chạy.
+  }
+
+  runApp(PoisonHelpApp(updater: updater, wikiSource: source));
 }
 
 class PoisonHelpApp extends StatefulWidget {
-  const PoisonHelpApp({super.key});
+  /// `null` (test, môi trường không có thư mục dữ liệu) → ẩn UI cập nhật wiki.
+  final WikiUpdater? updater;
+  final WikiSource wikiSource;
+
+  const PoisonHelpApp({
+    super.key,
+    this.updater,
+    this.wikiSource = const AssetWikiSource(),
+  });
 
   @override
   State<PoisonHelpApp> createState() => _PoisonHelpAppState();
@@ -37,6 +61,20 @@ class _PoisonHelpAppState extends State<PoisonHelpApp> {
   void initState() {
     super.initState();
     _listenWidget();
+    _checkWikiLater();
+  }
+
+  /// Kiểm tra gói wiki sau khi màn đầu đã vẽ — không chặn khởi động.
+  void _checkWikiLater() {
+    final updater = widget.updater;
+    if (updater == null) return;
+    WidgetsBinding.instance.addPostFrameCallback((_) async {
+      try {
+        await updater.check();
+      } catch (_) {
+        // Lỗi mạng không được làm hỏng app.
+      }
+    });
   }
 
   /// Widget gửi route qua kênh native. Thiếu plugin (web/desktop/test) →
@@ -50,8 +88,7 @@ class _PoisonHelpAppState extends State<PoisonHelpApp> {
       });
       final initial = await _channel.invokeMethod<String>('getInitialRoute');
       if (initial != null && initial.isNotEmpty) {
-        WidgetsBinding.instance
-            .addPostFrameCallback((_) => _open(initial));
+        WidgetsBinding.instance.addPostFrameCallback((_) => _open(initial));
       }
     } on MissingPluginException {
       // không phải Android native — bỏ qua
@@ -81,8 +118,10 @@ class _PoisonHelpAppState extends State<PoisonHelpApp> {
   Widget build(BuildContext context) {
     return MultiProvider(
       providers: [
-        ChangeNotifierProvider(create: (_) => PoisonRepo()),
+        ChangeNotifierProvider(
+            create: (_) => PoisonRepo(source: widget.wikiSource)),
         ChangeNotifierProvider(create: (_) => HistoryService()..load()),
+        ChangeNotifierProvider<WikiUpdater?>.value(value: widget.updater),
       ],
       child: MaterialApp(
         navigatorKey: navigatorKey,
