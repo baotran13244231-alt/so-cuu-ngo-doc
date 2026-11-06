@@ -1,0 +1,78 @@
+<template>
+  <style>
+    @font-face { font-family: "NotoSans"; src: url("assets/fonts/NotoSans-Regular.ttf"); font-weight: 400; }
+    @font-face { font-family: "NotoSans"; src: url("assets/fonts/NotoSans-Bold.ttf"); font-weight: 700 900; }
+
+    #root {
+      position: absolute; inset: 0;
+      background: #f3f0ea;
+      font-family: "NotoSans", system-ui, sans-serif;
+      color: #141518;
+      overflow: hidden;
+    }
+    #s1-inner { position: absolute; inset: 0; padding: 96px 140px; }
+
+    .brand {
+      display: flex; align-items: center; gap: 16px;
+      font-size: 30px; font-weight: 700; letter-spacing: -0.01em;
+    }
+    .brand .dot { width: 18px; height: 18px; border-radius: 50%; background: #c42b26; }
+
+    .lines { position: absolute; left: 140px; top: 300px; }
+    .mask { overflow: hidden; padding-bottom: 6px; }
+    .ln {
+      font-size: 150px; line-height: 1.02; font-weight: 700;
+      letter-spacing: -0.045em; white-space: nowrap;
+    }
+    .ln.accent { color: #c42b26; }
+
+    #s1-rule {
+      position: absolute; left: 144px; top: 700px;
+      width: 620px; height: 10px; background: #141518;
+      transform-origin: left center;
+    }
+
+    #s1-tail {
+      position: absolute; left: 144px; top: 780px;
+      font-size: 32px; color: #55514a; letter-spacing: 0.02em;
+    }
+    #s1-kicker {
+      position: absolute; right: 140px; bottom: 96px;
+      font-size: 26px; letter-spacing: 0.18em; text-transform: uppercase;
+      color: #55514a;
+    }
+  </style>
+
+  <div id="root" data-composition-id="s1" data-width="1920" data-height="1080">
+    <div id="s1-inner" class="clip" data-start="0" data-duration="3.8">
+      <div class="brand" id="s1-brand"><span class="dot"></span>PoisonHelp</div>
+
+      <div class="lines">
+        <div class="mask"><div class="ln" id="s1-l1">Ba giây đầu</div></div>
+        <div class="mask"><div class="ln accent" id="s1-l2">quyết định</div></div>
+        <div class="mask"><div class="ln" id="s1-l3">tất cả.</div></div>
+      </div>
+
+      <div id="s1-rule"></div>
+      <div id="s1-tail">Sơ cứu ngộ độc · chạy offline</div>
+      <div id="s1-kicker">Điện thoại · không cần mạng</div>
+    </div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    tl.fromTo("#s1-brand", { opacity: 0, y: -12 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.05);
+    tl.fromTo(["#s1-l1", "#s1-l2", "#s1-l3"],
+      { yPercent: 112 },
+      { yPercent: 0, duration: 0.72, ease: "power4.out", stagger: 0.11 }, 0.12);
+    tl.fromTo("#s1-rule", { scaleX: 0 }, { scaleX: 1, duration: 0.7, ease: "power4.out" }, 0.95);
+    tl.fromTo("#s1-tail", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out" }, 1.45);
+    tl.fromTo("#s1-kicker", { opacity: 0 }, { opacity: 1, duration: 0.5 }, 1.7);
+
+    // Thoát sang trái, còn chuyển động khi cắt (cut-the-curve, current = LEFT).
+    tl.fromTo("#s1-inner", { x: 0, opacity: 1 }, { x: -220, opacity: 0, duration: 0.5, ease: "power2.in" }, 3.3);
+
+    window.__timelines["s1"] = tl;
+  </script>
+</template>

@@ -1,0 +1,50 @@
+<template>
+  <style>
+    @font-face { font-family: "NotoSans"; src: url("assets/fonts/NotoSans-Regular.ttf"); font-weight: 400; }
+    @font-face { font-family: "NotoSans"; src: url("assets/fonts/NotoSans-Bold.ttf"); font-weight: 700 900; }
+
+    #root {
+      position: absolute; inset: 0;
+      background: #141518;
+      font-family: "NotoSans", system-ui, sans-serif;
+      color: #f3f0ea; overflow: hidden;
+    }
+    #s4-inner { position: absolute; inset: 0; display: grid; place-content: center; text-align: center; }
+
+    #s4-mark {
+      display: inline-flex; align-items: center; gap: 22px;
+      justify-content: center; font-size: 128px; font-weight: 700;
+      letter-spacing: -0.045em; line-height: 1;
+    }
+    #s4-mark .dot { width: 34px; height: 34px; border-radius: 50%; background: #c42b26; }
+
+    #s4-line { margin-top: 34px; font-size: 40px; color: #cfc8bc; letter-spacing: 0.01em; }
+    #s4-rule { width: 120px; height: 6px; background: #c42b26; margin: 42px auto 0; }
+    #s4-cta { margin-top: 42px; font-size: 30px; color: #f3f0ea; }
+    #s4-url {
+      margin-top: 16px; font-size: 22px; color: #8f887c;
+      letter-spacing: 0.04em;
+    }
+  </style>
+
+  <div id="root" data-composition-id="s4" data-width="1920" data-height="1080">
+    <div id="s4-inner" class="clip" data-start="0" data-duration="3.4">
+      <div id="s4-mark"><span class="dot"></span>PoisonHelp</div>
+      <div id="s4-line">Sơ cứu ngộ độc trong một chạm.</div>
+      <div id="s4-rule"></div>
+      <div id="s4-cta">Dùng thử trên trình duyệt · bản Android đã sẵn sàng</div>
+      <div id="s4-url">poisonhelp-site-ewh4mcjd4-gb-9cd6.vercel.app</div>
+    </div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    tl.fromTo("#s4-mark", { opacity: 0, scale: 0.94 }, { opacity: 1, scale: 1, duration: 0.7, ease: "power4.out" }, 0.05);
+    tl.fromTo("#s4-line", { opacity: 0, y: 18 }, { opacity: 1, y: 0, duration: 0.55, ease: "power3.out" }, 0.45);
+    tl.fromTo("#s4-rule", { scaleX: 0 }, { scaleX: 1, duration: 0.5, ease: "power3.out" }, 0.7);
+    tl.fromTo(["#s4-cta", "#s4-url"], { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.5, stagger: 0.12, ease: "power2.out" }, 0.95);
+
+    window.__timelines["s4"] = tl;
+  </script>
+</template>

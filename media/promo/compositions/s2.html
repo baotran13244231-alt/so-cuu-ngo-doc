@@ -1,0 +1,86 @@
+<template>
+  <style>
+    @font-face { font-family: "NotoSans"; src: url("assets/fonts/NotoSans-Regular.ttf"); font-weight: 400; }
+    @font-face { font-family: "NotoSans"; src: url("assets/fonts/NotoSans-Bold.ttf"); font-weight: 700 900; }
+
+    #root {
+      position: absolute; inset: 0;
+      background: #efeadf;
+      font-family: "NotoSans", system-ui, sans-serif;
+      color: #141518; overflow: hidden;
+    }
+    #s2-inner { position: absolute; inset: 0; padding: 110px 140px; }
+
+    .eyebrow {
+      font-size: 26px; letter-spacing: 0.2em; text-transform: uppercase;
+      color: #c42b26; font-weight: 700;
+    }
+    .cards { margin-top: 64px; display: flex; flex-direction: column; gap: 26px; }
+
+    .card {
+      display: flex; align-items: center; gap: 40px;
+      background: #fbfaf7; border: 1.5px solid #ddd6cb; border-radius: 26px;
+      padding: 34px 44px; width: 1440px;
+    }
+    .num {
+      font-size: 30px; font-weight: 700; color: #c42b26;
+      font-variant-numeric: tabular-nums; width: 64px;
+    }
+    .ck-title { font-size: 46px; font-weight: 700; letter-spacing: -0.02em; }
+    .ck-sub { font-size: 27px; color: #55514a; margin-top: 8px; }
+
+    #s2-note {
+      position: absolute; left: 144px; bottom: 104px;
+      font-size: 26px; color: #55514a;
+    }
+  </style>
+
+  <div id="root" data-composition-id="s2" data-width="1920" data-height="1080">
+    <div id="s2-inner" class="clip" data-start="0" data-duration="3.6">
+      <div class="eyebrow" id="s2-eyebrow">Ba việc quan trọng nhất</div>
+
+      <div class="cards">
+        <div class="card" id="s2-c1">
+          <div class="num">01</div>
+          <div>
+            <div class="ck-title">Gọi 115 một chạm</div>
+            <div class="ck-sub">Từ màn hình chính, từ widget, hay từ tile trong thanh thông báo.</div>
+          </div>
+        </div>
+
+        <div class="card" id="s2-c2">
+          <div class="num">02</div>
+          <div>
+            <div class="ck-title">Chặn gây nôn</div>
+            <div class="ck-sub">Acid, kiềm, dung môi, chất tẩy: banner đỏ nằm trên mọi bước sơ cứu.</div>
+          </div>
+        </div>
+
+        <div class="card" id="s2-c3">
+          <div class="num">03</div>
+          <div>
+            <div class="ck-title">Phiếu PDF cho bác sĩ</div>
+            <div class="ck-sub">Chất nghi ngờ, thời điểm, triệu chứng, đã sơ cứu gì — in hoặc gửi trong 10 giây.</div>
+          </div>
+        </div>
+      </div>
+
+      <div id="s2-note">Dữ liệu nằm trên máy · 44 chất · 12 nhóm</div>
+    </div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    // Vào từ phải, cùng hướng với cú thoát của cảnh trước (current = LEFT).
+    tl.fromTo("#s2-eyebrow", { opacity: 0, x: 120 }, { opacity: 1, x: 0, duration: 0.5, ease: "power4.out" }, 0.05);
+    tl.fromTo(["#s2-c1", "#s2-c2", "#s2-c3"],
+      { opacity: 0, x: 260 },
+      { opacity: 1, x: 0, duration: 0.62, ease: "power4.out", stagger: 0.12 }, 0.18);
+    tl.fromTo("#s2-note", { opacity: 0 }, { opacity: 1, duration: 0.45 }, 1.2);
+
+    tl.fromTo(["#s2-inner"], { x: 0, opacity: 1 }, { x: -220, opacity: 0, duration: 0.5, ease: "power2.in" }, 3.1);
+
+    window.__timelines["s2"] = tl;
+  </script>
+</template>

@@ -58,3 +58,10 @@ tools/raw_source/
 
 # Kế hoạch nội bộ (không đưa vào repo nộp bài)
 .hermes/
+
+# Video render artifacts
+media/promo/frames/
+media/promo/node_modules/
+media/promo/.hyperframes/
+media/promo/check.json
+media/promo/render.log

@@ -1,0 +1,103 @@
+<template>
+  <style>
+    @font-face { font-family: "NotoSans"; src: url("assets/fonts/NotoSans-Regular.ttf"); font-weight: 400; }
+    @font-face { font-family: "NotoSans"; src: url("assets/fonts/NotoSans-Bold.ttf"); font-weight: 700 900; }
+
+    #root {
+      position: absolute; inset: 0;
+      background: #f3f0ea;
+      font-family: "NotoSans", system-ui, sans-serif;
+      color: #141518; overflow: hidden;
+    }
+    #s3-inner { position: absolute; inset: 0; padding: 110px 140px; }
+
+    #s3-copy { position: absolute; left: 140px; top: 300px; width: 900px; }
+    .h {
+      font-size: 96px; line-height: 1.04; font-weight: 700;
+      letter-spacing: -0.04em;
+    }
+    .h span { color: #c42b26; }
+    .sub {
+      margin-top: 34px; font-size: 30px; line-height: 1.5;
+      color: #55514a; width: 780px;
+    }
+    .steps { margin-top: 42px; font-size: 26px; color: #3a3733; line-height: 1.7; }
+
+    #s3-dial { position: absolute; right: 210px; top: 250px; width: 460px; height: 460px; }
+    #s3-ring { transform: rotate(-90deg); transform-origin: 50% 50%; }
+    .track { fill: none; stroke: #ddd6cb; stroke-width: 18; }
+    .bar { fill: none; stroke: #0f6f66; stroke-width: 18; stroke-linecap: round; }
+    #s3-read {
+      position: absolute; inset: 0; display: grid; place-content: center;
+      text-align: center;
+    }
+    #s3-time {
+      font-size: 128px; font-weight: 700; letter-spacing: -0.05em;
+      font-variant-numeric: tabular-nums; line-height: 1;
+    }
+    #s3-label { font-size: 26px; letter-spacing: 0.16em; text-transform: uppercase; color: #55514a; margin-top: 12px; }
+    #s3-alert {
+      position: absolute; right: 210px; top: 760px; width: 460px; text-align: center;
+      font-size: 28px; font-weight: 700; color: #c42b26; letter-spacing: 0.04em;
+    }
+  </style>
+
+  <div id="root" data-composition-id="s3" data-width="1920" data-height="1080">
+    <div id="s3-inner" class="clip" data-start="0" data-duration="4.2">
+      <div id="s3-copy">
+        <div class="h" id="s3-h1">Rửa mắt <span>15 phút</span>.</div>
+        <div class="h" id="s3-h2">Đừng đếm bằng cảm giác.</div>
+        <div class="sub" id="s3-sub">
+          App giữ đồng hồ thay bạn: rung mỗi phút, màn hình không tắt,
+          đủ 15 phút mới dừng.
+        </div>
+        <div class="steps" id="s3-steps">
+          Chọn chất → mở “Đang sơ cứu” → bấm giờ ở bước rửa mắt / rửa da
+        </div>
+      </div>
+
+      <div id="s3-dial">
+        <svg id="s3-ring" width="460" height="460" viewBox="0 0 460 460">
+          <circle class="track" cx="230" cy="230" r="190"></circle>
+          <circle class="bar" id="s3-bar" cx="230" cy="230" r="190"
+                  stroke-dasharray="1194" stroke-dashoffset="0"></circle>
+        </svg>
+        <div id="s3-read">
+          <div id="s3-time">15:00</div>
+          <div id="s3-label">còn lại</div>
+        </div>
+      </div>
+
+      <div id="s3-alert">GỌI 115 NẾU KHÓ THỞ</div>
+    </div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    tl.fromTo("#s3-copy", { opacity: 0, x: 260 }, { opacity: 1, x: 0, duration: 0.6, ease: "power4.out" }, 0.05);
+    tl.fromTo("#s3-dial", { opacity: 0, scale: 0.94 }, { opacity: 1, scale: 1, duration: 0.6, ease: "power3.out" }, 0.35);
+
+    // Vòng chạy và số đếm cùng một nhịp: 15:00 → 00:00 trong 3,3s.
+    tl.fromTo("#s3-bar", { strokeDashoffset: 0 }, { strokeDashoffset: 1194, duration: 3.3, ease: "none" }, 0.5);
+
+    const clock = { t: 900 };
+    const timeEl = document.getElementById("s3-time");
+    const fmt = (s) => {
+      const m = Math.floor(s / 60);
+      const r = Math.floor(s % 60);
+      return String(m).padStart(2, "0") + ":" + String(r).padStart(2, "0");
+    };
+    tl.fromTo(clock, { t: 900 }, {
+      t: 0, duration: 3.3, ease: "none",
+      onUpdate() { timeEl.textContent = fmt(clock.t); },
+    }, 0.5);
+
+    tl.fromTo("#s3-alert", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.4, ease: "power2.out" }, 3.7);
+    tl.fromTo("#s3-bar", { stroke: "#0f6f66" }, { stroke: "#c42b26", duration: 0.4 }, 3.7);
+
+    tl.fromTo(["#s3-inner"], { x: 0, opacity: 1 }, { x: -220, opacity: 0, duration: 0.5, ease: "power2.in" }, 3.7);
+
+    window.__timelines["s3"] = tl;
+  </script>
+</template>
