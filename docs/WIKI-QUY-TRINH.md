@@ -95,7 +95,16 @@ Mỗi file `.txt` = một danh mục. Tên file khớp `assets/poisons/index.jso
 
 ## 3. Quy trình phát hành (người build)
 
-Chạy đúng thứ tự, mỗi bước có output để đối chiếu.
+**Cách nhanh — một lệnh cho bước 1–4:**
+
+```bash
+cd "/d/workspace Agent/poisonhelp"
+bash tools/wiki_pipeline.sh --publish "D:/Applications/task/dist/site-deploy/wiki"
+cd /d/Applications/task/dist/site-deploy && vercel deploy --prod --yes
+```
+
+Lệnh đầu chạy: pull → split → sync → publish (đã đóng dấu version hôm nay) và **dừng ngay**
+nếu doc sai khuôn hay thiếu nguồn. Phần dưới là chi tiết từng bước để đối chiếu khi có lỗi.
 
 ### Bước 1 — Kéo doc về
 
@@ -110,18 +119,25 @@ Nếu `UNCHANGED` nghĩa là doc chưa đổi — không có gì để làm.
 > Nếu doc không public, script báo `server trả HTML thay vì text — doc có thể đã bị đổi quyền`.
 > Khi đó: `Chia sẻ → Bất kỳ ai có liên kết → Người xem`.
 
-### Bước 2 — Tách doc thành các file theo danh mục
+### Bước 2 — Tách doc theo danh mục (tự động)
 
-`tools/raw/*.txt` là nguồn parse thật. Doc là một file lớn, nên phải tách:
+```bash
+python tools/split_doc.py
+```
 
-- Mở doc → chọn phần của một danh mục (từ `## ` của danh mục đó tới trước `## ` kế tiếp).
-- `File → Download → Plain text (.txt)` cho từng phần, hoặc copy từng phần rồi dán vào file
-  `.txt` tương ứng trong `tools/raw/`.
-- Tên file quyết định danh mục mặc định: `chemicals.txt`, `drugs.txt`, `natural.txt`,
-  `pesticides.txt`, `solvents.txt`, `general.txt`.
+Script đọc `## <danh mục>` trong doc, khớp với `label` của `assets/poisons/index.json`
+rồi ghi `tools/raw/<stem>.txt`. Kỳ vọng:
 
-Nếu một danh mục mới: thêm entry vào `assets/poisons/index.json`
-(`{"file": "foods.json", "label": "Ngộ độc thực phẩm"}`) và tạo `tools/raw/foods.txt`.
+```
+[write] general.txt: 3 chất, 6005 byte
+[write] chemicals.txt: 1 chất, 890 byte
+...
+[ok] 6 danh mục, 44 chất
+```
+
+Script **dừng và không ghi gì** nếu: doc có danh mục chưa khai báo trong `index.json`,
+một danh mục không có chất nào, hoặc doc thiếu danh mục đang có trong index
+(tránh giữ dữ liệu cũ một cách âm thầm).
 
 ### Bước 3 — Đồng bộ txt → json
 
