@@ -172,5 +172,6 @@ Test live kiểm đúng lỗi từng gặp: model Gemini 3 là model suy luận,
 ## Liên kết
 
 - Plan kỹ thuật: `C:/Users/gia bao/.hermes/plans/2026-11-05_183753-app-socuu-ng-doc-v2.md`
+- Cập nhật wiki qua mạng (OTA): [`docs/WIKI-OTA.md`](docs/WIKI-OTA.md)
 - Brief từng module: `C:/Users/gia bao/.hermes/plans/poisonhelp-kit/`
 - Bộ màn hình cho design: `D:/workspace Agent/cowork/docchat/design/figma/`

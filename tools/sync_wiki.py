@@ -157,7 +157,8 @@ def main() -> int:
     labels = {e['file'].removesuffix('.json'): e.get('label', '')
               for e in index.get('files', [])}
 
-    sources = sorted(RAW.glob('*.txt'))
+    # Bỏ qua file bắt đầu bằng "_" (bản dump thô của Google Doc, không theo schema).
+    sources = sorted(p for p in RAW.glob('*.txt') if not p.name.startswith('_'))
     if not sources:
         print(f'[warn] không có file .txt nào trong {RAW}')
         return 0

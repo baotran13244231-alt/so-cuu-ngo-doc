@@ -1,0 +1,18 @@
+Hóa chất gia dụng
+
+Phần mở đầu này bị script bỏ qua — có thể ghi chú nội bộ thoải mái.
+
+## Hóa chất gia dụng
+
+### Cloramin B / nước tẩy clo
+- id: cloramin
+- aliases: chloramine, tẩy trắng, bleach
+- description: Chất tẩy rửa phổ biến; gây bỏng ăn/da, hơi khí kích ứng hô hấp.
+- routes: anuong, da, mat, hohap
+- severity: nang
+- source: Giáo trình Độc chất học, ĐH Y Dược TP.HCM
+- antidote:
+- earlySymptoms: bỏng rát miệng, nôn, sặc, ho, chảy nước mắt
+- severeSymptoms: khó thở, mất tiếng, ho ra máu, đau bụng dữ dội, hôn mê
+- firstAid: Nếu dính da thì xả ngay nước sạch 15–20 phút, Nếu dính mắt thì rửa mắt nước sạch liên tục 15 phút rồi đến viện, Nếu uống thì KHÔNG gây nôn và cho uống một ít nước để loãng (nếu tỉnh), Gọi 115 hoặc đưa ngay cơ sở y tế
+- avoid: Gây nôn, Uống giấm/chanh trung hòa, Uống nước khi hôn mê

@@ -208,6 +208,16 @@ void main() {
     expect(await u.installedVersion(), '2026-11-20');
   });
 
+  test('server trả bản CŨ hơn → upToDate, không hạ cấp', () async {
+    final files = _bundle(version: '2026-10-01');
+    final u = build(
+      _client(files: files, manifest: _manifestFor(files, version: '2026-10-01')),
+      current: '2026-11-20',
+    );
+    await u.check();
+    expect(u.state, WikiUpdateState.upToDate);
+  });
+
   test('compareVersions so sánh đúng', () {
     expect(compareVersions('1.1.0', '1.0.0'), greaterThan(0));
     expect(compareVersions('1.0.0', '1.1.0'), lessThan(0));

@@ -53,7 +53,8 @@ app.*.map.json
 !.env.example
 android/key.properties
 android/app/upload-keystore.jks
-tools/raw/
+# Dữ liệu nguồn wiki: giữ .txt theo schema (CI cần), loại bản dump thô của Google Doc
+tools/raw/_google_doc.*
 tools/raw_source/
 
 # Kế hoạch nội bộ (không đưa vào repo nộp bài)

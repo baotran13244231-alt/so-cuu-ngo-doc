@@ -1,0 +1,94 @@
+name: Wiki sync (Google Doc -> bundle)
+
+# Chạy 01:00 UTC mỗi ngày (08:00 giờ Việt Nam) + bấm tay khi cần.
+on:
+  schedule:
+    - cron: '0 1 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: wiki-sync
+  cancel-in-progress: false
+
+jobs:
+  wiki:
+    name: pull -> sync -> publish --check
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      # pull -> sync -> publish --check; pipeline dừng ngay khi một bước lỗi.
+      # Trên runner KHÔNG có tools/raw/*.txt (thư mục bị .gitignore), nên bước
+      # sync sẽ dừng. Đó là giới hạn đã biết — doc là 1 document, phải tách thủ
+      # công — không phải lỗi hạ tầng. Bước Report bên dưới phân biệt hai case.
+      - name: Run wiki pipeline
+        id: pipeline
+        continue-on-error: true
+        run: bash tools/wiki_pipeline.sh
+
+      # Đỏ khi pipeline fail vì lý do THẬT (mạng, doc mất quyền public, schema
+      # sai, bundle hỏng). Xanh + ::warning khi chỉ thiếu nguồn .txt, để cron
+      # hằng ngày vẫn là tín hiệu dùng được thay vì đỏ lặp lại vô nghĩa.
+      - name: Report pipeline result
+        if: always()
+        env:
+          OUTCOME: ${{ steps.pipeline.outcome }}
+        run: |
+          set -euo pipefail
+          echo "pipeline outcome: $OUTCOME"
+          {
+            echo "## Wiki sync"
+            echo "- pipeline outcome: \`$OUTCOME\`"
+          } >> "$GITHUB_STEP_SUMMARY"
+          if [ "$OUTCOME" = "success" ]; then
+            echo "pull + sync + publish --check: OK" >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          if compgen -G "tools/raw/*.txt" > /dev/null; then
+            echo "::error::pipeline failed while tools/raw/*.txt existed — xem log bước Run wiki pipeline"
+            echo "**FAIL thật**: có nguồn .txt nhưng pipeline lỗi, xem log." >> "$GITHUB_STEP_SUMMARY"
+            exit 1
+          fi
+          echo "::warning::sync chưa chạy: repo không chứa tools/raw/*.txt (gitignored). Cần tách Google Doc thủ công theo tools/template_wiki.md."
+          echo "**Chưa sync được (đã biết)**: runner không có \`tools/raw/*.txt\`. Tách doc thủ công rồi chạy lại." >> "$GITHUB_STEP_SUMMARY"
+
+      # Đóng gói bundle hiện có (assets/poisons đã commit) cho người duyệt tải
+      # về so sánh. Không phát hành gì.
+      - name: Build bundle
+        if: always()
+        run: python3 tools/publish_wiki.py --out dist/wiki --min-app 1.1.0
+
+      - name: Upload bundle artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: wiki-bundle
+          path: dist/wiki/
+          if-no-files-found: warn
+          retention-days: 14
+
+      - name: Upload pull diagnostics
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: wiki-pull-log
+          path: tools/raw/_google_doc.*
+          if-no-files-found: ignore
+          retention-days: 14
+
+      # KHÔNG deploy (Vercel) và KHÔNG commit/push tự động.
+      # Lý do: đây là nội dung y tế (sơ cứu, liều, antidote). Một thay đổi sai
+      # trên Google Doc có thể gây hại nếu phát hành thẳng tới app. Mọi bản phát
+      # hành phải qua người duyệt chuyên môn: tải artifact wiki-bundle, review
+      # diff, rồi tự chạy deploy/commit bằng tay.

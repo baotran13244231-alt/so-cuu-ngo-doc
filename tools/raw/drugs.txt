@@ -1,0 +1,54 @@
+# Thuốc tân dược — wiki PoisonHelp
+
+Danh mục thuốc tân dược, biên tập từ tài liệu nhóm 11/2026 (mục 4.1).
+Nội dung chỉ mang tính tham khảo, không thay thế chẩn đoán của nhân viên y tế.
+
+## Thuốc tân dược
+
+### Barbiturat
+- id: barbiturat
+- description: Thuốc an thần nhóm dẫn xuất acid barbituric; quá liều ức chế thần kinh trung ương gây hôn mê và suy hô hấp.
+- routes: anuong
+- severity: nguyhip
+- source: Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)
+- antidote:
+- earlySymptoms: buồn ngủ tăng dần, giảm phản xạ, thở chậm và nông, hạ thân nhiệt, đồng tử giãn nhưng còn phản xạ ánh sáng
+- severeSymptoms: mất phản xạ gân xương và giác mạc, giảm thông khí, hạ huyết áp, trụy tuần hoàn, hôn mê, suy thận cấp
+- firstAid: Gọi 115 hoặc đưa ngay đến cơ sở y tế, Bảo đảm đường thở thông thoáng và theo dõi nhịp thở, Không tự gây nôn và không tự cho uống than hoạt, Mang theo vỏ thuốc cùng các thuốc đã dùng, Tại bệnh viện bác sĩ cân nhắc than hoạt hoặc lọc máu theo từng trường hợp
+- avoid: Tự gây nôn, Tự cho uống than hoạt tại nhà, Uống thêm rượu hoặc thuốc an thần khác, Chờ triệu chứng nặng mới đi viện
+
+### Benzodiazepin
+- id: benzodiazepin
+- description: Nhóm thuốc an thần gây ngủ gà và giảm tri giác; nguy cơ suy hô hấp tăng khi dùng chung rượu hoặc opioid.
+- routes: anuong
+- severity: nang
+- source: Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)
+- antidote: Flumazenil (chỉ dùng trong trường hợp chọn lọc do nguy cơ co giật và loạn nhịp)
+- earlySymptoms: buồn ngủ, ngủ gà, giảm tỉnh táo, lú lẫn, nói khó, nói líu, đi loạng choạng, mất phối hợp vận động
+- severeSymptoms: hôn mê, suy giảm hô hấp, tụt huyết áp
+- firstAid: Gọi 115 hoặc đưa người bệnh đến cơ sở y tế ngay, Nếu bất tỉnh nhưng còn thở bình thường thì đặt nằm nghiêng an toàn và theo dõi liên tục, Nếu không thở bình thường thì làm theo hướng dẫn của tổng đài cấp cứu và hồi sức nếu đã được huấn luyện, Không gây nôn và không cho ăn uống, Mang theo vỏ thuốc và các chất đã dùng kèm
+- avoid: Tự gây nôn, Cho ăn uống khi đang lơ mơ, Tự dùng flumazenil, Để người bệnh một mình
+
+### Rotundin
+- id: rotundin
+- description: Thuốc an thần; ngộ độc gây giảm tri giác và suy hô hấp, xử trí chủ yếu là hỗ trợ và theo dõi.
+- routes: anuong
+- severity: nang
+- source: Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)
+- antidote:
+- earlySymptoms: buồn ngủ, chóng mặt, lơ mơ, giảm tỉnh táo
+- severeSymptoms: giảm tri giác sâu, hôn mê, suy giảm hô hấp, bất thường điện tâm đồ - kéo dài khoảng QTc
+- firstAid: Gọi 115 hoặc đến bệnh viện ngay nếu lơ mơ nhiều hoặc khó đánh thức, Nếu bất tỉnh nhưng còn thở bình thường thì đặt nằm nghiêng an toàn và theo dõi hô hấp, Không gây nôn và không cho ăn uống, Không tự xử trí bằng thuốc tại nhà, Mang theo vỏ thuốc và tên chế phẩm đã dùng
+- avoid: Tự gây nôn, Cho ăn uống khi đang lơ mơ, Uống thêm rượu hoặc thuốc an thần khác, Tự dùng thuốc giải độc tại nhà
+
+### Paracetamol
+- id: paracetamol
+- description: Thuốc giảm đau hạ sốt; quá liều gây tổn thương gan do chất chuyển hóa NAPQI. Không có triệu chứng sớm không có nghĩa là an toàn.
+- routes: anuong
+- severity: nguyhip
+- source: Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)
+- antidote: N-acetylcysteine (NAC)
+- earlySymptoms: có thể không có triệu chứng, buồn nôn, nôn, chán ăn, khó chịu vùng bụng
+- severeSymptoms: đau vùng bụng trên bên phải, dấu hiệu tổn thương gan, suy gan cấp, rối loạn đông máu, hạ đường huyết, tổn thương thận, rối loạn ý thức
+- firstAid: Nghi ngờ dùng quá liều thì đi cấp cứu ngay kể cả khi chưa có triệu chứng, Gọi 115 hoặc đến cơ sở y tế, Mang theo vỏ hộp hoặc ảnh nhãn thuốc, Không gây nôn và không tự uống thuốc giải độc, Không chờ theo dõi tại nhà, Tại bệnh viện bác sĩ định lượng paracetamol trong máu và xét nghiệm chức năng gan
+- avoid: Tự gây nôn, Tự dùng N-acetylcysteine thay cho cấp cứu, Chờ có triệu chứng mới đi viện, Dùng trùng nhiều chế phẩm cùng chứa paracetamol

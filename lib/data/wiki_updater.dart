@@ -183,6 +183,18 @@ class WikiUpdater extends ChangeNotifier {
     }
   }
 
+  static final _dateRe = RegExp(r'^\d{4}-\d{2}-\d{2}$');
+
+  /// `remote` có mới hơn `current` không. Version dạng ngày so theo chuỗi,
+  /// version dạng x.y.z so theo số. `current` rỗng → luôn coi là mới.
+  static bool _isNewer(String remote, String current) {
+    if (current.isEmpty) return true;
+    if (_dateRe.hasMatch(remote) && _dateRe.hasMatch(current)) {
+      return remote.compareTo(current) > 0;
+    }
+    return compareVersions(remote, current) > 0;
+  }
+
   String get _baseUrl {
     final i = manifestUrl.lastIndexOf('/');
     return i < 0 ? manifestUrl : manifestUrl.substring(0, i);
@@ -223,7 +235,8 @@ class WikiUpdater extends ChangeNotifier {
       if (compareVersions(manifest.minAppVersion, appVersion) > 0) {
         // Gói cần app mới hơn → coi như không có gì để làm.
         state = WikiUpdateState.upToDate;
-      } else if (manifest.version == currentVersion) {
+      } else if (!_isNewer(manifest.version, currentVersion)) {
+        // Cùng version HOẶC server đang trả bản cũ hơn → không hạ cấp.
         state = WikiUpdateState.upToDate;
       } else {
         state = WikiUpdateState.available;

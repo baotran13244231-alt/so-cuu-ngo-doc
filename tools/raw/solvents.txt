@@ -1,0 +1,207 @@
+# Dung môi, chất gây nghiện, khí độc, kim loại nặng, acid và kiềm ăn mòn
+
+Bản biên tập từ tài liệu nhóm (11/2026), dùng cho mục tra cứu khẩn cấp của app PoisonHelp.
+Nội dung chỉ gồm dữ kiện có trong nguồn; không nêu liều thuốc.
+
+## Dung môi & chất gây nghiện
+
+### Cyanid (HCN và các muối cyanid)
+- id: cyanid
+- aliases: cyanide, axit xyanhydric, xyanua, kali xyanua, natri xyanua
+- description: Ức chế cytochrome c oxidase gây thiếu oxy tế bào và toan lactic nặng. Gặp trong mạ kim loại, luyện quặng, khói cháy vật liệu chứa nitơ và một số hạt thực vật có glycosid sinh cyanid.
+- routes: hohap, anuong, da
+- severity: nguyhip
+- source: Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)
+- antidote: Hydroxocobalamin hoặc phác đồ giải độc khác do nhân viên y tế quyết định
+- earlySymptoms: đau đầu, chóng mặt, lo lắng, buồn nôn, nôn, thở nhanh
+- severeSymptoms: rối loạn tri giác, co giật, tụt huyết áp, loạn nhịp, suy hô hấp, hôn mê, ngừng tuần hoàn, toan lactic nặng
+- firstAid: Gọi 115 và báo nghi ngộ độc cyanid, Chỉ tiếp cận khi đã có phương tiện bảo hộ và đưa nạn nhân ra khỏi vùng nhiễm, Không chạm trực tiếp vào quần áo hoặc dịch tiết nhiễm độc, Cởi bỏ quần áo nhiễm và rửa da bằng nhiều nước sạch, Hỗ trợ đường thở và cho thở oxy nếu có, Đưa ngay cơ sở y tế để dùng thuốc giải độc
+- avoid: Tự pha hoặc dùng bộ thuốc giải độc cyanid tại nhà, Chạm trực tiếp vào dịch tiết của nạn nhân, Chờ triệu chứng nặng mới đi viện
+
+### Ethanol (ngộ độc rượu)
+- id: ethanol
+- aliases: rượu etylic, cồn, alcohol, ngộ độc rượu, rượu mạnh
+- description: Ức chế thần kinh trung ương gây hạ đường huyết, hạ thân nhiệt và nguy cơ sặc. Nặng hơn khi phối hợp với opioid, barbiturat hoặc benzodiazepin.
+- routes: anuong, hohap
+- severity: nang
+- source: Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)
+- antidote:
+- earlySymptoms: nói nhiều, mất ức chế, giảm phối hợp vận động, đi loạng choạng, rung giật nhãn cầu, buồn nôn, nôn
+- severeSymptoms: ngủ gà, hôn mê, mất phản xạ bảo vệ đường thở, thở chậm, hạ thân nhiệt, hạ đường huyết, tụt huyết áp, suy hô hấp
+- firstAid: Đặt nạn nhân ở tư thế an toàn nếu còn tỉnh và không có chấn thương, Gọi cấp cứu nếu lơ mơ hoặc bất tỉnh và tuyệt đối không cho uống, Không để người say một mình, Theo dõi đường thở và nhịp thở liên tục, Báo nhân viên y tế về lượng và thời điểm uống cùng chất uống kèm, Đưa đi viện để kiểm tra đường huyết và điện giải
+- avoid: Để người say một mình, Cố làm tỉnh bằng cà phê, Tắm lạnh hoặc ép vận động, Cho ăn uống khi lơ mơ
+
+### Methanol (cồn công nghiệp)
+- id: methanol
+- aliases: methyl alcohol, cồn công nghiệp, rượu pha methanol, cồn tẩy
+- description: Chuyển hóa thành formate gây toan chuyển hóa và tổn thương thị giác. Triệu chứng có thể xuất hiện muộn nên không được chờ biểu hiện ở mắt mới đi cấp cứu.
+- routes: anuong, hohap, da
+- severity: nguyhip
+- source: Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)
+- antidote: Fomepizole hoặc ethanol theo phác đồ của bác sĩ, kèm bicarbonat và folinic acid khi có chỉ định
+- earlySymptoms: đau đầu, chóng mặt, buồn nôn, nôn, đau bụng, buồn ngủ
+- severeSymptoms: nhìn mờ, nhìn như có màn sương, giảm thị lực đến mù, thở nhanh sâu, rối loạn tri giác, co giật, hôn mê
+- firstAid: Cấp cứu ngay cả khi chưa có triệu chứng rõ, Ghi nhớ nguồn rượu hoặc dung môi và thời gian đã uống, Mang theo chai rượu hoặc dung môi còn lại, Không tự gây nôn, Báo nhân viên y tế nghi ngộ độc methanol để xử trí kịp, Không chờ triệu chứng mắt xuất hiện
+- avoid: Tự dùng ethanol để giải độc, Tự gây nôn, Chờ tự hết, Chờ đến khi nhìn mờ mới đi cấp cứu
+
+### Thuốc phiện và opioid
+- id: opioid
+- aliases: thuốc phiện, heroin, morphin, ma túy, fentanyl, opioid tổng hợp
+- description: Ức chế hô hấp là nguy cơ tử vong chính. Bộ ba gợi ý gồm giảm ý thức, thở chậm và đồng tử co nhỏ nhưng không phải lúc nào cũng đủ cả ba.
+- routes: anuong, hohap, tiem
+- severity: nguyhip
+- source: Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)
+- antidote: Naloxone do người được huấn luyện hoặc nhân viên y tế sử dụng theo hướng dẫn
+- earlySymptoms: buồn ngủ, giảm ý thức, thở chậm, đồng tử co nhỏ
+- severeSymptoms: hôn mê, suy hô hấp, ngừng thở, tụt huyết áp, hạ thân nhiệt, tím tái, phù phổi
+- firstAid: Gọi 115 ngay, Hỗ trợ hô hấp và thông khí là ưu tiên, Cho dùng naloxone theo hướng dẫn nếu có sẵn, Không để nạn nhân một mình, Không cho ăn uống khi lơ mơ, Theo dõi sát vì tác dụng giải độc có thể ngắn hơn tác dụng của thuốc
+- avoid: Để nạn nhân một mình, Cho ăn uống khi lơ mơ, Dùng thuốc hoặc chất không rõ nguồn gốc
+
+### Cocain và amphetamin / MDMA
+- id: cocain-amphetamin
+- aliases: cocain, amphetamin, MDMA, ecstasy, ma túy đá, chất kích thích
+- description: Nhóm chất kích thích gây kích động, tăng thân nhiệt và biến chứng tim mạch, thần kinh. Sản phẩm bất hợp pháp thường không rõ thành phần.
+- routes: hohap, anuong, tiem
+- severity: nang
+- source: Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)
+- antidote:
+- earlySymptoms: kích động, bồn chồn, mất ngủ, giãn đồng tử, vã mồ hôi, tim đập nhanh, tăng huyết áp
+- severeSymptoms: tăng thân nhiệt, đau ngực, loạn nhịp, co giật, hoang tưởng, rối loạn tâm thần, đột quỵ, tiêu cơ vân
+- firstAid: Gọi 115, Giảm ánh sáng và tiếng ồn quanh nạn nhân, Theo dõi thân nhiệt và nhịp tim, Làm mát cơ thể nếu thân nhiệt tăng cao, Không giữ chặt hoặc trói nạn nhân đang kích động, Đưa đi viện để xử trí co giật và biến chứng tim mạch
+- avoid: Tự dùng thuốc an thần, Tự dùng thuốc tim mạch, Để nạn nhân một mình khi đang kích động, Ủ ấm hoặc để nơi nóng
+
+### Atropin và alcaloid kháng muscarin
+- id: atropin
+- aliases: cà độc dược, datura, scopamin, alcaloid kháng muscarin, cây họ Cà
+- description: Có trong một số cây họ Cà như cà độc dược và các loài liên quan. Ngộ độc do ăn hoặc uống nhầm bộ phận cây hay quá liều thuốc chứa atropin.
+- routes: anuong
+- severity: nang
+- source: Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)
+- antidote: Thuốc giải độc đặc hiệu chỉ dùng khi bác sĩ đánh giá và theo dõi
+- earlySymptoms: khô miệng, khát, da nóng và khô, đỏ bừng, đồng tử giãn, nhìn mờ, tim nhanh
+- severeSymptoms: bí tiểu, giảm nhu động ruột, kích động, lú lẫn, mê sảng, ảo giác, co giật, hôn mê, rối loạn thân nhiệt
+- firstAid: Ngừng ngay việc ăn hoặc uống nghi ngờ, Gọi 115, Đưa nạn nhân đến nơi thoáng mát, Theo dõi tri giác và nhịp tim, Mang theo mẫu cây hoặc phần cây đã ăn, Không tự gây nôn
+- avoid: Tự gây nôn, Tự dùng thuốc an thần, Phơi nắng hoặc ủ ấm, Cho uống thêm nước khi đã lú lẫn
+
+### Aconitin (phụ tử và cây Aconitum)
+- id: aconitin
+- aliases: phụ tử, ô đầu, aconitum, củ ấu tàu, thuốc nam chứa aconitin
+- description: Alcaloid có trong một số loài Aconitum và phụ tử. Ngộ độc do dùng nhầm cây, chế biến dược liệu không đúng hoặc dùng quá liều.
+- routes: anuong
+- severity: nguyhip
+- source: Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)
+- antidote:
+- earlySymptoms: tê ran ở miệng, tê lưỡi, tê đầu chi, dị cảm, chóng mặt, buồn nôn, nôn
+- severeSymptoms: hạ thân nhiệt, tụt huyết áp, rối loạn nhịp tim nguy hiểm, suy hô hấp, ngừng tuần hoàn
+- firstAid: Gọi cấp cứu ngay, Cho nạn nhân nằm yên và tránh vận động, Theo dõi mạch và nhịp thở liên tục, Mang theo mẫu dược liệu hoặc thang thuốc đã dùng, Không tự dùng thêm thuốc nam, Đưa đi viện để theo dõi tim mạch liên tục
+- avoid: Tự dùng thêm thuốc nam, Tự uống chất gọi là giải độc tại nhà, Chờ hết tê mới đi viện, Ép nạn nhân vận động
+
+## Khí độc
+
+### Carbon monoxide (CO)
+- id: co
+- aliases: carbon monoxide, khí than, khí lò, khí ủ than, CO
+- description: Tạo carboxyhemoglobin làm giảm vận chuyển và sử dụng oxy. Khí không màu không mùi nên rất khó nhận biết; SpO₂ thông thường có thể không phản ánh đúng mức độ ngộ độc.
+- routes: hohap
+- severity: nguyhip
+- source: Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)
+- antidote: Oxy nồng độ cao và oxy cao áp theo chỉ định
+- earlySymptoms: đau đầu, chóng mặt, hoa mắt, buồn nôn, nôn, mệt, thở nhanh
+- severeSymptoms: lú lẫn, kích động, mất định hướng, ngất, co giật, hôn mê, nhịp tim nhanh hoặc loạn nhịp, tụt huyết áp, suy hô hấp, di chứng trí nhớ và vận động
+- firstAid: Mở cửa và tắt nguồn đốt nếu làm được an toàn, Chỉ vào vùng nhiễm khi đã có bảo hộ và huấn luyện, Đưa nạn nhân ra nơi thoáng khí, Gọi 115 ngay, Cho thở oxy nồng độ cao nếu có, Đưa đi viện kể cả khi đã tỉnh táo
+- avoid: Vào phòng kín để cứu người khi không có bảo hộ, Tin vào chỉ số SpO₂ bình thường, Đốt than hoặc lò sưởi trong phòng kín, Ngủ lại trong phòng có nguồn đốt
+
+### Nitrogen oxides (NOx: NO và NO₂)
+- id: nox
+- aliases: nitrogen oxides, NO, NO2, khí nitơ, hơi acid nitric, khói hàn
+- description: Sinh ra từ khói thải xe cộ, đốt nhiên liệu, hàn hồ quang và sản xuất acid nitric. NO₂ gây kích ứng và tổn thương phổi, có thể tiến triển muộn sau vài giờ đến vài ngày.
+- routes: hohap
+- severity: nang
+- source: Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)
+- antidote:
+- earlySymptoms: ho, khó thở, đau ngực, khàn tiếng, nhức đầu, buồn nôn, mệt
+- severeSymptoms: viêm phổi, co thắt phế quản, giảm oxy máu, phù phổi, tím tái, suy hô hấp, rối loạn tri giác, trụy tuần hoàn
+- firstAid: Đưa nạn nhân ra khỏi khu vực nhiễm khí, Gọi 115, Cho thở oxy và hỗ trợ hô hấp theo tình trạng, Theo dõi sát vì tổn thương phổi có thể xuất hiện muộn, Đưa đi viện để đánh giá phù phổi, Khai báo nghề nghiệp và thời gian phơi nhiễm
+- avoid: Quay lại khu vực nhiễm khí để cứu người khi không có trang bị chuyên dụng, Coi nhẹ khi thấy đỡ ho, Tự dùng thuốc giãn phế quản, Về nhà ngay sau khi hết triệu chứng
+
+### Chất gây methemoglobin
+- id: methemoglobin
+- aliases: metHb, methemoglobin, nitrit, nitrat, anilin, dẫn xuất nitro thơm, clorat
+- description: Sắt trong hemoglobin bị oxy hóa từ Fe2+ thành Fe3+ nên hemoglobin giảm khả năng vận chuyển oxy. Tác nhân thường gặp gồm nitrit, nitrat, anilin và dẫn xuất nitro thơm, clorat và một số chất oxy hóa mạnh.
+- routes: anuong, hohap, da
+- severity: nang
+- source: Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)
+- antidote: Methylene blue do bác sĩ chỉ định và cần lưu ý chống chỉ định như thiếu G6PD và tương tác thuốc
+- earlySymptoms: da môi và đầu chi tím tái, đau đầu, chóng mặt, mệt mỏi, buồn nôn, khó thở, tim đập nhanh
+- severeSymptoms: lú lẫn, rối loạn ý thức, co giật, hôn mê, thiếu oxy mô nghiêm trọng
+- firstAid: Gọi 115 hoặc đưa ngay đến cơ sở cấp cứu, Đưa nạn nhân ra khỏi khu vực nhiễm độc nếu làm được an toàn, Cởi bỏ quần áo nhiễm bẩn khi an toàn, Rửa vùng da tiếp xúc bằng nhiều nước, Không tự gây nôn và không tự dùng thuốc giải độc, Theo dõi hô hấp và ý thức trong khi chờ cấp cứu
+- avoid: Tự gây nôn, Tự dùng methylene blue, Chạm trực tiếp vào hóa chất dính trên da nạn nhân, Cho uống khi đã rối loạn ý thức
+
+## Kim loại nặng
+
+### Chì (Pb)
+- id: chi
+- aliases: lead, Pb, nhiễm chì, sơn chì, ắc quy chì
+- description: Nguồn phơi nhiễm gồm sản xuất và tái chế ắc quy, luyện kim, hàn, sơn và vật liệu chứa chì, bụi đất và nước nhiễm chì. Trẻ em có nguy cơ tổn thương phát triển thần kinh.
+- routes: hohap, anuong, da
+- severity: nang
+- source: Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)
+- antidote: EDTA calci dinatri hoặc DMSA do bác sĩ chỉ định theo nồng độ chì và triệu chứng
+- earlySymptoms: đau bụng, nôn, mệt, thiếu máu, giảm khả năng tập trung
+- severeSymptoms: đau bụng quặn, táo bón, thiếu máu, bệnh lý thần kinh ngoại biên, tổn thương thận, biểu hiện thần kinh nặng, ảnh hưởng phát triển thần kinh và học tập ở trẻ
+- firstAid: Ngừng phơi nhiễm ngay, Tìm và loại bỏ nguồn chì trong nhà hoặc nơi làm việc, Rửa tay và vệ sinh nhà bằng khăn ẩm thay vì quét khô, Đưa đến cơ sở y tế để định lượng chì máu, Mang theo vật hoặc mẫu nghi chứa chì, Không tự dùng thuốc chelat
+- avoid: Tự dùng thuốc chelat, Hút bụi khô hoặc quét bụi sơn chì, Cho trẻ chơi ở khu vực có bụi sơn cũ, Ăn uống tại nơi làm việc có bụi chì
+
+### Arsen (As)
+- id: arsen
+- aliases: arsenic, As, thạch tín, asen, arsen vô cơ
+- description: Có trong nước ngầm, đất, thực phẩm và môi trường bị nhiễm, trong khai khoáng, luyện kim và một số hóa chất bảo vệ thực vật cũ. Dạng vô cơ độc hơn dạng hữu cơ từ hải sản.
+- routes: anuong, hohap, da
+- severity: nguyhip
+- source: Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)
+- antidote: Dimercaprol (BAL) hoặc DMSA do chuyên gia chống độc cân nhắc tùy dạng arsen và thời điểm
+- earlySymptoms: đau bụng, nôn, tiêu chảy nhiều, mất nước, mệt
+- severeSymptoms: tụt huyết áp, rối loạn nhịp, tổn thương gan, tổn thương thận, tổn thương thần kinh, thay đổi sắc tố da, dày sừng lòng bàn tay và bàn chân, thiếu máu
+- firstAid: Ngừng phơi nhiễm ngay, Gọi 115 nếu nôn nhiều hoặc li bì, Bù nước bằng dung dịch oresol nếu còn tỉnh, Giữ ấm và theo dõi nhịp tim, Mang theo mẫu nước hoặc thực phẩm nghi nhiễm, Đưa đi viện để xét nghiệm arsen nước tiểu
+- avoid: Tự dùng thuốc chelat, Tự gây nôn khi đã nôn nhiều, Uống nước giếng nghi nhiễm chưa được xét nghiệm, Chờ đỡ đau bụng mới đi viện
+
+### Thủy ngân (Hg)
+- id: thuy-ngan
+- aliases: mercury, Hg, thủy ngân kim loại, muối thủy ngân vô cơ, methylmercury, nhiệt kế vỡ
+- description: Thủy ngân kim loại trong nhiệt kế và bóng đèn gây độc chủ yếu qua hơi hít vào; muối vô cơ gây bỏng tiêu hóa; methylmercury tích lũy trong chuỗi thức ăn thủy sản.
+- routes: hohap, anuong, da
+- severity: nang
+- source: Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)
+- antidote: DMSA hoặc thuốc tạo phức khác do chuyên khoa cân nhắc; không dùng BAL với hơi thủy ngân và thủy ngân hữu cơ
+- earlySymptoms: ho, khó thở, đau rát miệng, nôn, tiêu chảy, run tay, đau đầu, mất ngủ, dễ kích thích
+- severeSymptoms: viêm phổi, xuất huyết tiêu hóa, sốc, suy thận cấp, viêm lợi, tăng tiết nước bọt, giảm trí nhớ, rối loạn phối hợp vận động và nói nghe, tổn thương phát triển thần kinh thai nhi
+- firstAid: Đưa nạn nhân ra khỏi vùng có hơi thủy ngân, Gọi 115 nếu khó thở hoặc đau ngực, Cởi bỏ quần áo nhiễm và rửa da bằng nhiều nước, Mở cửa thông khí và không hút bụi thủy ngân tràn, Thu gom thủy ngân theo hướng dẫn môi trường hoặc y tế, Đưa đi viện để đánh giá hô hấp và thận
+- avoid: Hút bụi hoặc quét thủy ngân đổ tràn bằng dụng cụ gia đình, Tự dùng BAL, Đun nóng hoặc đốt thủy ngân, Mang thai mà ăn nhiều cá lớn ăn thịt nghi nhiễm
+
+## Acid & kiềm ăn mòn
+
+### Acid vô cơ ăn mòn
+- id: acid-vo-co
+- aliases: acid sulfuric, acid nitric, acid clohydric, acid flohydric, H2SO4, HNO3, HCl, HF, nước ắc quy
+- description: Gồm acid sulfuric, nitric, clohydric và hydrofluoric có trong công nghiệp phân bón, ắc quy, tẩy rửa và xử lý kim loại. Gây bỏng ăn mòn đường tiêu hóa, da, mắt và đường thở.
+- routes: anuong, hohap, da, mat
+- severity: nguyhip
+- source: Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)
+- antidote: Không có chất trung hòa an toàn; điều trị đặc hiệu tại bệnh viện tùy loại acid
+- earlySymptoms: đau rát miệng và họng, đau rát ngực và bụng, khó nuốt, nôn
+- severeSymptoms: nôn ra máu, thủng đường tiêu hóa, sốc, suy hô hấp, phù phổi, bỏng và loét da, tổn thương giác mạc, giảm thị lực, hạ calci và rối loạn nhịp khi ngộ độc HF
+- firstAid: Cởi bỏ ngay quần áo nhiễm và rửa da bằng nhiều nước sạch, Rửa mắt liên tục bằng nước sạch ít nhất 15 phút, Nếu hít phải thì đưa ra nơi thoáng khí và gọi 115, Nếu nuốt phải thì KHÔNG gây nôn và KHÔNG cho uống chất trung hòa, Không tự rửa dạ dày và không cho uống thêm bất kỳ chất nào, Đưa ngay cơ sở y tế để đánh giá bỏng và biến chứng
+- avoid: Gây nôn, Trung hòa bằng kiềm hoặc bằng nước vôi, Tự rửa dạ dày, Cho uống sữa hoặc nước chanh, Chờ đỡ đau mới đi viện
+
+### Kiềm ăn mòn
+- id: kiem-an-mon
+- aliases: NaOH, KOH, amoniac, xút, nước tẩy, kiềm ăn mòn, xi măng, hóa chất hồ bơi
+- description: Gồm NaOH, KOH, amoniac và các chất tẩy rửa, tẩy trắng, sản phẩm vệ sinh công nghiệp, hóa chất hồ bơi và xi măng. Kiềm ăn mòn gây tổn thương sâu và lan rộng.
+- routes: anuong, hohap, da, mat
+- severity: nguyhip
+- source: Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)
+- antidote: Không có chất trung hòa an toàn; điều trị đặc hiệu tại bệnh viện
+- earlySymptoms: đau rát miệng và họng, đau rát ngực và bụng, chảy nước bọt, khó nuốt, khàn tiếng
+- severeSymptoms: nôn, xuất huyết tiêu hóa, ho, thở rít, khó thở, bỏng da, phồng rộp, loét, tổn thương giác mạc
+- firstAid: Cởi bỏ ngay quần áo nhiễm và rửa da bằng nhiều nước sạch, Rửa mắt liên tục bằng nước sạch ít nhất 15 phút, Nếu hít phải thì đưa ra nơi thoáng khí và gọi 115, Nếu nuốt phải thì KHÔNG gây nôn và KHÔNG dùng acid để trung hòa, Không tự rửa dạ dày và không cho uống thêm bất kỳ chất nào, Đưa ngay cơ sở y tế để bảo vệ đường thở và đánh giá tổn thương thực quản dạ dày
+- avoid: Gây nôn, Dùng acid hoặc giấm chanh để trung hòa, Tự rửa dạ dày, Cho uống nước khi đang nôn nhiều hoặc lơ mơ, Nằm ngửa khi đang chảy nước bọt nhiều
