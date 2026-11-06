@@ -1,0 +1,874 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>PoisonHelp — Sơ cứu ngộ độc trong một chạm</title>
+<meta name="description" content="Ứng dụng sơ cứu ngộ độc chạy offline: gọi 115 một chạm, tra 44 chất độc, khai triệu chứng, đồng hồ rửa mắt 15 phút, xuất phiếu PDF cho bác sĩ.">
+<meta name="theme-color" content="#F3F0EA">
+<link rel="icon" href="assets/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="scrollcraft.css">
+<style>
+  :root {
+    --sc-canvas:      #F3F0EA;
+    --sc-surface:     #FBFAF7;
+    --sc-ink:         #141518;
+    --sc-ink-soft:    #6E6A62;
+    --sc-accent:      #C42B22;
+    --sc-accent-ink:  #FBFAF7;
+    --sc-font-display: "Be Vietnam Pro", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --sc-font-text:    "Be Vietnam Pro", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+    --ph-red:   #C42B22;
+    --ph-red-bg:#F6E4E1;
+    --ph-teal:  #0F6F66;
+    --ph-teal-bg:#E4F0ED;
+    --ph-line:  #DDD6CB;
+    --ph-graphite:#141518;
+    --ph-muted: #55514A;
+  }
+
+  html { scroll-behavior: smooth; }
+  /* Khi bấm #tai / #cach-hoat-dong, tiêu đề không bị thanh trên che mất. */
+  main section[id] { scroll-margin-top: 4.8rem; }
+  body {
+    font-family: var(--sc-font-text);
+    background: var(--ph-graphite-50, #F3F0EA);
+    color: var(--ph-graphite);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* ---------- chrome ---------- */
+  .site-bar {
+    position: fixed; inset: 0 0 auto 0; z-index: 60;
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 1rem;
+    padding: .85rem clamp(1rem, 4vw, 2.5rem);
+    background: color-mix(in oklab, #F3F0EA 82%, transparent);
+    backdrop-filter: blur(14px) saturate(120%);
+    border-bottom: 1px solid var(--ph-line);
+  }
+  .brand {
+    display: inline-flex; align-items: center; gap: .55rem;
+    font-weight: 800; letter-spacing: -.02em; font-size: .98rem;
+    color: var(--ph-graphite); text-decoration: none;
+  }
+  .brand__dot {
+    width: .62rem; height: .62rem; border-radius: 50%;
+    background: var(--ph-red);
+    box-shadow: 0 0 0 .28rem rgba(196,43,34,.14);
+  }
+
+  .bar-cta {
+    display: inline-flex; align-items: center; gap: .45rem;
+    font-size: .82rem; font-weight: 600;
+    padding: .5rem .95rem; border-radius: 999px;
+    background: var(--ph-graphite); color: #FBFAF7; text-decoration: none;
+    transition: transform .25s ease, background .25s ease;
+  }
+  .bar-cta:hover { transform: translateY(-1px); background: #000; }
+  .bar-cta svg { width: 14px; height: 14px; }
+
+  [data-sc-progress] { background: var(--ph-red); height: 2px; }
+
+  /* ---------- hero ---------- */
+  .ph-hero-stage {
+    min-height: 100svh;
+    display: grid;
+    grid-template-columns: 1.15fr .85fr;
+    align-items: center;
+    gap: clamp(1.5rem, 4vw, 4rem);
+    padding: clamp(5.4rem, 9.5vh, 7rem) clamp(1.2rem, 6vw, 5rem) clamp(2.4rem, 6vh, 4rem);
+    max-width: 1320px; margin-inline: auto;
+  }
+  .ph-kicker {
+    display: inline-flex; align-items: center; gap: .5rem;
+    font-size: .74rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase;
+    color: var(--ph-red);
+  }
+  .ph-kicker::before {
+    content: ""; width: 1.6rem; height: 1px; background: var(--ph-red);
+  }
+  .ph-hero-stage h1 {
+    font-size: clamp(2.5rem, 5.6vw, 4.6rem);
+    line-height: .98; letter-spacing: -.035em; font-weight: 800;
+    margin: .9rem 0 0;
+    max-width: 13ch;
+  }
+  .ph-hero-stage h1 em { font-style: normal; color: var(--ph-red); }
+  .ph-lede {
+    font-size: clamp(1rem, 1.5vw, 1.16rem);
+    line-height: 1.62; color: #3A3733;
+    max-width: 46ch; margin: 1.4rem 0 0;
+  }
+  .ph-actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 2.4rem; }
+  .ph-btn {
+    display: inline-flex; align-items: center; gap: .55rem;
+    padding: .95rem 1.5rem; border-radius: 999px;
+    font-weight: 600; font-size: .95rem; text-decoration: none;
+    border: 1px solid transparent;
+    transition: transform .25s cubic-bezier(.2,.7,.3,1), box-shadow .25s ease, background .25s ease;
+  }
+  .ph-btn--primary { background: var(--ph-red); color: #fff; box-shadow: 0 10px 30px -12px rgba(196,43,34,.6); }
+  .ph-btn--primary:hover { transform: translateY(-2px); box-shadow: 0 16px 36px -14px rgba(196,43,34,.7); }
+  .ph-btn--ghost { background: transparent; color: var(--ph-graphite); border-color: var(--ph-line); }
+  .ph-btn--ghost:hover { background: #fff; transform: translateY(-2px); }
+  .ph-btn svg { width: 17px; height: 17px; }
+
+  .ph-meta {
+    display: flex; flex-wrap: wrap; gap: 1.4rem;
+    margin-top: 2.2rem; padding-top: 1.4rem;
+    border-top: 1px solid var(--ph-line);
+    font-size: .8rem; color: var(--ph-muted);
+  }
+  .ph-meta b { display: block; font-size: 1.02rem; color: var(--ph-graphite); font-weight: 700; }
+
+  .ph-visual { position: relative; display: grid; place-items: center; }
+  .ph-pulse {
+    position: absolute; width: min(430px, 88%); aspect-ratio: 1;
+    border-radius: 50%;
+    border: 1px solid rgba(196,43,34,.28);
+    box-shadow: inset 0 0 0 22px rgba(196,43,34,.05);
+  }
+  .ph-pulse::after {
+    content: ""; position: absolute; inset: 18%; border-radius: 50%;
+    border: 1px dashed rgba(196,43,34,.35);
+  }
+  .phone {
+    position: relative; z-index: 2;
+    width: min(300px, 76vw);
+    border-radius: 2.6rem;
+    padding: .5rem;
+    background: linear-gradient(160deg, #2A2B30, #141518 55%);
+    box-shadow: 0 40px 80px -40px rgba(20,21,24,.55), 0 2px 0 rgba(255,255,255,.18) inset;
+    transform: rotate(-2.6deg);
+  }
+  .phone img { display: block; width: 100%; height: auto; border-radius: 2.15rem; }
+  .phone--dom { padding: .42rem; }
+  .phone::after {
+    content: ""; position: absolute; top: .95rem; left: 50%;
+    width: 34%; height: .42rem; transform: translateX(-50%);
+    background: #0B0C0E; border-radius: 999px;
+  }
+  .ph-visual__tag {
+    position: absolute; z-index: 3; right: -6%; top: 30%;
+    background: #fff; border: 1px solid var(--ph-line);
+    border-radius: .9rem; padding: .7rem .9rem;
+    box-shadow: 0 18px 40px -26px rgba(20,21,24,.5);
+    font-size: .74rem; line-height: 1.35; color: var(--ph-muted);
+    max-width: 12rem;
+  }
+  .ph-visual__tag b { color: var(--ph-graphite); font-size: .82rem; }
+
+  /* ---------- problem (pin) ---------- */
+  .ph-argument {
+    min-height: 100svh;
+    display: grid; align-content: center; justify-items: start;
+    gap: 1.2rem;
+    padding: clamp(4rem, 12vh, 8rem) clamp(1.2rem, 10vw, 12rem);
+    max-width: 1200px; margin-inline: auto;
+  }
+  .ph-argument p {
+    margin: 0; max-width: 24ch;
+    font-size: clamp(1.5rem, 3.4vw, 2.6rem);
+    line-height: 1.22; letter-spacing: -.02em; font-weight: 600;
+  }
+  .ph-argument p span { color: var(--ph-red); }
+  .ph-argument .ph-note {
+    font-size: .95rem; font-weight: 400; color: var(--ph-muted);
+    line-height: 1.6; max-width: 44ch; margin-top: .4rem;
+  }
+
+  /* ---------- pan ---------- */
+  .ph-rail {
+    display: flex; align-items: center; gap: clamp(1rem, 2.5vw, 2rem);
+    padding: 0 clamp(1.2rem, 6vw, 4rem);
+    will-change: transform;
+  }
+  .ph-rail__head {
+    flex: 0 0 auto; width: clamp(15rem, 24vw, 20rem);
+  }
+  .ph-rail__head h2 {
+    font-size: clamp(1.8rem, 3vw, 2.6rem);
+    line-height: 1.05; letter-spacing: -.03em; margin: 0 0 .8rem;
+  }
+  .ph-rail__head p { margin: 0; color: var(--ph-muted); font-size: .9rem; line-height: 1.6; }
+  .ph-shot {
+    flex: 0 0 auto;
+    width: clamp(19rem, 28vw, 25rem);
+    cursor: zoom-in;
+    background: #fff; border: 1px solid var(--ph-line);
+    border-radius: 1.5rem; padding: .8rem;
+    box-shadow: 0 24px 60px -40px rgba(20,21,24,.55);
+  }
+  .ph-shot img { display: block; width: 100%; height: auto; border-radius: 1rem; }
+  .ph-shot figcaption {
+    margin-top: .8rem; font-size: .86rem; line-height: 1.45; color: var(--ph-muted);
+  }
+  .ph-shot figcaption b { color: var(--ph-graphite); display: block; font-size: .98rem; margin-bottom: .15rem; }
+  .ph-rail__end {
+    flex: 0 0 auto; width: clamp(13rem, 20vw, 17rem);
+    font-size: .86rem; line-height: 1.6; color: var(--ph-muted);
+    border-left: 1px solid var(--ph-line); padding-left: 1.4rem;
+  }
+
+  /* ---------- features ---------- */
+  .ph-section { padding: clamp(4rem, 12vh, 7rem) clamp(1.2rem, 6vw, 4rem); }
+  .ph-wrap { max-width: 1180px; margin-inline: auto; }
+  .ph-section h2 {
+    font-size: clamp(2rem, 3.6vw, 3.1rem);
+    line-height: 1.04; letter-spacing: -.03em; margin: 0 0 .9rem; max-width: 18ch;
+  }
+  .ph-section .ph-sub { color: var(--ph-muted); max-width: 56ch; line-height: 1.65; margin: 0; }
+
+  .ph-grid {
+    display: grid; gap: 1px; margin-top: 3rem;
+    grid-template-columns: repeat(3, 1fr);
+    background: var(--ph-line); border: 1px solid var(--ph-line);
+    border-radius: 1.2rem; overflow: hidden;
+  }
+  .ph-cell {
+    background: var(--ph-surface, #FBFAF7);
+    padding: 1.6rem 1.5rem 1.8rem;
+    transition: background .3s ease;
+  }
+  .ph-cell:hover { background: #fff; }
+  .ph-cell__num {
+    font-size: .7rem; letter-spacing: .16em; color: var(--ph-red);
+    font-weight: 700; font-variant-numeric: tabular-nums;
+  }
+  .ph-cell h3 {
+    font-size: 1.06rem; margin: .7rem 0 .45rem; letter-spacing: -.015em;
+  }
+  .ph-cell p { margin: 0; font-size: .9rem; line-height: 1.62; color: var(--ph-muted); }
+  .ph-cell--accent { background: var(--ph-red); }
+  .ph-cell--accent .ph-cell__num { color: rgba(255,255,255,.72); }
+  .ph-cell--accent h3, .ph-cell--accent p { color: #fff; }
+  .ph-cell--accent:hover { background: #B3251D; }
+
+  .ph-stats {
+    display: grid; grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem; margin-top: 3.4rem;
+    padding-top: 2rem; border-top: 1px solid var(--ph-line);
+  }
+  .ph-stat b {
+    display: block; font-size: clamp(1.9rem, 3.4vw, 2.8rem);
+    letter-spacing: -.04em; font-weight: 800; line-height: 1;
+    font-variant-numeric: tabular-nums;
+  }
+  .ph-stat span { display: block; margin-top: .5rem; font-size: .8rem; color: var(--ph-muted); line-height: 1.45; }
+
+  /* ---------- countdown signature ---------- */
+  .ph-timer-stage {
+    min-height: 100svh;
+    display: grid; place-items: center;
+    padding: clamp(3rem, 10vh, 6rem) clamp(1.2rem, 6vw, 4rem);
+  }
+  .ph-timer {
+    display: grid; grid-template-columns: minmax(0,1fr) auto; align-items: center;
+    gap: clamp(2rem, 6vw, 5rem); max-width: 1080px; width: 100%;
+  }
+  .ph-timer__copy h2 {
+    font-size: clamp(1.9rem, 3.6vw, 2.9rem); line-height: 1.06;
+    letter-spacing: -.03em; margin: 0 0 1rem; max-width: 16ch;
+  }
+  .ph-timer__copy p { color: var(--ph-muted); line-height: 1.65; max-width: 44ch; margin: 0; }
+  .ph-timer__steps { margin: 1.6rem 0 0; padding: 0; list-style: none; display: grid; gap: .55rem; }
+  .ph-timer__steps li {
+    display: flex; gap: .6rem; align-items: baseline;
+    font-size: .9rem; color: #33302C;
+  }
+  .ph-timer__steps li::before { content: "—"; color: var(--ph-red); }
+
+  .ph-dial { position: relative; width: clamp(230px, 34vw, 330px); aspect-ratio: 1; }
+  .ph-dial svg { width: 100%; height: 100%; transform: rotate(-90deg); }
+  .ph-dial__track { fill: none; stroke: var(--ph-line); stroke-width: 10; }
+  .ph-dial__bar {
+    fill: none; stroke: var(--ph-red); stroke-width: 10; stroke-linecap: round;
+    stroke-dasharray: 741;
+    stroke-dashoffset: calc(var(--sc-p, 0) * 741);
+  }
+  .ph-dial__read {
+    position: absolute; inset: 0; display: grid; align-content: center; justify-items: center;
+    gap: .3rem; text-align: center;
+  }
+  .ph-dial__time {
+    font-size: clamp(2.6rem, 6vw, 3.6rem); font-weight: 800;
+    letter-spacing: -.04em; line-height: 1; font-variant-numeric: tabular-nums;
+  }
+  .ph-dial__label { font-size: .72rem; letter-spacing: .14em; text-transform: uppercase; color: var(--ph-muted); }
+  .ph-dial__done {
+    margin-top: .6rem; font-size: .78rem; font-weight: 700; color: var(--ph-red);
+    opacity: 0; transition: opacity .3s ease;
+  }
+  .ph-dial.is-done .ph-dial__done { opacity: 1; }
+  .ph-dial.is-done .ph-dial__time { color: var(--ph-red); }
+
+  /* ---------- download ---------- */
+  .ph-download { padding-bottom: clamp(3rem, 8vh, 5rem); }
+  .ph-platforms { display: grid; grid-template-columns: 1.25fr .75fr; gap: 1.2rem; margin-top: 2.6rem; }
+  .ph-card {
+    border: 1px solid var(--ph-line); border-radius: 1.3rem;
+    padding: clamp(1.4rem, 2.6vw, 2.1rem);
+    background: #fff;
+  }
+  .ph-card--live { border-color: rgba(196,43,34,.35); box-shadow: 0 30px 60px -46px rgba(196,43,34,.7); }
+  .ph-card__head { display: flex; align-items: center; gap: .7rem; margin-bottom: .9rem; }
+  .ph-card__head svg { width: 22px; height: 22px; }
+  .ph-card h3 { margin: 0; font-size: 1.15rem; letter-spacing: -.02em; }
+  .ph-card p { margin: 0 0 1.4rem; font-size: .88rem; line-height: 1.6; color: var(--ph-muted); }
+  .ph-card__note { font-size: .76rem; color: var(--ph-muted); margin-top: .9rem; }
+  .ph-badge {
+    display: inline-block; font-size: .68rem; font-weight: 700; letter-spacing: .12em;
+    text-transform: uppercase; padding: .28rem .55rem; border-radius: 999px;
+    background: var(--ph-teal-bg); color: var(--ph-teal); margin-left: .4rem;
+  }
+  .ph-badge--soon { background: #E7E1D6; color: #423E37; }
+
+
+
+
+  /* ---------- mock giao diện app bằng HTML ----------
+     Mọi kích thước quy về đơn vị thiết kế của app: --u = 1px trên màn 390px.
+     Nhờ vậy khung mock giữ đúng tỷ lệ và đúng cỡ chữ như app thật. */
+  /* Lỗi cũ: --u trên .mini tự quy về viewport (vì .mini không có container cha)
+     nên trên desktop bo góc 184px → trông như viên nang. Cho khung cha làm
+     container để cqw quy đúng về bề rộng thật của máy. */
+  .ph-shot--mock, .phone--dom { container-type: inline-size; }
+  .ph-shot--mock { background: transparent; border: none; box-shadow: none; padding: 0; cursor: default; }
+  .mini {
+    --u: 0.27cqw;
+    container-type: inline-size;
+    width: 100%; aspect-ratio: 390 / 844;
+    background: #F6F7F9; color: #12141A;
+    border: calc(var(--u) * 9) solid #141518;
+    border-radius: calc(var(--u) * 42);
+    overflow: hidden;
+    display: flex; flex-direction: column;
+    font-size: calc(var(--u) * 14);
+    line-height: 1.4;
+    box-shadow: 0 30px 60px -38px rgba(20,21,24,.6);
+    font-family: var(--sc-font-text);
+    box-sizing: border-box;
+  }
+  .mini__bar {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: calc(var(--u) * 14) calc(var(--u) * 22) 0;
+    font-size: calc(var(--u) * 11); font-weight: 600; color: #55514A;
+  }
+  .mini__sig { letter-spacing: -.08em; font-size: calc(var(--u) * 9); }
+  .mini__body {
+    flex: 1; min-height: 0;
+    padding: calc(var(--u) * 10) calc(var(--u) * 20) calc(var(--u) * 34);
+    display: flex; flex-direction: column; gap: calc(var(--u) * 12);
+  }
+  .mini h4, .m-title { font-size: calc(var(--u) * 26); font-weight: 700; margin: 0; letter-spacing: -.02em; line-height: 1.2; }
+  .m-sub { font-size: calc(var(--u) * 12.5); color: #55514A; line-height: 1.35; }
+  .m-center { text-align: center; }
+  .m-appbar { display: flex; align-items: center; gap: calc(var(--u) * 10); font-size: calc(var(--u) * 20); font-weight: 600; }
+  .m-back { color: #3B4352; font-size: calc(var(--u) * 22); line-height: 1; }
+
+  .m-hero {
+    background: #B3261E; color: #fff; border-radius: calc(var(--u) * 20);
+    height: calc(var(--u) * 104); padding: 0 calc(var(--u) * 20);
+    display: flex; align-items: center; gap: calc(var(--u) * 16);
+    flex: 0 0 auto;
+  }
+  .m-hero--sm { height: calc(var(--u) * 76); }
+  .m-hero b { display: block; font-size: calc(var(--u) * 22); font-weight: 700; line-height: 1.15; }
+  .m-hero i { font-style: normal; display: block; font-size: calc(var(--u) * 12); opacity: .85; margin-top: calc(var(--u) * 3); }
+  .m-dot {
+    width: calc(var(--u) * 44); height: calc(var(--u) * 44); border-radius: 50%;
+    background: rgba(255,255,255,.16); display: grid; place-items: center;
+    font-size: calc(var(--u) * 20); flex: 0 0 auto;
+  }
+
+  .m-card {
+    background: #fff; border: 1px solid #E4E7EC; border-radius: calc(var(--u) * 16);
+    min-height: calc(var(--u) * 64); padding: calc(var(--u) * 10) calc(var(--u) * 14);
+    display: flex; align-items: center; gap: calc(var(--u) * 12);
+    flex: 0 0 auto;
+  }
+  .m-card--col { display: block; min-height: 0; }
+  .m-card--col b { display: block; font-size: calc(var(--u) * 13); margin-bottom: calc(var(--u) * 4); }
+  .m-card--col small { display: block; font-size: calc(var(--u) * 11.5); color: #55514A; line-height: 1.5; }
+  .m-card--dash { border-style: dashed; background: transparent; }
+  .m-card--last { margin-top: calc(var(--u) * 2); }
+  .m-card b { font-size: calc(var(--u) * 15.5); font-weight: 600; display: block; line-height: 1.25; }
+  .m-card small { font-size: calc(var(--u) * 11.5); color: #55514A; display: block; line-height: 1.35; }
+  .m-ico {
+    width: calc(var(--u) * 36); height: calc(var(--u) * 36); border-radius: calc(var(--u) * 11);
+    background: #EEF0F3; display: grid; place-items: center;
+    font-size: calc(var(--u) * 16); color: #3B4352; flex: 0 0 auto;
+  }
+  .m-ico--red { background: #FBEDEB; color: #B3261E; }
+
+  .m-note {
+    background: #FFF6E2; color: #8A5B00; border-radius: calc(var(--u) * 12);
+    padding: calc(var(--u) * 11) calc(var(--u) * 13);
+    font-size: calc(var(--u) * 11); line-height: 1.4; flex: 0 0 auto;
+  }
+  .m-note b { display: block; margin-top: calc(var(--u) * 3); font-size: calc(var(--u) * 11.5); }
+
+  .m-field {
+    background: #fff; border: 1px solid #E4E7EC; border-radius: calc(var(--u) * 12);
+    padding: calc(var(--u) * 10) calc(var(--u) * 12); color: #8A857C;
+    font-size: calc(var(--u) * 12.5); flex: 0 0 auto;
+  }
+  .m-sect {
+    font-size: calc(var(--u) * 10.5); font-weight: 600; letter-spacing: .09em;
+    color: #55514A; margin-top: calc(var(--u) * 4);
+  }
+  .m-step--danger { background: #FBEDEB; border-color: rgba(179,38,30,.28); color: #7B1D17; }
+  .m-step .x { color: #B3261E; font-weight: 700; flex: 0 0 auto; }
+
+  .m-grid { display: grid; grid-template-columns: 1fr 1fr; gap: calc(var(--u) * 12); }
+  .m-grid .m-card { flex-direction: column; align-items: flex-start; gap: calc(var(--u) * 8); min-height: calc(var(--u) * 90); padding: calc(var(--u) * 12); }
+  .m-grid .m-card small { font-size: calc(var(--u) * 10.5); }
+
+  .m-banner {
+    background: #FBEDEB; border: 1px solid rgba(179,38,30,.28); color: #7B1D17;
+    border-radius: calc(var(--u) * 12); padding: calc(var(--u) * 12) calc(var(--u) * 14);
+    font-size: calc(var(--u) * 12); line-height: 1.45; flex: 0 0 auto;
+  }
+  .m-banner b { display: block; font-size: calc(var(--u) * 13.5); letter-spacing: .03em; margin-bottom: calc(var(--u) * 3); }
+
+  .m-step {
+    background: #fff; border: 1px solid #E4E7EC; border-radius: calc(var(--u) * 14);
+    padding: calc(var(--u) * 12) calc(var(--u) * 13);
+    display: flex; gap: calc(var(--u) * 10);
+    font-size: calc(var(--u) * 13); line-height: 1.4; flex: 0 0 auto;
+  }
+  .m-step .tick {
+    width: calc(var(--u) * 16); height: calc(var(--u) * 16); border-radius: 50%;
+    border: 1.5px solid #B6BDC8; flex: 0 0 auto; margin-top: calc(var(--u) * 1);
+  }
+  .m-chip {
+    display: inline-block; margin-top: calc(var(--u) * 5); font-style: normal;
+    font-size: calc(var(--u) * 11); color: #1F5FA8; background: #EBF1FA;
+    border-radius: 99px; padding: calc(var(--u) * 2) calc(var(--u) * 8);
+  }
+  .m-btn {
+    background: #0E7168; color: #fff; border-radius: calc(var(--u) * 14);
+    text-align: center; font-size: calc(var(--u) * 15); padding: calc(var(--u) * 14);
+    font-weight: 600; flex: 0 0 auto;
+  }
+  .m-btn--ghost { background: #fff; color: #12141A; border: 1px solid #E4E7EC; }
+  .m-btn--pin { margin-top: auto; }
+  .m-btns { display: flex; gap: calc(var(--u) * 12); margin-top: auto; }
+  .m-btns .m-btn { flex: 1; }
+  .m-progress { height: calc(var(--u) * 8); border-radius: 99px; background: #EEF0F3; overflow: hidden; flex: 0 0 auto; }
+  .m-progress i { display: block; height: 100%; width: 6%; background: #0E7168; }
+  .m-ring { width: calc(var(--u) * 190); height: calc(var(--u) * 190); margin: calc(var(--u) * 18) auto 0; position: relative; }
+  .m-ring svg { width: 100%; height: 100%; transform: rotate(-90deg); }
+  .m-ring .t {
+    position: absolute; inset: 0; display: grid; place-content: center;
+    font-size: calc(var(--u) * 40); font-weight: 800; letter-spacing: -.03em;
+    font-variant-numeric: tabular-nums;
+  }
+  .m-row {
+    background: #fff; border: 1px solid #E4E7EC; border-radius: calc(var(--u) * 14);
+    padding: calc(var(--u) * 11) calc(var(--u) * 13);
+    display: flex; align-items: center; justify-content: space-between; gap: calc(var(--u) * 10);
+    flex: 0 0 auto;
+  }
+  .m-row b { display: block; font-size: calc(var(--u) * 14); font-weight: 600; }
+  .m-row small { display: block; font-size: calc(var(--u) * 11); color: #55514A; }
+  .m-call {
+    background: #B3261E; color: #fff; border-radius: 99px;
+    padding: calc(var(--u) * 5) calc(var(--u) * 13);
+    font-size: calc(var(--u) * 12); font-weight: 700; white-space: nowrap;
+  }
+
+  /* ---------- nhúng bản web (iframe) ---------- */
+  .ph-embed {
+    margin: 2.6rem auto 0;
+    width: min(390px, 86vw);
+    height: min(760px, 76vh);
+    border: 10px solid #141518;
+    border-radius: 34px;
+    overflow: hidden;
+    background: #F6F7F9;
+    box-shadow: 0 40px 80px -50px rgba(20,21,24,.65);
+  }
+  .ph-embed iframe { width: 100%; height: 100%; border: 0; display: block; }
+  .ph-embed__actions {
+    display: flex; flex-wrap: wrap; align-items: center; gap: 1.1rem;
+    justify-content: center; margin-top: 1.6rem;
+  }
+  .ph-embed__note { font-size: .8rem; line-height: 1.5; color: var(--ph-muted); max-width: 34ch; }
+
+  /* ---------- responsive ---------- */
+  @media (max-width: 900px) {
+    .ph-hero-stage { grid-template-columns: 1fr; padding-top: 6.5rem; gap: 2.6rem; text-align: left; }
+    .ph-visual { order: 0; margin-top: 1.2rem; }
+    .phone { width: min(264px, 74vw); transform: rotate(-1.6deg); }
+    .ph-visual__tag { position: static; margin-top: 1rem; max-width: 22rem; }
+    .ph-visual { display: grid; justify-items: center; }
+    .ph-shot { width: 78vw; }
+    .ph-grid { grid-template-columns: 1fr 1fr; }
+    .ph-stats { grid-template-columns: 1fr 1fr; gap: 1.2rem; }
+    .ph-timer { grid-template-columns: 1fr; justify-items: start; }
+    .ph-platforms { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 620px) {
+    .ph-grid { grid-template-columns: 1fr; }
+    .ph-hero-stage h1 { max-width: 100%; }
+    .ph-argument { padding-inline: 1.3rem; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .phone { transform: none; }
+  }
+</style>
+</head>
+<body>
+
+<span data-sc-progress></span>
+<div class="sc-grain" aria-hidden="true"></div>
+
+<header class="site-bar">
+  <a class="brand" href="#top"><span class="brand__dot"></span>PoisonHelp</a>
+  <a class="bar-cta" href="#tai">
+    Tải xuống
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 4v11m0 0l-4-4m4 4l4-4M5 19h14"/></svg>
+  </a>
+</header>
+
+<main id="top">
+
+  <!-- 1 · CLAIM -->
+  <section data-sc-act="kinetic" data-sc-span="1.7" data-sc-drift="#F3F0EA">
+    <div data-sc-stage class="ph-hero-stage">
+      <div class="ph-hero-copy">
+        <h1 class="sc-display" data-sc-cue="0 0.92 0" data-sc-kinetic="lines">Ba giây đầu <em>quyết định</em> tất cả.</h1>
+        <p class="ph-lede" data-sc-cue="0 0.92 0">
+          Khi có người uống nhầm thuốc trừ sâu, ăn nhầm lá cây hay hít phải khí độc,
+          việc phải làm không phải là tra Google. PoisonHelp đưa đúng bước sơ cứu
+          ra trước mắt — không cần mạng, không cần đăng nhập.
+        </p>
+        <div class="ph-actions" data-sc-cue="0 0.92 0" data-sc-rise="0">
+          <a class="ph-btn ph-btn--primary" href="#tai">
+            Dùng thử bản web
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a class="ph-btn ph-btn--ghost" href="#cach-hoat-dong">Xem app làm gì</a>
+        </div>
+        <div class="ph-meta" data-sc-cue="0 0.92 0">
+          <div><b>44</b>chất độc có nguồn</div>
+          <div><b>12</b>nhóm tác nhân</div>
+          <div><b>0đ</b>dữ liệu nằm trên máy</div>
+        </div>
+      </div>
+
+      <div class="ph-visual">
+        <div class="ph-pulse" data-sc-parallax="0.5" aria-hidden="true"></div>
+        <div class="phone phone--dom" data-sc-parallax="0.9" role="img" aria-label="Màn hình chính PoisonHelp với nút GỌI 115 NGAY">
+          <div class="mini">
+            <div class="mini__bar"><span>9:41</span><span class="mini__sig">▮▮▮</span></div>
+            <div class="mini__body">
+              <div class="m-head"><h4>Sơ cứu ngộ độc</h4><div class="m-sub">Hỗ trợ khẩn cấp 24/7</div></div>
+              <div class="m-hero"><span class="m-dot">✚</span><span><b>GỌI 115 NGAY</b><i>Một chạm · Kết nối tổng đài</i></span></div>
+              <div class="m-card"><span class="m-ico">◎</span><span><b>KHAI TRIỆU CHỨNG</b><small>Cấp tính hoặc phơi nhiễm mãn tính</small></span></div>
+              <div class="m-card"><span class="m-ico">✚</span><span><b>SƠ CỨU THEO CHẤT ĐỘC</b><small>Đã biết hoặc nghi ngờ chất gây ngộ độc</small></span></div>
+              <div class="m-grid">
+                <div class="m-card"><span class="m-ico">▤</span><b>TRA CỨU</b><small>44 chất · có nguồn</small></div>
+                <div class="m-card"><span class="m-ico">✎</span><b>HỎI AI</b><small>Hỏi đáp nhanh</small></div>
+                <div class="m-card"><span class="m-ico">◷</span><b>LỊCH SỬ</b><small>Ca đã lưu</small></div>
+                <div class="m-card"><span class="m-ico">⚙</span><b>CÀI ĐẶT</b><small>Dữ liệu</small></div>
+              </div>
+              <div class="m-card m-card--last"><span class="m-ico m-ico--red">☎</span><span><b>DANH BẠ KHẨN CẤP</b><small>Chống độc · bệnh viện · người thân</small></span></div>
+              <div class="m-note">Ứng dụng hỗ trợ sơ cứu ban đầu, không thay thế bác sĩ.<b>Nguy hiểm: gọi 115 ngay.</b></div>
+              <div class="m-sect">TRA CỨU GẦN ĐÂY</div>
+              <div class="m-card"><span class="m-ico">◷</span><span><b>Cloramin B</b><small>Chất tẩy gia dụng · 2 giờ trước</small></span></div>
+              <div class="m-card"><span class="m-ico">◷</span><span><b>Paracetamol</b><small>Thuốc giảm đau · hôm qua</small></span></div>
+            </div>
+          </div>
+        </div>
+        <div class="ph-visual__tag" data-sc-parallax="1.3">
+          <b>Một chạm</b>
+          Gọi 115 ngay từ màn hình chính, kể cả khi máy đang khoá ứng dụng khác.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2 · PROBLEM -->
+  <section data-sc-act="pin" data-sc-span="3.2" data-sc-drift="#EFEAE1">
+    <div data-sc-stage class="ph-argument">
+      <p data-sc-cue="0 0.30 0">Người nhà hoảng, <span>không ai nhớ</span> thứ tự sơ cứu.</p>
+      <p data-sc-cue="0.26 0.58">Tra Google giữa lúc khẩn cấp cho ra <span>quảng cáo</span> và bài viết không nguồn.</p>
+      <p data-sc-cue="0.54 0.84">115 có thể quá tải. Trong khi chờ, <span>mỗi phút đều tính</span>.</p>
+      <div data-sc-cue="0.82 1">
+        <p style="margin:0">Vậy thì đưa câu trả lời ra trước, ngay trên máy.</p>
+        <p class="ph-note">PoisonHelp không thay bác sĩ. Nó giữ cho những phút đầu tiên không bị mất vào việc tìm thông tin.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3 · PRODUCT (pan) -->
+  <section data-sc-act="pan" data-sc-span="5" data-sc-drift="#F3F0EA" id="cach-hoat-dong">
+    <div data-sc-stage>
+      <div class="ph-rail" data-sc-pan="0.06">
+        <div class="ph-rail__head">
+          <h2>Mở ra là thấy việc cần làm.</h2>
+          <p>Sáu màn hình, không màn nào bắt bạn đọc hướng dẫn sử dụng.</p>
+        </div>
+
+        <figure class="ph-shot ph-shot--mock">
+          <div class="mini"><div class="mini__bar"><span>9:41</span><span class="mini__sig">▮▮▮</span></div>
+            <div class="mini__body">
+              <div class="m-appbar"><span class="m-back">‹</span><b>Cloramin B</b></div>
+              <div class="m-hero m-hero--sm"><span class="m-dot">✚</span><span><b>GỌI 115 NGAY</b><i>Một chạm · Kết nối tổng đài</i></span></div>
+              <div class="m-card m-card--col"><b>Khi gọi 115, đọc:</b><small>Địa chỉ · chất nghi ngờ · thời điểm</small><small>Tuổi, còn tỉnh không · triệu chứng</small><small>Đã sơ cứu gì, đã uống gì</small></div>
+              <div class="m-banner"><b>KHÔNG GÂY NÔN</b>Chất này gây bỏng hoặc sặc vào phổi nếu nôn ra.</div>
+              <div class="m-step"><span class="tick"></span><span>Đưa ra nơi thoáng khí, cởi quần áo dính hoá chất</span></div>
+              <div class="m-step"><span class="tick"></span><span>Rửa mắt / da dưới vòi nước 15 phút</span></div>
+              <div class="m-step"><span class="tick"></span><span>Không gây nôn, không cho uống sữa</span></div>
+              <div class="m-step"><span class="tick"></span><span>Giữ lại chai/lọ để đưa cho bác sĩ</span></div>
+              <div class="m-sect">TUYỆT ĐỐI TRÁNH</div>
+              <div class="m-step m-step--danger"><span class="x">✕</span><span>Không gây nôn</span></div>
+              <div class="m-step m-step--danger"><span class="x">✕</span><span>Không trung hoà bằng acid/kiềm</span></div>
+            </div></div>
+          <figcaption><b>Sơ cứu theo chất</b>Banner đỏ chặn gây nôn với acid, kiềm, dung môi.</figcaption>
+        </figure>
+
+        <figure class="ph-shot ph-shot--mock">
+          <div class="mini"><div class="mini__bar"><span>9:41</span><span class="mini__sig">▮▮▮</span></div>
+            <div class="mini__body">
+              <div class="m-appbar"><span class="m-back">✕</span><b>Đang sơ cứu</b></div>
+              <div><h4 class="m-title">Cloramin B</h4><div class="m-sub">Đã làm 0/6 bước · bắt đầu 21:14</div></div>
+              <div class="m-progress"><i></i></div>
+              <div class="m-step"><span class="tick"></span><span>1. Súc miệng nước sạch</span></div>
+              <div class="m-step"><span class="tick"></span><span>2. Rửa mắt 15 phút<i class="m-chip">⏱ Bấm giờ 15 phút</i></span></div>
+              <div class="m-step"><span class="tick"></span><span>3. Không gây nôn</span></div>
+              <div class="m-step"><span class="tick"></span><span>4. Gọi 115 nếu khó thở</span></div>
+              <div class="m-step"><span class="tick"></span><span>5. Giữ lại chai/lọ đã dùng</span></div>
+              <div class="m-step"><span class="tick"></span><span>6. Theo dõi triệu chứng 30 phút</span></div>
+              <div class="m-note">Thoát giữa chừng vẫn lưu ca vào lịch sử.<b>Đang nguy kịch: gọi 115 trước.</b></div>
+              <div class="m-btn m-btn--ghost">Báo người thân (SMS soạn sẵn)</div>
+              <div class="m-btn m-btn--pin">Hoàn tất và lưu ca</div>
+            </div></div>
+          <figcaption><b>Đang sơ cứu</b>Checklist từng bước, chặn thoát nhầm, tự lưu ca.</figcaption>
+        </figure>
+
+        <figure class="ph-shot ph-shot--mock">
+          <div class="mini"><div class="mini__bar"><span>9:41</span><span class="mini__sig">▮▮▮</span></div>
+            <div class="mini__body mini__body--center">
+              <div class="m-appbar"><span class="m-back">‹</span><b>Đồng hồ sơ cứu</b></div>
+              <div class="m-ring">
+                <svg viewBox="0 0 100 100" aria-hidden="true">
+                  <circle cx="50" cy="50" r="44" fill="none" stroke="#EEF0F3" stroke-width="7"></circle>
+                  <circle cx="50" cy="50" r="44" fill="none" stroke="#1F5FA8" stroke-width="7" stroke-linecap="round" stroke-dasharray="276" stroke-dashoffset="18"></circle>
+                </svg>
+                <span class="t">15:00</span>
+              </div>
+              <div class="m-sub m-center">còn lại</div>
+              <div class="m-btns"><span class="m-btn m-btn--ghost">Tạm dừng</span><span class="m-btn">Kết thúc</span></div>
+            </div></div>
+          <figcaption><b>Đồng hồ 15 phút</b>Rung nhắc mỗi phút, giữ sáng màn hình.</figcaption>
+        </figure>
+
+        <figure class="ph-shot ph-shot--mock">
+          <div class="mini"><div class="mini__bar"><span>9:41</span><span class="mini__sig">▮▮▮</span></div>
+            <div class="mini__body">
+              <div class="m-appbar"><span class="m-back">‹</span><b>Danh bạ khẩn cấp</b></div>
+              <div class="m-field">Tìm tên hoặc số…</div>
+              <div class="m-sub">Khi 115 quá tải, gọi trung tâm chống độc gần nhất.</div>
+              <div class="m-sect">CẤP CỨU &amp; CHỐNG ĐỘC</div>
+              <div class="m-row"><span><b>Cấp cứu 115</b><small>Toàn quốc · 24/7</small></span><span class="m-call">Gọi</span></div>
+              <div class="m-row"><span><b>Chống độc Bạch Mai</b><small>Hà Nội · 0243 869 3731</small></span><span class="m-call">Gọi</span></div>
+              <div class="m-row"><span><b>BV Chợ Rẫy</b><small>TP.HCM · 028 3855 4137</small></span><span class="m-call">Gọi</span></div>
+              <div class="m-row"><span><b>BV TW Cần Thơ</b><small>Cần Thơ · 0292 382 1287</small></span><span class="m-call">Gọi</span></div>
+              <div class="m-sect">NGƯỜI THÂN</div>
+              <div class="m-sub">Chưa có ai. Thêm số để gọi nhanh khi cần.</div>
+              <div class="m-card m-card--dash"><span class="m-ico">＋</span><span><b>Thêm người thân</b><small>Lưu trên máy, không gửi đi đâu</small></span></div>
+              <div class="m-note">Số bệnh viện có thể thay đổi. Danh bạ này là thông tin tham khảo.<b>Nguy hiểm: gọi 115 ngay.</b></div>
+            </div></div>
+          <figcaption><b>Danh bạ khẩn cấp</b>115 + trung tâm chống độc, mỗi số có nguồn.</figcaption>
+        </figure>
+
+        <div class="ph-rail__end">
+          Còn lại: tra cứu 44 chất, khai triệu chứng, lịch sử ca và xuất phiếu PDF đưa bác sĩ — tất cả trong cùng một app.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4 · CAPABILITY -->
+  <section class="ph-section" data-sc-act="flow" data-sc-drift="#F7F3EC">
+    <div class="ph-wrap sc-stack" data-sc-in data-sc-stagger="60">
+      <h2>Thiết kế cho lúc tay đang run.</h2>
+      <p class="ph-sub">
+        Không có menu nhiều tầng, không có form dài. Mọi thứ quan trọng nằm trong một
+        tầm ngón tay, chữ đủ lớn, và không phụ thuộc vào kết nối mạng.
+      </p>
+
+      <div class="ph-grid">
+        <article class="ph-cell ph-cell--accent">
+          <div class="ph-cell__num">01</div>
+          <h3>Gọi 115 một chạm</h3>
+          <p>Từ màn hình chính, từ widget, hay từ tile trong thanh thông báo. Không hỏi lại, không xác nhận.</p>
+        </article>
+        <article class="ph-cell">
+          <div class="ph-cell__num">02</div>
+          <h3>Chặn gây nôn</h3>
+          <p>Acid, kiềm, xăng dầu, dung môi, chất tẩy: banner đỏ "KHÔNG GÂY NÔN" nằm trên mọi bước sơ cứu.</p>
+        </article>
+        <article class="ph-cell">
+          <div class="ph-cell__num">03</div>
+          <h3>Đính ảnh làm bằng chứng</h3>
+          <p>Chụp chai thuốc, lá cây, vết bỏng. Ảnh đi kèm ca bệnh và nằm trong phiếu PDF.</p>
+        </article>
+        <article class="ph-cell">
+          <div class="ph-cell__num">04</div>
+          <h3>Phiếu PDF cho bác sĩ</h3>
+          <p>Tóm tắt chất nghi ngờ, thời điểm, triệu chứng, đã sơ cứu gì — in hoặc gửi Zalo trong 10 giây.</p>
+        </article>
+        <article class="ph-cell">
+          <div class="ph-cell__num">05</div>
+          <h3>SMS người thân</h3>
+          <p>Tin nhắn soạn sẵn, gửi bằng sóng điện thoại — không cần internet, không tự gửi.</p>
+        </article>
+        <article class="ph-cell">
+          <div class="ph-cell__num">06</div>
+          <h3>Chạy offline hoàn toàn</h3>
+          <p>Dữ liệu chất độc nằm trong máy. Mất mạng, mất 4G, vẫn tra và vẫn sơ cứu được.</p>
+        </article>
+      </div>
+
+      <div class="ph-stats">
+        <div class="ph-stat"><b data-sc-count="0 44">44</b><span>chất độc, 12 nhóm, mỗi chất có nguồn</span></div>
+        <div class="ph-stat"><b data-sc-count="0 76">76</b><span>test tự động cho logic sơ cứu và dữ liệu</span></div>
+        <div class="ph-stat"><b data-sc-count="0 15">15</b><span>phút rửa mắt/da, có đồng hồ và rung nhắc</span></div>
+        <div class="ph-stat"><b data-sc-count="0 0">0đ</b><span>chi phí dữ liệu khi dùng ngoại tuyến</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5 · SIGNATURE -->
+  <section data-sc-act="pin" data-sc-span="4" data-sc-drift="#F3F0EA" id="dong-ho">
+    <div data-sc-stage class="ph-timer-stage">
+      <div class="ph-timer">
+        <div class="ph-timer__copy">
+          <h2>Rửa mắt 15 phút. Đừng đếm bằng cảm giác.</h2>
+          <p>
+            Với hoá chất bắn vào mắt hoặc da, việc duy nhất đúng là rửa liên tục —
+            và hầu như ai cũng dừng sớm vì tưởng đã đủ. App giữ đồng hồ thay bạn:
+            rung mỗi phút, màn hình không tắt, kết thúc mới thôi.
+          </p>
+          <ul class="ph-timer__steps">
+            <li>Chọn chất độc, mở bước "Đang sơ cứu"</li>
+            <li>Bấm giờ ở bước rửa mắt / rửa da</li>
+            <li>Điện thoại rung nhắc từng phút, giữ sáng màn hình</li>
+          </ul>
+        </div>
+
+        <div class="ph-dial" id="ph-dial">
+          <svg viewBox="0 0 260 260" aria-hidden="true">
+            <circle class="ph-dial__track" cx="130" cy="130" r="118"></circle>
+            <circle class="ph-dial__bar" cx="130" cy="130" r="118"></circle>
+          </svg>
+          <div class="ph-dial__read">
+            <div class="ph-dial__time" id="ph-time">15:00</div>
+            <div class="ph-dial__label">còn lại</div>
+            <div class="ph-dial__done">GỌI 115 NẾU KHÓ THỞ</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6 · LIVE WEB DEMO (close) -->
+  <section class="ph-section ph-download" data-sc-act="flow" data-sc-drift="#FBFAF7" id="tai">
+    <div class="ph-wrap sc-stack" data-sc-in data-sc-stagger="70">
+      <h2>Dùng thử ngay trên trình duyệt.</h2>
+      <p class="ph-sub">
+        Đây là chính ứng dụng, chạy trong khung bên dưới — không cần cài, không cần
+        tài khoản. Bản Android và iOS sẽ phát hành sau.
+      </p>
+
+      <div class="ph-embed">
+        <iframe src="app/" title="PoisonHelp — bản web dùng thử" loading="lazy"></iframe>
+      </div>
+
+      <div class="ph-embed__actions">
+        <a class="ph-btn ph-btn--primary" href="app/" target="_blank" rel="noopener">
+          Mở toàn màn hình
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 4h6v6M20 4l-8 8M10 20H4v-6M4 20l8-8"/></svg>
+        </a>
+        <span class="ph-embed__note">
+          Chạy tốt nhất trên Chrome/Edge. Trên máy tính, nút gọi 115 không mở được
+          tổng đài — dùng điện thoại khi cần gọi thật.
+        </span>
+      </div>
+
+      <div class="ph-platforms" style="margin-top:3.4rem">
+        <article class="ph-card ph-card--live">
+          <div class="ph-card__head">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.6 9.5l1.5-2.6a.4.4 0 10-.7-.4l-1.5 2.6a9.6 9.6 0 00-8.8 0L6.6 6.5a.4.4 0 10-.7.4l1.5 2.6A8.2 8.2 0 003 16h18a8.2 8.2 0 00-3.4-6.5zM7.5 13.6a.9.9 0 110-1.8.9.9 0 010 1.8zm9 0a.9.9 0 110-1.8.9.9 0 010 1.8z"/></svg>
+            <h3>Android <span class="ph-badge">Sẵn sàng</span></h3>
+          </div>
+          <p>APK 58,5 MB · Android 7.0 trở lên · dữ liệu nằm trên máy, dùng được khi không có mạng.</p>
+          <a class="ph-btn ph-btn--primary" href="download/poisonhelp-2.1.apk" download>
+            Tải APK
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 4v11m0 0l-4-4m4 4l4-4M5 19h14"/></svg>
+          </a>
+          <div class="ph-card__note">
+            Cài xong: bật "Cài từ nguồn không xác định" khi máy hỏi.
+          </div>
+        </article>
+
+        <article class="ph-card">
+          <div class="ph-card__head">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 12.9c0-2.4 2-3.6 2.1-3.6-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.6.9-.7 0-1.9-.9-3.1-.9-1.6 0-3.1.9-3.9 2.4-1.7 2.9-.4 7.2 1.2 9.6.8 1.2 1.8 2.4 3 2.4 1.2 0 1.7-.8 3.1-.8s1.9.8 3.1.8c1.3 0 2.1-1.2 2.9-2.4.9-1.3 1.3-2.6 1.3-2.7-.1 0-2.6-1-2.6-3.8zM14.3 5.5c.7-.8 1.1-1.9 1-3-1 0-2.2.6-2.9 1.4-.6.7-1.2 1.9-1 3 1.1.1 2.2-.6 2.9-1.4z"/></svg>
+            <h3>iOS <span class="ph-badge ph-badge--soon">Đang trong quá trình phát triển</span></h3>
+          </div>
+          <p>Bản iOS cần macOS/Xcode để ký và phát hành. Hiện chưa có bản cài — sẽ cập nhật tại đây.</p>
+          <span class="ph-btn ph-btn--ghost" aria-disabled="true">Chưa phát hành</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<script src="scrollcraft.js"></script>
+<script>ScrollCraft.mount(document.body);</script>
+<script>
+  (function () {
+    var act = document.querySelector('#dong-ho');
+    var dial = document.getElementById('ph-dial');
+    var timeEl = document.getElementById('ph-time');
+    if (!act || !dial || !timeEl) return;
+
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reduce) { timeEl.textContent = '15:00'; return; }
+
+    var last = -1;
+    function pad(n) { return n < 10 ? '0' + n : '' + n; }
+
+    function frame() {
+      var raw = getComputedStyle(act).getPropertyValue('--sc-p');
+      var p = parseFloat(raw) || 0;
+      if (p < 0) p = 0;
+      if (p > 1) p = 1;
+      if (Math.abs(p - last) > 0.0008) {
+        last = p;
+        var total = 15 * 60;
+        var left = Math.round(total * (1 - p));
+        timeEl.textContent = pad(Math.floor(left / 60)) + ':' + pad(left % 60);
+        dial.classList.toggle('is-done', p >= 0.94);
+      }
+      requestAnimationFrame(frame);
+    }
+    requestAnimationFrame(frame);
+  })();
+
+</script>
+</body>
+</html>
