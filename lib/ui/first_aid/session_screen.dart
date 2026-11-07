@@ -75,6 +75,7 @@ class _FirstAidSessionScreenState extends State<FirstAidSessionScreen> {
     );
     if (done == true && mounted) {
       setState(() => _session.doneIndexes.add(index));
+      context.read<HistoryService>().addEvent('Xong: ${step.text}');
     }
   }
 
@@ -226,7 +227,15 @@ class _FirstAidSessionScreenState extends State<FirstAidSessionScreen> {
           children: [
             InkWell(
               borderRadius: BorderRadius.circular(AppRadius.card),
-              onTap: () => setState(() => _session.toggle(index)),
+              onTap: () {
+                final step = _session.steps[index];
+                setState(() => _session.toggle(index));
+                if (_session.doneIndexes.contains(index)) {
+                  context.read<HistoryService>().addEvent(
+                        'Xong: ${step.text}',
+                      );
+                }
+              },
               child: Padding(
                 padding: const EdgeInsets.fromLTRB(12, 12, 12, 12),
                 child: Row(

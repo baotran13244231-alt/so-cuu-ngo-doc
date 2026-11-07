@@ -56,6 +56,35 @@ class HistoryService extends ChangeNotifier {
   }
 
 
+  /// Ghi một mốc vào ca gần nhất (dùng cho phiếu in/QR). Bỏ qua nếu chưa có ca.
+  Future<void> addEvent(String label) async {
+    if (_cases.isEmpty) return;
+    final c = _cases.first;
+    final ev = CaseEvent(at: DateTime.now(), label: label);
+    _cases[0] = c.copyWith(timeline: [...c.timeline, ev]);
+    notifyListeners();
+    try {
+      final prefs = await SharedPreferences.getInstance();
+      await prefs.setStringList(_key, _encode());
+    } catch (_) {}
+  }
+
+  /// Ghi mốc vào một ca cụ thể. Trả về true nếu tìm thấy.
+  Future<bool> addEventTo(String id, String label) async {
+    final i = _cases.indexWhere((c) => c.id == id);
+    if (i < 0) return false;
+    final c = _cases[i];
+    _cases[i] = c.copyWith(
+      timeline: [...c.timeline, CaseEvent(at: DateTime.now(), label: label)],
+    );
+    notifyListeners();
+    try {
+      final prefs = await SharedPreferences.getInstance();
+      await prefs.setStringList(_key, _encode());
+    } catch (_) {}
+    return true;
+  }
+
   Future<void> remove(String id) async {
     _cases.removeWhere((c) => c.id == id);
     notifyListeners();

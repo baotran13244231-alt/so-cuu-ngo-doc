@@ -3,6 +3,7 @@ import 'package:url_launcher/url_launcher.dart';
 
 import '../data/models.dart';
 import '../logic/contraindication.dart';
+import 'widgets/golden_window_block.dart';
 import '../widgets/no_vomit_banner.dart';
 import '../widgets/disclaimer_banner.dart';
 import 'emergency_screen.dart';
@@ -179,6 +180,7 @@ class LibraryDetailScreen extends StatelessWidget {
               ],
             ),
           ),
+          GoldenWindowBlock(toxinId: toxin.id),
           if (noInduceVomitingReason(toxin) != null)
             NoVomitBanner(reason: noInduceVomitingReason(toxin)!),
           _Section(

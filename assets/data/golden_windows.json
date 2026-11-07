@@ -1,0 +1,46 @@
+{
+  "_schema": 1,
+  "_ghi_chu": "Ngưỡng 'thời gian vàng' theo chất. CHỈ hiện đồng hồ khi windowHours là số VÀ approved = true. Số phải có nguồn; approvedAt quá 12 tháng → app cảnh báo cần xác minh lại.",
+  "items": [
+    {
+      "poisonId": "paracetamol",
+      "windowHours": 8,
+      "antidote": "N-acetylcystein (NAC)",
+      "note": "NAC gần như 100% hiệu quả nếu bắt đầu trong 8 giờ đầu sau khi uống quá liều.",
+      "source": "NHSAAA — Treatment of Paracetamol Overdose; Scottish ICP Paracetamol 0-8h",
+      "sourceUrl": "https://aaamedicines.org.uk/guidelines/drug-overdose-and-toxicity/treatment-of-paracetamol-overdose/",
+      "approved": true,
+      "approvedAt": "2026-11-07"
+    },
+    {
+      "poisonId": "methanol",
+      "windowHours": null,
+      "antidote": "Fomepizole (hoặc ethanol), lọc máu",
+      "note": "Càng sớm càng tốt — thuốc chặn chuyển hoá chỉ hiệu quả trước khi toan chuyển hoá nặng. Không có mốc giờ cố định.",
+      "source": "StatPearls — Methanol Toxicity (NCBI Bookshelf)",
+      "sourceUrl": "https://www.ncbi.nlm.nih.gov/books/NBK482121/",
+      "approved": true,
+      "approvedAt": "2026-11-07"
+    },
+    {
+      "poisonId": "ethylene-glycol",
+      "windowHours": null,
+      "antidote": "Fomepizole (hoặc ethanol), lọc máu",
+      "note": "Dùng thuốc chặn alcohol dehydrogenase càng sớm càng tốt, trước khi toan chuyển hoá xuất hiện.",
+      "source": "CDC NIOSH — Ethylene Glycol: Systemic Agent",
+      "sourceUrl": "https://www.cdc.gov/niosh/ershdb/EmergencyResponseCard_29750031.html",
+      "approved": true,
+      "approvedAt": "2026-11-07"
+    },
+    {
+      "poisonId": "phospho-huu-co",
+      "windowHours": null,
+      "antidote": "Atropin + pralidoxim (do bác sĩ chỉ định)",
+      "note": "Không có mốc giờ cố định; atropin phải đủ liều theo đáp ứng lâm sàng. Đến viện ngay.",
+      "source": "Chưa gắn nguồn riêng — đang chờ đội wiki bổ sung",
+      "sourceUrl": "",
+      "approved": false,
+      "approvedAt": ""
+    }
+  ]
+}

@@ -8,6 +8,7 @@ import 'emergency_contacts_screen.dart';
 import 'emergency_screen.dart';
 import 'history_screen.dart';
 import 'library_screen.dart';
+import 'rescue_pack_screen.dart';
 import 'settings_screen.dart';
 import 'theme.dart';
 import 'widgets/wiki_update_tile.dart';
@@ -94,6 +95,8 @@ class _HomeScreenState extends State<HomeScreen> {
         _header(),
         const SizedBox(height: 18),
         _hero115(),
+        const SizedBox(height: 10),
+        _rescuePackButton(),
         const WikiUpdateChip(),
         const SectionLabel('Bạn đang cần gì?'),
         _bigCard(
@@ -578,6 +581,25 @@ class _HomeScreenState extends State<HomeScreen> {
         ),
         const Icon(Icons.shield_outlined, color: AppColors.ink2, size: 26),
       ],
+    );
+  }
+
+  Widget _rescuePackButton() {
+    return OutlinedButton.icon(
+      onPressed: () => Navigator.push(
+        context,
+        MaterialPageRoute(builder: (_) => const RescuePackScreen()),
+      ),
+      style: OutlinedButton.styleFrom(
+        minimumSize: const Size.fromHeight(52),
+        foregroundColor: AppColors.ink,
+        side: const BorderSide(color: AppColors.line),
+        shape: RoundedRectangleBorder(
+          borderRadius: BorderRadius.circular(AppRadius.button),
+        ),
+      ),
+      icon: const Icon(Icons.health_and_safety_outlined, size: 19),
+      label: const Text('Cứu hộ khẩn cấp — gửi vị trí, đọc to'),
     );
   }
 

@@ -128,6 +128,22 @@ class TriageResult {
 }
 
 /// Một ca phơi nhiễm đã ghi lại trong lịch sử máy (M6).
+/// Một mốc trong ca: 'Nôn', 'Khó thở', 'Gọi 115', 'Đã rửa mắt 15 phút'…
+class CaseEvent {
+  final DateTime at;
+  final String label;
+
+  const CaseEvent({required this.at, required this.label});
+
+  factory CaseEvent.fromJson(Map<String, dynamic> j) => CaseEvent(
+        at: DateTime.tryParse(j['at'] as String? ?? '') ?? DateTime.now(),
+        label: j['label'] as String? ?? '',
+      );
+
+  Map<String, dynamic> toJson() =>
+      {'at': at.toIso8601String(), 'label': label};
+}
+
 class ExposureCase {
   final String id;
   final DateTime created;
@@ -148,6 +164,9 @@ class ExposureCase {
 
   final String notes;
 
+  /// Diễn biến theo giờ — dùng cho phiếu in và QR cho bác sĩ.
+  final List<CaseEvent> timeline;
+
   const ExposureCase({
     required this.id,
     required this.created,
@@ -158,7 +177,21 @@ class ExposureCase {
     this.firstAidDone = const [],
     this.images = const [],
     this.notes = '',
+    this.timeline = const [],
   });
+
+  ExposureCase copyWith({List<CaseEvent>? timeline, String? notes}) => ExposureCase(
+        id: id,
+        created: created,
+        toxinId: toxinId,
+        toxinName: toxinName,
+        summary: summary,
+        symptoms: symptoms,
+        firstAidDone: firstAidDone,
+        images: images,
+        notes: notes ?? this.notes,
+        timeline: timeline ?? this.timeline,
+      );
 
   /// Parse dung sai: ca lưu từ bản cũ (chỉ 4 trường) vẫn đọc được.
   factory ExposureCase.fromJson(Map<String, dynamic> j) {
@@ -175,6 +208,11 @@ class ExposureCase {
       firstAidDone: strList(j['firstAidDone']),
       images: strList(j['images']),
       notes: j['notes'] as String? ?? '',
+      timeline: List<CaseEvent>.unmodifiable(
+        (j['timeline'] is List ? j['timeline'] as List : const [])
+            .whereType<Map>()
+            .map((e) => CaseEvent.fromJson(Map<String, dynamic>.from(e))),
+      ),
     );
   }
 
@@ -188,5 +226,6 @@ class ExposureCase {
         'firstAidDone': firstAidDone,
         'images': images,
         'notes': notes,
+        'timeline': [for (final e in timeline) e.toJson()],
       };
 }

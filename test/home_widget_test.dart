@@ -27,6 +27,9 @@ void main() {
     expect(find.text('KHAI TRIỆU CHỨNG'), findsOneWidget);
     expect(find.text('TRA CỨU CHẤT ĐỘC'), findsOneWidget);
     expect(find.byIcon(Icons.emergency), findsOneWidget);
+    // Danh sách cuộn: các mục dưới có thể chưa được dựng ở màn nhỏ.
+    await tester.scrollUntilVisible(find.text('Lịch sử'), 200,
+        scrollable: find.byType(Scrollable).first);
     expect(find.text('Lịch sử'), findsOneWidget);
     expect(find.text('Cài đặt'), findsOneWidget);
   });
