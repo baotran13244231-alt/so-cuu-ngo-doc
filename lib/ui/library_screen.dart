@@ -18,6 +18,7 @@ class LibraryScreen extends StatefulWidget {
 
 class _LibraryScreenState extends State<LibraryScreen> {
   final _q = TextEditingController();
+  String? _cat;
 
   @override
   void dispose() {
@@ -25,10 +26,49 @@ class _LibraryScreenState extends State<LibraryScreen> {
     super.dispose();
   }
 
+  Widget _chip(String label, bool active, VoidCallback onTap) {
+    return Padding(
+      padding: const EdgeInsets.only(right: 8),
+      child: InkWell(
+        borderRadius: BorderRadius.circular(AppRadius.pill),
+        onTap: onTap,
+        child: Container(
+          padding: const EdgeInsets.symmetric(horizontal: 13, vertical: 8),
+          decoration: BoxDecoration(
+            color: active ? AppColors.teal : AppColors.neutral,
+            borderRadius: BorderRadius.circular(AppRadius.pill),
+          ),
+          child: ConstrainedBox(
+            constraints: const BoxConstraints(maxWidth: 190),
+            child: Text(
+            label,
+            maxLines: 1,
+            overflow: TextOverflow.ellipsis,
+            style: TextStyle(
+              fontSize: 12.5,
+              fontWeight: FontWeight.w600,
+              color: active ? Colors.white : AppColors.ink2,
+            ),
+          ),
+          ),
+        ),
+      ),
+    );
+  }
+
   @override
   Widget build(BuildContext context) {
     final repo = context.watch<PoisonRepo>();
-    final list = repo.search(_q.text);
+    var list = repo.search(_q.text);
+    // Danh mục nhiều chất nhất lên chip lọc (tối đa 6 + "Tất cả").
+    final counts = <String, int>{};
+    for (final t in list) {
+      counts[t.category] = (counts[t.category] ?? 0) + 1;
+    }
+    final topCats = counts.entries.toList()
+      ..sort((a, b) => b.value.compareTo(a.value));
+    final chips = topCats.take(6).map((e) => e.key).toList();
+    if (_cat != null) list = list.where((t) => t.category == _cat).toList();
     final groups = <String, List<Toxin>>{};
     for (final t in list) {
       groups.putIfAbsent(t.category, () => []).add(t);
@@ -64,6 +104,20 @@ class _LibraryScreenState extends State<LibraryScreen> {
               ),
             ),
           ),
+          if (chips.isNotEmpty)
+            SizedBox(
+              height: 42,
+              child: ListView(
+                scrollDirection: Axis.horizontal,
+                padding: const EdgeInsets.symmetric(horizontal: AppSpace.screen),
+                children: [
+                  _chip('Tất cả', _cat == null, () => setState(() => _cat = null)),
+                  for (final c in chips)
+                    _chip(c.replaceFirst('Ngộ độc ', ''), _cat == c,
+                        () => setState(() => _cat = c)),
+                ],
+              ),
+            ),
           Expanded(
             child: !repo.loaded
                 ? const Center(child: CircularProgressIndicator())

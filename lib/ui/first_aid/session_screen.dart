@@ -9,6 +9,7 @@ import '../../data/history_service.dart';
 import '../../data/models.dart';
 import '../../logic/first_aid_session.dart';
 import '../../logic/guardian_sms.dart';
+import '../../logic/voice_guide.dart';
 import '../emergency_contacts_screen.dart';
 import '../theme.dart';
 import 'countdown_screen.dart';
@@ -26,7 +27,29 @@ class FirstAidSessionScreen extends StatefulWidget {
 
 class _FirstAidSessionScreenState extends State<FirstAidSessionScreen> {
   late final FirstAidSession _session = FirstAidSession(widget.toxin);
+  final VoiceGuide _voice = VoiceGuide();
   bool _saved = false;
+
+  @override
+  void initState() {
+    super.initState();
+    _voice.init().then((_) {
+      // Ngộ độc cấp: tự đọc bước đầu để người run tay/ngất vẫn nghe được.
+      if (mounted && _voice.autoOn) _voice.speak(buildVoiceScript(widget.toxin, step: 0));
+    });
+  }
+
+  @override
+  void dispose() {
+    _voice.dispose();
+    super.dispose();
+  }
+
+  void _onStepChanged(int index) {
+    if (_voice.autoOn) {
+      _voice.speak(buildVoiceScript(widget.toxin, step: index));
+    }
+  }
 
   Future<void> _saveIfNeeded() async {
     if (_saved) return;
@@ -132,6 +155,86 @@ class _FirstAidSessionScreenState extends State<FirstAidSessionScreen> {
     }
   }
 
+  Widget _voiceBar() {
+    return ListenableBuilder(
+      listenable: _voice,
+      builder: (context, _) {
+        final speaking = _voice.speaking;
+        return Container(
+          padding: const EdgeInsets.fromLTRB(14, 12, 14, 12),
+          decoration: BoxDecoration(
+            color: AppColors.tealBg,
+            borderRadius: BorderRadius.circular(AppRadius.card),
+            border: Border.all(color: AppColors.teal.withValues(alpha: 0.35)),
+          ),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Row(
+                children: [
+                  Icon(speaking ? Icons.graphic_eq : Icons.volume_up_outlined,
+                      size: 18, color: AppColors.tealDark),
+                  const SizedBox(width: 8),
+                  Expanded(
+                    child: Text(
+                      speaking ? 'Đang đọc to hướng dẫn' : 'Đọc to hướng dẫn',
+                      style: const TextStyle(
+                          fontSize: 14.5,
+                          fontWeight: FontWeight.w700,
+                          color: AppColors.tealDark),
+                    ),
+                  ),
+                  Switch(
+                    value: _voice.autoOn,
+                    onChanged: (v) => _voice.setAuto(v),
+                  ),
+                ],
+              ),
+              const SizedBox(height: 2),
+              Text(
+                _voice.autoOn
+                    ? 'Tự đọc mỗi bước — dùng khi tay run hoặc sắp ngất.'
+                    : 'Đã tắt tự đọc. Bấm "Đọc" để nghe từng bước.',
+                style: const TextStyle(fontSize: 12, color: AppColors.ink2),
+              ),
+              const SizedBox(height: 8),
+              Row(
+                children: [
+                  Expanded(
+                    child: OutlinedButton.icon(
+                      onPressed: () {
+                        final i = _session.doneIndexes.isEmpty
+                            ? 0
+                            : (_session.doneIndexes.reduce((a, b) => a > b ? a : b) + 1)
+                                .clamp(0, _session.steps.length - 1);
+                        _voice.speak(buildVoiceScript(widget.toxin, step: i));
+                      },
+                      icon: const Icon(Icons.play_arrow, size: 18),
+                      label: const Text('Đọc bước'),
+                    ),
+                  ),
+                  const SizedBox(width: 8),
+                  OutlinedButton.icon(
+                    onPressed: () => _voice.repeat(),
+                    icon: const Icon(Icons.replay, size: 17),
+                    label: const Text('Lặp lại'),
+                  ),
+                  const SizedBox(width: 8),
+                  IconButton(
+                    tooltip: _voice.rate < 0.4 ? 'Đọc chậm' : 'Đọc thường',
+                    onPressed: () => _voice.setRate(_voice.rate < 0.4 ? 0.45 : 0.3),
+                    icon: Icon(_voice.rate < 0.4 ? Icons.speed : Icons.slow_motion_video,
+                        size: 20),
+                  ),
+                ],
+              ),
+            ],
+          ),
+        );
+      },
+    );
+  }
+
   @override
   Widget build(BuildContext context) {
     final steps = _session.steps;
@@ -180,7 +283,9 @@ class _FirstAidSessionScreenState extends State<FirstAidSessionScreen> {
                 color: AppColors.safe,
               ),
             ),
-            const SizedBox(height: 18),
+            const SizedBox(height: 14),
+            _voiceBar(),
+            const SizedBox(height: 14),
             for (var i = 0; i < steps.length; i++) _stepTile(steps[i], i),
             const SizedBox(height: 18),
             OutlinedButton.icon(
@@ -234,6 +339,7 @@ class _FirstAidSessionScreenState extends State<FirstAidSessionScreen> {
                   context.read<HistoryService>().addEvent(
                         'Xong: ${step.text}',
                       );
+                  _onStepChanged(index);
                 }
               },
               child: Padding(

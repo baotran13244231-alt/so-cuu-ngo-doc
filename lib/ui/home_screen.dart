@@ -5,6 +5,7 @@ import 'package:url_launcher/url_launcher.dart';
 import '../data/poison_repo.dart';
 import 'emergency_contacts_screen.dart';
 import 'history_screen.dart';
+import 'knowledge_screen.dart';
 import 'library_screen.dart';
 import 'rescue_pack_screen.dart';
 import 'settings_screen.dart';
@@ -101,6 +102,8 @@ class _HomeScreenState extends State<HomeScreen> {
           ],
           ),
         ),
+        const SizedBox(height: 12),
+        _knowledgeRow(),
         const SizedBox(height: 22),
         const _Eyebrow('ĐIỀU CẦN NHỚ'),
         const SizedBox(height: 8),
@@ -232,6 +235,32 @@ class _HomeScreenState extends State<HomeScreen> {
               alignment: Alignment.centerRight,
               child: Icon(Icons.north_east, size: 16, color: AppColors.ink),
             ),
+          ],
+        ),
+      ),
+    );
+  }
+
+  Widget _knowledgeRow() {
+    return InkWell(
+      borderRadius: BorderRadius.circular(AppRadius.button),
+      onTap: () => _go(const KnowledgeScreen()),
+      child: Container(
+        padding: const EdgeInsets.fromLTRB(14, 12, 12, 12),
+        decoration: BoxDecoration(
+          borderRadius: BorderRadius.circular(AppRadius.button),
+          border: Border.all(color: AppColors.line),
+        ),
+        child: Row(
+          children: const [
+            Icon(Icons.menu_book_outlined, size: 19, color: AppColors.ink),
+            SizedBox(width: 10),
+            Expanded(
+              child: Text('Kiến thức nền — xử trí chung, khử nhiễm, thuốc giải',
+                  maxLines: 2,
+                  style: TextStyle(fontSize: 14.5, height: 1.35)),
+            ),
+            Icon(Icons.chevron_right, size: 18, color: AppColors.chevron),
           ],
         ),
       ),

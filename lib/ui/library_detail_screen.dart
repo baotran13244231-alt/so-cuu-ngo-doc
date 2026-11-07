@@ -3,6 +3,7 @@ import 'package:url_launcher/url_launcher.dart';
 
 import '../data/models.dart';
 import '../logic/contraindication.dart';
+import '../logic/voice_guide.dart';
 import 'widgets/golden_window_block.dart';
 import '../widgets/no_vomit_banner.dart';
 import '../widgets/disclaimer_banner.dart';
@@ -180,6 +181,7 @@ class LibraryDetailScreen extends StatelessWidget {
               ],
             ),
           ),
+          _ListenButton(toxin: toxin),
           GoldenWindowBlock(toxinId: toxin.id),
           if (noInduceVomitingReason(toxin) != null)
             NoVomitBanner(reason: noInduceVomitingReason(toxin)!),
@@ -439,6 +441,49 @@ class _Section extends StatelessWidget {
                     ),
                   ),
           ],
+        ),
+      ),
+    );
+  }
+}
+
+
+/// Nút "Nghe hướng dẫn": đọc liền toàn bộ bước sơ cứu (dùng khi tay run, mắt mờ).
+class _ListenButton extends StatefulWidget {
+  final Toxin toxin;
+  const _ListenButton({required this.toxin});
+
+  @override
+  State<_ListenButton> createState() => _ListenButtonState();
+}
+
+class _ListenButtonState extends State<_ListenButton> {
+  final VoiceGuide _voice = VoiceGuide();
+
+  @override
+  void initState() {
+    super.initState();
+    _voice.init();
+  }
+
+  @override
+  void dispose() {
+    _voice.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return ListenableBuilder(
+      listenable: _voice,
+      builder: (context, _) => Padding(
+        padding: const EdgeInsets.fromLTRB(AppSpace.screen, 4, AppSpace.screen, 10),
+        child: OutlinedButton.icon(
+          onPressed: () => _voice.speaking
+              ? _voice.stop()
+              : _voice.speak(buildFullScript(widget.toxin)),
+          icon: Icon(_voice.speaking ? Icons.stop : Icons.volume_up_outlined, size: 18),
+          label: Text(_voice.speaking ? 'Dừng đọc' : 'Nghe hướng dẫn'),
         ),
       ),
     );
