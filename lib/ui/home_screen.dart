@@ -372,9 +372,9 @@ class _HomeScreenState extends State<HomeScreen> {
                     padding: EdgeInsets.fromLTRB(16, 14, 16, 14),
                     child: Row(
                       children: [
-                        const Icon(Icons.call, color: Colors.white, size: 20),
-                        const SizedBox(width: 10),
-                        const Expanded(
+                        Icon(Icons.call, color: Colors.white, size: 20),
+                        SizedBox(width: 10),
+                        Expanded(
                           child: Text('GỌI 115 NGAY',
                               maxLines: 1,
                               overflow: TextOverflow.ellipsis,

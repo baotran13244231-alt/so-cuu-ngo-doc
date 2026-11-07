@@ -31,7 +31,9 @@ class _RootShellState extends State<RootShell> {
     if (wide) return const HomeScreen();
 
     return Scaffold(
-      body: IndexedStack(
+      body: SafeArea(
+        bottom: false,
+        child: IndexedStack(
         index: _index,
         children: const [
           HomeScreen(embedded: true),
@@ -39,6 +41,7 @@ class _RootShellState extends State<RootShell> {
           ChatScreen(embedded: true),
           HistoryScreen(embedded: true),
         ],
+        ),
       ),
       bottomNavigationBar: Container(
         decoration: const BoxDecoration(
