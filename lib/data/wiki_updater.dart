@@ -18,7 +18,7 @@ const kWikiManifestUrl = String.fromEnvironment(
 );
 
 /// Phiên bản app, dùng để so `minAppVersion` của gói.
-const kAppVersion = '1.1.0';
+const kAppVersion = '1.2.0';
 
 enum WikiUpdateState {
   idle,

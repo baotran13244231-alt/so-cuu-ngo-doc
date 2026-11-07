@@ -11,12 +11,14 @@
         "thuốc trừ sâu clo hữu cơ"
       ],
       "description": "Nhóm thuốc trừ sâu clo hữu cơ kích thích hệ thần kinh; một số chất bền trong môi trường và tích lũy trong mô mỡ.",
+      "cause": "",
       "routes": [
         "da",
         "hohap",
         "anuong",
         "mat"
       ],
+      "symptoms": [],
       "earlySymptoms": [
         "buồn nôn",
         "nôn",
@@ -47,6 +49,7 @@
         "Chờ triệu chứng nặng mới đi viện"
       ],
       "antidote": "",
+      "diagnosis": "",
       "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
       "severity": "nang"
     },
@@ -61,12 +64,14 @@
         "hội chứng cholinergic"
       ],
       "description": "Nhóm thuốc trừ sâu ức chế acetylcholinesterase gây hội chứng cholinergic; dấu hiệu đặc trưng là tăng tiết và co đồng tử.",
+      "cause": "",
       "routes": [
         "da",
         "hohap",
         "anuong",
         "mat"
       ],
+      "symptoms": [],
       "earlySymptoms": [
         "tăng tiết nước bọt",
         "chảy nước mắt",
@@ -102,6 +107,7 @@
         "Chờ hết tăng tiết mới đưa đi viện"
       ],
       "antidote": "Atropin theo đáp ứng lâm sàng và oxime (ví dụ pralidoxime) do bác sĩ tại cơ sở y tế quyết định",
+      "diagnosis": "",
       "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
       "severity": "nguyhip"
     },
@@ -115,11 +121,13 @@
         "thuốc trừ sâu carbamat"
       ],
       "description": "Nhóm thuốc trừ sâu ức chế cholinesterase gây hội chứng cholinergic; diễn tiến và vai trò oxime khác phospho hữu cơ nên phải đánh giá từng chất.",
+      "cause": "",
       "routes": [
         "da",
         "hohap",
         "anuong"
       ],
+      "symptoms": [],
       "earlySymptoms": [
         "tăng tiết dịch",
         "co đồng tử",
@@ -147,6 +155,7 @@
         "Mặc định giống hệt phospho hữu cơ rồi chờ đợi"
       ],
       "antidote": "Atropin khi có hội chứng muscarin rõ theo chỉ định bác sĩ; oxime cân nhắc tùy hoạt chất",
+      "diagnosis": "",
       "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
       "severity": "nang"
     },
@@ -160,12 +169,14 @@
         "thuốc trừ sâu cartap"
       ],
       "description": "Nhóm thuốc bảo vệ thực vật gây biểu hiện thần kinh – cơ; không mặc định gây hội chứng ức chế cholinesterase.",
+      "cause": "",
       "routes": [
         "anuong",
         "hohap",
         "da",
         "mat"
       ],
+      "symptoms": [],
       "earlySymptoms": [
         "buồn nôn",
         "nôn",
@@ -199,6 +210,7 @@
         "Coi đây là ngộ độc ức chế cholinesterase điển hình"
       ],
       "antidote": "",
+      "diagnosis": "",
       "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
       "severity": "nang"
     },
@@ -214,11 +226,13 @@
         "bả chuột viên"
       ],
       "description": "Chế phẩm diệt sinh vật gây hại giải phóng khí phosphine khi gặp độ ẩm hoặc môi trường acid; gây độc tim mạch và nhiều cơ quan, nguy hiểm cả cho người cứu hộ.",
+      "cause": "",
       "routes": [
         "anuong",
         "hohap",
         "da"
       ],
+      "symptoms": [],
       "earlySymptoms": [
         "buồn nôn",
         "nôn",
@@ -260,6 +274,7 @@
         "Dựa vào mùi để loại trừ khí phosphine"
       ],
       "antidote": "",
+      "diagnosis": "",
       "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
       "severity": "nguyhip"
     },
@@ -273,11 +288,13 @@
         "bả chuột fluor"
       ],
       "description": "Hợp chất fluor hữu cơ từng dùng trong một số chế phẩm diệt chuột; độc tính rất cao, gây rối loạn chuyển hóa năng lượng, co giật và loạn nhịp.",
+      "cause": "",
       "routes": [
         "anuong",
         "hohap",
         "da"
       ],
+      "symptoms": [],
       "earlySymptoms": [
         "buồn nôn",
         "nôn",
@@ -312,6 +329,7 @@
         "Cho ăn uống khi đang co giật hoặc rối loạn ý thức"
       ],
       "antidote": "",
+      "diagnosis": "",
       "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
       "severity": "nguyhip"
     },
@@ -325,11 +343,13 @@
         "thuốc diệt chuột strychnin"
       ],
       "description": "Chất gây co cứng và co giật cơ toàn thân từng cơn; cơn dễ khởi phát khi bị kích thích bởi ánh sáng hoặc tiếng động.",
+      "cause": "",
       "routes": [
         "anuong",
         "hohap",
         "da"
       ],
+      "symptoms": [],
       "earlySymptoms": [
         "cứng hàm",
         "co cứng cơ lưng và các chi",
@@ -364,6 +384,7 @@
         "Kích thích bằng ánh sáng hoặc tiếng động mạnh"
       ],
       "antidote": "",
+      "diagnosis": "",
       "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
       "severity": "nguyhip"
     },
@@ -378,10 +399,12 @@
         "thuốc diệt chuột chống đông"
       ],
       "description": "Nhóm thuốc diệt chuột chống đông gây rối loạn đông máu; triệu chứng thường xuất hiện muộn, có thể sau vài ngày.",
+      "cause": "",
       "routes": [
         "anuong",
         "da"
       ],
+      "symptoms": [],
       "earlySymptoms": [
         "dễ bầm tím",
         "mảng xuất huyết dưới da",
@@ -416,6 +439,7 @@
         "Tự gây nôn"
       ],
       "antidote": "Vitamin K và chế phẩm máu tùy mức độ chảy máu do bác sĩ tại bệnh viện quyết định",
+      "diagnosis": "",
       "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
       "severity": "nang"
     },
@@ -429,11 +453,13 @@
         "chất diệt cỏ tiếp xúc"
       ],
       "description": "Hoạt chất diệt cỏ độc tính cao; gây tổn thương phổi tiến triển và xơ hóa phổi cùng tổn thương nhiều cơ quan, tiên lượng nặng.",
+      "cause": "",
       "routes": [
         "anuong",
         "hohap",
         "da"
       ],
+      "symptoms": [],
       "earlySymptoms": [
         "đau rát miệng họng",
         "loét niêm mạc",
@@ -469,6 +495,7 @@
         "Tự thở oxy nồng độ cao khi không có thiếu oxy"
       ],
       "antidote": "",
+      "diagnosis": "",
       "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
       "severity": "nguyhip"
     },
@@ -482,12 +509,14 @@
         "24D"
       ],
       "description": "Nhóm thuốc diệt cỏ phenoxy gồm 2,4-D và 2,4,5-T; gây kích ứng da, nuốt phải gây triệu chứng tiêu hóa và thần kinh.",
+      "cause": "",
       "routes": [
         "da",
         "mat",
         "anuong",
         "hohap"
       ],
+      "symptoms": [],
       "earlySymptoms": [
         "kích ứng da",
         "nôn",
@@ -516,43 +545,7 @@
         "Tự cho than hoạt"
       ],
       "antidote": "",
-      "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
-      "severity": "nang"
-    },
-    {
-      "id": "dioxin",
-      "name": "Dioxin",
-      "category": "Thuốc BVTV & diệt chuột",
-      "aliases": [
-        "TCDD",
-        "chất da cam",
-        "dioxin trong thuốc diệt cỏ"
-      ],
-      "description": "Chất bền tan trong lipid và tích lũy trong cơ thể; gây đột biến và ung thư, tác hại môi trường kéo dài.",
-      "routes": [
-        "da",
-        "anuong",
-        "hohap"
-      ],
-      "earlySymptoms": [],
-      "severeSymptoms": [
-        "đột biến",
-        "ung thư"
-      ],
-      "firstAid": [
-        "Cởi bỏ quần áo nhiễm bẩn",
-        "Rửa da và mắt bằng nhiều nước sạch",
-        "Tránh để người khác tiếp xúc thứ cấp với quần áo nhiễm",
-        "Không gây nôn nếu đã nuốt phải",
-        "Không tự rửa dạ dày hoặc cho than hoạt",
-        "Liên hệ cấp cứu hoặc trung tâm chống độc"
-      ],
-      "avoid": [
-        "Gây nôn",
-        "Tự rửa dạ dày",
-        "Tự cho than hoạt"
-      ],
-      "antidote": "",
+      "diagnosis": "",
       "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
       "severity": "nang"
     },
@@ -566,11 +559,13 @@
         "thuốc diệt cỏ gây sốt"
       ],
       "description": "Thuốc diệt cỏ gây vã mồ hôi, khát và tim yếu; trường hợp nặng có sốt cao, khó thở và rối loạn tri giác.",
+      "cause": "",
       "routes": [
         "da",
         "hohap",
         "anuong"
       ],
+      "symptoms": [],
       "earlySymptoms": [
         "vã mồ hôi",
         "khát",
@@ -598,6 +593,7 @@
         "Tự cho than hoạt"
       ],
       "antidote": "",
+      "diagnosis": "",
       "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
       "severity": "nang"
     }

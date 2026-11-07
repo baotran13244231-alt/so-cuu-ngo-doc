@@ -18,6 +18,15 @@ class Toxin {
   final List<String> aliases;
   final String description;
   final List<RouteType> routes;
+  /// Nguyên nhân / cơ chế (nếu wiki có ghi).
+  final String cause;
+
+  /// Triệu chứng chung do wiki liệt kê (khác early/severe).
+  final List<String> symptoms;
+
+  /// Chẩn đoán tại cơ sở y tế — thông tin tham khảo cho bác sĩ.
+  final String diagnosis;
+
   final List<String> earlySymptoms;
   final List<String> severeSymptoms;
   final List<String> firstAid;
@@ -46,6 +55,9 @@ class Toxin {
     required this.source,
     required this.severity,
     this.neverInduceVomiting = false,
+    this.cause = '',
+    this.symptoms = const [],
+    this.diagnosis = '',
   });
 
   /// Parse dung sai: thiếu trường tùy chọn → mặc định, KHÔNG ném exception.
@@ -68,6 +80,11 @@ class Toxin {
         List<String>.from(j['aliases'] as List? ?? const []),
       ),
       description: j['description'] as String? ?? '',
+      cause: j['cause'] as String? ?? '',
+      symptoms: List<String>.unmodifiable(
+        List<String>.from(j['symptoms'] as List? ?? const []),
+      ),
+      diagnosis: j['diagnosis'] as String? ?? '',
       routes: List<RouteType>.unmodifiable(
         rawRoutes.map((e) => parseRoute(e is String ? e : '$e')),
       ),

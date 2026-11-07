@@ -134,18 +134,6 @@
 - avoid: Gây nôn, Tự rửa dạ dày, Tự cho than hoạt
 
 
-### Dioxin
-- id: dioxin
-- aliases: TCDD, chất da cam, dioxin trong thuốc diệt cỏ
-- description: Chất bền tan trong lipid và tích lũy trong cơ thể; gây đột biến và ung thư, tác hại môi trường kéo dài.
-- routes: da, anuong, hohap
-- severity: nang
-- source: Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)
-- severeSymptoms: đột biến, ung thư
-- firstAid: Cởi bỏ quần áo nhiễm bẩn, Rửa da và mắt bằng nhiều nước sạch, Tránh để người khác tiếp xúc thứ cấp với quần áo nhiễm, Không gây nôn nếu đã nuốt phải, Không tự rửa dạ dày hoặc cho than hoạt, Liên hệ cấp cứu hoặc trung tâm chống độc
-- avoid: Gây nôn, Tự rửa dạ dày, Tự cho than hoạt
-
-
 ### DNOC
 - id: dnoc
 - aliases: dinitro-ortho-cresol, thuốc diệt cỏ DNOC, thuốc diệt cỏ gây sốt

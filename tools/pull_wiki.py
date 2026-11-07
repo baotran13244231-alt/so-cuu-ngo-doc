@@ -32,6 +32,7 @@ import os
 import socket
 import sys
 import urllib.error
+import time
 import urllib.request
 from pathlib import Path
 from typing import NoReturn
@@ -61,6 +62,7 @@ def die_net(msg: str) -> NoReturn:
 
 
 def download(url: str, timeout: int) -> bytes:
+    """Tải doc, thử lại tối đa 3 lần khi Google trả 5xx (hay gặp, tạm thời)."""
     req = urllib.request.Request(
         url,
         headers={
@@ -68,12 +70,32 @@ def download(url: str, timeout: int) -> bytes:
             "Accept": "text/plain,*/*",
         },
     )
-    with urllib.request.urlopen(req, timeout=timeout) as resp:
-        status = getattr(resp, "status", 200)
-        if status != 200:
-            die_net(f"HTTP {status} khi tải {url}")
-        ctype = (resp.headers.get("Content-Type") or "").lower()
-        data = resp.read()
+    last = None
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                status = getattr(resp, "status", 200)
+                if status != 200:
+                    last = f"HTTP {status} khi tải {url}"
+                    if 500 <= status < 600:
+                        time.sleep(2 * (attempt + 1))
+                        continue
+                    die_net(last)
+                ctype = (resp.headers.get("Content-Type") or "").lower()
+                data = resp.read()
+            break
+        except urllib.error.HTTPError as e:
+            last = f"HTTP {e.code} khi tải {url}"
+            if 500 <= e.code < 600:
+                time.sleep(2 * (attempt + 1))
+                continue
+            die_net(last)
+        except Exception as e:  # noqa: BLE001 - lỗi mạng bất kỳ
+            last = f"{type(e).__name__}: {e}"
+            time.sleep(2 * (attempt + 1))
+    else:
+        die_net(last or "không tải được")
+        data = b""
     if not data:
         die_net("tải được HTTP 200 nhưng nội dung rỗng (0 byte)")
     if "text/html" in ctype or data.lstrip()[:1] == b"<":

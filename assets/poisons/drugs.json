@@ -6,9 +6,11 @@
       "category": "Thuốc",
       "aliases": [],
       "description": "Thuốc an thần nhóm dẫn xuất acid barbituric; quá liều ức chế thần kinh trung ương gây hôn mê và suy hô hấp.",
+      "cause": "",
       "routes": [
         "anuong"
       ],
+      "symptoms": [],
       "earlySymptoms": [
         "buồn ngủ tăng dần",
         "giảm phản xạ",
@@ -38,6 +40,7 @@
         "Chờ triệu chứng nặng mới đi viện"
       ],
       "antidote": "",
+      "diagnosis": "",
       "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
       "severity": "nguyhip"
     },
@@ -47,9 +50,11 @@
       "category": "Thuốc",
       "aliases": [],
       "description": "Nhóm thuốc an thần gây ngủ gà và giảm tri giác; nguy cơ suy hô hấp tăng khi dùng chung rượu hoặc opioid.",
+      "cause": "",
       "routes": [
         "anuong"
       ],
+      "symptoms": [],
       "earlySymptoms": [
         "buồn ngủ",
         "ngủ gà",
@@ -79,6 +84,7 @@
         "Để người bệnh một mình"
       ],
       "antidote": "Flumazenil (chỉ dùng trong trường hợp chọn lọc do nguy cơ co giật và loạn nhịp)",
+      "diagnosis": "",
       "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
       "severity": "nang"
     },
@@ -88,9 +94,11 @@
       "category": "Thuốc",
       "aliases": [],
       "description": "Thuốc an thần; ngộ độc gây giảm tri giác và suy hô hấp, xử trí chủ yếu là hỗ trợ và theo dõi.",
+      "cause": "",
       "routes": [
         "anuong"
       ],
+      "symptoms": [],
       "earlySymptoms": [
         "buồn ngủ",
         "chóng mặt",
@@ -117,6 +125,268 @@
         "Tự dùng thuốc giải độc tại nhà"
       ],
       "antidote": "",
+      "diagnosis": "",
+      "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
+      "severity": "nang"
+    },
+    {
+      "id": "ngo-doc-nsaids",
+      "name": "Ngộ độc thuốc NSAIDs",
+      "category": "Thuốc",
+      "aliases": [
+        "ngộ độc NSAID",
+        "ngộ độc thuốc kháng viêm không steroid",
+        "quá liều ibuprofen",
+        "quá liều diclofenac",
+        "quá liều naproxen",
+        "quá liều mefenamic acid",
+        "ngộ độc thuốc giảm đau kháng viêm"
+      ],
+      "description": "Ngộ độc NSAID xảy ra khi sử dụng quá liều hoặc dùng sai cách các thuốc kháng viêm không steroid như ibuprofen, diclofenac, naproxen, meloxicam, indomethacin và mefenamic acid. Độc tính chủ yếu ảnh hưởng đến đường tiêu hóa, hệ thần kinh, thận và tuần hoàn. Trường hợp nặng có thể gây co giật, toan chuyển hóa, suy thận cấp, tụt huyết áp và hôn mê. Không bao gồm ngộ độc aspirin, cần được phân loại riêng.",
+      "cause": "Uống nhầm thuốc hoặc dùng quá liều NSAID, sử dụng đồng thời nhiều thuốc NSAID, dùng thuốc không đúng hướng dẫn, dùng thuốc kéo dài hoặc không phù hợp ở người có bệnh thận hoặc mất nước, sử dụng thuốc cùng các thuốc làm tăng nguy cơ tổn thương thận hoặc xuất huyết tiêu hóa, uống nhầm thuốc của người khác",
+      "routes": [
+        "anuong"
+      ],
+      "symptoms": [
+        "Buồn nôn",
+        "nôn",
+        "đau bụng",
+        "đau vùng thượng vị",
+        "khó chịu đường tiêu hóa",
+        "tiêu chảy",
+        "chóng mặt",
+        "đau đầu",
+        "buồn ngủ",
+        "lơ mơ",
+        "ù tai",
+        "xuất huyết tiêu hóa",
+        "nôn ra máu",
+        "đi ngoài phân đen",
+        "tiểu ít",
+        "suy thận cấp",
+        "rối loạn điện giải",
+        "toan chuyển hóa",
+        "co giật",
+        "tụt huyết áp",
+        "hôn mê",
+        "suy tuần hoàn"
+      ],
+      "earlySymptoms": [],
+      "severeSymptoms": [],
+      "firstAid": [
+        "Ngừng sử dụng NSAID nghi ngờ gây ngộ độc",
+        "Gọi 115 hoặc đưa người bệnh đến cơ sở y tế nếu uống nhầm hoặc nghi sử dụng quá liều — đặc biệt khi có triệu chứng",
+        "Ghi nhận tên thuốc — hàm lượng ghi trên bao bì — thời điểm sử dụng và số lượng ước tính",
+        "Giữ lại vỏ thuốc và bao bì để cung cấp cho nhân viên y tế",
+        "Theo dõi tri giác — nhịp thở — mạch và biểu hiện nôn hoặc đau bụng",
+        "Nếu người bệnh tỉnh táo và nuốt bình thường thì có thể cho uống từng ngụm nước khi cần nhưng không ép uống",
+        "Nếu người bệnh bất tỉnh nhưng còn thở thì đặt nằm nghiêng an toàn và theo dõi hô hấp",
+        "Nếu người bệnh co giật — khó thở — nôn ra máu — đi ngoài phân đen — tiểu rất ít hoặc rối loạn ý thức thì gọi cấp cứu ngay",
+        "Nếu người bệnh ngừng thở hoặc không có dấu hiệu tuần hoàn thì tiến hành hồi sức tim phổi nếu người sơ cứu đã được huấn luyện",
+        "Nhân viên y tế đánh giá chức năng thận — điện giải — tình trạng toan kiềm và xuất huyết tiêu hóa",
+        "Điều trị tại bệnh viện chủ yếu là hỗ trợ chức năng sống — bù dịch phù hợp — kiểm soát biến chứng và theo dõi chức năng thận"
+      ],
+      "avoid": [
+        "Không tự gây nôn hoặc móc họng",
+        "Không tự rửa dạ dày",
+        "Không tự ý sử dụng than hoạt",
+        "Không tự dùng thuốc khác để trung hòa hoặc giải độc",
+        "Không uống thêm NSAID hoặc aspirin",
+        "Không tự ý dùng thuốc lợi tiểu",
+        "Không cho người bất tỉnh uống nước hoặc thuốc",
+        "Không trì hoãn cấp cứu khi có dấu hiệu xuất huyết tiêu hóa — co giật — lơ mơ hoặc tiểu ít"
+      ],
+      "antidote": "",
+      "diagnosis": "Khai thác tên thuốc — dạng bào chế — thời điểm sử dụng và khả năng dùng phối hợp thuốc khác, đánh giá tri giác và dấu hiệu sinh tồn, khám bụng và đánh giá dấu hiệu xuất huyết tiêu hóa, xét nghiệm công thức máu, ure và creatinine để đánh giá chức năng thận, xét nghiệm điện giải và khí máu khi nghi ngộ độc nặng, xét nghiệm chức năng gan khi có chỉ định, tổng phân tích nước tiểu và theo dõi lượng nước tiểu, điện tâm đồ khi có biểu hiện tim mạch hoặc rối loạn điện giải, cân nhắc xét nghiệm các thuốc dùng kèm nếu nghi ngờ ngộ độc phối hợp",
+      "source": "Royal Children's Hospital Melbourne — Clinical Practice Guideline: Nonsteroidal Anti-inflammatory Drug (NSAID) Poisoning, Poison Control — Medication Overdose and Poisoning",
+      "severity": "nang"
+    },
+    {
+      "id": "ngo-doc-thuoc-chong-tram-cam-ba-vong",
+      "name": "Ngộ độc thuốc chống trầm cảm ba vòng (TCA)",
+      "category": "Thuốc",
+      "aliases": [
+        "ngộ độc TCA",
+        "ngộ độc thuốc chống trầm cảm ba vòng",
+        "quá liều amitriptyline",
+        "quá liều imipramine",
+        "quá liều clomipramine",
+        "ngộ độc nortriptyline",
+        "ngộ độc doxepin"
+      ],
+      "description": "Ngộ độc thuốc chống trầm cảm ba vòng là tình trạng nhiễm độc do sử dụng quá liều các thuốc như amitriptyline, imipramine, clomipramine, nortriptyline và doxepin. Thuốc gây ức chế thụ thể muscarinic và chẹn kênh natri ở cơ tim, dẫn đến hội chứng kháng cholinergic, rối loạn dẫn truyền tim, tụt huyết áp, co giật và hôn mê. Người bệnh có thể diễn tiến xấu nhanh ngay cả khi biểu hiện ban đầu chưa rõ rệt.",
+      "cause": "Uống nhầm thuốc hoặc sử dụng quá liều TCA, dùng thuốc không đúng chỉ định, phối hợp với thuốc hoặc chất khác làm tăng độc tính, giảm khả năng chuyển hóa hoặc thải trừ thuốc, suy giảm chức năng gan hoặc các yếu tố làm tăng nguy cơ tích lũy thuốc, uống nhầm thuốc của người khác",
+      "routes": [
+        "anuong"
+      ],
+      "symptoms": [
+        "Khô miệng",
+        "da khô nóng",
+        "đỏ da",
+        "giãn đồng tử",
+        "nhìn mờ",
+        "bí tiểu",
+        "giảm nhu động ruột",
+        "tim đập nhanh",
+        "kích động",
+        "lú lẫn",
+        "ảo giác",
+        "buồn ngủ",
+        "giảm tri giác",
+        "co giật",
+        "tụt huyết áp",
+        "rối loạn dẫn truyền tim",
+        "QRS giãn rộng trên điện tâm đồ",
+        "rối loạn nhịp thất",
+        "hôn mê",
+        "suy hô hấp"
+      ],
+      "earlySymptoms": [],
+      "severeSymptoms": [],
+      "firstAid": [
+        "Gọi 115 ngay khi nghi ngờ người bệnh uống nhầm hoặc sử dụng quá liều thuốc TCA — không chờ xuất hiện triệu chứng",
+        "Ngừng sử dụng thuốc nghi ngờ gây ngộ độc",
+        "Giữ lại vỏ thuốc — toa thuốc và thông tin về thời điểm sử dụng để cung cấp cho nhân viên y tế",
+        "Đánh giá tri giác và hô hấp trong khi chờ cấp cứu",
+        "Nếu người bệnh bất tỉnh nhưng còn thở thì đặt nằm nghiêng an toàn và theo dõi hô hấp",
+        "Nếu người bệnh co giật thì bảo vệ khỏi va đập — không ghì giữ và không đưa vật vào miệng",
+        "Nếu người bệnh ngừng thở hoặc không có dấu hiệu tuần hoàn thì tiến hành hồi sức tim phổi nếu người sơ cứu đã được huấn luyện",
+        "Chuyển người bệnh đến bệnh viện có khả năng theo dõi điện tim và hồi sức cấp cứu",
+        "Nhân viên y tế ưu tiên bảo đảm đường thở — oxy hóa — thông khí và ổn định tuần hoàn",
+        "Theo dõi điện tim liên tục và đánh giá điện tâm đồ nhiều lần theo diễn biến",
+        "Điều trị tại bệnh viện có thể cần sodium bicarbonate đường tĩnh mạch khi có giãn QRS — tụt huyết áp hoặc rối loạn nhịp thất theo chỉ định của bác sĩ",
+        "Điều trị co giật và các biến chứng tim mạch theo phác đồ hồi sức và tư vấn chuyên gia chống độc"
+      ],
+      "avoid": [
+        "Không tự gây nôn",
+        "Không tự rửa dạ dày",
+        "Không tự cho uống than hoạt vì nguy cơ sặc khi giảm tri giác",
+        "Không tự ý dùng thuốc chống loạn nhịp hoặc thuốc an thần",
+        "Không tự sử dụng sodium bicarbonate tại nhà",
+        "Không cho người bệnh bất tỉnh uống nước hoặc thuốc",
+        "Không để người bệnh ở một mình hoặc tự đi lại khi đang lú lẫn hoặc chóng mặt",
+        "Không trì hoãn cấp cứu dù người bệnh ban đầu vẫn tỉnh táo"
+      ],
+      "antidote": "",
+      "diagnosis": "Khai thác tên thuốc — thời điểm sử dụng — dạng bào chế và các thuốc dùng kèm, đánh giá đường thở — hô hấp — tuần hoàn và tri giác, đo huyết áp — mạch — nhiệt độ và SpO2, thực hiện điện tâm đồ 12 chuyển đạo và theo dõi điện tim liên tục, đánh giá khoảng PR — QRS — QT và các dấu hiệu rối loạn dẫn truyền, xét nghiệm đường huyết, điện giải và khí máu để phát hiện toan chuyển hóa, xét nghiệm chức năng thận và gan theo chỉ định, cân nhắc xét nghiệm paracetamol và các thuốc dùng kèm khi nghi ngộ độc phối hợp, chẩn đoán chủ yếu dựa vào bệnh sử — biểu hiện lâm sàng và biến đổi điện tâm đồ",
+      "source": "Royal Children's Hospital Melbourne — Clinical Practice Guideline: Tricyclic Antidepressant (TCA) Poisoning, Perth Children's Hospital — Poisoning: Tricyclic Antidepressant, American Association of Poison Control Centers — Tricyclic Antidepressant Poisoning Consensus Guideline",
+      "severity": "nguyhip"
+    },
+    {
+      "id": "ngo-doc-khang-sinh",
+      "name": "Ngộ độc kháng sinh",
+      "category": "Thuốc",
+      "aliases": [
+        "ngộ độc thuốc kháng sinh",
+        "quá liều kháng sinh",
+        "uống nhầm kháng sinh",
+        "ngộ độc amoxicillin",
+        "ngộ độc cephalosporin",
+        "ngộ độc macrolide",
+        "ngộ độc fluoroquinolone",
+        "ngộ độc aminoglycoside"
+      ],
+      "description": "Ngộ độc kháng sinh xảy ra khi sử dụng quá liều, dùng sai thuốc hoặc tích lũy thuốc do giảm chức năng thận hoặc gan. Độc tính khác nhau tùy nhóm kháng sinh. Phần lớn trường hợp uống nhầm một lượng nhỏ chỉ gây rối loạn tiêu hóa, tuy nhiên một số trường hợp có thể gây co giật — tổn thương thận — rối loạn điện giải — kéo dài khoảng QT hoặc phản ứng dị ứng nghiêm trọng. Cần xác định chính xác loại kháng sinh để đánh giá nguy cơ.",
+      "cause": "Uống nhầm hoặc sử dụng quá liều kháng sinh, dùng thuốc không đúng chỉ định hoặc sai khoảng cách giữa các lần dùng, phối hợp nhiều loại kháng sinh không theo hướng dẫn, tích lũy thuốc do suy giảm chức năng thận hoặc gan, sử dụng kháng sinh không phù hợp với tình trạng bệnh, nhầm lẫn thuốc hoặc hàm lượng thuốc, tiêm hoặc truyền thuốc sai chỉ định",
+      "routes": [
+        "anuong",
+        "tiem"
+      ],
+      "symptoms": [
+        "Buồn nôn",
+        "nôn",
+        "đau bụng",
+        "tiêu chảy",
+        "chán ăn",
+        "phát ban",
+        "ngứa",
+        "nổi mề đay",
+        "phù môi hoặc mặt",
+        "khó thở",
+        "chóng mặt",
+        "đau đầu",
+        "lú lẫn",
+        "buồn ngủ",
+        "run cơ",
+        "co giật",
+        "giảm lượng nước tiểu",
+        "tổn thương thận",
+        "rối loạn điện giải",
+        "hồi hộp",
+        "ngất",
+        "rối loạn nhịp tim",
+        "kéo dài khoảng QT",
+        "phản vệ"
+      ],
+      "earlySymptoms": [],
+      "severeSymptoms": [],
+      "firstAid": [
+        "Ngừng sử dụng liều kháng sinh tiếp theo cho đến khi được nhân viên y tế hoặc dược sĩ đánh giá",
+        "Gọi 115 nếu có khó thở — phù lưỡi hoặc họng — ngất — co giật — rối loạn ý thức hoặc dấu hiệu phản vệ",
+        "Liên hệ cơ sở y tế để được hướng dẫn khi uống nhầm hoặc sử dụng quá liều dù chưa có triệu chứng",
+        "Ghi nhận tên thuốc — nhóm kháng sinh nếu biết — hàm lượng — đường dùng và thời điểm sử dụng",
+        "Giữ lại vỏ thuốc — toa thuốc và các thuốc dùng kèm",
+        "Nếu người bệnh tỉnh táo và nuốt bình thường thì có thể súc miệng và uống một ít nước khi cần",
+        "không ép uống nhiều nước",
+        "Nếu người bệnh bất tỉnh nhưng còn thở thì đặt nằm nghiêng an toàn và theo dõi hô hấp",
+        "Nếu có dấu hiệu phản vệ thì gọi cấp cứu ngay và sử dụng bút tiêm adrenaline đã được bác sĩ kê theo đúng hướng dẫn nếu có",
+        "Nhân viên y tế đánh giá chức năng thận — gan — điện giải và nguy cơ rối loạn nhịp tim theo loại kháng sinh",
+        "Theo dõi điện tâm đồ khi nghi độc tính trên tim",
+        "Điều trị hỗ trợ và xử trí biến chứng theo từng nhóm kháng sinh",
+        "Điều chỉnh hoặc thay đổi kháng sinh chỉ thực hiện theo chỉ định của bác sĩ"
+      ],
+      "avoid": [
+        "Không tự gây nôn",
+        "Không tự rửa dạ dày",
+        "Không tự ý uống than hoạt hoặc thuốc giải độc",
+        "Không tự dùng thuốc cầm tiêu chảy hoặc kháng sinh khác để xử trí",
+        "Không tự ý ngừng hoặc đổi phác đồ điều trị kéo dài nếu chưa được nhân viên y tế tư vấn",
+        "Không dùng thuốc của người khác hoặc dùng lại kháng sinh còn thừa",
+        "Không cho người bất tỉnh uống nước hoặc thuốc",
+        "Không trì hoãn cấp cứu khi có khó thở — co giật — ngất hoặc rối loạn ý thức"
+      ],
+      "antidote": "",
+      "diagnosis": "Xác định tên kháng sinh — nhóm thuốc — hàm lượng — đường dùng và thời điểm sử dụng, khai thác số lần dùng và các thuốc phối hợp, đánh giá dấu hiệu sinh tồn và tri giác, kiểm tra biểu hiện dị ứng và phản vệ, xét nghiệm công thức máu — điện giải — ure — creatinine và chức năng gan theo chỉ định, xét nghiệm nước tiểu khi nghi tổn thương thận, thực hiện điện tâm đồ khi nghi sử dụng quá liều macrolide hoặc fluoroquinolone hoặc có hồi hộp và ngất, đánh giá khí máu khi có biểu hiện nặng, cân nhắc đánh giá độc tính thần kinh khi sử dụng beta-lactam ở người suy thận, chẩn đoán dựa trên bệnh sử — biểu hiện lâm sàng — xét nghiệm và đặc điểm độc tính của từng nhóm thuốc",
+      "source": "Poison Control — Antibiotics: Overdose vs. Misuse, NCBI Bookshelf — Beta-Lactam Antibiotics, NHS Specialist Pharmacy Service — Medicines Associated with QT Interval Prolongation, DailyMed — Moxifloxacin Prescribing Information",
+      "severity": "nang"
+    },
+    {
+      "id": "dioxin",
+      "name": "Dioxin",
+      "category": "Thuốc",
+      "aliases": [
+        "TCDD",
+        "chất da cam",
+        "dioxin trong thuốc diệt cỏ"
+      ],
+      "description": "Chất bền tan trong lipid và tích lũy trong cơ thể; gây đột biến và ung thư, tác hại môi trường kéo dài.",
+      "cause": "",
+      "routes": [
+        "da",
+        "anuong",
+        "hohap"
+      ],
+      "symptoms": [],
+      "earlySymptoms": [],
+      "severeSymptoms": [
+        "đột biến",
+        "ung thư"
+      ],
+      "firstAid": [
+        "Cởi bỏ quần áo nhiễm bẩn",
+        "Rửa da và mắt bằng nhiều nước sạch",
+        "Tránh để người khác tiếp xúc thứ cấp với quần áo nhiễm",
+        "Không gây nôn nếu đã nuốt phải",
+        "Không tự rửa dạ dày hoặc cho than hoạt",
+        "Liên hệ cấp cứu hoặc trung tâm chống độc"
+      ],
+      "avoid": [
+        "Gây nôn",
+        "Tự rửa dạ dày",
+        "Tự cho than hoạt"
+      ],
+      "antidote": "",
+      "diagnosis": "",
       "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
       "severity": "nang"
     },
@@ -126,9 +396,11 @@
       "category": "Thuốc",
       "aliases": [],
       "description": "Thuốc giảm đau hạ sốt; quá liều gây tổn thương gan do chất chuyển hóa NAPQI. Không có triệu chứng sớm không có nghĩa là an toàn.",
+      "cause": "",
       "routes": [
         "anuong"
       ],
+      "symptoms": [],
       "earlySymptoms": [
         "có thể không có triệu chứng",
         "buồn nôn",
@@ -160,8 +432,1290 @@
         "Dùng trùng nhiều chế phẩm cùng chứa paracetamol"
       ],
       "antidote": "N-acetylcysteine (NAC)",
+      "diagnosis": "",
       "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
       "severity": "nguyhip"
+    },
+    {
+      "id": "qua-lieu-thuoc-ho-uc-che-ho",
+      "name": "Quá liều thuốc ho chứa chất ức chế ho",
+      "category": "Thuốc",
+      "aliases": [
+        "dextromethorphan",
+        "thuốc ho DXM",
+        "thuốc ho ức chế ho",
+        "thuốc ho phối hợp"
+      ],
+      "description": "Dextromethorphan có trong nhiều chế phẩm ho đơn thành phần hoặc phối hợp. Quá liều có thể gây rối loạn thần kinh trung ương; nguy cơ tăng khi phối hợp thuốc serotonergic, rượu hoặc thuốc an thần. Chế phẩm phối hợp có thể đồng thời chứa paracetamol, kháng histamine hoặc chất co mạch.",
+      "cause": "",
+      "routes": [
+        "anuong"
+      ],
+      "symptoms": [],
+      "earlySymptoms": [
+        "buồn nôn",
+        "nôn",
+        "chóng mặt",
+        "buồn ngủ",
+        "kích động",
+        "nhìn mờ",
+        "đi loạng choạng",
+        "tim nhanh"
+      ],
+      "severeSymptoms": [
+        "ảo giác",
+        "lú lẫn",
+        "tăng phản xạ",
+        "rung giật cơ",
+        "co giật",
+        "tăng thân nhiệt",
+        "tăng huyết áp",
+        "loạn nhịp",
+        "hôn mê",
+        "suy hô hấp",
+        "hội chứng serotonin khi phối hợp thuốc nguy cơ"
+      ],
+      "firstAid": [
+        "Ngừng dùng chế phẩm nghi ngờ và gọi 115 hoặc trung tâm chống độc nếu uống quá liều",
+        "Mang theo chai thuốc và ghi lại số lượng cùng thời điểm uống",
+        "Không gây nôn và không tự cho than hoạt",
+        "Nếu lơ mơ hoặc co giật thì không cho ăn uống",
+        "Đánh giá cấp cứu đặc biệt khi trẻ uống nhầm hoặc dùng chế phẩm phối hợp",
+        "Tại bệnh viện cần rà soát tất cả hoạt chất trong chế phẩm chứ không chỉ dextromethorphan"
+      ],
+      "avoid": [
+        "Tự gây nôn",
+        "Tự dùng thuốc an thần để làm người bệnh ngủ",
+        "Dùng thêm thuốc ho/cảm cúm phối hợp",
+        "Cho trẻ dùng chế phẩm người lớn hoặc vượt liều trên nhãn"
+      ],
+      "antidote": "Không có thuốc giải độc đặc hiệu thường quy; xử trí hỗ trợ và điều trị biến chứng tại bệnh viện",
+      "diagnosis": "",
+      "source": "Poison Control — Dextromethorphan; FDA — Drug Safety/OTC Cough and Cold Medicines",
+      "severity": "nguyhip"
+    },
+    {
+      "id": "qua-lieu-khang-histamine",
+      "name": "Quá liều thuốc kháng histamine",
+      "category": "Thuốc",
+      "aliases": [
+        "antihistamine overdose",
+        "chlorpheniramine",
+        "diphenhydramine",
+        "promethazine",
+        "thuốc dị ứng",
+        "thuốc chống say xe"
+      ],
+      "description": "Quá liều kháng histamine thế hệ một có thể gây hội chứng kháng cholinergic và độc tính tim mạch, thần kinh. Một số thuốc thế hệ hai cũng có thể gây độc khi dùng quá liều hoặc phối hợp thuốc khác.",
+      "cause": "",
+      "routes": [
+        "anuong"
+      ],
+      "symptoms": [],
+      "earlySymptoms": [
+        "buồn ngủ hoặc kích động",
+        "khô miệng",
+        "đỏ da",
+        "giãn đồng tử",
+        "nhìn mờ",
+        "tim nhanh",
+        "bí tiểu"
+      ],
+      "severeSymptoms": [
+        "mê sảng",
+        "ảo giác",
+        "co giật",
+        "tăng thân nhiệt",
+        "hôn mê",
+        "kéo dài QRS/QT hoặc loạn nhịp",
+        "tụt huyết áp",
+        "suy hô hấp"
+      ],
+      "firstAid": [
+        "Gọi 115 hoặc đưa đến cơ sở y tế khi uống quá liều hoặc có rối loạn ý thức",
+        "Mang theo vỏ thuốc và các thuốc dùng kèm",
+        "Không gây nôn",
+        "Không cho ăn uống khi lơ mơ",
+        "Theo dõi đường thở và co giật trong khi chờ cấp cứu",
+        "Tại bệnh viện cần đánh giá điện tâm đồ và các hoạt chất phối hợp"
+      ],
+      "avoid": [
+        "Tự gây nôn",
+        "Tự dùng physostigmine hoặc thuốc giải độc",
+        "Phối hợp với rượu hoặc thuốc an thần",
+        "Để người bệnh lơ mơ một mình"
+      ],
+      "antidote": "Physostigmine chỉ cân nhắc trong trường hợp chọn lọc tại bệnh viện; không tự sử dụng",
+      "diagnosis": "",
+      "source": "Poison Control — Antihistamine overdose; tài liệu độc chất học lâm sàng",
+      "severity": "nguyhip"
+    },
+    {
+      "id": "corticosteroid",
+      "name": "Tác dụng bất lợi hoặc dùng quá mức corticosteroid",
+      "category": "Thuốc",
+      "aliases": [
+        "corticoid",
+        "corticosteroid",
+        "glucocorticoid",
+        "prednisolone",
+        "prednisone",
+        "dexamethasone",
+        "methylprednisolone"
+      ],
+      "description": "Corticosteroid là nhóm thuốc chống viêm/ức chế miễn dịch, không xếp chung với độc chất kim loại. Dùng liều cao hoặc kéo dài có thể gây tăng đường huyết, tăng huyết áp, giữ muối nước, loét hoặc xuất huyết tiêu hóa, nhiễm trùng, rối loạn tâm thần và hội chứng Cushing; ngừng đột ngột sau dùng kéo dài có thể gây suy thượng thận.",
+      "cause": "",
+      "routes": [
+        "anuong",
+        "tiem"
+      ],
+      "symptoms": [],
+      "earlySymptoms": [
+        "tăng thèm ăn",
+        "mất ngủ",
+        "bồn chồn",
+        "khó tiêu",
+        "tăng đường huyết",
+        "phù hoặc tăng huyết áp"
+      ],
+      "severeSymptoms": [
+        "nhiễm trùng nặng",
+        "xuất huyết tiêu hóa",
+        "rối loạn tâm thần",
+        "tăng đường huyết nặng",
+        "hạ kali máu",
+        "yếu cơ",
+        "suy thượng thận khi ngừng đột ngột sau điều trị kéo dài"
+      ],
+      "firstAid": [
+        "Kiểm tra tên thuốc liều dùng thời gian dùng và thời điểm liều cuối",
+        "Không tự ý ngừng đột ngột corticosteroid nếu đã dùng kéo dài",
+        "Liên hệ bác sĩ để đánh giá khi dùng nhầm liều hoặc xuất hiện tác dụng bất lợi",
+        "Đến cấp cứu nếu nôn ra máu đi cầu phân đen đau bụng dữ dội rối loạn ý thức hoặc dấu hiệu nhiễm trùng nặng",
+        "Người dùng kéo dài cần được bác sĩ lập kế hoạch giảm liều và hướng dẫn khi mắc bệnh cấp tính"
+      ],
+      "avoid": [
+        "Tự tăng liều hoặc dùng kéo dài không có chỉ định",
+        "Tự ngừng đột ngột sau điều trị kéo dài",
+        "Dùng chung nhiều chế phẩm corticoid mà không rà soát",
+        "Dùng corticoid để tự điều trị nhiễm trùng"
+      ],
+      "antidote": "",
+      "diagnosis": "",
+      "source": "Endocrine Society — Glucocorticoid-Induced Adrenal Insufficiency; hướng dẫn sử dụng corticosteroid toàn thân",
+      "severity": "nang"
+    },
+    {
+      "id": "colchicine",
+      "name": "Colchicine",
+      "category": "Thuốc",
+      "aliases": [
+        "Colchicin",
+        "Colchicine poisoning",
+        "ngộ độc colchicin",
+        "quá liều colchicine"
+      ],
+      "description": "Thuốc có nguồn gốc từ cây Colchicum autumnale, được sử dụng trong điều trị gout và một số bệnh viêm. Colchicine có khoảng an toàn điều trị hẹp. Quá liều gây rối loạn tiêu hóa, ức chế tủy xương, tổn thương gan thận, rối loạn tim mạch và suy đa cơ quan.",
+      "cause": "",
+      "routes": [
+        "anuong",
+        "tiem"
+      ],
+      "symptoms": [],
+      "earlySymptoms": [],
+      "severeSymptoms": [],
+      "firstAid": [
+        "Ngừng sử dụng colchicine và không dùng thêm liều thuốc",
+        "gọi 115 hoặc đưa người nghi quá liều đến bệnh viện ngay cả khi chưa có triệu chứng",
+        "cung cấp tên thuốc hàm lượng số lượng thuốc đã dùng nếu biết và thời điểm sử dụng",
+        "mang theo vỏ hộp hoặc đơn thuốc để nhân viên y tế xác định",
+        "không tự gây nôn",
+        "không tự rửa dạ dày",
+        "không tự cho uống than hoạt hoặc thuốc giải độc",
+        "không cho người bất tỉnh uống bất cứ thứ gì",
+        "theo dõi tri giác hô hấp và tuần hoàn trong khi chờ cấp cứu",
+        "báo cho nhân viên y tế về bệnh thận bệnh gan và các thuốc đang sử dụng"
+      ],
+      "avoid": [
+        "Tự gây nôn",
+        "Tự rửa dạ dày",
+        "Tự sử dụng than hoạt",
+        "Tự dùng thuốc giải độc",
+        "Tự điều trị tại nhà khi nghi quá liều",
+        "Chờ xuất hiện triệu chứng mới đi bệnh viện",
+        "Tự ý dùng thêm colchicine",
+        "Tự ý phối hợp thuốc khi chưa có chỉ định"
+      ],
+      "antidote": "",
+      "diagnosis": "",
+      "source": "CDC/NIOSH — Emergency Response Card: Colchicine; MHRA — Colchicine: Extremely Toxic in Overdose; Dược thư Quốc gia Việt Nam; Medsafe — Factors Contributing to Colchicine Toxicity (2025)",
+      "severity": "nguyhip"
+    },
+    {
+      "id": "ngo-doc-thuoc-chen-kenh-canxi",
+      "name": "Ngộ độc thuốc chẹn kênh canxi",
+      "category": "Ngộ độc thuốc tim mạch",
+      "aliases": [
+        "ngộ độc chẹn kênh canxi",
+        "quá liều thuốc chẹn kênh canxi",
+        "ngộ độc amlodipine",
+        "ngộ độc nifedipine",
+        "ngộ độc verapamil",
+        "ngộ độc diltiazem"
+      ],
+      "description": "Ngộ độc thuốc chẹn kênh canxi xảy ra khi sử dụng quá liều các thuốc như amlodipine, nifedipine, verapamil và diltiazem. Thuốc gây giãn mạch, giảm sức co bóp cơ tim và có thể làm chậm dẫn truyền nhĩ thất. Ngộ độc nặng có thể gây tụt huyết áp, nhịp tim chậm, rối loạn nhịp tim, sốc tim mạch và suy đa cơ quan.",
+      "cause": "Uống nhầm hoặc sử dụng quá liều thuốc chẹn kênh canxi, dùng lặp lại liều thuốc do quên lần uống trước, nhầm lẫn hàm lượng hoặc dạng bào chế, sử dụng thuốc giải phóng kéo dài không đúng hướng dẫn, phối hợp với thuốc khác làm tăng tác dụng hạ huyết áp hoặc chậm nhịp tim, giảm khả năng chuyển hóa thuốc do bệnh lý nền hoặc tương tác thuốc",
+      "routes": [
+        "anuong"
+      ],
+      "symptoms": [
+        "Chóng mặt",
+        "đau đầu",
+        "buồn nôn",
+        "nôn",
+        "mệt mỏi",
+        "yếu cơ",
+        "đỏ bừng mặt",
+        "tụt huyết áp",
+        "nhịp tim nhanh hoặc chậm",
+        "hồi hộp",
+        "ngất",
+        "lú lẫn",
+        "tăng đường huyết",
+        "rối loạn dẫn truyền nhĩ thất",
+        "phù phổi",
+        "sốc tim mạch",
+        "hôn mê",
+        "ngừng tuần hoàn"
+      ],
+      "earlySymptoms": [],
+      "severeSymptoms": [],
+      "firstAid": [
+        "Ngừng sử dụng thuốc nghi ngờ gây ngộ độc",
+        "Gọi 115 hoặc đưa người bệnh đến bệnh viện ngay khi nghi uống quá liều — không chờ xuất hiện triệu chứng",
+        "Ghi nhận tên thuốc — hàm lượng — dạng giải phóng và thời điểm sử dụng",
+        "Giữ lại vỏ thuốc và đơn thuốc để cung cấp cho nhân viên y tế",
+        "Theo dõi tri giác — nhịp thở và mạch trong khi chờ cấp cứu",
+        "Nếu người bệnh bất tỉnh nhưng còn thở thì đặt nằm nghiêng an toàn và theo dõi hô hấp",
+        "Nếu người bệnh ngừng thở hoặc không có dấu hiệu tuần hoàn thì tiến hành hồi sức tim phổi nếu người sơ cứu đã được huấn luyện",
+        "Nhân viên y tế ưu tiên bảo đảm đường thở — hô hấp và tuần hoàn",
+        "Theo dõi điện tim liên tục và đánh giá huyết động",
+        "Điều trị tại bệnh viện có thể bao gồm calcium đường tĩnh mạch — thuốc vận mạch và insulin liều cao kèm glucose theo chỉ định chuyên môn",
+        "Theo dõi đường huyết — kali và các điện giải trong quá trình điều trị",
+        "Chuyển đến cơ sở hồi sức tích cực khi có tụt huyết áp kéo dài — rối loạn nhịp hoặc sốc"
+      ],
+      "avoid": [
+        "Không tự gây nôn hoặc móc họng",
+        "Không tự rửa dạ dày",
+        "Không tự ý cho uống than hoạt",
+        "Không tự dùng thuốc làm tăng nhịp tim hoặc nâng huyết áp",
+        "Không tự ý dùng calcium hoặc insulin để giải độc",
+        "Không cho người bất tỉnh uống nước hoặc thuốc",
+        "Không trì hoãn cấp cứu dù người bệnh chưa có triệu chứng",
+        "Không để người bệnh tự lái xe hoặc tự di chuyển khi chóng mặt hoặc tụt huyết áp"
+      ],
+      "antidote": "",
+      "diagnosis": "Khai thác tên thuốc — hàm lượng — dạng giải phóng và thời điểm sử dụng, đánh giá tri giác và dấu hiệu sinh tồn, đo huyết áp và theo dõi mạch liên tục, thực hiện điện tâm đồ 12 chuyển đạo và theo dõi điện tim liên tục, đánh giá đường huyết, xét nghiệm điện giải — chức năng thận — khí máu và lactate, đánh giá chức năng tim bằng siêu âm tim khi có tụt huyết áp hoặc nghi suy tim, xét nghiệm các thuốc dùng kèm khi nghi ngộ độc phối hợp, không chờ xét nghiệm định lượng thuốc để bắt đầu xử trí cấp cứu",
+      "source": "American Heart Association (AHA) — Guidelines for CPR and ECC, Part 10: Adult and Pediatric Special Circumstances, StatPearls — Calcium Channel Blocker Toxicity, 2025",
+      "severity": "nguyhip"
+    },
+    {
+      "id": "ngo-doc-thuoc-chen-beta",
+      "name": "Ngộ độc thuốc chẹn beta",
+      "category": "Ngộ độc thuốc tim mạch",
+      "aliases": [
+        "ngộ độc beta blocker",
+        "ngộ độc thuốc chẹn beta",
+        "quá liều thuốc chẹn beta",
+        "ngộ độc propranolol",
+        "ngộ độc metoprolol",
+        "ngộ độc atenolol",
+        "ngộ độc bisoprolol",
+        "ngộ độc carvedilol",
+        "ngộ độc sotalol"
+      ],
+      "description": "Ngộ độc thuốc chẹn beta xảy ra khi sử dụng quá liều các thuốc như propranolol, metoprolol, atenolol, bisoprolol, carvedilol và sotalol. Thuốc ức chế tác động của catecholamine lên thụ thể beta, làm giảm nhịp tim và sức co bóp cơ tim. Một số thuốc còn có thể gây rối loạn dẫn truyền tim, hạ đường huyết, co giật và rối loạn nhịp thất. Trường hợp nặng có thể gây sốc tim mạch và ngừng tuần hoàn.",
+      "cause": "Uống nhầm hoặc sử dụng quá liều thuốc chẹn beta, uống lặp lại liều do nhầm lẫn, sử dụng sai hàm lượng hoặc dạng giải phóng kéo dài, phối hợp với thuốc chẹn kênh canxi hoặc thuốc làm chậm nhịp tim khác, giảm chuyển hóa hoặc thải trừ thuốc do bệnh lý nền, sử dụng thuốc không đúng hướng dẫn",
+      "routes": [
+        "anuong"
+      ],
+      "symptoms": [
+        "Mệt mỏi",
+        "yếu cơ",
+        "chóng mặt",
+        "buồn nôn",
+        "nôn",
+        "nhịp tim chậm",
+        "tụt huyết áp",
+        "ngất",
+        "lú lẫn",
+        "buồn ngủ",
+        "hạ đường huyết",
+        "co thắt phế quản",
+        "khó thở",
+        "rối loạn dẫn truyền tim",
+        "kéo dài QRS ở một số thuốc",
+        "rối loạn nhịp thất",
+        "co giật",
+        "hôn mê",
+        "sốc tim mạch",
+        "ngừng tuần hoàn"
+      ],
+      "earlySymptoms": [],
+      "severeSymptoms": [],
+      "firstAid": [
+        "Ngừng sử dụng thuốc nghi ngờ gây ngộ độc",
+        "Gọi 115 hoặc đưa người bệnh đến bệnh viện ngay khi nghi uống quá liều",
+        "Ghi nhận tên thuốc — hàm lượng — dạng giải phóng và thời điểm sử dụng",
+        "Giữ lại vỏ thuốc và đơn thuốc để cung cấp cho nhân viên y tế",
+        "Theo dõi tri giác — nhịp thở và mạch trong khi chờ cấp cứu",
+        "Nếu người bệnh bất tỉnh nhưng còn thở thì đặt nằm nghiêng an toàn và theo dõi hô hấp",
+        "Nếu người bệnh co giật thì bảo vệ khỏi va đập — không ghì giữ và không đưa vật vào miệng",
+        "Nếu người bệnh ngừng thở hoặc không có dấu hiệu tuần hoàn thì tiến hành hồi sức tim phổi nếu người sơ cứu đã được huấn luyện",
+        "Nhân viên y tế ưu tiên bảo đảm đường thở — hô hấp và tuần hoàn",
+        "Theo dõi điện tim liên tục và đường huyết",
+        "Điều trị tại bệnh viện có thể bao gồm glucagon — thuốc vận mạch và insulin liều cao kèm glucose theo chỉ định chuyên môn",
+        "Theo dõi sát kali — glucose và các chỉ số huyết động trong quá trình điều trị",
+        "Chuyển đến cơ sở hồi sức tích cực khi có nhịp tim chậm nghiêm trọng — tụt huyết áp — co giật hoặc sốc"
+      ],
+      "avoid": [
+        "Không tự gây nôn hoặc móc họng",
+        "Không tự rửa dạ dày",
+        "Không tự ý cho uống than hoạt",
+        "Không tự dùng glucagon hoặc insulin để giải độc",
+        "Không tự ý dùng thuốc kích thích tim",
+        "Không cho người bất tỉnh uống nước hoặc thuốc",
+        "Không trì hoãn cấp cứu khi người bệnh chóng mặt — ngất — nhịp tim chậm hoặc khó thở",
+        "Không tự ý ngừng hoặc thay đổi thuốc điều trị bệnh nền sau khi đã qua giai đoạn cấp cứu mà chưa được bác sĩ tư vấn"
+      ],
+      "antidote": "",
+      "diagnosis": "Khai thác tên thuốc — hàm lượng — dạng giải phóng và thời điểm sử dụng, đánh giá tri giác — hô hấp — tuần hoàn, đo huyết áp — mạch — SpO2 và đường huyết tại giường, thực hiện điện tâm đồ 12 chuyển đạo và theo dõi điện tim liên tục, xét nghiệm điện giải — chức năng thận — khí máu và lactate, đánh giá chức năng tim khi có dấu hiệu suy tim hoặc sốc, xem xét nguy cơ hạ đường huyết đặc biệt ở trẻ em, đánh giá nguy cơ rối loạn nhịp thất với các thuốc như propranolol và sotalol, kiểm tra các thuốc dùng kèm để phát hiện ngộ độc phối hợp",
+      "source": "American Heart Association (AHA) — Guidelines for CPR and ECC, Part 10: Adult and Pediatric Special Circumstances, MedlinePlus — Beta-blockers overdose, British Columbia Emergency Health Services — Beta Blocker Toxicity",
+      "severity": "nguyhip"
+    },
+    {
+      "id": "ngo-doc-oresol",
+      "name": "Rối loạn điện giải do pha hoặc sử dụng Oresol sai cách",
+      "category": "Ngộ độc do sử dụng dung dịch điện giải không đúng cách",
+      "aliases": [
+        "ngộ độc oresol",
+        "uống oresol pha sai",
+        "pha oresol quá đặc",
+        "pha oresol quá loãng",
+        "quá liều dung dịch bù nước",
+        "rối loạn điện giải do oresol"
+      ],
+      "description": "Oresol (ORS) là dung dịch bù nước và điện giải được sử dụng để phòng ngừa và điều trị mất nước do tiêu chảy. Oresol không phải chất độc khi được pha và sử dụng đúng hướng dẫn. Pha quá ít nước làm dung dịch quá đặc có thể gây tăng natri máu và rối loạn điện giải; pha quá nhiều nước làm giảm nồng độ điện giải và hiệu quả bù nước. Uống quá nhiều hoặc sử dụng không phù hợp ở người có bệnh lý tim — thận cũng có thể gây rối loạn cân bằng dịch và điện giải.",
+      "cause": "Pha gói oresol với lượng nước ít hơn hướng dẫn, sử dụng sai loại gói hoặc nhầm thể tích nước cần pha, tự ý thêm đường — muối hoặc các chất khác vào dung dịch, uống dung dịch đã pha sai nồng độ, sử dụng dung dịch quá nhiều hoặc không phù hợp với tình trạng bệnh, dùng dung dịch đã pha và bảo quản quá thời gian khuyến cáo, sử dụng ở người có bệnh lý tim hoặc thận mà không được tư vấn phù hợp",
+      "routes": [
+        "anuong"
+      ],
+      "symptoms": [
+        "Khát nhiều",
+        "khô miệng",
+        "buồn nôn",
+        "nôn",
+        "đau bụng",
+        "mệt mỏi",
+        "yếu cơ",
+        "kích thích",
+        "bứt rứt",
+        "đau đầu",
+        "chóng mặt",
+        "tiểu ít",
+        "dấu hiệu mất nước",
+        "phù hoặc tăng cân nhanh khi thừa dịch",
+        "rối loạn tri giác",
+        "co giật trong trường hợp rối loạn natri máu nghiêm trọng"
+      ],
+      "earlySymptoms": [],
+      "severeSymptoms": [],
+      "firstAid": [
+        "Ngừng sử dụng dung dịch oresol đã pha sai hoặc không rõ nồng độ",
+        "Giữ lại gói oresol và bao bì để nhân viên y tế kiểm tra",
+        "Ghi nhận thể tích nước dùng để pha — lượng dung dịch đã uống và thời điểm sử dụng",
+        "Liên hệ cơ sở y tế để được hướng dẫn nếu đã uống dung dịch pha sai nồng độ",
+        "Đưa người bệnh đến bệnh viện ngay nếu có nôn nhiều — yếu cơ — tiểu ít — phù — đau đầu dữ dội hoặc thay đổi tri giác",
+        "Gọi 115 nếu người bệnh co giật — bất tỉnh — khó thở hoặc có dấu hiệu rối loạn tuần hoàn",
+        "Nếu người bệnh bất tỉnh nhưng còn thở thì đặt nằm nghiêng an toàn và theo dõi hô hấp",
+        "Không tự ý điều chỉnh nồng độ natri hoặc cho uống thêm dung dịch điện giải khác",
+        "Nhân viên y tế đánh giá tình trạng dịch và điện giải — xét nghiệm natri máu và điều chỉnh rối loạn điện giải theo nguyên nhân",
+        "Theo dõi sát tri giác — lượng nước tiểu và điện giải trong quá trình điều trị"
+      ],
+      "avoid": [
+        "Không pha oresol bằng cách ước lượng lượng nước",
+        "Không chia gói bột nếu nhà sản xuất không hướng dẫn",
+        "Không tự ý thêm đường — muối — sữa hoặc nước trái cây vào dung dịch",
+        "Không pha đặc để tăng hiệu quả bù nước",
+        "Không pha loãng tùy ý làm thay đổi nồng độ điện giải",
+        "Không dùng dung dịch đã pha quá thời gian bảo quản ghi trên hướng dẫn",
+        "Không tự ý cho người bệnh uống lượng lớn dung dịch khi có bệnh tim hoặc thận",
+        "Không tự điều trị rối loạn natri máu tại nhà",
+        "Không cho người bất tỉnh hoặc khó nuốt uống oresol"
+      ],
+      "antidote": "",
+      "diagnosis": "Khai thác loại oresol — cách pha — thể tích nước và lượng dung dịch đã uống, kiểm tra bao bì và hướng dẫn pha của sản phẩm, đánh giá tri giác — dấu hiệu sinh tồn và tình trạng mất nước hoặc thừa dịch, xét nghiệm natri — kali — chloride và các điện giải khác, xét nghiệm ure — creatinine và chức năng thận, đo áp lực thẩm thấu huyết thanh khi nghi rối loạn natri máu, đánh giá đường huyết và khí máu khi có biểu hiện nặng, phân biệt rối loạn điện giải do oresol với rối loạn điện giải do tiêu chảy hoặc bệnh lý nền",
+      "source": "WHO — Oral Rehydration Salts: Production of the New ORS, WHO Model Formulary — Oral Rehydration, Médecins Sans Frontières — Oral Rehydration Salts, 2024",
+      "severity": "nang"
+    },
+    {
+      "id": "ngo-doc-isoniazid",
+      "name": "Ngộ độc Isoniazid (INH)",
+      "category": "Ngộ độc thuốc điều trị lao",
+      "aliases": [
+        "ngộ độc INH",
+        "ngộ độc isoniazid",
+        "quá liều thuốc lao",
+        "ngộ độc thuốc điều trị lao",
+        "ngộ độc hydrazide",
+        "quá liều isoniazid"
+      ],
+      "description": "Ngộ độc isoniazid (INH) xảy ra khi sử dụng quá liều thuốc điều trị lao hoặc dùng thuốc không đúng chỉ định. INH làm rối loạn chuyển hóa pyridoxine (vitamin B6), gây giảm tổng hợp GABA trong hệ thần kinh trung ương. Ngộ độc cấp có thể gây co giật khó kiểm soát, toan chuyển hóa lactic, hôn mê và suy hô hấp. Sử dụng kéo dài hoặc không phù hợp cũng có thể gây viêm gan và bệnh lý thần kinh ngoại biên.",
+      "cause": "Uống nhầm hoặc sử dụng quá liều isoniazid, nhầm lẫn hàm lượng hoặc số lần dùng thuốc, uống thuốc của người khác, sử dụng thuốc không đúng hướng dẫn điều trị lao, phối hợp thuốc hoặc bệnh lý làm tăng nguy cơ độc tính trên gan, tích lũy nguy cơ độc tính khi có yếu tố ảnh hưởng chuyển hóa thuốc",
+      "routes": [
+        "anuong"
+      ],
+      "symptoms": [
+        "Buồn nôn",
+        "nôn",
+        "chóng mặt",
+        "đau đầu",
+        "nói khó",
+        "đi loạng choạng",
+        "kích thích",
+        "lú lẫn",
+        "run cơ",
+        "co giật",
+        "co giật kéo dài hoặc khó kiểm soát",
+        "giảm tri giác",
+        "hôn mê",
+        "thở nhanh",
+        "toan chuyển hóa lactic",
+        "tăng thân nhiệt",
+        "tiêu cơ vân",
+        "suy hô hấp",
+        "viêm gan",
+        "vàng da khi có tổn thương gan"
+      ],
+      "earlySymptoms": [],
+      "severeSymptoms": [],
+      "firstAid": [
+        "Gọi 115 ngay khi nghi ngờ uống nhầm hoặc quá liều isoniazid — không chờ xuất hiện co giật",
+        "Ngừng sử dụng thuốc nghi ngờ gây ngộ độc và giữ lại vỏ thuốc — đơn thuốc để cung cấp cho nhân viên y tế",
+        "Ghi nhận thời điểm sử dụng và các thuốc điều trị lao dùng kèm",
+        "Theo dõi tri giác và hô hấp trong khi chờ cấp cứu",
+        "Nếu người bệnh co giật thì bảo vệ khỏi va đập — dọn vật cứng xung quanh — không ghì giữ và không đưa vật vào miệng",
+        "Nếu người bệnh bất tỉnh nhưng còn thở thì đặt nằm nghiêng an toàn và theo dõi hô hấp",
+        "Nếu người bệnh ngừng thở hoặc không có dấu hiệu tuần hoàn thì tiến hành hồi sức tim phổi nếu người sơ cứu đã được huấn luyện",
+        "Chuyển người bệnh đến bệnh viện có khả năng hồi sức và điều trị ngộ độc",
+        "Nhân viên y tế ưu tiên kiểm soát đường thở — hỗ trợ hô hấp và tuần hoàn",
+        "Điều trị đặc hiệu bằng pyridoxine (vitamin B6) theo chỉ định của bác sĩ và hướng dẫn của chuyên gia chống độc",
+        "Điều trị co giật và toan chuyển hóa theo phác đồ hồi sức",
+        "Theo dõi chức năng gan — thận — điện giải — lactate và các biến chứng trong quá trình điều trị"
+      ],
+      "avoid": [
+        "Không tự gây nôn hoặc móc họng",
+        "Không tự rửa dạ dày",
+        "Không tự ý cho uống than hoạt",
+        "Không tự mua hoặc sử dụng pyridoxine liều cao để điều trị ngộ độc",
+        "Không tự dùng thuốc chống co giật",
+        "Không cho người đang co giật hoặc bất tỉnh uống nước hay thuốc",
+        "Không trì hoãn cấp cứu để chờ triệu chứng tự hết",
+        "Không tự ý ngừng hoặc thay đổi phác đồ điều trị lao kéo dài sau khi qua giai đoạn cấp cứu mà chưa được bác sĩ hướng dẫn"
+      ],
+      "antidote": "",
+      "diagnosis": "Khai thác tiền sử sử dụng thuốc lao — tên thuốc — hàm lượng — thời điểm và lượng thuốc đã sử dụng nếu biết, đánh giá đường thở — hô hấp — tuần hoàn và tri giác, nhận diện co giật và dấu hiệu kích thích thần kinh trung ương, xét nghiệm khí máu và lactate để đánh giá toan chuyển hóa, xét nghiệm điện giải — đường huyết — chức năng thận và chức năng gan, xét nghiệm creatine kinase khi nghi tiêu cơ vân, theo dõi điện tim và dấu hiệu sinh tồn, xét nghiệm nồng độ isoniazid nếu có điều kiện nhưng không trì hoãn điều trị để chờ kết quả",
+      "source": "NCBI Bookshelf — Isoniazid Toxicity, StatPearls, Austin Clinical Toxicology Service — Isoniazid Overdose Guideline, 2025, Queensland Poisons Information Centre — Pyridoxine Antidote Recommendations",
+      "severity": "nguyhip"
+    },
+    {
+      "id": "ngo-doc-thuoc-da-day",
+      "name": "Ngộ độc thuốc dạ dày",
+      "category": "Ngộ độc thuốc đường tiêu hóa",
+      "aliases": [
+        "ngộ độc thuốc dạ dày",
+        "quá liều thuốc kháng acid",
+        "ngộ độc thuốc trung hòa acid",
+        "quá liều omeprazole",
+        "quá liều famotidine",
+        "ngộ độc thuốc điều trị viêm loét dạ dày"
+      ],
+      "description": "Ngộ độc thuốc dạ dày xảy ra khi sử dụng quá liều hoặc dùng sai các thuốc điều trị tăng tiết acid và bệnh lý dạ dày như thuốc kháng acid chứa nhôm — magnesi — calci — natri bicarbonat, thuốc ức chế bơm proton (PPI) và thuốc kháng thụ thể H2. Biểu hiện phụ thuộc vào hoạt chất. Một số trường hợp có thể gây rối loạn tiêu hóa, rối loạn điện giải, kiềm chuyển hóa, rối loạn nhịp tim hoặc suy giảm tri giác.",
+      "cause": "Uống nhầm hoặc sử dụng quá liều thuốc dạ dày, dùng đồng thời nhiều chế phẩm có cùng thành phần kháng acid, sử dụng kéo dài hoặc quá mức thuốc chứa magnesi hoặc calci, dùng thuốc không phù hợp ở người suy thận, nhầm lẫn thuốc hoặc hàm lượng, uống nhầm thuốc của người khác",
+      "routes": [
+        "anuong"
+      ],
+      "symptoms": [
+        "Buồn nôn",
+        "nôn",
+        "đau bụng",
+        "tiêu chảy",
+        "táo bón",
+        "khô miệng",
+        "khát nước",
+        "yếu cơ",
+        "mệt mỏi",
+        "chóng mặt",
+        "lú lẫn",
+        "buồn ngủ",
+        "giảm phản xạ",
+        "rối loạn điện giải",
+        "kiềm chuyển hóa",
+        "tụt huyết áp",
+        "rối loạn nhịp tim",
+        "giảm tri giác"
+      ],
+      "earlySymptoms": [],
+      "severeSymptoms": [],
+      "firstAid": [
+        "Ngừng sử dụng thêm liều thuốc nghi ngờ gây ngộ độc và liên hệ cơ sở y tế để được hướng dẫn",
+        "Gọi 115 nếu người bệnh khó thở — ngất — co giật — rối loạn ý thức hoặc có dấu hiệu tuần hoàn không ổn định",
+        "Ghi nhận tên thuốc — thành phần — hàm lượng — thời điểm sử dụng và số lượng ước tính",
+        "Giữ lại vỏ thuốc — toa thuốc và các thuốc dùng kèm để cung cấp cho nhân viên y tế",
+        "Theo dõi tri giác — nhịp thở — mạch và biểu hiện nôn hoặc đau bụng",
+        "Nếu người bệnh bất tỉnh nhưng còn thở thì đặt nằm nghiêng an toàn và theo dõi hô hấp",
+        "Không cho người bệnh bất tỉnh hoặc khó nuốt ăn uống bất cứ thứ gì",
+        "Nếu người bệnh ngừng thở hoặc không có dấu hiệu tuần hoàn thì gọi cấp cứu và hồi sức tim phổi nếu người sơ cứu đã được huấn luyện",
+        "Nhân viên y tế đánh giá điện giải — chức năng thận — tình trạng toan kiềm và điện tim",
+        "Điều trị hỗ trợ và điều chỉnh rối loạn điện giải theo hoạt chất và mức độ ngộ độc"
+      ],
+      "avoid": [
+        "Không tự gây nôn hoặc móc họng",
+        "Không tự rửa dạ dày",
+        "Không tự ý sử dụng than hoạt hoặc thuốc giải độc",
+        "Không uống thêm thuốc kháng acid để trung hòa thuốc đã dùng",
+        "Không tự dùng thuốc lợi tiểu hoặc thuốc điều chỉnh điện giải",
+        "Không cho người bất tỉnh uống nước hoặc sữa",
+        "Không trì hoãn cấp cứu khi có lú lẫn — ngất — co giật hoặc rối loạn nhịp tim"
+      ],
+      "antidote": "",
+      "diagnosis": "Khai thác tên thuốc — thành phần — hàm lượng — thời điểm và số lần sử dụng, xác định thuốc kháng acid hay PPI hay thuốc kháng H2, đánh giá tri giác và dấu hiệu sinh tồn, xét nghiệm điện giải đồ — calci — magnesi — natri và kali theo thành phần thuốc, xét nghiệm ure và creatinine để đánh giá chức năng thận, xét nghiệm khí máu khi nghi rối loạn toan kiềm, điện tâm đồ khi có hồi hộp — ngất hoặc rối loạn điện giải, đánh giá các thuốc dùng phối hợp và bệnh nền",
+      "source": "MedlinePlus — Omeprazole Drug Information, Poison Control — Are Over-the-Counter Antacids Safe?, MedlinePlus — Calcium Carbonate with Magnesium Overdose",
+      "severity": "nang"
+    },
+    {
+      "id": "ngo-doc-thuoc-tri-tieu-chay",
+      "name": "Ngộ độc thuốc trị tiêu chảy",
+      "category": "Ngộ độc thuốc đường tiêu hóa",
+      "aliases": [
+        "ngộ độc thuốc cầm tiêu chảy",
+        "quá liều loperamide",
+        "ngộ độc diphenoxylate",
+        "ngộ độc thuốc giảm nhu động ruột",
+        "quá liều thuốc tiêu chảy"
+      ],
+      "description": "Ngộ độc thuốc trị tiêu chảy xảy ra khi sử dụng quá liều các thuốc làm giảm nhu động ruột như loperamide hoặc diphenoxylate phối hợp atropine. Quá liều có thể gây ức chế thần kinh trung ương, liệt ruột, bí tiểu và suy hô hấp. Riêng loperamide khi dùng quá mức có thể gây kéo dài khoảng QT — QRS và rối loạn nhịp thất nguy hiểm.",
+      "cause": "Uống nhầm hoặc sử dụng quá liều thuốc trị tiêu chảy, tự ý tăng liều khi tiêu chảy chưa cải thiện, dùng đồng thời nhiều chế phẩm có cùng hoạt chất, sử dụng thuốc không phù hợp với lứa tuổi hoặc tình trạng bệnh, phối hợp với thuốc có khả năng làm tăng nồng độ loperamide, dùng thuốc của người khác",
+      "routes": [
+        "anuong"
+      ],
+      "symptoms": [
+        "Buồn nôn",
+        "nôn",
+        "đau bụng",
+        "táo bón",
+        "chướng bụng",
+        "bí tiểu",
+        "khô miệng",
+        "đỏ da",
+        "đồng tử thay đổi kích thước",
+        "chóng mặt",
+        "buồn ngủ",
+        "lú lẫn",
+        "kích động",
+        "ảo giác",
+        "co giật",
+        "nhịp tim bất thường",
+        "ngất",
+        "thở chậm hoặc nông",
+        "suy hô hấp",
+        "liệt ruột"
+      ],
+      "earlySymptoms": [],
+      "severeSymptoms": [],
+      "firstAid": [
+        "Ngừng sử dụng thêm thuốc trị tiêu chảy nghi ngờ gây ngộ độc",
+        "Gọi 115 ngay nếu người bệnh ngất — co giật — khó thở — thở chậm — lú lẫn hoặc có biểu hiện tim đập bất thường",
+        "Liên hệ cơ sở y tế ngay cả khi chưa có triệu chứng rõ nếu nghi đã uống quá liều",
+        "Ghi nhận tên thuốc — hoạt chất — hàm lượng — thời điểm sử dụng và các thuốc dùng kèm",
+        "Giữ lại bao bì và toa thuốc để cung cấp cho nhân viên y tế",
+        "Theo dõi tri giác và nhịp thở trong khi chờ cấp cứu",
+        "Nếu người bệnh bất tỉnh nhưng còn thở thì đặt nằm nghiêng an toàn",
+        "Không cho người bệnh bất tỉnh hoặc khó nuốt uống nước hay thuốc",
+        "Nếu người bệnh ngừng thở hoặc không có dấu hiệu tuần hoàn thì gọi cấp cứu và hồi sức tim phổi nếu người sơ cứu đã được huấn luyện",
+        "Nhân viên y tế theo dõi điện tâm đồ — hô hấp — điện giải và điều trị hỗ trợ theo biểu hiện ngộ độc"
+      ],
+      "avoid": [
+        "Không tự gây nôn",
+        "Không tự rửa dạ dày",
+        "Không tự ý sử dụng than hoạt",
+        "Không tự uống thêm thuốc cầm tiêu chảy",
+        "Không tự dùng thuốc chống loạn nhịp hoặc thuốc an thần",
+        "Không cho người bất tỉnh uống nước hoặc thuốc",
+        "Không trì hoãn cấp cứu khi có ngất — co giật — thở chậm hoặc hồi hộp bất thường"
+      ],
+      "antidote": "",
+      "diagnosis": "Khai thác tên thuốc — hoạt chất — thời điểm và số lượng sử dụng, xác định có phối hợp loperamide với thuốc khác hay không, đánh giá tri giác — nhịp thở — huyết áp và mạch, theo dõi điện tâm đồ để phát hiện kéo dài QT — QRS và rối loạn nhịp, xét nghiệm điện giải và đường huyết, đánh giá chức năng thận và tình trạng mất nước, đánh giá nhu động ruột và dấu hiệu chướng bụng hoặc liệt ruột, cân nhắc đánh giá ngộ độc phối hợp khi bệnh sử không rõ",
+      "source": "MedlinePlus — Antidiarrheal Medicine Overdose, StatPearls — Loperamide, DailyMed — Loperamide Hydrochloride Prescribing Information",
+      "severity": "nguyhip"
+    },
+    {
+      "id": "ngo-doc-thuoc-nhuan-trang",
+      "name": "Ngộ độc thuốc nhuận tràng trị táo bón",
+      "category": "Ngộ độc thuốc đường tiêu hóa",
+      "aliases": [
+        "ngộ độc thuốc trị táo bón",
+        "quá liều thuốc nhuận tràng",
+        "ngộ độc bisacodyl",
+        "ngộ độc senna",
+        "quá liều lactulose",
+        "ngộ độc thuốc xổ",
+        "ngộ độc thuốc làm mềm phân"
+      ],
+      "description": "Ngộ độc thuốc nhuận tràng xảy ra khi sử dụng quá liều hoặc lạm dụng các thuốc điều trị táo bón như bisacodyl — senna — lactulose — thuốc chứa magnesi hoặc natri phosphat. Tác dụng không mong muốn thường gặp là đau quặn bụng và tiêu chảy. Trường hợp nặng có thể gây mất nước — rối loạn điện giải — suy thận và rối loạn nhịp tim, đặc biệt ở người có bệnh thận hoặc người cao tuổi.",
+      "cause": "Uống nhầm hoặc sử dụng quá liều thuốc nhuận tràng, dùng nhiều loại thuốc xổ cùng lúc, lạm dụng thuốc nhuận tràng kéo dài, sử dụng thuốc chứa magnesi hoặc phosphat không phù hợp ở người suy thận, dùng thuốc sai hướng dẫn, nhầm lẫn thuốc hoặc hàm lượng",
+      "routes": [
+        "anuong"
+      ],
+      "symptoms": [
+        "Đau quặn bụng",
+        "buồn nôn",
+        "nôn",
+        "tiêu chảy nhiều lần",
+        "mót rặn",
+        "chướng bụng",
+        "khát nước",
+        "khô miệng",
+        "chóng mặt",
+        "mệt mỏi",
+        "yếu cơ",
+        "chuột rút",
+        "tiểu ít",
+        "tụt huyết áp",
+        "rối loạn natri — kali — magnesi — phosphat",
+        "rối loạn nhịp tim",
+        "giảm tri giác"
+      ],
+      "earlySymptoms": [],
+      "severeSymptoms": [],
+      "firstAid": [
+        "Ngừng sử dụng thêm thuốc nhuận tràng nghi ngờ gây ngộ độc",
+        "Gọi 115 nếu người bệnh ngất — lú lẫn — co giật — yếu liệt rõ — khó thở hoặc có dấu hiệu sốc",
+        "Liên hệ cơ sở y tế nếu uống nhầm hoặc dùng quá liều kể cả khi triệu chứng còn nhẹ",
+        "Ghi nhận tên thuốc — thành phần — thời điểm và số lần sử dụng",
+        "Giữ lại bao bì thuốc và toa thuốc để cung cấp cho nhân viên y tế",
+        "Theo dõi số lần tiêu chảy — nôn — lượng nước tiểu và tri giác",
+        "Nếu người bệnh tỉnh táo và nuốt bình thường thì có thể bù nước bằng dung dịch phù hợp theo hướng dẫn y tế",
+        "Không cho người bệnh bất tỉnh hoặc khó nuốt uống bất cứ thứ gì",
+        "Nếu người bệnh bất tỉnh nhưng còn thở thì đặt nằm nghiêng an toàn và theo dõi hô hấp",
+        "Nhân viên y tế đánh giá mất nước — điện giải — chức năng thận và điều trị bù dịch hoặc điều chỉnh điện giải theo kết quả xét nghiệm"
+      ],
+      "avoid": [
+        "Không tự gây nôn",
+        "Không tự rửa dạ dày",
+        "Không tiếp tục dùng thuốc xổ để cố làm sạch ruột",
+        "Không tự ý uống thuốc cầm tiêu chảy",
+        "Không tự pha dung dịch bù nước quá đặc hoặc quá loãng",
+        "Không tự bổ sung kali — magnesi hoặc các chất điện giải liều cao",
+        "Không cho người bất tỉnh uống nước hoặc thuốc",
+        "Không trì hoãn cấp cứu khi có tiểu ít — ngất — yếu cơ nặng hoặc rối loạn ý thức"
+      ],
+      "antidote": "",
+      "diagnosis": "Khai thác loại thuốc nhuận tràng — thành phần — thời điểm và tần suất sử dụng, đánh giá số lần tiêu chảy và tình trạng mất nước, đo huyết áp — mạch và đánh giá tri giác, xét nghiệm điện giải đồ — magnesi — phosphat và calci theo loại thuốc, xét nghiệm ure — creatinine và đánh giá chức năng thận, xét nghiệm khí máu khi nghi rối loạn toan kiềm, điện tâm đồ khi có rối loạn điện giải hoặc triệu chứng tim mạch, đánh giá các thuốc và bệnh nền phối hợp",
+      "source": "MedlinePlus — Laxative Overdose, StatPearls — Bisacodyl, Poison Control — Magnesium Overdose",
+      "severity": "nang"
+    },
+    {
+      "id": "ngo-doc-thuoc-tri-giun",
+      "name": "Ngộ độc thuốc trị giun",
+      "category": "Ngộ độc thuốc chống ký sinh trùng",
+      "aliases": [
+        "ngộ độc thuốc tẩy giun",
+        "quá liều albendazole",
+        "quá liều mebendazole",
+        "ngộ độc ivermectin",
+        "ngộ độc thuốc chống giun sán",
+        "uống nhầm thuốc trị giun"
+      ],
+      "description": "Ngộ độc thuốc trị giun xảy ra khi sử dụng quá liều hoặc dùng sai các thuốc chống ký sinh trùng như albendazole — mebendazole — ivermectin và các hoạt chất khác. Biểu hiện thường gặp là rối loạn tiêu hóa. Một số thuốc hoặc trường hợp dùng quá mức có thể gây chóng mặt — rối loạn thần kinh — tổn thương gan hoặc phản ứng dị ứng nghiêm trọng. Độc tính phụ thuộc vào hoạt chất và thời gian sử dụng.",
+      "cause": "Uống nhầm hoặc sử dụng quá liều thuốc trị giun, tự ý lặp lại liệu trình khi chưa có hướng dẫn, dùng thuốc của người khác, sử dụng thuốc thú y hoặc chế phẩm không dành cho người, dùng kéo dài hoặc liều cao không theo chỉ định, nhầm lẫn hàm lượng hoặc dạng bào chế",
+      "routes": [
+        "anuong"
+      ],
+      "symptoms": [
+        "Buồn nôn",
+        "nôn",
+        "đau bụng",
+        "tiêu chảy",
+        "chán ăn",
+        "chóng mặt",
+        "đau đầu",
+        "mệt mỏi",
+        "phát ban",
+        "ngứa",
+        "nổi mề đay",
+        "phù mặt",
+        "rối loạn phối hợp vận động",
+        "yếu cơ",
+        "lú lẫn",
+        "co giật",
+        "khó thở",
+        "giảm tri giác",
+        "vàng da hoặc biểu hiện tổn thương gan trong một số trường hợp"
+      ],
+      "earlySymptoms": [],
+      "severeSymptoms": [],
+      "firstAid": [
+        "Ngừng sử dụng thêm thuốc trị giun nghi ngờ gây ngộ độc",
+        "Liên hệ cơ sở y tế để được đánh giá khi uống nhầm hoặc dùng quá liều",
+        "Gọi 115 nếu người bệnh co giật — khó thở — ngất — lú lẫn nặng hoặc phù lưỡi và họng",
+        "Ghi nhận tên thuốc — hoạt chất — hàm lượng — thời điểm và số lần sử dụng",
+        "Giữ lại bao bì — toa thuốc và thông tin về nguồn gốc thuốc",
+        "Theo dõi tri giác — hô hấp — khả năng vận động và biểu hiện nôn hoặc tiêu chảy",
+        "Nếu người bệnh bất tỉnh nhưng còn thở thì đặt nằm nghiêng an toàn",
+        "Không cho người bệnh bất tỉnh hoặc khó nuốt ăn uống bất cứ thứ gì",
+        "Nếu người bệnh ngừng thở hoặc không có dấu hiệu tuần hoàn thì gọi cấp cứu và hồi sức tim phổi nếu người sơ cứu đã được huấn luyện",
+        "Nhân viên y tế đánh giá thần kinh — chức năng gan — thận và điều trị hỗ trợ theo hoạt chất"
+      ],
+      "avoid": [
+        "Không tự gây nôn",
+        "Không tự rửa dạ dày",
+        "Không tự ý sử dụng than hoạt hoặc thuốc giải độc",
+        "Không dùng thêm thuốc trị giun để bù liều hoặc lặp lại liều",
+        "Không sử dụng thuốc thú y cho người",
+        "Không tự ý dùng thuốc chống co giật hoặc thuốc an thần",
+        "Không cho người bất tỉnh uống nước hoặc thuốc",
+        "Không trì hoãn cấp cứu khi có co giật — khó thở hoặc rối loạn ý thức"
+      ],
+      "antidote": "",
+      "diagnosis": "Khai thác tên thuốc — hoạt chất — hàm lượng — thời điểm và số lần sử dụng, xác định thuốc dùng cho người hay chế phẩm thú y, đánh giá tri giác — dấu hiệu sinh tồn và biểu hiện thần kinh, kiểm tra dấu hiệu dị ứng và phản vệ, xét nghiệm công thức máu và chức năng gan khi có chỉ định, xét nghiệm điện giải và chức năng thận nếu nôn hoặc tiêu chảy nhiều, đánh giá chức năng thần kinh và khả năng phối hợp vận động, cân nhắc xét nghiệm bổ sung theo hoạt chất và mức độ phơi nhiễm",
+      "source": "MedlinePlus — Mebendazole Drug Information, MedlinePlus — Ivermectin Drug Information, StatPearls — Albendazole, American College of Emergency Physicians — Ivermectin Toxicity",
+      "severity": "nang"
+    },
+    {
+      "id": "ngo-doc-thuoc-khang-virus",
+      "name": "Ngộ độc thuốc kháng virus",
+      "category": "Ngộ độc thuốc kháng virus",
+      "aliases": [
+        "quá liều thuốc kháng virus",
+        "ngộ độc thuốc kháng virus",
+        "quá liều acyclovir",
+        "ngộ độc oseltamivir",
+        "ngộ độc thuốc điều trị herpes",
+        "uống nhầm thuốc kháng virus"
+      ],
+      "description": "Ngộ độc thuốc kháng virus xảy ra khi sử dụng quá liều hoặc dùng sai các thuốc điều trị nhiễm virus như acyclovir — valacyclovir — oseltamivir và các thuốc khác. Độc tính thay đổi theo hoạt chất. Một số thuốc có thể gây buồn nôn — nôn — đau đầu, trong khi acyclovir có thể gây độc tính thần kinh và tổn thương thận, đặc biệt khi chức năng thận suy giảm hoặc dùng đường tiêm không phù hợp.",
+      "cause": "Uống nhầm hoặc sử dụng quá liều thuốc kháng virus, dùng sai khoảng cách giữa các lần dùng, nhầm lẫn thuốc hoặc hàm lượng, không điều chỉnh thuốc phù hợp với chức năng thận, sử dụng đồng thời nhiều chế phẩm có cùng hoạt chất, dùng thuốc của người khác, sai sót trong pha hoặc sử dụng thuốc tiêm truyền",
+      "routes": [
+        "anuong",
+        "tiem"
+      ],
+      "symptoms": [
+        "Buồn nôn",
+        "nôn",
+        "đau bụng",
+        "tiêu chảy",
+        "đau đầu",
+        "chóng mặt",
+        "mệt mỏi",
+        "kích động",
+        "lú lẫn",
+        "buồn ngủ",
+        "run",
+        "rối loạn phối hợp vận động",
+        "co giật",
+        "giảm tri giác",
+        "tiểu ít",
+        "phù",
+        "tăng creatinine",
+        "tổn thương thận cấp",
+        "phản ứng dị ứng hoặc khó thở"
+      ],
+      "earlySymptoms": [],
+      "severeSymptoms": [],
+      "firstAid": [
+        "Ngừng sử dụng thêm liều thuốc nghi ngờ gây ngộ độc và liên hệ cơ sở y tế để được hướng dẫn",
+        "Gọi 115 nếu người bệnh co giật — lú lẫn nặng — ngất — khó thở hoặc không thể đánh thức",
+        "Ghi nhận tên thuốc — hoạt chất — đường dùng — thời điểm và số lần sử dụng",
+        "Giữ lại vỏ thuốc — toa thuốc và thông tin về thuốc dùng kèm",
+        "Theo dõi tri giác — hô hấp và lượng nước tiểu trong khi chờ hỗ trợ y tế",
+        "Nếu người bệnh bất tỉnh nhưng còn thở thì đặt nằm nghiêng an toàn",
+        "Không cho người bệnh bất tỉnh hoặc khó nuốt uống bất cứ thứ gì",
+        "Nếu người bệnh ngừng thở hoặc không có dấu hiệu tuần hoàn thì gọi cấp cứu và hồi sức tim phổi nếu người sơ cứu đã được huấn luyện",
+        "Nhân viên y tế đánh giá chức năng thận — thần kinh — điện giải và điều trị hỗ trợ theo từng hoạt chất",
+        "Trường hợp tổn thương thận nặng do một số thuốc kháng virus có thể cần biện pháp điều trị chuyên sâu tại bệnh viện"
+      ],
+      "avoid": [
+        "Không tự gây nôn",
+        "Không tự rửa dạ dày",
+        "Không tự ý sử dụng than hoạt hoặc thuốc giải độc",
+        "Không uống bù liều hoặc uống thêm thuốc kháng virus",
+        "Không tự ý thay đổi liều điều trị bệnh nền khi chưa được nhân viên y tế tư vấn",
+        "Không cho người bất tỉnh uống nước hoặc thuốc",
+        "Không trì hoãn cấp cứu khi có co giật — lú lẫn — tiểu ít hoặc giảm tri giác"
+      ],
+      "antidote": "",
+      "diagnosis": "Khai thác tên thuốc — hoạt chất — đường dùng — hàm lượng — thời điểm và số lần sử dụng, xác định có dùng acyclovir — valacyclovir — oseltamivir hoặc thuốc kháng virus khác, đánh giá tri giác và dấu hiệu thần kinh, kiểm tra dấu hiệu sinh tồn và lượng nước tiểu, xét nghiệm ure — creatinine và điện giải để đánh giá chức năng thận, xét nghiệm công thức máu và chức năng gan theo chỉ định, đánh giá khí máu hoặc điện tâm đồ nếu có biểu hiện nặng, xem xét bệnh thận nền và các thuốc dùng kèm, chẩn đoán dựa trên bệnh sử — biểu hiện lâm sàng và xét nghiệm phù hợp",
+      "source": "MedlinePlus — Acyclovir Drug Information, DailyMed — Acyclovir Prescribing Information, DailyMed — Oseltamivir Prescribing Information",
+      "severity": "nang"
+    },
+    {
+      "id": "ngo-doc-thuoc-ha-lipid-mau",
+      "name": "Ngộ độc thuốc điều trị rối loạn lipid máu",
+      "category": "Ngộ độc thuốc điều trị rối loạn lipid máu",
+      "aliases": [
+        "ngộ độc thuốc hạ lipid máu",
+        "quá liều statin",
+        "ngộ độc atorvastatin",
+        "ngộ độc rosuvastatin",
+        "quá liều fibrate",
+        "ngộ độc fenofibrate",
+        "ngộ độc gemfibrozil",
+        "quá liều thuốc giảm cholesterol"
+      ],
+      "description": "Ngộ độc thuốc điều trị rối loạn lipid máu xảy ra khi sử dụng quá liều hoặc dùng sai các thuốc như statin — fibrate — ezetimibe và những thuốc điều chỉnh lipid khác. Độc tính phụ thuộc vào hoạt chất và thuốc phối hợp. Statin và fibrate có thể gây tổn thương cơ, hiếm gặp tiêu cơ vân dẫn đến tổn thương thận cấp. Một số thuốc có thể gây rối loạn tiêu hóa hoặc tổn thương gan.",
+      "cause": "Uống nhầm hoặc sử dụng quá liều thuốc hạ lipid máu, dùng đồng thời nhiều thuốc cùng nhóm, phối hợp statin với fibrate không phù hợp, sử dụng thuốc không được điều chỉnh theo chức năng gan hoặc thận, tương tác với thuốc khác làm tăng nguy cơ độc tính cơ, nhầm lẫn thuốc hoặc hàm lượng, sử dụng thuốc của người khác",
+      "routes": [
+        "anuong"
+      ],
+      "symptoms": [
+        "Buồn nôn",
+        "nôn",
+        "đau bụng",
+        "tiêu chảy",
+        "mệt mỏi",
+        "đau cơ",
+        "yếu cơ",
+        "chuột rút",
+        "đau cơ lan tỏa",
+        "yếu cơ tiến triển",
+        "nước tiểu sẫm màu",
+        "tiểu ít",
+        "vàng da",
+        "ngứa",
+        "tăng men gan",
+        "tiêu cơ vân",
+        "tổn thương thận cấp",
+        "rối loạn điện giải",
+        "rối loạn nhịp tim trong trường hợp biến chứng nặng"
+      ],
+      "earlySymptoms": [],
+      "severeSymptoms": [],
+      "firstAid": [
+        "Ngừng sử dụng thêm liều thuốc nghi ngờ gây ngộ độc và liên hệ cơ sở y tế để được đánh giá",
+        "Gọi 115 nếu người bệnh yếu cơ nghiêm trọng — ngất — lú lẫn — khó thở hoặc có dấu hiệu tuần hoàn không ổn định",
+        "Đặc biệt cần đi khám ngay khi xuất hiện đau cơ nhiều kèm nước tiểu sẫm màu hoặc tiểu ít",
+        "Ghi nhận tên thuốc — hoạt chất — hàm lượng — thời điểm và số lần sử dụng",
+        "Giữ lại bao bì — toa thuốc và danh sách các thuốc dùng phối hợp",
+        "Theo dõi tri giác — hô hấp — lượng nước tiểu và mức độ đau cơ",
+        "Không tự ý uống thêm thuốc giảm đau hoặc thuốc khác để xử trí",
+        "Nếu người bệnh bất tỉnh nhưng còn thở thì đặt nằm nghiêng an toàn",
+        "Nhân viên y tế đánh giá CK — chức năng thận — điện giải — chức năng gan và điều trị hỗ trợ theo mức độ tổn thương cơ",
+        "Điều chỉnh dịch truyền và rối loạn điện giải tại cơ sở y tế theo tình trạng người bệnh"
+      ],
+      "avoid": [
+        "Không tự gây nôn",
+        "Không tự rửa dạ dày",
+        "Không tự ý sử dụng than hoạt hoặc thuốc giải độc",
+        "Không tự uống thêm thuốc hạ lipid máu để bù liều",
+        "Không tự bổ sung điện giải hoặc dùng thuốc lợi tiểu",
+        "Không tiếp tục tự dùng phối hợp statin và fibrate khi có dấu hiệu độc tính cơ",
+        "Không cho người bất tỉnh uống nước hoặc thuốc",
+        "Không trì hoãn khám khi có đau cơ nhiều — yếu cơ — nước tiểu sẫm màu hoặc tiểu ít"
+      ],
+      "antidote": "",
+      "diagnosis": "Khai thác tên thuốc — hoạt chất — hàm lượng — thời điểm và số lần sử dụng, xác định có phối hợp statin với fibrate hoặc thuốc làm tăng độc tính hay không, đánh giá đau cơ — yếu cơ và màu sắc nước tiểu, xét nghiệm creatine kinase (CK) để đánh giá tổn thương cơ, xét nghiệm ure — creatinine và tổng phân tích nước tiểu để đánh giá tổn thương thận, xét nghiệm kali — calci — phosphat và các điện giải khác, xét nghiệm AST — ALT và bilirubin để đánh giá chức năng gan, điện tâm đồ khi có rối loạn điện giải hoặc triệu chứng tim mạch, đánh giá mức độ tiêu cơ vân và biến chứng toàn thân",
+      "source": "StatPearls — Lipid-Lowering Drug Therapy, StatPearls — Statin Medications, StatPearls — Fibrate Medications",
+      "severity": "nang"
+    },
+    {
+      "id": "ngo-doc-heparin",
+      "name": "Ngộ độc Heparin",
+      "category": "Ngộ độc thuốc và hóa chất điều trị",
+      "aliases": [
+        "quá liều heparin",
+        "ngộ độc heparin",
+        "heparin overdose",
+        "ngộ độc heparin không phân đoạn",
+        "ngộ độc heparin trọng lượng phân tử thấp"
+      ],
+      "description": "Tình trạng tác dụng chống đông của heparin quá mức do dùng quá liều, nhầm lẫn thuốc hoặc tích lũy thuốc, làm tăng nguy cơ xuất huyết. Có thể gây chảy máu ngoài da, niêm mạc, đường tiêu hóa, tiết niệu hoặc xuất huyết nội tạng, đe dọa tính mạng.",
+      "cause": "",
+      "routes": [
+        "tiem"
+      ],
+      "symptoms": [],
+      "earlySymptoms": [],
+      "severeSymptoms": [],
+      "firstAid": [
+        "Ngừng sử dụng thêm liều heparin và gọi 115 hoặc đến khoa cấp cứu ngay khi nghi dùng quá liều hoặc có dấu hiệu xuất huyết",
+        "Không tự ý dùng thêm thuốc chống đông hoặc thuốc có nguy cơ làm tăng chảy máu",
+        "Nếu có chảy máu ngoài da thì dùng gạc sạch ép trực tiếp nhẹ nhàng nếu vị trí cho phép",
+        "Không xoa bóp vùng bầm tím hoặc chảy máu",
+        "Không tự chọc kim hoặc thực hiện thủ thuật",
+        "Theo dõi tri giác nhịp thở mạch và dấu hiệu mất máu trong khi chờ cấp cứu",
+        "Giữ lại vỏ thuốc đơn thuốc và thông tin về thời điểm sử dụng để cung cấp cho nhân viên y tế",
+        "Chuyển viện để đánh giá đông máu công thức máu và điều trị cầm máu hoặc đảo ngược tác dụng chống đông khi có chỉ định"
+      ],
+      "avoid": [
+        "Tự tiêm protamine hoặc thuốc cầm máu",
+        "Tự ý dùng vitamin hoặc thuốc khác để trung hòa heparin",
+        "Tự ngừng hoặc điều chỉnh phác đồ chống đông kéo dài mà không có hướng dẫn y tế",
+        "Chủ quan khi không thấy chảy máu ngoài da vì có thể xuất huyết nội"
+      ],
+      "antidote": "",
+      "diagnosis": "",
+      "source": "DailyMed - Heparin Sodium Injection, Overdosage; NCBI Bookshelf - Heparin Toxicity; Management of intentional overdose of low-molecular-weight heparin (2022)",
+      "severity": "nguyhip"
+    },
+    {
+      "id": "ngo-doc-insulin",
+      "name": "Ngộ độc Insulin",
+      "category": "Ngộ độc thuốc và hóa chất điều trị",
+      "aliases": [
+        "quá liều insulin",
+        "ngộ độc insulin",
+        "insulin overdose",
+        "hạ đường huyết do insulin",
+        "dùng nhầm insulin"
+      ],
+      "description": "Tình trạng hạ đường huyết do sử dụng insulin quá mức so với nhu cầu cơ thể, dùng nhầm loại insulin hoặc sai sót trong quá trình điều trị. Hạ đường huyết có thể xuất hiện nhanh hoặc kéo dài, tái phát và gây co giật, hôn mê nếu không được xử trí kịp thời.",
+      "cause": "",
+      "routes": [
+        "tiem"
+      ],
+      "symptoms": [],
+      "earlySymptoms": [],
+      "severeSymptoms": [],
+      "firstAid": [
+        "Ngừng sử dụng thêm insulin trong tình huống nghi quá liều và gọi 115 hoặc đưa người bệnh đến cơ sở cấp cứu ngay",
+        "Kiểm tra đường huyết nếu có máy đo nhưng không trì hoãn cấp cứu để tìm thiết bị",
+        "Nếu người bệnh tỉnh táo hoàn toàn và nuốt an toàn thì có thể dùng nguồn đường hấp thu nhanh theo hướng dẫn xử trí hạ đường huyết đã được nhân viên y tế cung cấp",
+        "Nếu người bệnh lơ mơ co giật bất tỉnh hoặc khó nuốt thì tuyệt đối không cho ăn uống qua đường miệng",
+        "Đặt người bệnh nằm nghiêng an toàn nếu giảm ý thức nhưng còn thở bình thường",
+        "Theo dõi hô hấp và tri giác trong khi chờ cấp cứu",
+        "Người đã được kê glucagon và người chăm sóc đã được hướng dẫn có thể sử dụng theo đúng chỉ dẫn của chế phẩm trong lúc chờ cấp cứu",
+        "Giữ lại bút tiêm lọ insulin bao bì và thông tin về loại insulin thời điểm sử dụng để cung cấp cho nhân viên y tế",
+        "Chuyển viện để theo dõi đường huyết liên tục hoặc định kỳ và xử trí hạ đường huyết tái phát"
+      ],
+      "avoid": [
+        "Tự tiêm thêm insulin",
+        "Tự điều chỉnh liều insulin để bù trừ",
+        "Cho người lơ mơ hoặc bất tỉnh ăn uống",
+        "Đổ thức ăn hoặc nước vào miệng người co giật",
+        "Để người bệnh ở một mình",
+        "Cho rằng đường huyết đã ổn định một lần thì không thể hạ lại"
+      ],
+      "antidote": "",
+      "diagnosis": "",
+      "source": "American Diabetes Association - Standards of Care in Diabetes 2026; Treatment of sulfonylurea and insulin overdose (British Journal of Clinical Pharmacology); NSW Health - Hypoglycaemia Emergency Care Protocol",
+      "severity": "nguyhip"
+    },
+    {
+      "id": "ngo-doc-rocuronium",
+      "name": "Ngộ độc Rocuronium",
+      "category": "Ngộ độc thuốc gây liệt cơ",
+      "aliases": [
+        "quá liều rocuronium",
+        "ngộ độc rocuronium",
+        "rocuronium overdose",
+        "liệt cơ do rocuronium",
+        "thuốc giãn cơ rocuronium"
+      ],
+      "description": "Tình trạng phong bế dẫn truyền thần kinh - cơ quá mức hoặc kéo dài do rocuronium, một thuốc giãn cơ không khử cực sử dụng trong gây mê và hỗ trợ đặt nội khí quản. Biến chứng nguy hiểm nhất là liệt cơ hô hấp, ngừng thở và thiếu oxy. Thuốc không gây mất ý thức hoặc giảm đau.",
+      "cause": "",
+      "routes": [
+        "tiem"
+      ],
+      "symptoms": [],
+      "earlySymptoms": [],
+      "severeSymptoms": [],
+      "firstAid": [
+        "Gọi 115 ngay khi nghi ngờ sử dụng nhầm hoặc quá liều rocuronium",
+        "Không tự ý tiêm hoặc sử dụng bất kỳ thuốc giải độc nào",
+        "Đảm bảo an toàn hiện trường và không để người bệnh ở một mình",
+        "Theo dõi ý thức và hô hấp trong khi chờ cấp cứu",
+        "Nếu người bệnh bất tỉnh và không thở bình thường thực hiện hồi sinh tim phổi nếu đã được huấn luyện và làm theo hướng dẫn của tổng đài cấp cứu",
+        "Không cho người bệnh ăn uống",
+        "Cung cấp cho nhân viên y tế tên thuốc thời điểm phơi nhiễm và bao bì nếu có",
+        "Tại bệnh viện cần bảo đảm đường thở hỗ trợ thông khí và theo dõi chức năng thần kinh cơ cho đến khi hồi phục",
+        "Thuốc đảo ngược tác dụng như sugammadex hoặc thuốc kháng cholinesterase chỉ được cân nhắc và sử dụng bởi nhân viên y tế có chuyên môn"
+      ],
+      "avoid": [
+        "Tự sử dụng sugammadex hoặc neostigmine",
+        "Tự tiêm thuốc hoặc thực hiện thủ thuật",
+        "Cho người bệnh ăn uống khi yếu cơ hoặc rối loạn ý thức",
+        "Cho rằng người bệnh không đau hoặc không tỉnh táo chỉ vì không thể cử động",
+        "Chờ tự hồi phục khi có dấu hiệu suy hô hấp"
+      ],
+      "antidote": "",
+      "diagnosis": "",
+      "source": "DailyMed - Rocuronium Bromide Injection, Overdosage and Warnings; Australian Commission on Safety and Quality in Health Care - Rocuronium Bromide Medicine Information",
+      "severity": "nguyhip"
+    },
+    {
+      "id": "ngo-doc-succinylcholine",
+      "name": "Ngộ độc Succinylcholine",
+      "category": "Ngộ độc thuốc gây liệt cơ",
+      "aliases": [
+        "quá liều succinylcholine",
+        "ngộ độc succinylcholine",
+        "suxamethonium",
+        "succinylcholine overdose",
+        "liệt cơ do succinylcholine"
+      ],
+      "description": "Tình trạng phong bế dẫn truyền thần kinh - cơ kéo dài hoặc xuất hiện biến chứng nghiêm trọng sau khi tiếp xúc với succinylcholine, một thuốc giãn cơ khử cực dùng trong gây mê và đặt nội khí quản. Có thể gây ngừng thở, tăng kali máu, rối loạn nhịp tim, ngừng tim hoặc tăng thân nhiệt ác tính. Thuốc không gây mất ý thức hoặc giảm đau.",
+      "cause": "",
+      "routes": [
+        "tiem"
+      ],
+      "symptoms": [],
+      "earlySymptoms": [],
+      "severeSymptoms": [],
+      "firstAid": [
+        "Gọi 115 ngay khi nghi ngờ sử dụng nhầm hoặc quá liều succinylcholine",
+        "Không tự ý sử dụng thuốc hoặc tìm cách đảo ngược tác dụng tại nhà",
+        "Theo dõi ý thức và hô hấp trong khi chờ cấp cứu",
+        "Nếu người bệnh bất tỉnh và không thở bình thường thực hiện hồi sinh tim phổi nếu đã được huấn luyện và làm theo hướng dẫn của tổng đài cấp cứu",
+        "Không cho người bệnh ăn uống",
+        "Cung cấp cho nhân viên y tế tên thuốc thời điểm phơi nhiễm và bao bì nếu có",
+        "Tại bệnh viện cần bảo đảm đường thở hỗ trợ thông khí và theo dõi điện tâm đồ cùng điện giải",
+        "Đánh giá tăng kali máu và các biến chứng tim mạch",
+        "Đánh giá tăng thân nhiệt ác tính và tiêu cơ vân khi có dấu hiệu nghi ngờ",
+        "Trường hợp liệt cơ kéo dài cần được bác sĩ đánh giá khả năng thiếu hụt men pseudocholinesterase và theo dõi hô hấp cho đến khi hồi phục"
+      ],
+      "avoid": [
+        "Tự sử dụng thuốc giải độc hoặc thuốc điều trị tăng kali máu",
+        "Tự thực hiện thủ thuật",
+        "Cho người bệnh ăn uống khi yếu cơ hoặc rối loạn ý thức",
+        "Chủ quan khi người bệnh vẫn tỉnh nhưng không thể cử động",
+        "Chờ tự hồi phục khi có dấu hiệu ngừng thở hoặc rối loạn nhịp tim"
+      ],
+      "antidote": "",
+      "diagnosis": "",
+      "source": "DailyMed - Anectine (Succinylcholine Chloride) Injection, Warnings and Overdosage; NCBI Bookshelf - Succinylcholine Chloride",
+      "severity": "nguyhip"
+    },
+    {
+      "id": "ngo-doc-methotrexate",
+      "name": "Ngộ độc Methotrexate",
+      "category": "Ngộ độc thuốc hóa trị",
+      "aliases": [
+        "quá liều methotrexate",
+        "ngộ độc methotrexate",
+        "methotrexate overdose",
+        "độc tính methotrexate",
+        "dùng nhầm methotrexate"
+      ],
+      "description": "Tình trạng ngộ độc do sử dụng methotrexate quá liều, sai lịch, nhầm đường dùng hoặc thuốc bị thải trừ chậm. Thuốc ức chế chuyển hóa folate, ảnh hưởng đến các tế bào phân chia nhanh, có thể gây viêm loét niêm mạc, suy tủy, nhiễm trùng, xuất huyết và tổn thương thận. Độc tính có thể xuất hiện muộn.",
+      "cause": "",
+      "routes": [
+        "anuong",
+        "tiem"
+      ],
+      "symptoms": [],
+      "earlySymptoms": [],
+      "severeSymptoms": [],
+      "firstAid": [
+        "Ngừng sử dụng thêm liều methotrexate và liên hệ ngay bác sĩ điều trị ung thư hoặc đến khoa cấp cứu nếu nghi dùng quá liều hoặc sai lịch",
+        "Gọi 115 nếu có khó thở rối loạn ý thức sốt cao chảy máu hoặc tình trạng toàn thân xấu nhanh",
+        "Không tự dùng leucovorin hoặc thuốc giải độc và không tự điều chỉnh lịch hóa trị",
+        "Giữ lại vỏ thuốc đơn thuốc và ghi nhận thời điểm cùng đường dùng",
+        "Nếu thuốc dính vào da hoặc mắt cần báo nhân viên y tế và thực hiện quy trình xử trí phơi nhiễm thuốc độc tế bào tại cơ sở y tế",
+        "Tại bệnh viện đánh giá công thức máu chức năng thận chức năng gan điện giải và nồng độ methotrexate trong máu theo thời điểm sử dụng",
+        "Bác sĩ có thể chỉ định leucovorin hoặc levoleucovorin để giảm độc tính và glucarpidase trong một số trường hợp nồng độ methotrexate độc tính kèm thải trừ chậm do suy giảm chức năng thận",
+        "Theo dõi nguy cơ suy tủy nhiễm trùng xuất huyết tổn thương thận và viêm loét đường tiêu hóa"
+      ],
+      "avoid": [
+        "Tự dùng leucovorin hoặc glucarpidase",
+        "Tự gây nôn hoặc rửa dạ dày",
+        "Tự uống thêm acid folic để thay thế điều trị giải độc",
+        "Tự tiếp tục liều kế tiếp khi nghi dùng sai liều",
+        "Chủ quan khi chưa có triệu chứng vì độc tính có thể xuất hiện muộn"
+      ],
+      "antidote": "",
+      "diagnosis": "",
+      "source": "DailyMed - Methotrexate Tablets, Overdosage; Pfizer Prescribing Information - Methotrexate; FDA/DailyMed - Glucarpidase prescribing information",
+      "severity": "nguyhip"
+    },
+    {
+      "id": "ngo-doc-cisplatin",
+      "name": "Ngộ độc Cisplatin",
+      "category": "Ngộ độc thuốc hóa trị",
+      "aliases": [
+        "quá liều cisplatin",
+        "ngộ độc cisplatin",
+        "cisplatin overdose",
+        "độc tính cisplatin",
+        "ngộ độc thuốc platinum"
+      ],
+      "description": "Tình trạng độc tính nghiêm trọng do sử dụng cisplatin quá liều hoặc tích lũy trong quá trình hóa trị. Thuốc có thể gây tổn thương thận cấp, rối loạn điện giải, suy tủy, buồn nôn nôn ói nặng, giảm thính lực và bệnh lý thần kinh ngoại biên. Quá liều cấp có thể gây tổn thương nhiều cơ quan.",
+      "cause": "",
+      "routes": [
+        "tiem"
+      ],
+      "symptoms": [],
+      "earlySymptoms": [],
+      "severeSymptoms": [],
+      "firstAid": [
+        "Báo ngay cho nhân viên y tế hoặc bác sĩ ung bướu nếu nghi truyền nhầm hoặc quá liều cisplatin",
+        "Nếu đang truyền tại cơ sở y tế báo nhân viên phụ trách ngay và không tự thao tác dây truyền hoặc đường truyền",
+        "Gọi 115 khi có khó thở rối loạn ý thức co giật đau ngực tiểu rất ít hoặc tình trạng xấu nhanh",
+        "Không tự uống thuốc lợi tiểu hoặc tự truyền dịch để giải độc",
+        "Giữ lại thông tin thuốc thời điểm truyền và hồ sơ hóa trị",
+        "Tại bệnh viện đánh giá chức năng thận lượng nước tiểu điện giải công thức máu chức năng gan thính lực và thần kinh khi phù hợp",
+        "Bác sĩ thực hiện điều trị hỗ trợ bảo vệ thận bù dịch và điều chỉnh điện giải theo tình trạng tuần hoàn cùng chức năng thận",
+        "Theo dõi suy tủy nhiễm trùng xuất huyết rối loạn nhịp tim và tổn thương thần kinh",
+        "Hội chẩn chuyên khoa chống độc và ung bướu trong trường hợp quá liều"
+      ],
+      "avoid": [
+        "Tự truyền dịch hoặc tự dùng thuốc lợi tiểu",
+        "Tự dùng thuốc bổ sung điện giải khi chưa có xét nghiệm",
+        "Tự gây nôn hoặc dùng than hoạt",
+        "Tự tiếp tục hóa trị khi chưa được bác sĩ đánh giá",
+        "Cho rằng lọc máu thông thường có thể loại bỏ hiệu quả cisplatin"
+      ],
+      "antidote": "",
+      "diagnosis": "",
+      "source": "DailyMed - Cisplatin Injection, Warnings and Overdosage; FDA Prescribing Information - Cisplatin Injection",
+      "severity": "nguyhip"
+    },
+    {
+      "id": "ngo-doc-doxorubicin",
+      "name": "Ngộ độc Doxorubicin",
+      "category": "Ngộ độc thuốc hóa trị",
+      "aliases": [
+        "quá liều doxorubicin",
+        "ngộ độc doxorubicin",
+        "doxorubicin overdose",
+        "độc tính anthracycline",
+        "thoát mạch doxorubicin"
+      ],
+      "description": "Tình trạng độc tính do sử dụng doxorubicin quá liều, tích lũy trong quá trình điều trị hoặc thuốc thoát khỏi lòng mạch khi truyền. Có thể gây suy tủy nặng, nhiễm trùng, xuất huyết, tổn thương cơ tim và suy tim. Thoát mạch có thể gây tổn thương mô tại chỗ nghiêm trọng.",
+      "cause": "",
+      "routes": [
+        "tiem"
+      ],
+      "symptoms": [],
+      "earlySymptoms": [],
+      "severeSymptoms": [],
+      "firstAid": [
+        "Báo ngay cho nhân viên y tế nếu nghi truyền nhầm quá liều hoặc thuốc thoát mạch",
+        "Nếu đang truyền và xuất hiện đau rát sưng đỏ hoặc bất thường tại vị trí truyền phải báo nhân viên y tế ngay để xử trí theo quy trình thoát mạch",
+        "Không tự tháo kim rút dây truyền hoặc xoa bóp vùng truyền",
+        "Gọi 115 nếu có đau ngực khó thở ngất hồi hộp dữ dội sốt kèm rét run chảy máu hoặc tình trạng xấu nhanh",
+        "Giữ lại thông tin thuốc thời điểm truyền và hồ sơ hóa trị",
+        "Tại bệnh viện đánh giá điện tâm đồ chức năng tim công thức máu chức năng gan và các cơ quan liên quan",
+        "Theo dõi suy tủy nhiễm trùng xuất huyết rối loạn nhịp tim và suy tim",
+        "Nếu xác định thoát mạch nhân viên y tế thực hiện quy trình xử trí chuyên biệt và bác sĩ cân nhắc dexrazoxane khi có chỉ định",
+        "Theo dõi tổn thương mô tại chỗ và chức năng tim trong thời gian tiếp theo"
+      ],
+      "avoid": [
+        "Tự xử trí thoát mạch tại nhà",
+        "Xoa bóp hoặc chườm nóng vùng nghi thoát mạch",
+        "Tự tiêm dexrazoxane hoặc dùng thuốc giải độc",
+        "Tự tiếp tục truyền khi có đau rát hoặc sưng tại vị trí truyền",
+        "Chủ quan khi không có triệu chứng tim mạch ngay sau truyền vì độc tính tim có thể xuất hiện muộn"
+      ],
+      "antidote": "",
+      "diagnosis": "",
+      "source": "DailyMed - Doxorubicin Hydrochloride Injection, Warnings and Overdosage; NCBI Bookshelf - Doxorubicin; ASCO/ONS Guideline on Management of Antineoplastic Extravasation",
+      "severity": "nguyhip"
+    },
+    {
+      "id": "ngo-doc-phenytoin",
+      "name": "Ngộ độc Phenytoin",
+      "category": "Ngộ độc thuốc chống động kinh",
+      "aliases": [
+        "quá liều phenytoin",
+        "ngộ độc phenytoin",
+        "phenytoin toxicity",
+        "phenytoin overdose",
+        "ngộ độc Dilantin",
+        "độc tính phenytoin"
+      ],
+      "description": "Tình trạng ngộ độc do nồng độ phenytoin trong cơ thể tăng cao, thường liên quan đến dùng quá liều, sai sót khi sử dụng, tương tác thuốc hoặc giảm chuyển hóa và thải trừ. Thuốc gây độc chủ yếu trên hệ thần kinh trung ương và tiểu não, biểu hiện bằng rung giật nhãn cầu, thất điều, nói khó, lú lẫn, ngủ gà và có thể hôn mê. Dạng tiêm có thể gây tụt huyết áp và rối loạn nhịp tim.",
+      "cause": "",
+      "routes": [
+        "anuong",
+        "tiem"
+      ],
+      "symptoms": [],
+      "earlySymptoms": [],
+      "severeSymptoms": [],
+      "firstAid": [
+        "Ngừng sử dụng thêm phenytoin và gọi 115 hoặc đến cơ sở cấp cứu ngay khi nghi ngờ quá liều",
+        "Không tự gây nôn hoặc tự dùng than hoạt",
+        "Không tự ý dùng thuốc để giải độc hoặc điều chỉnh liều thuốc chống động kinh khác",
+        "Giữ người bệnh ở nơi an toàn và tránh đi lại nếu chóng mặt hoặc mất thăng bằng",
+        "Nếu người bệnh lơ mơ nhưng còn thở bình thường đặt nằm nghiêng an toàn và theo dõi hô hấp",
+        "Nếu người bệnh co giật không ghì giữ tay chân và không đặt vật vào miệng",
+        "Nếu bất tỉnh và không thở bình thường gọi cấp cứu và thực hiện hồi sinh tim phổi nếu đã được huấn luyện",
+        "Giữ lại vỏ thuốc đơn thuốc và thông tin về thời điểm sử dụng để cung cấp cho nhân viên y tế",
+        "Tại bệnh viện đánh giá đường thở hô hấp tuần hoàn tri giác đường huyết điện tâm đồ và nồng độ phenytoin trong máu",
+        "Theo dõi nồng độ thuốc lặp lại khi cần vì hấp thu có thể kéo dài và triệu chứng có thể xuất hiện muộn",
+        "Điều trị chủ yếu là hỗ trợ hô hấp tuần hoàn kiểm soát co giật và theo dõi thần kinh",
+        "Than hoạt chỉ được cân nhắc bởi nhân viên y tế trong trường hợp phù hợp và khi bảo đảm an toàn đường thở"
+      ],
+      "avoid": [
+        "Tự gây nôn",
+        "Tự rửa dạ dày",
+        "Tự uống than hoạt",
+        "Tự dùng thuốc giải độc",
+        "Tự tăng hoặc giảm liều thuốc chống động kinh khác",
+        "Tự lái xe hoặc đi lại khi chóng mặt và mất thăng bằng",
+        "Cho người lơ mơ hoặc bất tỉnh ăn uống",
+        "Chủ quan khi triệu chứng ban đầu còn nhẹ"
+      ],
+      "antidote": "",
+      "diagnosis": "",
+      "source": "Royal Children's Hospital Melbourne - Clinical Practice Guideline: Phenytoin Poisoning; NCBI Bookshelf - Phenytoin Toxicity; DailyMed - Phenytoin Sodium, Overdosage",
+      "severity": "nguyhip"
+    },
+    {
+      "id": "ngo-doc-naloxone",
+      "name": "Naloxone",
+      "category": "Ngộ độc thuốc đối kháng opioid",
+      "aliases": [
+        "ngộ độc naloxone",
+        "quá liều naloxone",
+        "phản ứng bất lợi naloxone",
+        "hội chứng cai opioid do naloxone",
+        "naloxone hydrochloride"
+      ],
+      "description": "Naloxone là thuốc đối kháng thụ thể opioid, thường được sử dụng để đảo ngược tình trạng ức chế hô hấp do opioid. Bản thân thuốc có độc tính tương đối thấp, nhưng sử dụng quá mức hoặc đảo ngược tác dụng opioid đột ngột ở người lệ thuộc opioid có thể gây hội chứng cai cấp. Các biến cố hiếm gặp gồm co giật, rối loạn nhịp tim và phù phổi không do tim. Cần phân biệt phản ứng bất lợi do naloxone với ngộ độc opioid chưa được đảo ngược hoàn toàn.",
+      "cause": "",
+      "routes": [
+        "anuong",
+        "tiem"
+      ],
+      "symptoms": [],
+      "earlySymptoms": [],
+      "severeSymptoms": [],
+      "firstAid": [
+        "Ngừng sử dụng thêm naloxone khi nghi ngờ phản ứng bất lợi và liên hệ nhân viên y tế",
+        "Gọi 115 nếu có khó thở đau ngực co giật hoặc rối loạn ý thức",
+        "Đánh giá đường thở hô hấp tuần hoàn và tri giác",
+        "Hỗ trợ oxy và thông khí nếu có suy hô hấp theo hướng dẫn cấp cứu",
+        "Theo dõi huyết áp nhịp tim SpO2 và ECG khi có điều kiện",
+        "Đánh giá dấu hiệu hội chứng cai opioid cấp như kích động vã mồ hôi run nôn ói tiêu chảy và đau bụng",
+        "Nhân viên y tế điều trị hỗ trợ và kiểm soát triệu chứng cai opioid theo tình trạng người bệnh",
+        "Đánh giá và xử trí loạn nhịp hoặc biến chứng tim mạch nếu xuất hiện",
+        "Đánh giá phù phổi khi khó thở hoặc giảm oxy máu kéo dài",
+        "Tiếp tục theo dõi vì có thể còn ngộ độc opioid hoặc triệu chứng tái xuất hiện sau khi tác dụng naloxone hết"
+      ],
+      "avoid": [
+        "Tự ý sử dụng thêm naloxone khi không có chỉ định",
+        "Tự dùng thuốc an thần hoặc thuốc điều trị tim mạch để xử trí phản ứng",
+        "Tự điều trị hội chứng cai opioid tại nhà",
+        "Bỏ qua triệu chứng khó thở đau ngực hoặc co giật",
+        "Cho người rối loạn ý thức uống bất cứ thứ gì",
+        "Tự kết luận đã hết nguy cơ chỉ vì người bệnh tỉnh lại"
+      ],
+      "antidote": "",
+      "diagnosis": "",
+      "source": "DailyMed — Naloxone Hydrochloride Prescribing Information, NCBI Bookshelf — Naloxone, CDC — Naloxone Frequently Asked Questions",
+      "severity": "nang"
     }
   ]
 }

@@ -21,14 +21,15 @@ POISONS = ROOT / 'assets' / 'poisons'
 
 ENUM_SEV = {'nhe', 'nang', 'nguyhip'}
 ENUM_ROUTE = {'da', 'mat', 'hohap', 'anuong', 'tiem'}
-LIST_FIELDS = {'aliases', 'earlySymptoms', 'severeSymptoms', 'firstAid', 'avoid', 'routes'}
-TEXT_FIELDS = {'name', 'description', 'source', 'antidote'}
+LIST_FIELDS = {'aliases', 'symptoms', 'earlySymptoms', 'severeSymptoms',
+               'firstAid', 'avoid', 'routes'}
+TEXT_FIELDS = {'name', 'description', 'source', 'antidote', 'cause', 'diagnosis'}
 CATEGORY_LABELS = {'plants': 'Thực vật', 'chemicals': 'Hóa chất',
                    'drugs': 'Thuốc', 'foods': 'Thức ăn'}
 # thứ tự trường trong JSON xuất ra (theo schema M1)
-FIELD_ORDER = ['id', 'name', 'category', 'aliases', 'description', 'routes',
-               'earlySymptoms', 'severeSymptoms', 'firstAid', 'avoid',
-               'antidote', 'source', 'severity']
+FIELD_ORDER = ['id', 'name', 'category', 'aliases', 'description', 'cause',
+               'routes', 'symptoms', 'earlySymptoms', 'severeSymptoms',
+               'firstAid', 'avoid', 'antidote', 'diagnosis', 'source', 'severity']
 
 KV_RE = re.compile(r'^[-*\u2022]\s*([A-Za-z]+)\s*:\s*(.*)$')
 

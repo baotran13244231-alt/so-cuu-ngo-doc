@@ -12,6 +12,7 @@
         "xử trí ban đầu"
       ],
       "description": "Khung xử trí ban đầu cho mọi ca nghi ngộ độc, áp dụng trước khi biết chính xác chất độc. Ưu tiên an toàn người cứu, ngừng phơi nhiễm, gọi 115 và hồi sức chức năng sống.",
+      "cause": "",
       "routes": [
         "anuong",
         "hohap",
@@ -19,6 +20,7 @@
         "mat",
         "tiem"
       ],
+      "symptoms": [],
       "earlySymptoms": [],
       "severeSymptoms": [],
       "firstAid": [
@@ -46,6 +48,7 @@
         "Nếm hoặc ngửi mẫu để nhận diện chất độc"
       ],
       "antidote": "",
+      "diagnosis": "",
       "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
       "severity": "nang"
     },
@@ -61,12 +64,14 @@
         "sơ cứu theo đường tiếp xúc"
       ],
       "description": "Cách khử nhiễm và hạn chế hấp thu theo từng đường phơi nhiễm. Thủ thuật đường tiêu hóa chỉ do nhân viên y tế quyết định.",
+      "cause": "",
       "routes": [
         "hohap",
         "da",
         "mat",
         "anuong"
       ],
+      "symptoms": [],
       "earlySymptoms": [],
       "severeSymptoms": [],
       "firstAid": [
@@ -91,6 +96,7 @@
         "Chạm tay trần vào chất nôn hoặc quần áo nhiễm độc"
       ],
       "antidote": "",
+      "diagnosis": "",
       "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
       "severity": "nang"
     },
@@ -105,11 +111,13 @@
         "bảng thuốc giải"
       ],
       "description": "Bảng đối chiếu nhanh độc chất với thuốc hoặc biện pháp đặc hiệu. Không nêu liều, không tự dùng tại nhà.",
+      "cause": "",
       "routes": [
         "anuong",
         "hohap",
         "tiem"
       ],
+      "symptoms": [],
       "earlySymptoms": [],
       "severeSymptoms": [],
       "firstAid": [
@@ -131,6 +139,7 @@
         "Chờ xác nhận xét nghiệm mới xử trí khi nghi ngờ cyanide cao"
       ],
       "antidote": "Thuốc giải độc không thay thế hồi sức hỗ trợ và chỉ dùng theo chỉ định của nhân viên y tế.",
+      "diagnosis": "",
       "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
       "severity": "nguyhip"
     }

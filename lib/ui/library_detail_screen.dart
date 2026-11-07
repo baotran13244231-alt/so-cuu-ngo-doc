@@ -196,6 +196,20 @@ class LibraryDetailScreen extends StatelessWidget {
               color: AppColors.danger,
               items: toxin.avoid,
             ),
+          if (toxin.cause.isNotEmpty) ...[
+            const SectionLabel('Nguyên nhân'),
+            Padding(
+              padding: const EdgeInsets.symmetric(horizontal: AppSpace.screen),
+              child: Text(toxin.cause, style: AppText.body),
+            ),
+          ],
+          if (toxin.symptoms.isNotEmpty)
+            _Section(
+              title: 'TRIỆU CHỨNG',
+              icon: Icons.sick,
+              color: AppColors.info,
+              items: toxin.symptoms,
+            ),
           if (toxin.earlySymptoms.isNotEmpty)
             _Section(
               title: 'TRIỆU CHỨNG SỚM',
@@ -247,6 +261,14 @@ class LibraryDetailScreen extends StatelessWidget {
               ),
             ),
           ),
+          if (toxin.diagnosis.isNotEmpty) ...[
+            const SectionLabel('Chẩn đoán tại cơ sở y tế'),
+            Padding(
+              padding: const EdgeInsets.symmetric(horizontal: AppSpace.screen),
+              child: Text(toxin.diagnosis, style: AppText.body),
+            ),
+            const SizedBox(height: 12),
+          ],
           const SizedBox(height: 14),
           Padding(
             padding: const EdgeInsets.symmetric(horizontal: AppSpace.screen),

@@ -4,13 +4,13 @@ import 'package:poison_help/data/poison_repo.dart';
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
-  test('load() đọc được toàn bộ wiki: 44 chất + version', () async {
+  test('load() đọc được toàn bộ wiki (>=140 chất) + version', () async {
     final repo = PoisonRepo();
     await repo.load();
 
     expect(repo.loaded, isTrue);
     expect(repo.dataVersion, matches(RegExp(r'^\d{4}-\d{2}-\d{2}$')));
-    expect(repo.all.length, 44);
+    expect(repo.all.length, greaterThanOrEqualTo(140));
     expect(repo.all.map((t) => t.id), containsAll([
       'cloramin',
       'paracetamol',
@@ -28,7 +28,7 @@ void main() {
     expect(repo.search('tẩy').map((t) => t.id), contains('cloramin'));
     expect(repo.search('paracetamol').map((t) => t.id), contains('paracetamol'));
     expect(repo.search('nấm').map((t) => t.id), contains('nam-doc'));
-    expect(repo.search('').length, 44);
+    expect(repo.search('').length, greaterThanOrEqualTo(140));
   });
 
   test('byId trả null khi không có', () async {

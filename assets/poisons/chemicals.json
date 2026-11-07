@@ -10,12 +10,14 @@
         "bleach"
       ],
       "description": "Chất tẩy rửa phổ biến; gây bỏng ăn/da, hơi khí kích ứng hô hấp.",
+      "cause": "",
       "routes": [
         "anuong",
         "da",
         "mat",
         "hohap"
       ],
+      "symptoms": [],
       "earlySymptoms": [
         "bỏng rát miệng",
         "nôn",
@@ -42,6 +44,7 @@
         "Uống nước khi hôn mê"
       ],
       "antidote": "",
+      "diagnosis": "",
       "source": "Giáo trình Độc chất học, ĐH Y Dược TP.HCM",
       "severity": "nang"
     }
