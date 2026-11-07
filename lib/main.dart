@@ -10,6 +10,7 @@ import 'data/wiki_source.dart';
 import 'data/wiki_updater.dart';
 import 'ui/emergency_screen.dart';
 import 'ui/home_screen.dart';
+import 'ui/root_shell.dart';
 import 'ui/theme.dart';
 import 'ui/triage_wizard_screen.dart';
 
@@ -140,7 +141,7 @@ class _PoisonHelpAppState extends State<PoisonHelpApp> {
             child: child ?? const SizedBox.shrink(),
           );
         },
-        home: const HomeScreen(),
+        home: const RootShell(),
       ),
     );
   }

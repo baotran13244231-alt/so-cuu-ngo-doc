@@ -31,7 +31,8 @@ String _dayLabel(DateTime d) {
 
 /// Danh sách các ca đã ghi lại (mới nhất lên đầu).
 class HistoryScreen extends StatelessWidget {
-  const HistoryScreen({super.key});
+  final bool embedded;
+  const HistoryScreen({super.key, this.embedded = false});
 
   Future<void> _confirmClearAll(BuildContext context) async {
     final ok = await showDialog<bool>(
@@ -96,7 +97,7 @@ class HistoryScreen extends StatelessWidget {
     }
 
     return Scaffold(
-      appBar: AppBar(
+      appBar: embedded ? null : AppBar(
         title: const Text('Lịch sử ca'),
         actions: [
           if (cases.isNotEmpty)

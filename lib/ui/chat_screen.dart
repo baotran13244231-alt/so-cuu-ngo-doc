@@ -25,7 +25,8 @@ const String kChatDisclaimer =
 class ChatScreen extends StatefulWidget {
   final List<Toxin>? toxins;
 
-  const ChatScreen({super.key, this.toxins});
+  final bool embedded;
+  const ChatScreen({super.key, this.toxins, this.embedded = false});
 
   @override
   State<ChatScreen> createState() => _ChatScreenState();
@@ -138,7 +139,7 @@ class _ChatScreenState extends State<ChatScreen> {
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
     return Scaffold(
-      appBar: AppBar(
+      appBar: widget.embedded ? null : AppBar(
         title: const Text('Hỏi trợ lý AI'),
         centerTitle: false,
       ),

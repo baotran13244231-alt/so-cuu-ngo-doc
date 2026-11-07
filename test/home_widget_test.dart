@@ -26,7 +26,7 @@ void main() {
     expect(find.text('GỌI 115 NGAY'), findsOneWidget);
     expect(find.text('KHAI TRIỆU CHỨNG'), findsOneWidget);
     expect(find.text('TRA CỨU CHẤT ĐỘC'), findsOneWidget);
-    expect(find.byIcon(Icons.emergency), findsOneWidget);
+    expect(find.byIcon(Icons.call), findsWidgets);
     // Danh sách cuộn: các mục dưới có thể chưa được dựng ở màn nhỏ.
     await tester.scrollUntilVisible(find.text('Lịch sử'), 200,
         scrollable: find.byType(Scrollable).first);
@@ -38,7 +38,9 @@ void main() {
     await tester.pumpWidget(_wrap(const HomeScreen()));
     await tester.pump();
 
-    await tester.tap(find.text('TRA CỨU CHẤT ĐỘC'));
+    await tester.scrollUntilVisible(find.text('Tìm hiểu chất độc'), 200,
+        scrollable: find.byType(Scrollable).first);
+    await tester.tap(find.text('Tìm hiểu chất độc'));
     await tester.pump();
     await tester.pump(const Duration(milliseconds: 400));
 

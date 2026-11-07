@@ -8,7 +8,9 @@ import 'theme.dart';
 
 /// Thư viện chất độc: tìm kiếm + nhóm theo danh mục.
 class LibraryScreen extends StatefulWidget {
-  const LibraryScreen({super.key});
+  /// true khi nằm trong RootShell (đã có thanh điều hướng) → ẩn AppBar.
+  final bool embedded;
+  const LibraryScreen({super.key, this.embedded = false});
 
   @override
   State<LibraryScreen> createState() => _LibraryScreenState();
@@ -33,7 +35,7 @@ class _LibraryScreenState extends State<LibraryScreen> {
     }
 
     return Scaffold(
-      appBar: AppBar(title: const Text('Tra cứu chất độc')),
+      appBar: widget.embedded ? null : AppBar(title: const Text('Tra cứu chất độc')),
       body: Column(
         children: [
           Padding(
