@@ -1,7 +1,7 @@
 name: poison_help
 description: "PoisonHelp — sơ cứu ngộ độc cấp tính (đồ án lớp)."
 publish_to: 'none'
-version: 1.5.0+6
+version: 1.6.0+7
 
 environment:
   sdk: '>=3.10.0 <4.0.0'

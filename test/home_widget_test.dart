@@ -24,23 +24,32 @@ void main() {
     await tester.pump();
 
     expect(find.text('GỌI 115 NGAY'), findsOneWidget);
-    expect(find.text('KHAI TRIỆU CHỨNG'), findsOneWidget);
-    expect(find.text('TRA CỨU CHẤT ĐỘC'), findsOneWidget);
+    // Nhãn phụ nằm trong câu dài hơn: 'KHAI TRIỆU CHỨNG · app gợi ý hướng xử trí'.
+    expect(find.textContaining('KHAI TRIỆU CHỨNG'), findsOneWidget);
     expect(find.byIcon(Icons.call), findsWidgets);
-    // Danh sách cuộn: các mục dưới có thể chưa được dựng ở màn nhỏ.
+
+    // Danh sách cuộn lazy: các mục dưới chưa được dựng ở màn nhỏ.
+    await tester.scrollUntilVisible(find.textContaining('Tìm hiểu chất độc'), 200,
+        scrollable: find.byType(Scrollable).first);
+    expect(find.textContaining('Tìm hiểu chất độc'), findsOneWidget);
+    expect(find.textContaining('Tìm hiểu chất độc'), findsOneWidget);
+
     await tester.scrollUntilVisible(find.text('Lịch sử'), 200,
         scrollable: find.byType(Scrollable).first);
     expect(find.text('Lịch sử'), findsOneWidget);
     expect(find.text('Cài đặt'), findsOneWidget);
   });
 
-  testWidgets('Bấm TRA CỨU CHẤT ĐỘC mở LibraryScreen', (tester) async {
+  testWidgets('Bấm Tìm hiểu chất độc mở LibraryScreen', (tester) async {
     await tester.pumpWidget(_wrap(const HomeScreen()));
     await tester.pump();
 
-    await tester.scrollUntilVisible(find.text('Tìm hiểu chất độc'), 200,
+    final lookup = find.textContaining('Tìm hiểu chất độc');
+    await tester.scrollUntilVisible(lookup, 200,
         scrollable: find.byType(Scrollable).first);
-    await tester.tap(find.text('Tìm hiểu chất độc'));
+    await tester.ensureVisible(lookup);
+    await tester.pumpAndSettle();
+    await tester.tap(lookup);
     await tester.pump();
     await tester.pump(const Duration(milliseconds: 400));
 

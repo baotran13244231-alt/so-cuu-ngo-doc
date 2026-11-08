@@ -12,20 +12,32 @@ import '../data/models.dart';
 /// có thể ngất giữa lúc sơ cứu. Giọng đọc đưa từng bước ra bằng âm thanh để
 /// người xung quanh (hoặc chính người bệnh) vẫn làm đúng.
 String buildVoiceScript(Toxin t, {int step = 0}) {
-  final head = 'Sơ cứu ngộ độc ${t.name}.';
-  final stop = t.neverInduceVomiting ? 'Tuyệt đối không gây nôn. ' : '';
+  // Bước 1 đọc kèm ngữ cảnh; các bước sau đọc NGAY vào việc, không lặp tiêu đề.
+  const first = 'Sơ cứu ngộ độc';
+
   if (t.firstAid.isEmpty) {
-    return '$head Không tự gây nôn. Gọi 115 ngay. Giữ bao bì để đưa cho nhân viên y tế.';
+    return '$first ${t.name}. Không tự gây nôn. Gọi 115 ngay.';
   }
   if (step < 0 || step >= t.firstAid.length) {
-    return '$head $stop Đã hết các bước. Nếu người bệnh khó thở, co giật hoặc hôn mê, gọi 115 ngay.';
+    return 'Hết các bước. Khó thở, co giật hoặc hôn mê thì gọi 115.';
   }
+
   final s = t.firstAid[step];
-  final idx = step + 1;
-  final tail = step == t.firstAid.length - 1
-      ? ' Hết các bước. Nếu khó thở, co giật hoặc hôn mê, gọi 115 ngay.'
-      : ' Xong thì nói "tiếp" hoặc bấm nút Bước tiếp.';
-  return '$head Bước $idx: $s.$stop$tail';
+  final isFirst = step == 0;
+  final isLast = step == t.firstAid.length - 1;
+
+  final buffer = StringBuffer();
+  if (isFirst) {
+    buffer.write('$first ${t.name}. ');
+    if (t.neverInduceVomiting) buffer.write('Không gây nôn. ');
+    buffer.write('Bước 1. ');
+  } else {
+    buffer.write('Bước ${step + 1}. ');
+  }
+  buffer.write(s);
+  if (!s.endsWith('.') && !s.endsWith('!')) buffer.write('.');
+  if (isLast) buffer.write(' Hết bước. Nặng hơn thì gọi 115.');
+  return buffer.toString();
 }
 
 /// Đọc liền một mạch toàn bộ các bước (dùng ở trang chi tiết chất).

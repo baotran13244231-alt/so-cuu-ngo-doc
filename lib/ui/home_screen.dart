@@ -60,63 +60,31 @@ class _HomeScreenState extends State<HomeScreen> {
 
   // --------------------------------------------------------------- MOBILE ---
   Widget _mobileBody(BuildContext context) {
+    final repo = context.watch<PoisonRepo>();
     return ListView(
-      padding: const EdgeInsets.fromLTRB(AppSpace.screen, 8, AppSpace.screen, 28),
+      padding: const EdgeInsets.fromLTRB(AppSpace.screen, 10, AppSpace.screen, 28),
       children: [
         _brandRow(),
-        const SizedBox(height: 22),
-        const _Eyebrow('01 / AN TOÀN TRƯỚC TIÊN'),
+        const SizedBox(height: 26),
+        const _Eyebrow('01 / SƠ CỨU NGAY'),
         const SizedBox(height: 10),
         const Text('Bình tĩnh.\nLàm đúng.', style: AppText.display),
-        const SizedBox(height: 10),
-        Text('Hướng dẫn an toàn khi tiếp xúc chất độc.',
-            style: AppText.bodyMuted.copyWith(fontSize: 15)),
-        const SizedBox(height: 18),
+        const SizedBox(height: 20),
         _emergencyBlock(),
-        const SizedBox(height: 12),
-        _rescueRow(),
-        const SizedBox(height: 18),
-        _searchBar(),
-        const SizedBox(height: 16),
-        IntrinsicHeight(
-          child: Row(
-          crossAxisAlignment: CrossAxisAlignment.stretch,
-          children: [
-            Expanded(
-              child: _actionCard(
-                icon: Icons.favorite_border,
-                title: 'Tôi vừa phơi nhiễm',
-                subtitle: 'KHAI TRIỆU CHỨNG',
-                onTap: () => _go(const TriageWizardScreen()),
-              ),
-            ),
-            const SizedBox(width: 12),
-            Expanded(
-              child: _actionCard(
-                icon: Icons.science_outlined,
-                title: 'Tìm hiểu chất độc',
-                subtitle: 'TRA CỨU CHẤT ĐỘC',
-                onTap: () => _go(const LibraryScreen()),
-              ),
-            ),
-          ],
-          ),
-        ),
+        const SizedBox(height: 14),
+        _exposureCard(),
+        const SizedBox(height: 14),
+        _lookupBlock(repo.all.length),
         const SizedBox(height: 12),
         _knowledgeRow(),
-        const SizedBox(height: 22),
-        const _Eyebrow('ĐIỀU CẦN NHỚ'),
-        const SizedBox(height: 8),
-        Text(
-          'Không gây nôn. Không tự dùng mẹo dân gian. '
-          'Giữ bao bì để cung cấp cho nhân viên y tế.',
-          style: AppText.body.copyWith(height: 1.55),
-        ),
-        const SizedBox(height: 20),
-        _helpCard(),
-        const SizedBox(height: 14),
+        const SizedBox(height: 18),
         const WikiUpdateChip(),
-        const SizedBox(height: 10),
+        const SizedBox(height: 6),
+        const Text(
+          'Sơ cứu ban đầu — không thay thế bác sĩ. Không tự gây nôn.',
+          style: AppText.small,
+        ),
+        const SizedBox(height: 8),
         Row(
           children: [
             TextButton.icon(
@@ -132,10 +100,181 @@ class _HomeScreenState extends State<HomeScreen> {
             ),
           ],
         ),
+      ],
+    );
+  }
+
+  /// Khối khẩn cấp duy nhất: 115 là hành động chính, cứu hộ là hành động phụ.
+  Widget _emergencyBlock() {
+    return Container(
+      decoration: BoxDecoration(
+        color: AppColors.danger,
+        borderRadius: BorderRadius.circular(AppRadius.hero),
+      ),
+      child: Column(
+        children: [
+          Material(
+            color: Colors.transparent,
+            child: InkWell(
+              borderRadius:
+                  const BorderRadius.vertical(top: Radius.circular(AppRadius.hero)),
+              onTap: _call115,
+              child: Padding(
+                padding: const EdgeInsets.fromLTRB(20, 18, 18, 16),
+                child: Row(
+                  children: [
+                    const Expanded(
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          Text('Gọi cấp cứu ngay',
+                              style: TextStyle(fontSize: 12.5, color: Color(0xFFFFDCDC))),
+                          SizedBox(height: 3),
+                          Text('GỌI 115 NGAY',
+                              maxLines: 1,
+                              overflow: TextOverflow.ellipsis,
+                              style: TextStyle(
+                                  fontSize: 27,
+                                  fontWeight: FontWeight.w800,
+                                  color: Colors.white,
+                                  letterSpacing: -0.5)),
+                        ],
+                      ),
+                    ),
+                    Container(
+                      width: 46,
+                      height: 46,
+                      decoration: const BoxDecoration(
+                          color: Color(0x33FFFFFF), shape: BoxShape.circle),
+                      child: const Icon(Icons.call, color: Colors.white, size: 23),
+                    ),
+                  ],
+                ),
+              ),
+            ),
+          ),
+          Container(height: 1, color: const Color(0x33FFFFFF)),
+          Material(
+            color: Colors.transparent,
+            child: InkWell(
+              borderRadius:
+                  const BorderRadius.vertical(bottom: Radius.circular(AppRadius.hero)),
+              onTap: () => _go(const RescuePackScreen()),
+              child: Padding(
+                padding: const EdgeInsets.fromLTRB(20, 13, 18, 15),
+                child: Row(
+                  children: [
+                    const Icon(Icons.health_and_safety_outlined,
+                        color: Colors.white, size: 19),
+                    const SizedBox(width: 10),
+                    const Expanded(
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          Text('Cứu hộ khẩn cấp',
+                              style: TextStyle(
+                                  fontSize: 15.5,
+                                  fontWeight: FontWeight.w700,
+                                  color: Colors.white)),
+                          SizedBox(height: 2),
+                          Text('Gửi vị trí cho người thân · đọc to hướng dẫn',
+                              style:
+                                  TextStyle(fontSize: 12, color: Color(0xFFFFDCDC))),
+                        ],
+                      ),
+                    ),
+                    const Icon(Icons.chevron_right, color: Colors.white70, size: 20),
+                  ],
+                ),
+              ),
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+
+  /// Mục riêng: tôi vừa phơi nhiễm (khai triệu chứng).
+  Widget _exposureCard() {
+    return Material(
+      color: AppColors.cream,
+      borderRadius: BorderRadius.circular(AppRadius.card),
+      child: InkWell(
+        borderRadius: BorderRadius.circular(AppRadius.card),
+        onTap: () => _go(const TriageWizardScreen()),
+        child: Container(
+          padding: const EdgeInsets.fromLTRB(16, 16, 14, 16),
+          decoration: BoxDecoration(
+            borderRadius: BorderRadius.circular(AppRadius.card),
+            border: Border.all(color: AppColors.creamLine),
+          ),
+          child: Row(
+            children: [
+              Container(
+                width: 44,
+                height: 44,
+                decoration: BoxDecoration(
+                  color: Colors.white.withValues(alpha: 0.85),
+                  borderRadius: BorderRadius.circular(14),
+                ),
+                child:
+                    const Icon(Icons.favorite_border, size: 22, color: AppColors.danger),
+              ),
+              const SizedBox(width: 14),
+              const Expanded(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text('Tôi vừa phơi nhiễm',
+                        style: TextStyle(fontSize: 17, fontWeight: FontWeight.w700)),
+                    SizedBox(height: 4),
+                    Text('KHAI TRIỆU CHỨNG · app gợi ý hướng xử trí',
+                        style: TextStyle(
+                            fontSize: 12.5, color: AppColors.ink2, height: 1.35)),
+                  ],
+                ),
+              ),
+              const Icon(Icons.north_east, size: 17, color: AppColors.ink),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+
+  /// Gộp: tìm chất và tìm hiểu chất độc là một mục.
+  Widget _lookupBlock(int count) {
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        _searchBar(),
         const SizedBox(height: 6),
-        const Text(
-          'Nội dung chỉ để sơ cứu ban đầu, không thay thế bác sĩ.',
-          style: AppText.small,
+        Material(
+          color: Colors.transparent,
+          child: InkWell(
+            borderRadius: BorderRadius.circular(12),
+            onTap: () => _go(const LibraryScreen()),
+            child: Padding(
+              padding: const EdgeInsets.symmetric(vertical: 9, horizontal: 4),
+              child: Row(
+                children: [
+                  const Icon(Icons.menu_book_outlined,
+                      size: 18, color: AppColors.tealDark),
+                  const SizedBox(width: 9),
+                  Expanded(
+                    child: Text('Tìm hiểu chất độc · $count chất có nguồn',
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                        style: const TextStyle(
+                            fontSize: 14,
+                            fontWeight: FontWeight.w600,
+                            color: AppColors.tealDark)),
+                  ),
+                  const Icon(Icons.chevron_right, size: 17, color: AppColors.chevron),
+                ],
+              ),
+            ),
+          ),
         ),
       ],
     );
@@ -198,50 +337,7 @@ class _HomeScreenState extends State<HomeScreen> {
     );
   }
 
-  Widget _actionCard({
-    required IconData icon,
-    required String title,
-    required String subtitle,
-    required VoidCallback onTap,
-  }) {
-    return InkWell(
-      borderRadius: BorderRadius.circular(AppRadius.card),
-      onTap: onTap,
-      child: Container(
-        padding: const EdgeInsets.fromLTRB(14, 14, 14, 12),
-        decoration: BoxDecoration(
-          color: AppColors.cream,
-          borderRadius: BorderRadius.circular(AppRadius.card),
-          border: Border.all(color: AppColors.creamLine),
-        ),
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          mainAxisSize: MainAxisSize.min,
-          children: [
-            Icon(icon, size: 22, color: AppColors.ink),
-            const SizedBox(height: 30),
-            Text(title,
-                style: const TextStyle(
-                    fontSize: 16, fontWeight: FontWeight.w700, height: 1.25)),
-            const SizedBox(height: 5),
-            Text(subtitle,
-                style: const TextStyle(
-                    fontSize: 10,
-                    fontWeight: FontWeight.w700,
-                    color: AppColors.muted,
-                    letterSpacing: 0.6)),
-            const SizedBox(height: 6),
-            const Align(
-              alignment: Alignment.centerRight,
-              child: Icon(Icons.north_east, size: 16, color: AppColors.ink),
-            ),
-          ],
-        ),
-      ),
-    );
-  }
-
-  Widget _knowledgeRow() {
+    Widget _knowledgeRow() {
     return InkWell(
       borderRadius: BorderRadius.circular(AppRadius.button),
       onTap: () => _go(const KnowledgeScreen()),
@@ -261,98 +357,6 @@ class _HomeScreenState extends State<HomeScreen> {
                   style: TextStyle(fontSize: 14.5, height: 1.35)),
             ),
             Icon(Icons.chevron_right, size: 18, color: AppColors.chevron),
-          ],
-        ),
-      ),
-    );
-  }
-
-  Widget _emergencyBlock() {
-    return Material(
-      color: AppColors.danger,
-      borderRadius: BorderRadius.circular(AppRadius.hero),
-      child: InkWell(
-        borderRadius: BorderRadius.circular(AppRadius.hero),
-        onTap: _call115,
-        child: Padding(
-          padding: const EdgeInsets.fromLTRB(18, 16, 16, 16),
-          child: Row(
-            children: [
-              Expanded(
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: const [
-                    Text('Gọi cấp cứu ngay',
-                        style: TextStyle(fontSize: 12.5, color: Color(0xFFFFDCDC))),
-                    SizedBox(height: 2),
-                    Text('GỌI 115 NGAY',
-                        style: TextStyle(
-                            fontSize: 26,
-                            fontWeight: FontWeight.w800,
-                            color: Colors.white,
-                            letterSpacing: -0.4)),
-                  ],
-                ),
-              ),
-              Container(
-                width: 44,
-                height: 44,
-                decoration: const BoxDecoration(
-                    color: Color(0x33FFFFFF), shape: BoxShape.circle),
-                child: const Icon(Icons.call, color: Colors.white, size: 22),
-              ),
-            ],
-          ),
-        ),
-      ),
-    );
-  }
-
-  Widget _rescueRow() {
-    return OutlinedButton.icon(
-      onPressed: () => _go(const RescuePackScreen()),
-      icon: const Icon(Icons.health_and_safety_outlined, size: 19),
-      label: const Text('Cứu hộ khẩn cấp — gửi vị trí, đọc to'),
-    );
-  }
-
-  Widget _helpCard() {
-    return InkWell(
-      borderRadius: BorderRadius.circular(AppRadius.card),
-      onTap: () => _go(const EmergencyContactsScreen()),
-      child: Container(
-        padding: const EdgeInsets.all(16),
-        decoration: BoxDecoration(
-          color: AppColors.cream,
-          borderRadius: BorderRadius.circular(AppRadius.card),
-          border: Border.all(color: AppColors.creamLine),
-        ),
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            Row(
-              children: const [
-                Icon(Icons.health_and_safety_outlined, size: 19),
-                SizedBox(width: 8),
-                Expanded(
-                  child: Text('Cần giúp ngay?',
-                      maxLines: 1, overflow: TextOverflow.ellipsis, style: AppText.heading),
-                ),
-              ],
-            ),
-            const SizedBox(height: 8),
-            Text(
-              'Khó thở, co giật, bất tỉnh hoặc đau ngực: gọi 115 ngay. '
-              'Đừng chờ tra cứu xong.',
-              style: AppText.body.copyWith(fontSize: 14, height: 1.5),
-            ),
-            const SizedBox(height: 10),
-            const Text('CẤP CỨU Y TẾ VIỆT NAM',
-                style: TextStyle(
-                    fontSize: 11,
-                    fontWeight: FontWeight.w700,
-                    color: AppColors.danger,
-                    letterSpacing: 1.1)),
           ],
         ),
       ),
@@ -447,46 +451,17 @@ class _HomeScreenState extends State<HomeScreen> {
                   style: AppText.bodyMutedWide),
               const SizedBox(height: 28),
               ConstrainedBox(
-                constraints: const BoxConstraints(maxWidth: 560),
-                child: _searchBar(),
-              ),
-              const SizedBox(height: 28),
-              ConstrainedBox(
-                constraints: const BoxConstraints(maxWidth: 760),
-                child: IntrinsicHeight(
-                  child: Row(
+                constraints: const BoxConstraints(maxWidth: 620),
+                child: Column(
                   crossAxisAlignment: CrossAxisAlignment.stretch,
                   children: [
-                    Expanded(
-                      child: _actionCard(
-                        icon: Icons.favorite_border,
-                        title: 'Tôi vừa phơi nhiễm',
-                        subtitle: 'KHAI TRIỆU CHỨNG',
-                        onTap: () => _go(const TriageWizardScreen()),
-                      ),
-                    ),
-                    const SizedBox(width: 16),
-                    Expanded(
-                      child: _actionCard(
-                        icon: Icons.science_outlined,
-                        title: 'Tìm hiểu chất độc',
-                        subtitle: 'TRA CỨU CHẤT ĐỘC',
-                        onTap: () => _go(const LibraryScreen()),
-                      ),
-                    ),
+                    _emergencyBlock(),
+                    const SizedBox(height: 16),
+                    _exposureCard(),
+                    const SizedBox(height: 16),
+                    _lookupBlock(repo.all.length),
                   ],
-                  ),
                 ),
-              ),
-              const SizedBox(height: 24),
-              ConstrainedBox(
-                constraints: const BoxConstraints(maxWidth: 760),
-                child: _emergencyBlock(),
-              ),
-              const SizedBox(height: 24),
-              ConstrainedBox(
-                constraints: const BoxConstraints(maxWidth: 760),
-                child: _helpCard(),
               ),
             ],
           ),
