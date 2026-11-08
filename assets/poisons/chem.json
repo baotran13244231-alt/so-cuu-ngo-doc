@@ -19,8 +19,27 @@
         "anuong"
       ],
       "symptoms": [],
-      "earlySymptoms": [],
-      "severeSymptoms": [],
+      "earlySymptoms": [
+        "chảy nhiều nước bọt",
+        "chảy nước mắt",
+        "vã mồ hôi",
+        "co đồng tử",
+        "ho",
+        "khó thở",
+        "nhịp tim chậm",
+        "nôn",
+        "tiêu chảy",
+        "giật bó cơ"
+      ],
+      "severeSymptoms": [
+        "yếu cơ",
+        "liệt cơ hô hấp",
+        "tăng tiết phế quản nặng",
+        "co giật toàn thân",
+        "lú lẫn",
+        "hôn mê",
+        "ngừng thở"
+      ],
       "firstAid": [
         "Không tiếp cận khu vực nghi có Sarin nếu không được huấn luyện và trang bị bảo hộ chuyên dụng — người cứu hộ có thể bị nhiễm độc thứ phát",
         "Gọi 112 hoặc 115 ngay và thông báo rõ nghi ngờ có chất độc thần kinh Sarin",
@@ -42,9 +61,9 @@
         "Không chờ xuất hiện triệu chứng nặng mới gọi cấp cứu",
         "Không tự ý vận chuyển người còn nhiễm bẩn mà chưa được hướng dẫn khử nhiễm"
       ],
-      "antidote": "",
+      "antidote": "Atropin và pralidoxime (2-PAM) do bác sĩ tại cơ sở y tế chỉ định",
       "diagnosis": "",
-      "source": "CDC — Sarin Chemical Emergencies; CDC/NIOSH — Sarin Emergency Response Safety and Health Database; ATSDR — Medical Management Guidelines for Nerve Agents.",
+      "source": "CDC — Sarin Chemical Emergencies; CDC/NIOSH — Sarin Emergency Response Safety and Health Database; ATSDR — Medical Management Guidelines for Nerve Agents. | StatPearls — Nerve Agents, NCBI Bookshelf NBK493158 (truy cập 11/2026)",
       "severity": "nguyhip"
     },
     {
@@ -65,8 +84,26 @@
         "anuong"
       ],
       "symptoms": [],
-      "earlySymptoms": [],
-      "severeSymptoms": [],
+      "earlySymptoms": [
+        "chảy nhiều nước bọt",
+        "chảy nước mắt",
+        "vã mồ hôi",
+        "co đồng tử",
+        "ho",
+        "khó thở",
+        "nhịp tim chậm",
+        "nôn",
+        "tiêu chảy",
+        "giật bó cơ"
+      ],
+      "severeSymptoms": [
+        "yếu cơ",
+        "liệt cơ hô hấp",
+        "co giật toàn thân",
+        "hôn mê",
+        "suy hô hấp",
+        "ngừng thở"
+      ],
       "firstAid": [
         "Không tiếp cận khu vực nghi nhiễm VX nếu không có huấn luyện và trang bị bảo hộ chuyên dụng",
         "Gọi 112 hoặc 115 và thông báo nghi ngờ có chất độc thần kinh VX",
@@ -89,9 +126,9 @@
         "Không gây nôn nếu nghi nuốt phải",
         "Không trì hoãn gọi cấp cứu vì nạn nhân chưa xuất hiện triệu chứng"
       ],
-      "antidote": "",
+      "antidote": "Atropin và pralidoxime (2-PAM) do bác sĩ tại cơ sở y tế chỉ định",
       "diagnosis": "",
-      "source": "CDC — VX Chemical Emergencies; CDC/NIOSH — VX Nerve Agent Emergency Response Card; ATSDR — Medical Management Guidelines for Nerve Agents.",
+      "source": "CDC — VX Chemical Emergencies; CDC/NIOSH — VX Nerve Agent Emergency Response Card; ATSDR — Medical Management Guidelines for Nerve Agents. | StatPearls — Nerve Agents, NCBI Bookshelf NBK493158 (truy cập 11/2026)",
       "severity": "nguyhip"
     },
     {
@@ -113,8 +150,25 @@
         "anuong"
       ],
       "symptoms": [],
-      "earlySymptoms": [],
-      "severeSymptoms": [],
+      "earlySymptoms": [
+        "chảy nhiều nước bọt",
+        "chảy nước mắt",
+        "vã mồ hôi",
+        "co đồng tử",
+        "nôn",
+        "tiêu chảy",
+        "giật bó cơ",
+        "nhịp tim nhanh hoặc chậm",
+        "tăng huyết áp"
+      ],
+      "severeSymptoms": [
+        "yếu cơ",
+        "liệt cơ hô hấp",
+        "co giật",
+        "lú lẫn",
+        "hôn mê",
+        "ngừng thở"
+      ],
       "firstAid": [
         "Coi mọi nghi ngờ phơi nhiễm Novichok là tình trạng cấp cứu hóa chất nguy hiểm",
         "Không tiếp cận khu vực nghi nhiễm nếu không có huấn luyện và bảo hộ chuyên dụng",
@@ -138,9 +192,9 @@
         "Không gây nôn nếu nghi nuốt phải",
         "Không chờ xét nghiệm xác nhận mới gọi cấp cứu hoặc hồi sức"
       ],
-      "antidote": "",
+      "antidote": "Atropin và thuốc tái hoạt hóa cholinesterase (pralidoxime hoặc obidoxime) do bác sĩ tại cơ sở y tế chỉ định",
       "diagnosis": "",
-      "source": "US HHS CHEMM — Fourth Generation Agents Medical Management Guidelines; US HHS CHEMM — Novichok Attack: Emergency Response and Medical Management; OPCW — Medical Aspects of Assistance and Protection against Chemical Weapons.",
+      "source": "US HHS CHEMM — Fourth Generation Agents Medical Management Guidelines; US HHS CHEMM — Novichok Attack: Emergency Response and Medical Management; OPCW — Medical Aspects of Assistance and Protection against Chemical Weapons. | StatPearls — Nerve Agents, NCBI Bookshelf NBK493158; PMC10350351 — A clinical approach to an unidentified aerosolized bioterrorism agent (truy cập 11/2026)",
       "severity": "nguyhip"
     },
     {
@@ -163,8 +217,24 @@
         "mat"
       ],
       "symptoms": [],
-      "earlySymptoms": [],
-      "severeSymptoms": [],
+      "earlySymptoms": [
+        "nhức đầu",
+        "mệt mỏi",
+        "chóng mặt",
+        "tim đập nhanh",
+        "thở nhanh",
+        "xanh tím môi và móng"
+      ],
+      "severeSymptoms": [
+        "lú lẫn",
+        "buồn ngủ",
+        "nhịp tim chậm",
+        "suy hô hấp",
+        "rối loạn nhịp tim",
+        "co giật",
+        "hôn mê",
+        "ngừng tim"
+      ],
       "firstAid": [
         "Đảm bảo an toàn hiện trường",
         "không chạm trực tiếp vào hóa chất hoặc quần áo nhiễm aniline",
@@ -187,9 +257,9 @@
         "Cho người bất tỉnh uống bất cứ thứ gì",
         "Chờ xuất hiện xanh tím mới đi cấp cứu"
       ],
-      "antidote": "",
+      "antidote": "Xanh methylen (methylene blue) truyền tĩnh mạch do bác sĩ chỉ định",
       "diagnosis": "",
-      "source": "ATSDR — Medical Management Guidelines for Aniline; ATSDR — Aniline ToxFAQs",
+      "source": "ATSDR — Medical Management Guidelines for Aniline; ATSDR — Aniline ToxFAQs | ATSDR — Medical Management Guidelines for Aniline; NCBI Bookshelf NBK222410 — Aniline Acute Exposure Guideline Levels (truy cập 11/2026)",
       "severity": "nguyhip"
     },
     {
@@ -212,8 +282,26 @@
         "anuong"
       ],
       "symptoms": [],
-      "earlySymptoms": [],
-      "severeSymptoms": [],
+      "earlySymptoms": [
+        "bỏng rát da và mắt",
+        "ho",
+        "đau họng",
+        "buồn nôn",
+        "nôn",
+        "đau bụng",
+        "da và nước tiểu chuyển màu vàng"
+      ],
+      "severeSymptoms": [
+        "kích động",
+        "sốt cao",
+        "khó thở",
+        "vã mồ hôi",
+        "tụt huyết áp",
+        "sốc",
+        "co giật",
+        "hôn mê",
+        "ngừng tim"
+      ],
       "firstAid": [
         "Bảo đảm an toàn hiện trường — không chạm",
         "di chuyển",
@@ -239,9 +327,9 @@
         "Chạm tay trần vào hóa chất hoặc quần áo nhiễm bẩn",
         "Trì hoãn cấp cứu khi đã tiếp xúc với hóa chất"
       ],
-      "antidote": "",
+      "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ và hồi sức",
       "diagnosis": "",
-      "source": "CDC/NIOSH — Pocket Guide to Chemical Hazards: Picric Acid; UKHSA — Picric Acid: Incident Management; ATSDR/PubChem — Picric Acid Toxicity Information",
+      "source": "CDC/NIOSH — Pocket Guide to Chemical Hazards: Picric Acid; UKHSA — Picric Acid: Incident Management; ATSDR/PubChem — Picric Acid Toxicity Information | UKHSA — Picric Acid: Incident Management (truy cập 11/2026)",
       "severity": "nguyhip"
     },
     {
@@ -263,8 +351,21 @@
         "mat"
       ],
       "symptoms": [],
-      "earlySymptoms": [],
-      "severeSymptoms": [],
+      "earlySymptoms": [
+        "ho",
+        "sốt",
+        "ớn lạnh",
+        "khó thở (khi hít khói cadmium)",
+        "buồn nôn",
+        "nôn",
+        "đau bụng"
+      ],
+      "severeSymptoms": [
+        "phù phổi cấp và suy hô hấp",
+        "xuất huyết tiêu hóa",
+        "suy thận",
+        "đau nhức xương và gãy xương (thể mạn tính)"
+      ],
       "firstAid": [
         "Đảm bảo an toàn hiện trường và tránh tiếp xúc trực tiếp với bụi hoặc hóa chất chứa cadmium",
         "ngừng phơi nhiễm và đưa nạn nhân đến nơi thoáng khí nếu có thể thực hiện an toàn",
@@ -286,9 +387,9 @@
         "Tự thu gom hoặc xử lý chất thải công nghiệp nhiễm cadmium",
         "Chờ xuất hiện triệu chứng nặng mới đi khám"
       ],
-      "antidote": "",
+      "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ, ngắt phơi nhiễm",
       "diagnosis": "",
-      "source": "ATSDR — Cadmium Toxicity: Clinical Assessment and Treatment; WHO — Cadmium; FDA — Cadmium in Food and Foodwares",
+      "source": "ATSDR — Cadmium Toxicity: Clinical Assessment and Treatment; WHO — Cadmium; FDA — Cadmium in Food and Foodwares | StatPearls — Cadmium Toxicity, NCBI Bookshelf NBK536966 (truy cập 11/2026)",
       "severity": "nguyhip"
     },
     {
@@ -310,8 +411,24 @@
         "anuong"
       ],
       "symptoms": [],
-      "earlySymptoms": [],
-      "severeSymptoms": [],
+      "earlySymptoms": [
+        "nhức đầu",
+        "chóng mặt",
+        "lú lẫn",
+        "khó thở",
+        "thở nhanh",
+        "buồn nôn",
+        "nôn",
+        "đau quặn bụng"
+      ],
+      "severeSymptoms": [
+        "co giật",
+        "tụt ý thức",
+        "tụt huyết áp",
+        "rối loạn nhịp thất",
+        "ngừng thở",
+        "ngừng tim"
+      ],
       "firstAid": [
         "Gọi 115 ngay và thông báo nghi phơi nhiễm HCN",
         "Không tự đi vào khu vực có khí độc để cứu người",
@@ -331,9 +448,9 @@
         "Tự dùng thuốc giải độc",
         "Chờ xuất hiện triệu chứng nặng mới đi cấp cứu"
       ],
-      "antidote": "",
+      "antidote": "Hydroxocobalamin (Cyanokit) truyền tĩnh mạch do bác sĩ chỉ định",
       "diagnosis": "",
-      "source": "CDC — Cyanide Chemical Emergencies, ATSDR — Hydrogen Cyanide Medical Management Guidelines, NIOSH — Hydrogen Cyanide Emergency Response Card",
+      "source": "CDC — Cyanide Chemical Emergencies, ATSDR — Hydrogen Cyanide Medical Management Guidelines, NIOSH — Hydrogen Cyanide Emergency Response Card | StatPearls — Cyanide Toxicity, NCBI Bookshelf NBK507796 (truy cập 11/2026)",
       "severity": "nguyhip"
     },
     {
@@ -357,8 +474,24 @@
         "mat"
       ],
       "symptoms": [],
-      "earlySymptoms": [],
-      "severeSymptoms": [],
+      "earlySymptoms": [
+        "nhức đầu",
+        "chóng mặt",
+        "lú lẫn",
+        "khó thở",
+        "thở nhanh",
+        "buồn nôn",
+        "nôn",
+        "đau quặn bụng"
+      ],
+      "severeSymptoms": [
+        "co giật",
+        "tụt ý thức",
+        "sốc",
+        "rối loạn nhịp thất",
+        "ngừng thở",
+        "ngừng tim"
+      ],
       "firstAid": [
         "Gọi 115 ngay và thông báo rõ nghi phơi nhiễm NaCN hoặc KCN",
         "Không tự tiếp cận khu vực hóa chất rò rỉ hoặc nơi nghi có khí độc",
@@ -380,9 +513,9 @@
         "Tự dùng thuốc giải độc",
         "Chờ xét nghiệm mới cấp cứu"
       ],
-      "antidote": "",
+      "antidote": "Hydroxocobalamin (Cyanokit) truyền tĩnh mạch do bác sĩ chỉ định",
       "diagnosis": "",
-      "source": "CDC — Sodium Cyanide Systemic Agent, NIOSH — Potassium Cyanide Systemic Agent, CDC — Cyanide Chemical Emergencies",
+      "source": "CDC — Sodium Cyanide Systemic Agent, NIOSH — Potassium Cyanide Systemic Agent, CDC — Cyanide Chemical Emergencies | StatPearls — Cyanide Toxicity, NCBI Bookshelf NBK507796 (truy cập 11/2026)",
       "severity": "nguyhip"
     },
     {
@@ -405,8 +538,21 @@
         "mat"
       ],
       "symptoms": [],
-      "earlySymptoms": [],
-      "severeSymptoms": [],
+      "earlySymptoms": [
+        "vị kim loại trong miệng",
+        "chảy nhiều nước bọt",
+        "bỏng rát miệng và họng",
+        "đau bụng dữ dội",
+        "nôn ra máu",
+        "tiêu chảy"
+      ],
+      "severeSymptoms": [
+        "xuất huyết tiêu hóa",
+        "họai tử ống thận cấp",
+        "vô niệu",
+        "sốc",
+        "hôn mê"
+      ],
       "firstAid": [
         "Gọi 115 hoặc đưa người bệnh đến cơ sở y tế ngay khi nghi nuốt phải hoặc phơi nhiễm đáng kể",
         "Ngừng tiếp xúc và rời khỏi khu vực nhiễm độc nếu an toàn",
@@ -426,9 +572,9 @@
         "Tự dùng thuốc tạo phức hoặc thuốc giải độc",
         "Trì hoãn cấp cứu khi chưa có triệu chứng"
       ],
-      "antidote": "",
+      "antidote": "Dimercaprol (BAL) tiêm bắp thịt rồi chuyển sang succimer (DMSA) uống — do bác sĩ chỉ định",
       "diagnosis": "",
-      "source": "Australian Clinical Guidelines for Acute Exposures to Chemical Agents of Health Concern — Mercuric Chloride, UK Health Security Agency — Elemental and Inorganic Mercury Toxicological Overview, MedlinePlus — Mercuric Chloride Poisoning",
+      "source": "Australian Clinical Guidelines for Acute Exposures to Chemical Agents of Health Concern — Mercuric Chloride, UK Health Security Agency — Elemental and Inorganic Mercury Toxicological Overview, MedlinePlus — Mercuric Chloride Poisoning | StatPearls — Mercury Toxicity, NCBI Bookshelf NBK499935 (truy cập 11/2026)",
       "severity": "nguyhip"
     },
     {
@@ -451,8 +597,20 @@
         "anuong"
       ],
       "symptoms": [],
-      "earlySymptoms": [],
-      "severeSymptoms": [],
+      "earlySymptoms": [
+        "ho",
+        "đau rát họng",
+        "chảy nước mắt",
+        "bỏng rát mắt",
+        "khó thở",
+        "nhức đầu",
+        "chóng mặt",
+        "buồn nôn"
+      ],
+      "severeSymptoms": [
+        "phù phổi cấp với khó thở dữ dội và tím tái — có thể xuất hiện chậm 12 đến 48 giờ",
+        "hôn mê"
+      ],
       "firstAid": [
         "Gọi 115 và thông báo nghi phơi nhiễm dimethyl sulfate",
         "Rời khỏi khu vực nhiễm hóa chất đến nơi an toàn nếu có thể thực hiện an toàn",
@@ -472,9 +630,9 @@
         "Tự dùng thuốc giải độc",
         "Tự ý trì hoãn theo dõi y tế khi chưa có triệu chứng"
       ],
-      "antidote": "",
+      "antidote": "Không có thuốc giải đặc hiệu — theo dõi y tế 24-48 giờ và điều trị hỗ trợ",
       "diagnosis": "",
-      "source": "CDC NIOSH Pocket Guide — Dimethyl Sulfate, WHO/ILO International Chemical Safety Card 0148 — Dimethyl Sulfate, NOAA CAMEO Chemicals — Dimethyl Sulfate",
+      "source": "CDC NIOSH Pocket Guide — Dimethyl Sulfate, WHO/ILO International Chemical Safety Card 0148 — Dimethyl Sulfate, NOAA CAMEO Chemicals — Dimethyl Sulfate | NJ Department of Health — Dimethyl Sulfate Hazardous Substance Fact Sheet (truy cập 11/2026)",
       "severity": "nguyhip"
     },
     {
@@ -495,8 +653,25 @@
         "anuong"
       ],
       "symptoms": [],
-      "earlySymptoms": [],
-      "severeSymptoms": [],
+      "earlySymptoms": [
+        "tê quanh miệng",
+        "vị kim loại",
+        "ù tai",
+        "nói nhếu",
+        "chóng mặt",
+        "run tay",
+        "nhìn mờ"
+      ],
+      "severeSymptoms": [
+        "co giật",
+        "lú lẫn",
+        "buồn ngủ",
+        "tụt ý thức",
+        "ngừng thở",
+        "tụt huyết áp",
+        "rối loạn nhịp tim",
+        "ngừng tim"
+      ],
       "firstAid": [
         "Ngừng ngay tiêm hoặc truyền lidocaine khi nghi ngờ ngộ độc",
         "Gọi cấp cứu và kích hoạt quy trình xử trí LAST",
@@ -516,9 +691,9 @@
         "Trì hoãn cấp cứu để chờ xét nghiệm",
         "Tự ý sử dụng thêm thuốc gây tê khác"
       ],
-      "antidote": "",
+      "antidote": "Nhũ tương lipid 20% truyền tĩnh mạch — thuốc giải độc đường đầu tiên do bác sĩ chỉ định",
       "diagnosis": "",
-      "source": "NCBI Bookshelf — Local Anesthetic Toxicity, ASRA Pain Medicine — Local Anesthetic Systemic Toxicity Checklist, Anesthesia Patient Safety Foundation — A Checklist for Treating Local Anesthetic Systemic Toxicity",
+      "source": "NCBI Bookshelf — Local Anesthetic Toxicity, ASRA Pain Medicine — Local Anesthetic Systemic Toxicity Checklist, Anesthesia Patient Safety Foundation — A Checklist for Treating Local Anesthetic Systemic Toxicity | StatPearls — Lidocaine, NCBI Bookshelf NBK539881 (truy cập 11/2026)",
       "severity": "nguyhip"
     },
     {
@@ -539,8 +714,25 @@
         "anuong"
       ],
       "symptoms": [],
-      "earlySymptoms": [],
-      "severeSymptoms": [],
+      "earlySymptoms": [
+        "tê quanh miệng",
+        "lưỡi tê rần",
+        "vị kim loại",
+        "ù tai",
+        "nhìn mờ",
+        "bồn chồn",
+        "lo âu",
+        "nói nhếu",
+        "run và giật cơ"
+      ],
+      "severeSymptoms": [
+        "co giật",
+        "hôn mê",
+        "suy hô hấp",
+        "tụt huyết áp",
+        "rối loạn nhịp tim nặng",
+        "ngừng tim (độc tính tim cao hơn lidocain)"
+      ],
       "firstAid": [
         "Ngừng ngay tiêm hoặc truyền bupivacaine khi nghi ngờ ngộ độc",
         "Gọi cấp cứu và kích hoạt quy trình xử trí LAST",
@@ -562,9 +754,9 @@
         "Trì hoãn cấp cứu để chờ xét nghiệm",
         "Tự ý sử dụng thêm thuốc gây tê khác"
       ],
-      "antidote": "",
+      "antidote": "Nhũ tương lipid 20% truyền tĩnh mạch — thuốc giải độc đường đầu tiên do bác sĩ chỉ định",
       "diagnosis": "",
-      "source": "NCBI Bookshelf — Local Anesthetic Toxicity, ASRA Pain Medicine — Local Anesthetic Systemic Toxicity Checklist, Regional Anesthesia and Pain Medicine — ASRA LAST Checklist 2020",
+      "source": "NCBI Bookshelf — Local Anesthetic Toxicity, ASRA Pain Medicine — Local Anesthetic Systemic Toxicity Checklist, Regional Anesthesia and Pain Medicine — ASRA LAST Checklist 2020 | StatPearls — Bupivacaine, NCBI Bookshelf NBK532883; StatPearls — Topical/Local/Regional Anesthesia, NBK430894 (truy cập 11/2026)",
       "severity": "nguyhip"
     }
   ]

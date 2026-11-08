@@ -7,6 +7,7 @@
 - description: Chất tẩy rửa phổ biến; gây bỏng ăn/da, hơi khí kích ứng hô hấp.
 - routes: anuong, da, mat, hohap
 - severity: nang
+- antidote: Không có thuốc giải đặc hiệu — điều trị hỗ trợ
 - source: Giáo trình Độc chất học, ĐH Y Dược TP.HCM
 - earlySymptoms: bỏng rát miệng, nôn, sặc, ho, chảy nước mắt
 - severeSymptoms: khó thở, mất tiếng, ho ra máu, đau bụng dữ dội, hôn mê

@@ -48,7 +48,7 @@
         "Tự gây nôn",
         "Chờ triệu chứng nặng mới đi viện"
       ],
-      "antidote": "",
+      "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
       "diagnosis": "",
       "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
       "severity": "nang"
@@ -209,7 +209,7 @@
         "Cho uống sữa rượu dầu hoặc thuốc",
         "Coi đây là ngộ độc ức chế cholinesterase điển hình"
       ],
-      "antidote": "",
+      "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
       "diagnosis": "",
       "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
       "severity": "nang"
@@ -273,7 +273,7 @@
         "Cho uống nước hoặc sữa",
         "Dựa vào mùi để loại trừ khí phosphine"
       ],
-      "antidote": "",
+      "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
       "diagnosis": "",
       "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
       "severity": "nguyhip"
@@ -328,7 +328,7 @@
         "Chờ triệu chứng nặng mới cấp cứu",
         "Cho ăn uống khi đang co giật hoặc rối loạn ý thức"
       ],
-      "antidote": "",
+      "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
       "diagnosis": "",
       "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
       "severity": "nguyhip"
@@ -383,7 +383,7 @@
         "Gây nôn",
         "Kích thích bằng ánh sáng hoặc tiếng động mạnh"
       ],
-      "antidote": "",
+      "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
       "diagnosis": "",
       "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
       "severity": "nguyhip"
@@ -494,7 +494,7 @@
         "Cho uống nước hoặc sữa",
         "Tự thở oxy nồng độ cao khi không có thiếu oxy"
       ],
-      "antidote": "",
+      "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
       "diagnosis": "",
       "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
       "severity": "nguyhip"
@@ -544,7 +544,7 @@
         "Tự rửa dạ dày",
         "Tự cho than hoạt"
       ],
-      "antidote": "",
+      "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
       "diagnosis": "",
       "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
       "severity": "nang"
@@ -592,7 +592,7 @@
         "Tự rửa dạ dày",
         "Tự cho than hoạt"
       ],
-      "antidote": "",
+      "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
       "diagnosis": "",
       "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
       "severity": "nang"

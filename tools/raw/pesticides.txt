@@ -7,6 +7,7 @@
 - description: Nhóm thuốc trừ sâu clo hữu cơ kích thích hệ thần kinh; một số chất bền trong môi trường và tích lũy trong mô mỡ.
 - routes: da, hohap, anuong, mat
 - severity: nang
+- antidote: Không có thuốc giải đặc hiệu — điều trị hỗ trợ
 - source: Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)
 - earlySymptoms: buồn nôn, nôn, tiêu chảy, đau đầu, kích động, run
 - severeSymptoms: co giật, liệt thần kinh, suy hô hấp, trụy tuần hoàn, tổn thương gan thận, rối loạn huyết học
@@ -48,6 +49,7 @@
 - description: Nhóm thuốc bảo vệ thực vật gây biểu hiện thần kinh – cơ; không mặc định gây hội chứng ức chế cholinesterase.
 - routes: anuong, hohap, da, mat
 - severity: nang
+- antidote: Không có thuốc giải đặc hiệu — điều trị hỗ trợ
 - source: Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)
 - earlySymptoms: buồn nôn, nôn, đau bụng, tiêu chảy, đau đầu, chóng mặt, mệt, tê bì, yếu cơ, đi đứng không vững, kích ứng da mắt hoặc đường hô hấp
 - severeSymptoms: co giật, rối loạn ý thức, suy hô hấp, rối loạn tuần hoàn
@@ -61,6 +63,7 @@
 - description: Chế phẩm diệt sinh vật gây hại giải phóng khí phosphine khi gặp độ ẩm hoặc môi trường acid; gây độc tim mạch và nhiều cơ quan, nguy hiểm cả cho người cứu hộ.
 - routes: anuong, hohap, da
 - severity: nguyhip
+- antidote: Không có thuốc giải đặc hiệu — điều trị hỗ trợ
 - source: Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)
 - earlySymptoms: buồn nôn, nôn, đau bụng, tiêu chảy, ho, tức ngực, đau đầu, chóng mặt
 - severeSymptoms: tụt huyết áp, nhịp tim bất thường, viêm cơ tim, suy tim, khó thở, phù phổi, suy hô hấp, lú lẫn, co giật, hôn mê, toan chuyển hóa, rối loạn điện giải, sốc, suy đa cơ quan
@@ -74,6 +77,7 @@
 - description: Hợp chất fluor hữu cơ từng dùng trong một số chế phẩm diệt chuột; độc tính rất cao, gây rối loạn chuyển hóa năng lượng, co giật và loạn nhịp.
 - routes: anuong, hohap, da
 - severity: nguyhip
+- antidote: Không có thuốc giải đặc hiệu — điều trị hỗ trợ
 - source: Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)
 - earlySymptoms: buồn nôn, nôn, đau bụng, bồn chồn, lú lẫn, kích động, hồi hộp
 - severeSymptoms: co giật, hôn mê, nhịp tim bất thường, tụt huyết áp, suy tuần hoàn, khó thở, suy hô hấp, hạ đường huyết, rối loạn điện giải
@@ -87,6 +91,7 @@
 - description: Chất gây co cứng và co giật cơ toàn thân từng cơn; cơn dễ khởi phát khi bị kích thích bởi ánh sáng hoặc tiếng động.
 - routes: anuong, hohap, da
 - severity: nguyhip
+- antidote: Không có thuốc giải đặc hiệu — điều trị hỗ trợ
 - source: Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)
 - earlySymptoms: cứng hàm, co cứng cơ lưng và các chi, cơ thể ưỡn cong, vã mồ hôi, mạch nhanh, huyết áp tăng, dễ bị kích thích
 - severeSymptoms: co giật từng cơn tái diễn, thở nông, tím tái, tăng thân nhiệt, tiêu cơ vân, suy thận cấp, suy hô hấp, hôn mê
@@ -114,6 +119,7 @@
 - description: Hoạt chất diệt cỏ độc tính cao; gây tổn thương phổi tiến triển và xơ hóa phổi cùng tổn thương nhiều cơ quan, tiên lượng nặng.
 - routes: anuong, hohap, da
 - severity: nguyhip
+- antidote: Không có thuốc giải đặc hiệu — điều trị hỗ trợ
 - source: Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)
 - earlySymptoms: đau rát miệng họng, loét niêm mạc, buồn nôn, nôn, đau bụng, tiêu chảy, ho
 - severeSymptoms: khó thở, giảm oxy máu, xơ hóa phổi, tiểu ít, suy thận, rối loạn chức năng gan, mệt lả, tụt huyết áp, suy đa cơ quan
@@ -127,6 +133,7 @@
 - description: Nhóm thuốc diệt cỏ phenoxy gồm 2,4-D và 2,4,5-T; gây kích ứng da, nuốt phải gây triệu chứng tiêu hóa và thần kinh.
 - routes: da, mat, anuong, hohap
 - severity: nang
+- antidote: Không có thuốc giải đặc hiệu — điều trị hỗ trợ
 - source: Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)
 - earlySymptoms: kích ứng da, nôn, đau bụng, tiêu chảy, mệt, buồn ngủ
 - severeSymptoms: rối loạn cơ, rối loạn tim mạch, tổn thương gan thận, suy hô hấp
@@ -140,6 +147,7 @@
 - description: Thuốc diệt cỏ gây vã mồ hôi, khát và tim yếu; trường hợp nặng có sốt cao, khó thở và rối loạn tri giác.
 - routes: da, hohap, anuong
 - severity: nang
+- antidote: Không có thuốc giải đặc hiệu — điều trị hỗ trợ
 - source: Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)
 - earlySymptoms: vã mồ hôi, khát, mệt, tim yếu, tụt huyết áp
 - severeSymptoms: sốt cao, khó thở, loạn nhịp, rối loạn tri giác

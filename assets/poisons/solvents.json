@@ -106,7 +106,7 @@
         "Tắm lạnh hoặc ép vận động",
         "Cho ăn uống khi lơ mơ"
       ],
-      "antidote": "",
+      "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
       "diagnosis": "",
       "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
       "severity": "nang"
@@ -271,7 +271,7 @@
         "Để nạn nhân một mình khi đang kích động",
         "Ủ ấm hoặc để nơi nóng"
       ],
-      "antidote": "",
+      "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
       "diagnosis": "",
       "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
       "severity": "nang"
@@ -379,7 +379,7 @@
         "Chờ hết tê mới đi viện",
         "Ép nạn nhân vận động"
       ],
-      "antidote": "",
+      "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
       "diagnosis": "",
       "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
       "severity": "nguyhip"
@@ -492,7 +492,7 @@
         "Tự dùng thuốc giãn phế quản",
         "Về nhà ngay sau khi hết triệu chứng"
       ],
-      "antidote": "",
+      "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
       "diagnosis": "",
       "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
       "severity": "nang"
@@ -551,7 +551,7 @@
         "Không tự ý sử dụng thuốc giải độc hoặc thuốc điều trị tại nhà",
         "Không trì hoãn cấp cứu khi có rối loạn tri giác hoặc khó thở"
       ],
-      "antidote": "",
+      "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
       "diagnosis": "Khai thác hoàn cảnh phơi nhiễm và thời gian tiếp xúc, đánh giá tri giác và dấu hiệu sinh tồn, đánh giá đường thở và hô hấp, đo SpO2, khí máu động mạch và lactate để đánh giá tình trạng thiếu oxy và toan chuyển hóa, điện tâm đồ để phát hiện rối loạn nhịp, X-quang ngực khi nghi tổn thương phổi, chẩn đoán chủ yếu dựa vào tiền sử phơi nhiễm và biểu hiện lâm sàng",
       "source": "ATSDR Medical Management Guidelines - Hydrogen Sulfide, CDC/NIOSH Emergency Response Information",
       "severity": "nguyhip"
@@ -614,7 +614,7 @@
         "Không tự ý sử dụng thuốc giải độc",
         "Không quay lại khu vực rò rỉ khi chưa được xác nhận an toàn"
       ],
-      "antidote": "",
+      "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
       "diagnosis": "Khai thác nguồn hóa chất và đường phơi nhiễm, đánh giá ABC và dấu hiệu sinh tồn, khám mắt da và niêm mạc, đo SpO2, khí máu động mạch khi có suy hô hấp, X-quang ngực khi nghi tổn thương phổi, đánh giá phù nề đường thở và co thắt phế quản, theo dõi diễn biến hô hấp vì tổn thương phổi có thể tiến triển sau phơi nhiễm",
       "source": "CDC Chemical Emergencies - Ammonia, ATSDR Medical Management Guidelines - Ammonia, CDC/NIOSH Emergency Response Information",
       "severity": "nguyhip"
@@ -673,7 +673,7 @@
         "Không tự ý sử dụng thuốc giải độc",
         "Không trì hoãn cấp cứu khi có khó thở hoặc đau ngực"
       ],
-      "antidote": "",
+      "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
       "diagnosis": "Khai thác hoàn cảnh và thời gian phơi nhiễm, đánh giá ABC và dấu hiệu sinh tồn, khám mắt và đường hô hấp, đo SpO2, khí máu động mạch khi có biểu hiện suy hô hấp, X-quang ngực khi nghi tổn thương phổi hoặc phù phổi, đánh giá co thắt phế quản và tình trạng hen, theo dõi diễn biến hô hấp vì tổn thương phổi có thể tiến triển sau phơi nhiễm",
       "source": "ATSDR Medical Management Guidelines - Sulfur Dioxide, CDC/NIOSH Chemical Safety Information",
       "severity": "nang"
@@ -1076,7 +1076,7 @@
         "Bóp hoặc cào xát vùng đốt",
         "Trì hoãn cấp cứu khi có dấu hiệu phản vệ"
       ],
-      "antidote": "",
+      "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
       "diagnosis": "",
       "source": "CDC — Fire Ants; tài liệu hướng dẫn xử trí phản vệ và côn trùng đốt",
       "severity": "nang"
@@ -1128,7 +1128,7 @@
         "Tự bôi hóa chất tẩy rửa hoặc thuốc không rõ thành phần",
         "Tự chọc vỡ bóng nước"
       ],
-      "antidote": "",
+      "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
       "diagnosis": "",
       "source": "DermNet — Paederus dermatitis; tài liệu da liễu về viêm da tiếp xúc do Paederus",
       "severity": "nang"
@@ -1185,7 +1185,7 @@
         "Chườm đá trực tiếp kéo dài",
         "Cố bắt nhện bằng tay"
       ],
-      "antidote": "",
+      "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ; thuốc giải nọc nhện chỉ dùng trong ca nặng tại cơ sở có sẵn",
       "diagnosis": "",
       "source": "CDC — Venomous Spiders; hướng dẫn sơ cứu vết cắn và ngộ độc nọc",
       "severity": "nang"
@@ -1240,7 +1240,7 @@
         "Tự tiêm thuốc hoặc tự dùng thuốc giải nọc",
         "Cố bắt bò cạp bằng tay"
       ],
-      "antidote": "",
+      "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
       "diagnosis": "",
       "source": "WHO — Scorpion envenoming; tài liệu độc chất học lâm sàng về scorpionism",
       "severity": "nguyhip"
@@ -1298,9 +1298,9 @@
         "Tự trung hòa hóa chất",
         "Cho uống sữa hoặc chất dân gian để giải độc"
       ],
-      "antidote": "",
+      "antidote": "D-penicillamin hoặc DMPS (chất tạo phức kim loại) do bác sĩ chỉ định",
       "diagnosis": "",
-      "source": "ATSDR — Toxicological Profile for Copper; tài liệu độc chất học kim loại",
+      "source": "ATSDR — Toxicological Profile for Copper; tài liệu độc chất học kim loại | Merck Manual — General Principles of Poisoning (bảng chất tạo phúc kim loại) (truy cập 11/2026)",
       "severity": "nang"
     },
     {
@@ -1357,7 +1357,7 @@
         "Tiếp tục làm việc trong vùng có khói kim loại",
         "Coi sốt sau hàn mạ là cảm cúm thông thường mà không khai báo phơi nhiễm"
       ],
-      "antidote": "",
+      "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
       "diagnosis": "",
       "source": "ATSDR — Toxicological Profile for Zinc; NIOSH — Metal Fume Fever",
       "severity": "nang"
@@ -1417,7 +1417,7 @@
         "Tự trung hòa acid/kiềm",
         "Tự dùng thuốc giải độc hoặc thuốc chelat"
       ],
-      "antidote": "",
+      "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
       "diagnosis": "",
       "source": "ATSDR — Toxicological Profile for Chromium; OSHA — Hexavalent Chromium",
       "severity": "nguyhip"
@@ -1471,7 +1471,7 @@
         "Tự xử trí phosphua nhôm như ngộ độc nhôm thông thường",
         "Tiếp tục phơi nhiễm nghề nghiệp không bảo hộ"
       ],
-      "antidote": "",
+      "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
       "diagnosis": "",
       "source": "ATSDR — Toxicological Profile for Aluminum; tài liệu độc chất học lâm sàng",
       "severity": "nang"
@@ -1525,7 +1525,7 @@
         "Cho rằng mọi hợp chất thiếc có độc tính giống nhau",
         "Tiếp tục tiếp xúc với hóa chất không rõ thành phần"
       ],
-      "antidote": "",
+      "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
       "diagnosis": "",
       "source": "WHO — Environmental Health Criteria: Tin and Organotin Compounds; ATSDR/độc chất học môi trường",
       "severity": "nang"
@@ -1581,9 +1581,9 @@
         "Chạm trực tiếp vào bột/chất nghi nhiễm",
         "Tự thu gom chất độc không có bảo hộ"
       ],
-      "antidote": "",
+      "antidote": "Phổ xanh Berlin (Prussian blue) uống 250 mg/kg/ngày chia 2 đến 4 lần — thuốc giải chọn lọc do bác sĩ chỉ định",
       "diagnosis": "",
-      "source": "ATSDR — Toxicological Profile for Thallium; tài liệu chống độc kim loại nặng",
+      "source": "ATSDR — Toxicological Profile for Thallium; tài liệu chống độc kim loại nặng | StatPearls — Thallium Toxicity, NCBI Bookshelf NBK513240 (truy cập 11/2026)",
       "severity": "nguyhip"
     },
     {
@@ -1636,9 +1636,9 @@
         "Quét hoặc thổi bụi hóa chất",
         "Tự trung hòa hóa chất"
       ],
-      "antidote": "",
+      "antidote": "Dimercaprol (BAL) tiêm bắp hoặc DMPS do bác sĩ chỉ định",
       "diagnosis": "",
-      "source": "ATSDR — Toxicological Profile for Antimony; tài liệu độc chất học môi trường",
+      "source": "ATSDR — Toxicological Profile for Antimony; tài liệu độc chất học môi trường | Merck Manual — General Principles of Poisoning (bảng chất tạo phúc kim loại) (truy cập 11/2026)",
       "severity": "nang"
     }
   ]

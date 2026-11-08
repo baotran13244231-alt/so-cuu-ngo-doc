@@ -18,8 +18,22 @@
         "da"
       ],
       "symptoms": [],
-      "earlySymptoms": [],
-      "severeSymptoms": [],
+      "earlySymptoms": [
+        "đắng miệng",
+        "buồn nôn",
+        "nôn",
+        "đau quặn bụng",
+        "tiêu chảy",
+        "chóng mặt"
+      ],
+      "severeSymptoms": [
+        "lú lẫn",
+        "nói nhếu",
+        "mất điều hòa",
+        "run",
+        "rối loạn nhịp tim",
+        "suy hô hấp — khi ăn nhiều quả"
+      ],
       "firstAid": [
         "Ngừng ăn ngay và loại bỏ phần quả còn trong miệng nếu có thể thực hiện an toàn",
         "Gọi 115 hoặc liên hệ cơ sở y tế ngay khi xác định đã ăn phải trái dư — không chờ xuất hiện triệu chứng",
@@ -47,9 +61,9 @@
         "Tự dùng than hoạt hoặc thuốc giải độc",
         "Chờ xuất hiện triệu chứng nặng mới đi khám"
       ],
-      "antidote": "",
+      "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
       "diagnosis": "",
-      "source": "Hospital Authority Hong Kong - Atlas of Poisonous Plants: Solanum mammosum; NParks Singapore - Solanum mammosum; World Flora Online - Solanum mammosum",
+      "source": "Hospital Authority Hong Kong - Atlas of Poisonous Plants: Solanum mammosum; NParks Singapore - Solanum mammosum; World Flora Online - Solanum mammosum | Hospital Authority Hong Kong — Solanum mammosum (truy cập 11/2026)",
       "severity": "nguyhip"
     },
     {
@@ -72,8 +86,23 @@
         "hohap"
       ],
       "symptoms": [],
-      "earlySymptoms": [],
-      "severeSymptoms": [],
+      "earlySymptoms": [
+        "buồn nôn",
+        "nôn",
+        "tiêu chảy",
+        "đau quặn bụng",
+        "chóng mặt",
+        "nhìn mờ",
+        "mệt mỏi"
+      ],
+      "severeSymptoms": [
+        "nhịp tim chậm",
+        "block nhĩ thất",
+        "ngoại tâm thu thất",
+        "rung thất",
+        "tăng kali máu",
+        "ngừng tim"
+      ],
       "firstAid": [
         "Nghi ngờ nuốt phải bất kỳ bộ phận nào của cây trúc đào cần được đánh giá y tế khẩn cấp — gọi 115 hoặc đưa đến khoa cấp cứu ngay cả khi chưa có triệu chứng",
         "Báo cho nhân viên y tế thời điểm tiếp xúc và bộ phận cây có thể đã nuốt phải",
@@ -102,9 +131,9 @@
         "Chạm tay trần vào nhựa cây hoặc phần cây nghi nhiễm độc",
         "Tự lái xe khi đang chóng mặt hoặc mệt lả"
       ],
-      "antidote": "",
+      "antidote": "Kháng thể kháng digoxin (Digoxin Fab) do bác sĩ chỉ định",
       "diagnosis": "",
-      "source": "WHO/IPCS - Nerium oleander (PIM 366); MedlinePlus - Oleander poisoning; PubMed - A review of the natural history, toxinology, diagnosis and clinical management of Nerium oleander poisoning; American Heart Association - Cardiac Glycoside Poisoning",
+      "source": "WHO/IPCS - Nerium oleander (PIM 366); MedlinePlus - Oleander poisoning; PubMed - A review of the natural history, toxinology, diagnosis and clinical management of Nerium oleander poisoning; American Heart Association - Cardiac Glycoside Poisoning | StatPearls — Cardiac Glycoside and Digoxin Toxicity, NBK459165; StatPearls — Digoxin Immune Fab, NBK556101 (truy cập 11/2026)",
       "severity": "nguyhip"
     },
     {
@@ -181,8 +210,22 @@
         "anuong"
       ],
       "symptoms": [],
-      "earlySymptoms": [],
-      "severeSymptoms": [],
+      "earlySymptoms": [
+        "buồn nôn",
+        "nôn",
+        "đau bụng",
+        "tiêu chảy",
+        "tê và đắng miệng",
+        "chóng mặt — 30 phút đến vài giờ sau khi ăn"
+      ],
+      "severeSymptoms": [
+        "nhịp tim chậm",
+        "block và loạn nhịp thất",
+        "tăng kali máu",
+        "tụt huyết áp",
+        "sốc",
+        "ngừng tim"
+      ],
       "firstAid": [
         "Ngừng ăn ngay thực phẩm nghi có chứa nội tạng hoặc trứng cóc",
         "Gọi 115 hoặc đưa người bệnh đến khoa cấp cứu ngay cả khi chưa xuất hiện triệu chứng",
@@ -212,9 +255,9 @@
         "Chờ xuất hiện rối loạn nhịp tim mới đi cấp cứu",
         "Tự điều trị rối loạn nhịp hoặc tăng kali máu tại nhà"
       ],
-      "antidote": "",
+      "antidote": "Kháng thể kháng digoxin (Digoxin Fab) do bác sĩ chỉ định — KHÔNG dùng canxi cho tăng kali máu",
       "diagnosis": "",
-      "source": "Cục An toàn thực phẩm và Trung tâm Chống độc — tài liệu phòng chống ngộ độc cóc, Toad Poisoning: Clinical Characteristics and Outcomes — PMC (2020), Life-threatening episode after ingestion of toad eggs — Emergency Medicine Journal (2007), Poison Control — Poisoning from frogs, newts, toads, and salamanders",
+      "source": "Cục An toàn thực phẩm và Trung tâm Chống độc — tài liệu phòng chống ngộ độc cóc, Toad Poisoning: Clinical Characteristics and Outcomes — PMC (2020), Life-threatening episode after ingestion of toad eggs — Emergency Medicine Journal (2007), Poison Control — Poisoning from frogs, newts, toads, and salamanders | Viện Khoa học Hình sự Bộ Y tế (NIFC) — Phòng ngừa ngộ độc cóc (truy cập 11/2026)",
       "severity": "nguyhip"
     },
     {
@@ -267,9 +310,9 @@
         "Chế biến cóc làm thực phẩm khi không bảo đảm loại bỏ tuyến độc",
         "Chờ triệu chứng nặng mới đi viện"
       ],
-      "antidote": "",
+      "antidote": "Kháng thể kháng digoxin (Digoxin Fab) do bác sĩ chỉ định — tuyệt đối không dùng canxi cho tăng kali máu",
       "diagnosis": "",
-      "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
+      "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026) | Viện Khoa học Hình sự Bộ Y tế (NIFC) — Phòng ngừa ngộ độc cóc (truy cập 11/2026)",
       "severity": "nguyhip"
     },
     {
@@ -289,8 +332,25 @@
         "da"
       ],
       "symptoms": [],
-      "earlySymptoms": [],
-      "severeSymptoms": [],
+      "earlySymptoms": [
+        "đau và sưng nóng đỏ tại vết cắn",
+        "bầm tím",
+        "chảy máu tại chỗ",
+        "buồn nôn",
+        "lo lắng"
+      ],
+      "severeSymptoms": [
+        "sưng lan nhanh quá khớp",
+        "xuất huyết tự nhiên: tiểu ra máu",
+        "chảy máu lợi",
+        "bầm trợn không rõ nguyên nhân",
+        "máu không đông",
+        "mí mắt sụp",
+        "liệt cơ hô hấp",
+        "ngừng thở",
+        "suy thận cấp",
+        "hoại tử chi"
+      ],
       "firstAid": [
         "Đưa người bị cắn ra xa khu vực có rắn",
         "Gọi 115 hoặc đưa người bệnh đến cơ sở y tế ngay khi nghi bị rắn độc cắn",
@@ -315,9 +375,9 @@
         "Tự tiêm huyết thanh kháng nọc",
         "Chờ xuất hiện triệu chứng mới đến bệnh viện"
       ],
-      "antidote": "",
+      "antidote": "Huyết thanh kháng nọc rắn (antivenom) do bác sĩ chỉ định càng sớm càng tốt",
       "diagnosis": "",
-      "source": "WHO - Snakebite Envenoming: Treatment; WHO - Prehospital Emergency Care; CDC - Venomous Snakes and Snakebite First Aid",
+      "source": "WHO - Snakebite Envenoming: Treatment; WHO - Prehospital Emergency Care; CDC - Venomous Snakes and Snakebite First Aid | WHO — Guidelines for the Clinical Management of Snakebites; WHO — Snakebite envenoming: Treatment (truy cập 11/2026)",
       "severity": "nguyhip"
     },
     {
@@ -337,8 +397,23 @@
         "anuong"
       ],
       "symptoms": [],
-      "earlySymptoms": [],
-      "severeSymptoms": [],
+      "earlySymptoms": [
+        "vị đắng dữ dội",
+        "chảy nhiều nước bọt",
+        "buồn nôn",
+        "nôn",
+        "tiêu chảy",
+        "đau quặn bụng — vài phút đến 2 giờ"
+      ],
+      "severeSymptoms": [
+        "mất nước",
+        "tụt huyết áp",
+        "tim đập nhanh",
+        "nhức đầu",
+        "chóng mặt",
+        "ngất",
+        "rụng tóc tạm thời vài ngày sau đó"
+      ],
       "firstAid": [
         "Ngừng ăn ngay thực phẩm nghi chứa cucurbitacin",
         "Nhổ bỏ phần thức ăn còn trong miệng và súc miệng bằng nước sạch",
@@ -364,9 +439,9 @@
         "Cho người lơ mơ hoặc bất tỉnh uống nước hay thức ăn",
         "Chờ triệu chứng tự hết khi có dấu hiệu mất nước hoặc xuất huyết tiêu hóa"
       ],
-      "antidote": "",
+      "antidote": "Không có thuốc giải đặc hiệu — bù dịch và điều trị hỗ trợ",
       "diagnosis": "",
-      "source": "Poison Control — Toxic Squash Syndrome: If It's Bitter, It's Not Dinner; PubMed — Bitter Bottle Gourd Toxicity (2014); Clinical Toxicology — Poisoning by Non-edible Squash: Retrospective Series of 353 Patients (2018)",
+      "source": "Poison Control — Toxic Squash Syndrome: If It's Bitter, It's Not Dinner; PubMed — Bitter Bottle Gourd Toxicity (2014); Clinical Toxicology — Poisoning by Non-edible Squash: Retrospective Series of 353 Patients (2018) | Poison Control  — Toxic squash syndrome (truy cập 11/2026)",
       "severity": "nang"
     }
   ]

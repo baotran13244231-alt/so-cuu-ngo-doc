@@ -18,8 +18,28 @@
         "anuong"
       ],
       "symptoms": [],
-      "earlySymptoms": [],
-      "severeSymptoms": [],
+      "earlySymptoms": [
+        "buồn nôn",
+        "nôn",
+        "tiêu chảy",
+        "đau quặn bụng",
+        "tê và châm chích quanh miệng",
+        "đắng hoặc kim loại trong miệng",
+        "nổi mề đay",
+        "nóng bừng đầu mặt",
+        "nhức đầu",
+        "tim đập nhanh"
+      ],
+      "severeSymptoms": [
+        "đảo ngược cảm giác nóng-lạnh",
+        "đau cơ và khớp",
+        "chóng mặt",
+        "nhịp tim chậm",
+        "tụt huyết áp",
+        "lú lẫn",
+        "liệt cơ hô hấp",
+        "ngừng thở"
+      ],
       "firstAid": [
         "Ngừng ăn ngay cá nghi ngờ và không cho người khác tiếp tục sử dụng",
         "Gọi 115 hoặc đưa người bệnh đến cơ sở cấp cứu ngay khi có triệu chứng sau ăn cá biển nghi nhiễm độc",
@@ -41,9 +61,9 @@
         "Tiếp tục ăn phần cá còn lại",
         "Chủ quan vì cá đã được nấu chín hoặc có mùi vị bình thường"
       ],
-      "antidote": "",
+      "antidote": "Không có thuốc giải đặc hiệu — mannitol tĩnh mạch cho triệu chứng thần kinh",
       "diagnosis": "",
-      "source": "CDC Yellow Book - Food Poisoning from Marine Toxins; CDC Travelers' Health - Food Poisoning from Seafood; FDA - Seafood-Related Toxin and Scombrotoxin Fish Poisoning (truy cập 11/2026)",
+      "source": "CDC Yellow Book - Food Poisoning from Marine Toxins; CDC Travelers' Health - Food Poisoning from Seafood; FDA - Seafood-Related Toxin and Scombrotoxin Fish Poisoning (truy cập 11/2026) | CDC Yellow Book — Food Poisoning from Marine Toxins (truy cập 11/2026)",
       "severity": "nguyhip"
     },
     {
@@ -65,8 +85,22 @@
         "mat"
       ],
       "symptoms": [],
-      "earlySymptoms": [],
-      "severeSymptoms": [],
+      "earlySymptoms": [
+        "buồn nôn",
+        "nôn",
+        "tiêu chảy",
+        "tê và bỏng rát miệng",
+        "chóng mặt",
+        "yếu cơ",
+        "vã mồ hôi"
+      ],
+      "severeSymptoms": [
+        "nhịp tim chậm và block nhĩ thất",
+        "tụt huyết áp",
+        "lừ đừ",
+        "co giật",
+        "ngừng tim"
+      ],
       "firstAid": [
         "Ngừng tiếp xúc với cây và đưa người bị phơi nhiễm đến nơi an toàn",
         "Nếu vừa nhai hoặc nuốt lá thì nhổ bỏ phần còn trong miệng nếu thực hiện an toàn và súc miệng bằng nước sạch rồi nhổ bỏ",
@@ -93,9 +127,9 @@
         "Tự dùng than hoạt hoặc thuốc điều trị tim mạch",
         "Chờ xuất hiện triệu chứng nặng mới đi khám"
       ],
-      "antidote": "",
+      "antidote": "Không có thuốc giải đặc hiệu — truyền dịch và atropin cho nhịp tim chậm có triệu chứng",
       "diagnosis": "",
-      "source": "Poison Control - Azaleas and Rhododendrons: Mad Honey and Other Surprising Dangers; Children's Hospital of Philadelphia Poison Control Center - Grayanotoxins; German Federal Institute for Risk Assessment (BfR) - Rhododendron",
+      "source": "Poison Control - Azaleas and Rhododendrons: Mad Honey and Other Surprising Dangers; Children's Hospital of Philadelphia Poison Control Center - Grayanotoxins; German Federal Institute for Risk Assessment (BfR) - Rhododendron | Int J Emergency Medicine — Mad honey and the heart ; University of Utah Poison Control — Mad Honey Case Files; PMC13371597 (truy cập 11/2026)",
       "severity": "nguyhip"
     },
     {
@@ -117,8 +151,21 @@
         "mat"
       ],
       "symptoms": [],
-      "earlySymptoms": [],
-      "severeSymptoms": [],
+      "earlySymptoms": [
+        "bỏng rát họng",
+        "đau bụng dữ dội",
+        "buồn nôn",
+        "nôn",
+        "tiêu chảy nhiều — bắt đầu 15 đến 30 phút sau khi ăn hạt"
+      ],
+      "severeSymptoms": [
+        "nôn và tiêu chảy ra máu",
+        "mất nước nặng",
+        "tụt huyết áp",
+        "lú lẫn",
+        "ức chế hô hấp",
+        "sốc"
+      ],
       "firstAid": [
         "Ngừng tiếp xúc với cây và đưa người bị phơi nhiễm đến nơi an toàn",
         "Nếu vừa nhai hoặc nuốt lá thì nhổ bỏ phần còn trong miệng nếu thực hiện an toàn và súc miệng bằng nước sạch rồi nhổ bỏ",
@@ -146,9 +193,9 @@
         "Tự dùng than hoạt hoặc thuốc điều trị",
         "Tự nhận diện cây chỉ dựa vào tên gọi dân gian"
       ],
-      "antidote": "",
+      "antidote": "Không có thuốc giải đặc hiệu — bù dịch và điện giải tích cực là then chốt",
       "diagnosis": "",
-      "source": "Hospital Authority Hong Kong - Atlas of Poisonous Plants: Jatropha podagrica; Queensland Poisons Information Centre - Jatropha podagrica; Mahidol University - Toxic Plants Database",
+      "source": "Hospital Authority Hong Kong - Atlas of Poisonous Plants: Jatropha podagrica; Queensland Poisons Information Centre - Jatropha podagrica; Mahidol University - Toxic Plants Database | INCHEM/WHO — Jatropha podagrica, Poison Information Monograph 647 (truy cập 11/2026)",
       "severity": "nang"
     },
     {
@@ -168,8 +215,22 @@
         "mat"
       ],
       "symptoms": [],
-      "earlySymptoms": [],
-      "severeSymptoms": [],
+      "earlySymptoms": [
+        "dạt đỏ da thành đường kẻ",
+        "ngứa và bỏng rát tại chỗ",
+        "sưng",
+        "đau dữ dội",
+        "chuột rút cơ"
+      ],
+      "severeSymptoms": [
+        "buồn nôn",
+        "nôn",
+        "tiêu chảy",
+        "tụt huyết áp",
+        "co thắt phế quản",
+        "phù phổi",
+        "sốc phản vệ"
+      ],
       "firstAid": [
         "Đưa nạn nhân ra khỏi nước để tránh tiếp tục tiếp xúc với sứa",
         "gọi 115 nếu có khó thở đau ngực choáng ngất co giật hoặc đau dữ dội",
@@ -193,9 +254,9 @@
         "Băng ép chặt vùng tổn thương",
         "Tự ý sử dụng thuốc hoặc hóa chất để trung hòa nọc độc"
       ],
-      "antidote": "",
+      "antidote": "Không có thuốc giải đặc hiệu — rửa bằng nước biển, dấm 4-6% 30 giây rồi ngâm nước nóng 42°C trong 20 phút",
       "diagnosis": "",
-      "source": "American Heart Association and American Red Cross — 2024 First Aid Guidelines; ILCOR — 2025 First Aid Consensus; Mayo Clinic — Jellyfish Stings",
+      "source": "American Heart Association and American Red Cross — 2024 First Aid Guidelines; ILCOR — 2025 First Aid Consensus; Mayo Clinic — Jellyfish Stings | StatPearls — Cnidaria Toxicity, NCBI Bookshelf NBK538170; PMC3640396 — Jellyfish Stings and Their Management (truy cập 11/2026)",
       "severity": "nguyhip"
     },
     {
@@ -250,9 +311,9 @@
         "Tự dùng than hoạt tại nhà",
         "Tin vào màu sắc/hình dạng/mùi vị hay việc côn trùng ăn nấm để kết luận nấm an toàn"
       ],
-      "antidote": "",
+      "antidote": "Silibinin (silymarin) là thuốc giải chọn lọc — kết hợp N-acetylcystein hoặc benzylpenicillin do bác sĩ chỉ định",
       "diagnosis": "",
-      "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
+      "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026) | PMC11774429 — Mushroom poisoning: An updated review (2025); PMC7868946 — Mushroom Poisoning (truy cập 11/2026)",
       "severity": "nguyhip"
     },
     {
@@ -305,7 +366,7 @@
         "Tự cho uống thuốc",
         "Nếm thử lá cây để nhận diện"
       ],
-      "antidote": "",
+      "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
       "diagnosis": "",
       "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
       "severity": "nguyhip"
@@ -356,7 +417,7 @@
         "Tự dùng thuốc cầm tiêu chảy",
         "Tự dùng thuốc giải độc"
       ],
-      "antidote": "",
+      "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
       "diagnosis": "",
       "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
       "severity": "nang"
@@ -422,9 +483,9 @@
         "Không tiếp tục ăn phần sắn nghi ngờ còn độc tố",
         "Không tự điều trị tại nhà khi có chóng mặt nhiều — nôn liên tục — lú lẫn — khó thở — co giật hoặc bất tỉnh"
       ],
-      "antidote": "",
+      "antidote": "Hydroxocobalamin (Cyanokit) truyền tĩnh mạch do bác sĩ chỉ định",
       "diagnosis": "Khai thác tiền sử ăn sắn và thời điểm xuất hiện triệu chứng, xác định loại sắn và cách chế biến nếu biết, đánh giá tri giác và dấu hiệu sinh tồn, đánh giá đường thở và hô hấp, theo dõi SpO2 và điện tim, xét nghiệm khí máu và lactate để đánh giá tình trạng toan chuyển hóa và thiếu oxy mô, xét nghiệm điện giải và chức năng cơ quan theo chỉ định, xét nghiệm cyanide nếu có điều kiện nhưng không trì hoãn cấp cứu để chờ kết quả",
-      "source": "WHO — Natural toxins in food, 2023, Viện Kiểm nghiệm an toàn vệ sinh thực phẩm quốc gia — Phòng chống ngộ độc cyanogenic glycoside tự nhiên trong thực phẩm, 2023, CDC — Yellow Book 2026: Toxicities Associated With Eating Some Traditional Foods",
+      "source": "WHO — Natural toxins in food, 2023, Viện Kiểm nghiệm an toàn vệ sinh thực phẩm quốc gia — Phòng chống ngộ độc cyanogenic glycoside tự nhiên trong thực phẩm, 2023, CDC — Yellow Book 2026: Toxicities Associated With Eating Some Traditional Foods | StatPearls — Cyanide Toxicity, NCBI Bookshelf NBK507796 (truy cập 11/2026)",
       "severity": "nguyhip"
     },
     {
@@ -484,7 +545,7 @@
         "Không tự cho uống sữa hoặc dầu ăn để giải độc",
         "Không trì hoãn khám mắt khi dầu bắn vào mắt"
       ],
-      "antidote": "",
+      "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
       "diagnosis": "Khai thác tiền sử tiếp xúc với dầu vỏ hạt điều, xác định đường tiếp xúc và thời điểm xảy ra, kiểm tra vùng da và mắt bị ảnh hưởng, đánh giá mức độ đau và tổn thương mô, đánh giá hô hấp và tri giác nếu nghi nuốt phải hoặc hít phải, khám chuyên khoa mắt khi dầu tiếp xúc với mắt, đánh giá tổn thương tiêu hóa và các cơ quan liên quan theo chỉ định",
       "source": "Tài liệu an toàn hóa chất về Cashew Nut Shell Liquid (CNSL), PubChem — Cashew Nut Shell Liquid và các thành phần phenolic, hướng dẫn sơ cứu hóa chất của cơ quan y tế và an toàn lao động",
       "severity": "nang"
@@ -505,8 +566,23 @@
         "anuong"
       ],
       "symptoms": [],
-      "earlySymptoms": [],
-      "severeSymptoms": [],
+      "earlySymptoms": [
+        "buồn nôn",
+        "nôn",
+        "đau thượng vị",
+        "vã mồ hôi",
+        "đỏ bừng",
+        "chóng mặt — xuất hiện sau 15 phút"
+      ],
+      "severeSymptoms": [
+        "co giật toàn thân dữ dội kéo dài",
+        "giãn đồng tử",
+        "tím tái",
+        "tiêu cơ vân và suy thận cấp",
+        "suy hô hấp",
+        "rối loạn nhịp tim",
+        "ngừng thở"
+      ],
       "firstAid": [
         "Ngừng ăn ngay nếu nghi ngờ cây cần nước không rõ loài hoặc bị nhầm cây",
         "Không tiếp tục nếm hoặc sử dụng phần cây còn lại",
@@ -533,9 +609,9 @@
         "Tự cho thuốc chống co giật hoặc thuốc an thần",
         "Chờ hết co giật mới đi cấp cứu"
       ],
-      "antidote": "",
+      "antidote": "Không có thuốc giải đặc hiệu — benzodiazepin kiểm soát co giật, thông khí và hỗ trợ",
       "diagnosis": "",
-      "source": "Schep et al. - Poisoning due to water hemlock, Clinical Toxicology, 2009; USGS - Oenanthe javanica Species Profile; tài liệu độc chất học về Oenanthe spp.",
+      "source": "Schep et al. - Poisoning due to water hemlock, Clinical Toxicology, 2009; USGS - Oenanthe javanica Species Profile; tài liệu độc chất học về Oenanthe spp. | EPA HERO — Poisoning due to water hemlock ; PubChem — Cicutoxin (truy cập 11/2026)",
       "severity": "nguyhip"
     },
     {
@@ -556,8 +632,19 @@
         "mat"
       ],
       "symptoms": [],
-      "earlySymptoms": [],
-      "severeSymptoms": [],
+      "earlySymptoms": [
+        "kích ứng và bỏng nhẹ ở miệng",
+        "buồn nôn",
+        "nôn nhẹ ở người",
+        "ở mèo: nôn",
+        "chán ăn",
+        "uể oải"
+      ],
+      "severeSymptoms": [
+        "ở mèo: suy thận cấp vô niệu 12-72 giờ sau khi ăn",
+        "co giật do ure máu cao",
+        "người hiếm khi nặng"
+      ],
       "firstAid": [
         "Ngừng ăn hoặc tiếp xúc với cây không rõ loài",
         "Nếu vừa nhai hoặc nuốt cây thì nhổ bỏ phần còn trong miệng và súc miệng bằng nước sạch rồi nhổ bỏ",
@@ -578,9 +665,9 @@
         "Tự gây nôn",
         "Tự dùng thuốc giải độc"
       ],
-      "antidote": "",
+      "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ, truyền dịch sớm",
       "diagnosis": "",
-      "source": "Systematic Review - Traditional Uses, Nutritional Properties and Toxicological Studies of Lilium spp.; MSD Veterinary Manual - Houseplants and Ornamentals Toxic to Animals; Poison Control - Easter Lilies and Cats",
+      "source": "Systematic Review - Traditional Uses, Nutritional Properties and Toxicological Studies of Lilium spp.; MSD Veterinary Manual - Houseplants and Ornamentals Toxic to Animals; Poison Control - Easter Lilies and Cats | PubMed 21147474 — Lily toxicity in the cat (truy cập 11/2026)",
       "severity": "nhe"
     },
     {
@@ -601,8 +688,17 @@
         "anuong"
       ],
       "symptoms": [],
-      "earlySymptoms": [],
-      "severeSymptoms": [],
+      "earlySymptoms": [
+        "bỏng rát và sưng môi miệng",
+        "chảy nhiều nước bọt",
+        "đỏ da",
+        "phỏng nước nơi dính nhựa mủ"
+      ],
+      "severeSymptoms": [
+        "sưng lưỡi và họng gây nghẹt thở — hiếm khi",
+        "nôn ra máu",
+        "tổn thương giác mạc nếu dính mắt"
+      ],
       "firstAid": [
         "Ngừng tiếp xúc với cây và nhựa cây ngay",
         "Không chạm tay trần vào nhựa cây",
@@ -626,9 +722,9 @@
         "Tự bôi thuốc hoặc hóa chất lên mắt",
         "Trì hoãn khám mắt sau khi nhựa cây bắn vào mắt"
       ],
-      "antidote": "",
+      "antidote": "Không có thuốc giải đặc hiệu — rửa nước sạch ngay và súc miệng liên tục",
       "diagnosis": "",
-      "source": "Queensland Poisons Information Centre - Crown-of-thorns (Euphorbia milii); Hong Kong Hospital Authority - Atlas of Poisonous Plants: Euphorbia milii; Poison Control - Keep Away from Spurge Sap",
+      "source": "Queensland Poisons Information Centre - Crown-of-thorns (Euphorbia milii); Hong Kong Hospital Authority - Atlas of Poisonous Plants: Euphorbia milii; Poison Control - Keep Away from Spurge Sap | PMC10220692 — Toxicity of House Plants to Pet Animals (truy cập 11/2026)",
       "severity": "nang"
     },
     {
@@ -648,8 +744,14 @@
         "da"
       ],
       "symptoms": [],
-      "earlySymptoms": [],
-      "severeSymptoms": [],
+      "earlySymptoms": [
+        "kích ứng và ngứa da khi tiếp xúc nhựa cây",
+        "ho và hắt hơi khi tiếp xúc bụiphấn",
+        "buồn nôn nhẹ nếu ăn phải"
+      ],
+      "severeSymptoms": [
+        "hiếm khi nặng — phần lớn chỉ kích ứng da và đường tiêu hóa nhẹ"
+      ],
       "firstAid": [
         "Ngừng sử dụng hoặc ăn cây thu hái từ nguồn nước không rõ chất lượng",
         "Nếu ăn phải cây từ khu vực nghi ô nhiễm thì liên hệ cơ sở y tế để được đánh giá",
@@ -667,9 +769,9 @@
         "Cho rằng cây thủy sinh tự nhiên luôn an toàn",
         "Tự dùng thuốc thải độc hoặc thuốc giải độc khi chưa có chỉ định"
       ],
-      "antidote": "",
+      "antidote": "Không có thuốc giải đặc hiệu — rửa sạch và điều trị hỗ trợ",
       "diagnosis": "",
-      "source": "PubMed - Evaluation of acute toxicity potential of water hyacinth leaves; USGS and environmental research on Eichhornia crassipes and contaminant accumulation",
+      "source": "PubMed - Evaluation of acute toxicity potential of water hyacinth leaves; USGS and environmental research on Eichhornia crassipes and contaminant accumulation | MSU Michigan Invasive — Weed Risk Assessment: Eichhornia crassipes (truy cập 11/2026)",
       "severity": "nhe"
     },
     {
@@ -689,8 +791,22 @@
         "anuong"
       ],
       "symptoms": [],
-      "earlySymptoms": [],
-      "severeSymptoms": [],
+      "earlySymptoms": [
+        "buồn nôn",
+        "nôn",
+        "tiêu chảy",
+        "đau quặn bụng",
+        "chóng mặt",
+        "nhìn mờ"
+      ],
+      "severeSymptoms": [
+        "nhịp tim chậm",
+        "block nhĩ thất",
+        "ngoại tâm thu thất",
+        "rung thất",
+        "tăng kali máu",
+        "ngừng tim"
+      ],
       "firstAid": [
         "Ngừng ăn hoặc sử dụng cây ngay",
         "Nếu còn mảnh cây trong miệng thì nhổ bỏ khi có thể thực hiện an toàn và súc miệng bằng nước sạch rồi nhổ bỏ",
@@ -717,9 +833,9 @@
         "Tự dùng thuốc điều trị rối loạn nhịp tim",
         "Chờ xuất hiện triệu chứng tim mạch mới đi cấp cứu"
       ],
-      "antidote": "",
+      "antidote": "Kháng thể kháng digoxin (Digoxin Fab) do bác sĩ chỉ định",
       "diagnosis": "",
-      "source": "MedlinePlus - Lily of the Valley Poisoning; University of Utah Health Poison Control - Lily of the Valley; North Carolina State University - Convallaria majalis",
+      "source": "MedlinePlus - Lily of the Valley Poisoning; University of Utah Health Poison Control - Lily of the Valley; North Carolina State University - Convallaria majalis | StatPearls — Cardiac Glycoside and Digoxin Toxicity, NCBI Bookshelf NBK459165 (truy cập 11/2026)",
       "severity": "nguyhip"
     },
     {
@@ -741,8 +857,16 @@
         "anuong"
       ],
       "symptoms": [],
-      "earlySymptoms": [],
-      "severeSymptoms": [],
+      "earlySymptoms": [
+        "đâm thủng da",
+        "đau và rát tại vết gai",
+        "sưng đỏ",
+        "ngứa"
+      ],
+      "severeSymptoms": [
+        "viêm da kích ứng lan rộng",
+        "nhiễm trùng thứ phát tại vết gai — hiếm khi ngộ độc hệ thống"
+      ],
       "firstAid": [
         "Ngừng tiếp xúc với cây và bảo đảm an toàn cho người sơ cứu",
         "Khi bị gai đâm — rửa nhẹ vùng da bằng nước sạch và xà phòng",
@@ -764,7 +888,7 @@
         "Tự dùng thuốc nhỏ mắt hoặc thuốc giải độc",
         "Cho người rối loạn ý thức uống bất cứ thứ gì"
       ],
-      "antidote": "",
+      "antidote": "Không có thuốc giải đặc hiệu — nhổ gai, rửa sạch và sát trùng",
       "diagnosis": "",
       "source": "Queensland Poisons Information Centre — Crown-of-thorns (Euphorbia milii), Candelabra cactus (Euphorbia lactea), Poison Control — Keep away from spurge sap, NCBI Bookshelf — Euphorbia tirucalli Toxicity",
       "severity": "nang"
@@ -788,8 +912,17 @@
         "mat"
       ],
       "symptoms": [],
-      "earlySymptoms": [],
-      "severeSymptoms": [],
+      "earlySymptoms": [
+        "bỏng rát và sưng môi miệng",
+        "chảy nhiều nước bọt",
+        "khó nuốt",
+        "buồn nôn"
+      ],
+      "severeSymptoms": [
+        "sưng lưỡi và họng gây khó thở — hiếm khi",
+        "nôn",
+        "tiêu chảy"
+      ],
       "firstAid": [
         "Ngừng tiếp xúc với cây ngay",
         "Loại bỏ mảnh cây còn trong miệng nếu thực hiện an toàn và súc miệng bằng nước sạch rồi nhổ bỏ",
@@ -813,9 +946,9 @@
         "Ép người bệnh uống nước khi khó nuốt",
         "Chờ xuất hiện khó thở mới đi cấp cứu"
       ],
-      "antidote": "",
+      "antidote": "Không có thuốc giải đặc hiệu — uống nước lạnh hoặc sữa để loãng",
       "diagnosis": "",
-      "source": "Queensland Poisons Information Centre - Zanzibar Gem (Zamioculcas zamiifolia); Norwegian Poisons Information Centre - Zamioculcas; Children's Hospital of Philadelphia Poison Control Center - Plants That Irritate",
+      "source": "Queensland Poisons Information Centre - Zanzibar Gem (Zamioculcas zamiifolia); Norwegian Poisons Information Centre - Zamioculcas; Children's Hospital of Philadelphia Poison Control Center - Plants That Irritate | AP News — Watch toddlers around these houseplants ; PMC10220692 — Toxicity of House Plants (truy cập 11/2026)",
       "severity": "nang"
     },
     {
@@ -837,8 +970,18 @@
         "mat"
       ],
       "symptoms": [],
-      "earlySymptoms": [],
-      "severeSymptoms": [],
+      "earlySymptoms": [
+        "buồn nôn",
+        "nôn",
+        "đau quặn bụng",
+        "tiêu chảy — nặng nhất khi ăn củ nhầm với củ hành"
+      ],
+      "severeSymptoms": [
+        "run",
+        "co giật",
+        "hạ huyết áp",
+        "rối loạn nhịp tim khi ăn lượng lớn"
+      ],
       "firstAid": [
         "Ngừng ăn hoặc sử dụng cây ngay",
         "Nếu còn mảnh cây trong miệng thì nhổ bỏ khi có thể thực hiện an toàn và súc miệng bằng nước sạch rồi nhổ bỏ",
@@ -866,9 +1009,9 @@
         "Tự dùng than hoạt hoặc thuốc giải độc",
         "Chờ nôn ói kéo dài mới đi khám"
       ],
-      "antidote": "",
+      "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
       "diagnosis": "",
-      "source": "Poison Control - Daffodils: Beautiful but Potentially Toxic; Queensland Poisons Information Centre - Daffodils (Narcissus); PubMed - A Family Intoxicated by Daffodil Bulbs Mistaken for Onions",
+      "source": "Poison Control - Daffodils: Beautiful but Potentially Toxic; Queensland Poisons Information Centre - Daffodils (Narcissus); PubMed - A Family Intoxicated by Daffodil Bulbs Mistaken for Onions | Vanderbilt Poison Control — Plants: Flower Bulb Toxicities (truy cập 11/2026)",
       "severity": "nang"
     },
     {
@@ -890,8 +1033,17 @@
         "mat"
       ],
       "symptoms": [],
-      "earlySymptoms": [],
-      "severeSymptoms": [],
+      "earlySymptoms": [
+        "bỏng rát và sưng miệng",
+        "chảy nhiều nước bọt",
+        "khó nuốt",
+        "buồn nôn",
+        "khàn tiếng"
+      ],
+      "severeSymptoms": [
+        "sưng lưỡi và họng gây nghẹt thở — hiếm khi",
+        "tiêu chảy ra máu — rất hiếm"
+      ],
       "firstAid": [
         "Ngừng tiếp xúc với cây ngay",
         "Loại bỏ mảnh cây còn trong miệng nếu thực hiện an toàn và súc miệng bằng nước sạch rồi nhổ bỏ",
@@ -916,9 +1068,9 @@
         "Cố ép người bệnh uống nước khi khó nuốt",
         "Chờ khi khó thở mới tìm trợ giúp"
       ],
-      "antidote": "",
+      "antidote": "Không có thuốc giải đặc hiệu — súc miệng bằng nước lạnh, uống sữa lạnh",
       "diagnosis": "",
-      "source": "Children's Hospital of Philadelphia Poison Control Center - Plants That Irritate; ASPCA - Epipremnum aureum; tài liệu độc chất học thực vật họ Araceae",
+      "source": "Children's Hospital of Philadelphia Poison Control Center - Plants That Irritate; ASPCA - Epipremnum aureum; tài liệu độc chất học thực vật họ Araceae | AP News — Watch toddlers around these houseplants ; PMC10220692 — Toxicity of House Plants (truy cập 11/2026)",
       "severity": "nang"
     },
     {
@@ -940,8 +1092,17 @@
         "mat"
       ],
       "symptoms": [],
-      "earlySymptoms": [],
-      "severeSymptoms": [],
+      "earlySymptoms": [
+        "đau dạ dày",
+        "chảy nhiều nước bọt",
+        "buồn nôn",
+        "nôn",
+        "tiêu chảy",
+        "viêm da đỏ rát khi cầm củ"
+      ],
+      "severeSymptoms": [
+        "hiếm khi nặng — phần lớn chỉ rối loạn tiêu hóa và viêm da tiếp xúc"
+      ],
       "firstAid": [
         "Ngừng ăn hoặc tiếp xúc với cây",
         "Nếu vừa nhai hoặc nuốt cây thì nhổ bỏ phần còn trong miệng và súc miệng bằng nước sạch rồi nhổ bỏ",
@@ -966,9 +1127,9 @@
         "Tự gây nôn",
         "Tự dùng thuốc điều trị khi chưa được hướng dẫn"
       ],
-      "antidote": "",
+      "antidote": "Không có thuốc giải đặc hiệu — rửa sạch da và điều trị hỗ trợ",
       "diagnosis": "",
-      "source": "National Capital Poison Center - Tulip; Poison Control - Tulip Bulb Toxicity: Internal and External Effects; ASPCA - Tulipa spp.",
+      "source": "National Capital Poison Center - Tulip; Poison Control - Tulip Bulb Toxicity: Internal and External Effects; ASPCA - Tulipa spp. | Vanderbilt Poison Control — Plants: Flower Bulb Toxicities (truy cập 11/2026)",
       "severity": "nhe"
     },
     {
@@ -988,8 +1149,20 @@
         "anuong"
       ],
       "symptoms": [],
-      "earlySymptoms": [],
-      "severeSymptoms": [],
+      "earlySymptoms": [
+        "chảy nhiều nước bọt",
+        "buồn nôn",
+        "nôn",
+        "tiêu chảy — thường trong vòng 1 giờ sau khi ăn quả"
+      ],
+      "severeSymptoms": [
+        "buồn ngủ",
+        "yếu cơ",
+        "giật cơ và co giật",
+        "vàng da",
+        "suy hô hấp",
+        "hôn mê"
+      ],
       "firstAid": [
         "Ngừng ăn hoặc sử dụng lá xoan ngay",
         "Nếu còn mảnh lá trong miệng thì nhổ bỏ khi có thể thực hiện an toàn và súc miệng bằng nước sạch rồi nhổ bỏ",
@@ -1013,9 +1186,9 @@
         "Tự dùng than hoạt hoặc thuốc điều trị",
         "Chờ xuất hiện triệu chứng nặng mới đi khám"
       ],
-      "antidote": "",
+      "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
       "diagnosis": "",
-      "source": "Queensland Poisons Information Centre - White Cedar (Melia azedarach); Phua et al. - Human Melia azedarach poisoning, Clinical Toxicology, 2008",
+      "source": "Queensland Poisons Information Centre - White Cedar (Melia azedarach); Phua et al. - Human Melia azedarach poisoning, Clinical Toxicology, 2008 | Poison Control  — Are chinaberry trees poisonous?; Hospital Authority Hong Kong — Melia azedarach (truy cập 11/2026)",
       "severity": "nguyhip"
     },
     {
@@ -1036,8 +1209,22 @@
         "da"
       ],
       "symptoms": [],
-      "earlySymptoms": [],
-      "severeSymptoms": [],
+      "earlySymptoms": [
+        "bỏng rát và tê môi lưỡi miệng ngay sau khi ăn",
+        "tê tay chân",
+        "buồn nôn",
+        "nôn",
+        "đau bụng",
+        "vã mồ hôi"
+      ],
+      "severeSymptoms": [
+        "hồi hộp",
+        "nhịp tim quá chậm hoặc quá nhanh",
+        "tụt huyết áp",
+        "ngoại tâm thu thất",
+        "rung thất",
+        "ngừng tim"
+      ],
       "firstAid": [
         "Ngừng tiếp xúc với cây hoặc chế phẩm phụ tử ngay",
         "Nếu vừa nhai hoặc nuốt cây thì nhổ bỏ phần còn trong miệng nếu thực hiện an toàn và súc miệng bằng nước sạch rồi nhổ bỏ",
@@ -1063,9 +1250,9 @@
         "Tự dùng thuốc tim mạch hoặc thuốc giải độc",
         "Chờ triệu chứng xuất hiện mới đi cấp cứu"
       ],
-      "antidote": "",
+      "antidote": "Không có thuốc giải đặc hiệu — atropin cho nhịp chậm, amiodaron cho loạn nhịp thất, hỗ trợ tuần hoàn",
       "diagnosis": "",
-      "source": "German Federal Institute for Risk Assessment (BfR) - Monkshood; Aconite poisoning, Clinical Toxicology review; A Narrative Review of Aconite Poisoning and Management, 2024",
+      "source": "German Federal Institute for Risk Assessment (BfR) - Monkshood; Aconite poisoning, Clinical Toxicology review; A Narrative Review of Aconite Poisoning and Management, 2024 | PubMed 19514874 — Aconite poisoning (truy cập 11/2026)",
       "severity": "nguyhip"
     },
     {
@@ -1087,8 +1274,21 @@
         "anuong"
       ],
       "symptoms": [],
-      "earlySymptoms": [],
-      "severeSymptoms": [],
+      "earlySymptoms": [
+        "buồn nôn",
+        "nôn",
+        "đau bụng",
+        "tiêu chảy",
+        "chóng mặt",
+        "nhìn mờ"
+      ],
+      "severeSymptoms": [
+        "nhịp tim chậm",
+        "rối loạn nhịp thất",
+        "tụt huyết áp",
+        "sốc",
+        "ngừng tim"
+      ],
       "firstAid": [
         "Ngừng tiếp xúc với cây và nhựa cây ngay",
         "Không chạm tay trần vào nhựa cây hoặc vùng da đang nhiễm nhựa",
@@ -1116,9 +1316,9 @@
         "Tự dùng thuốc điều trị tim mạch",
         "Chờ xuất hiện triệu chứng mới đi khám"
       ],
-      "antidote": "",
+      "antidote": "Kháng thể kháng digoxin (Digoxin Fab) do bác sĩ chỉ định",
       "diagnosis": "",
-      "source": "PROSEA - Antiaris toxicaria; Tài liệu cây thuốc và vị thuốc Việt Nam - Cây sui (Antiaris toxicaria); tài liệu chuyên khảo độc chất học về glycoside tim",
+      "source": "PROSEA - Antiaris toxicaria; Tài liệu cây thuốc và vị thuốc Việt Nam - Cây sui (Antiaris toxicaria); tài liệu chuyên khảo độc chất học về glycoside tim | StatPearls — Digoxin Toxicity, NCBI Bookshelf NBK470568; Nature’s Poisons — Antiarin and the Upas Tree (truy cập 11/2026)",
       "severity": "nguyhip"
     },
     {
@@ -1138,8 +1338,20 @@
         "anuong"
       ],
       "symptoms": [],
-      "earlySymptoms": [],
-      "severeSymptoms": [],
+      "earlySymptoms": [
+        "kích động",
+        "căng cứng cơ",
+        "tăng phản xạ",
+        "nôn",
+        "bồn chồn — 15 đến 60 phút sau khi ăn"
+      ],
+      "severeSymptoms": [
+        "co giật toàn thân dữ dội kiểu opisthotonus",
+        "co cứng cơ mặt",
+        "khó thở",
+        "suy hô hấp",
+        "ngừng thở"
+      ],
       "firstAid": [
         "Gọi 115 ngay khi nghi ngờ đã ăn phải mã tiền hoặc chế phẩm không rõ thành phần",
         "Ngừng ăn và không cho người bệnh tiếp tục sử dụng chế phẩm",
@@ -1168,9 +1380,9 @@
         "Ghì giữ người bệnh đang co cứng",
         "Chờ triệu chứng tự hết mới đi cấp cứu"
       ],
-      "antidote": "",
+      "antidote": "Không có thuốc giải đặc hiệu — benzodiazepin kiểm soát co giật, thông khí hỗ trợ",
       "diagnosis": "",
-      "source": "CDC - Strychnine Chemical Fact Sheet, 2026; NCBI Bookshelf - Strychnine Toxicity; Viện Kiểm nghiệm An toàn vệ sinh thực phẩm Quốc gia - Phòng ngừa ngộ độc mã tiền",
+      "source": "CDC - Strychnine Chemical Fact Sheet, 2026; NCBI Bookshelf - Strychnine Toxicity; Viện Kiểm nghiệm An toàn vệ sinh thực phẩm Quốc gia - Phòng ngừa ngộ độc mã tiền | StatPearls — Strychnine Toxicity, NCBI Bookshelf (truy cập 11/2026)",
       "severity": "nguyhip"
     },
     {
@@ -1192,8 +1404,22 @@
         "mat"
       ],
       "symptoms": [],
-      "earlySymptoms": [],
-      "severeSymptoms": [],
+      "earlySymptoms": [
+        "buồn nôn",
+        "nôn",
+        "tiêu chảy",
+        "đau bụng",
+        "chán ăn",
+        "sụt cân",
+        "vàng da",
+        "ngứa và bong tróc da khi ra nắng"
+      ],
+      "severeSymptoms": [
+        "suy gan với vàng da và viêm da ánh sáng",
+        "suy thận",
+        "uể oải",
+        "li bì"
+      ],
       "firstAid": [
         "Ngừng ăn hoặc tiếp xúc với cây ngay",
         "Nếu còn mảnh cây trong miệng thì nhổ bỏ khi có thể thực hiện an toàn và súc miệng bằng nước sạch rồi nhổ bỏ",
@@ -1221,9 +1447,9 @@
         "Tự dùng thuốc giải độc hoặc thuốc bảo vệ gan",
         "Chờ xuất hiện vàng da hoặc triệu chứng nặng mới đi khám"
       ],
-      "antidote": "",
+      "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ, tránh ánh nắng",
       "diagnosis": "",
-      "source": "Queensland Poisons Information Centre - Lantana (Lantana camara); tài liệu độc chất học thực vật về Lantana camara",
+      "source": "Queensland Poisons Information Centre - Lantana (Lantana camara); tài liệu độc chất học thực vật về Lantana camara | IVIS — Plants Affecting the Skin and Liver; PMC11669433 — Toxic Plants and Their Impact (truy cập 11/2026)",
       "severity": "nang"
     },
     {
@@ -1242,8 +1468,18 @@
         "anuong"
       ],
       "symptoms": [],
-      "earlySymptoms": [],
-      "severeSymptoms": [],
+      "earlySymptoms": [
+        "thường chỉ gây kích ứng tiêu hóa nhẹ nếu ăn",
+        "đau quặn bụng",
+        "nôn",
+        "tiêu chảy — khi ăn lượng lớn"
+      ],
+      "severeSymptoms": [
+        "khi dùng lâu ngày thuốc chứa alkaloid pyrrolizid: đau bụng quặn",
+        "gan to và xơ tĩnh mạch gan",
+        "cổ trướng",
+        "vàng da"
+      ],
       "firstAid": [
         "Ngừng sử dụng cây hoặc chế phẩm lưu ly không rõ thành phần ngay",
         "Nếu nghi ngờ đã uống chế phẩm từ cây có chứa alkaloid pyrrolizidine thì liên hệ cơ sở y tế hoặc trung tâm chống độc để được đánh giá",
@@ -1272,9 +1508,9 @@
         "Cho rằng sản phẩm có nguồn gốc tự nhiên luôn an toàn",
         "Bỏ qua các dấu hiệu tổn thương gan"
       ],
-      "antidote": "",
+      "antidote": "Không có thuốc giải đặc hiệu — ngừng dùng, điều trị hỗ trợ",
       "diagnosis": "",
-      "source": "Health Canada - Natural Health Products Ingredients Database: Borago officinalis; BfR - Questions and Answers on Pyrrolizidine Alkaloids in Food; systematic review of adverse events associated with borage and other pyrrolizidine alkaloid-containing plants, 2020",
+      "source": "Health Canada - Natural Health Products Ingredients Database: Borago officinalis; BfR - Questions and Answers on Pyrrolizidine Alkaloids in Food; systematic review of adverse events associated with borage and other pyrrolizidine alkaloid-containing plants, 2020 | Memorial Sloan Kettering — Borage (truy cập 11/2026)",
       "severity": "nang"
     },
     {
@@ -1333,9 +1569,9 @@
         "Không tự thay thế adrenaline bằng thuốc kháng histamine khi nghi phản vệ",
         "Không để người có dấu hiệu choáng tự đứng dậy hoặc đi lại"
       ],
-      "antidote": "",
+      "antidote": "Epinephrin (adrenalin) tiêm bắp — thuốc giải chọn lọc của sốc phản vệ, dùng ngay khi sưng họng hoặc khó thở",
       "diagnosis": "Khai thác tiền sử ăn hạt điều và thời điểm xuất hiện triệu chứng, đánh giá biểu hiện ở da — niêm mạc — hô hấp — tiêu hóa và tuần hoàn, nhận diện dấu hiệu phản vệ, xét nghiệm IgE đặc hiệu hoặc test lẩy da theo chỉ định của bác sĩ chuyên khoa dị ứng, không tự thử ăn lại hạt điều để xác định dị ứng",
-      "source": "World Allergy Organization — Anaphylaxis Guidance, 2020, NIAID — Guidelines for the Diagnosis and Management of Food Allergy, 2010, NHS — Food Allergy",
+      "source": "World Allergy Organization — Anaphylaxis Guidance, 2020, NIAID — Guidelines for the Diagnosis and Management of Food Allergy, 2010, NHS — Food Allergy | StatPearls — Scombroid and Histamine Toxicity, NCBI Bookshelf NBK499871 (truy cập 11/2026)",
       "severity": "nguyhip"
     },
     {
@@ -1389,7 +1625,7 @@
         "Không tiếp tục ăn củ cải có mùi lạ — nhớt — mốc hoặc dấu hiệu hư hỏng",
         "Không trì hoãn khám khi có dấu hiệu mất nước nặng hoặc tiêu chảy ra máu"
       ],
-      "antidote": "",
+      "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
       "diagnosis": "Khai thác thời điểm ăn củ cải và thời gian xuất hiện triệu chứng, xác định củ cải sống hay đã chế biến và cách bảo quản, hỏi về những người cùng ăn có triệu chứng tương tự, đánh giá dấu hiệu mất nước và dấu hiệu sinh tồn, xét nghiệm phân tìm tác nhân gây bệnh khi có chỉ định, xét nghiệm máu và điện giải khi có biểu hiện mất nước hoặc bệnh nặng, đánh giá khả năng nhiễm hóa chất nếu có thông tin về nguồn thực phẩm",
       "source": "WHO — Food Safety, CDC — Foodborne Germs and Illnesses, Bộ Y tế Việt Nam — Hướng dẫn phòng chống ngộ độc thực phẩm",
       "severity": "nang"
@@ -1625,7 +1861,7 @@
         "Dùng mật cá theo kinh nghiệm dân gian",
         "Chờ triệu chứng mới đi viện"
       ],
-      "antidote": "",
+      "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
       "diagnosis": "",
       "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
       "severity": "nang"
@@ -1647,8 +1883,20 @@
         "anuong"
       ],
       "symptoms": [],
-      "earlySymptoms": [],
-      "severeSymptoms": [],
+      "earlySymptoms": [
+        "tê môi và lưỡi",
+        "buồn nôn",
+        "nôn",
+        "chóng mặt",
+        "yếu cơ — 20 phút đến 3 giờ sau khi ăn"
+      ],
+      "severeSymptoms": [
+        "liệt cơ tiến triển",
+        "khó nói và khó nuốt",
+        "tụt huyết áp",
+        "ngừng thở",
+        "hôn mê"
+      ],
       "firstAid": [
         "Nghi ngờ ăn phải so biển hoặc thức ăn có thể chứa so biển phải gọi 115 và đưa đến bệnh viện ngay cả khi chưa có triệu chứng",
         "Ngừng ăn và ngăn người khác tiếp tục sử dụng phần thức ăn nghi ngờ",
@@ -1677,9 +1925,9 @@
         "Tự dùng than hoạt hoặc thuốc điều trị",
         "Chờ xuất hiện liệt hoặc khó thở mới đến bệnh viện"
       ],
-      "antidote": "",
+      "antidote": "Không có thuốc giải đặc hiệu — thông khí hỗ trợ là sống còn",
       "diagnosis": "",
-      "source": "Cục An toàn thực phẩm - Bộ Y tế, Phòng chống ngộ độc So biển; NCBI Bookshelf - Tetrodotoxin Toxicity; CDC/NIOSH - Tetrodotoxin Biotoxin; Dao và cộng sự - Frequent occurrence of the tetrodotoxin-bearing horseshoe crab Carcinoscorpius rotundicauda in Vietnam, Fisheries Science, 2009",
+      "source": "Cục An toàn thực phẩm - Bộ Y tế, Phòng chống ngộ độc So biển; NCBI Bookshelf - Tetrodotoxin Toxicity; CDC/NIOSH - Tetrodotoxin Biotoxin; Dao và cộng sự - Frequent occurrence of the tetrodotoxin-bearing horseshoe crab Carcinoscorpius rotundicauda in Vietnam, Fisheries Science, 2009 | PMC12737650 — Marine Biotoxins in Crustaceans and Fish ; Dao et al., Fisheries Science 75:435-438 (2009) (truy cập 11/2026)",
       "severity": "nguyhip"
     },
     {
@@ -1703,8 +1951,23 @@
         "da"
       ],
       "symptoms": [],
-      "earlySymptoms": [],
-      "severeSymptoms": [],
+      "earlySymptoms": [
+        "tê và châm chích môi",
+        "mặt",
+        "tay chân",
+        "buồn nôn",
+        "nôn",
+        "tiêu chảy",
+        "nhức đầu — 30 đến 60 phút sau khi ăn"
+      ],
+      "severeSymptoms": [
+        "mất điều hòa",
+        "nói khó",
+        "nuốt khó",
+        "liệt mềm",
+        "suy hô hấp",
+        "ngừng thở"
+      ],
       "firstAid": [
         "Ngừng ăn ngay hải sản nghi ngờ và không cho người khác tiếp tục sử dụng",
         "Gọi 115 nếu có tê môi hoặc lưỡi yếu cơ khó nuốt khó thở đau ngực ngất co giật hoặc rối loạn ý thức",
@@ -1736,9 +1999,9 @@
         "Tự điều trị phản ứng dị ứng nặng tại nhà",
         "Chờ có triệu chứng liệt hoặc khó thở mới đi cấp cứu"
       ],
-      "antidote": "",
+      "antidote": "Không có thuốc giải đặc hiệu — thông khí hỗ trợ khi liệt cơ hô hấp",
       "diagnosis": "",
-      "source": "CDC Yellow Book - Food Poisoning from Marine Toxins; CDC - Food Poisoning from Seafood; FDA - Fish and Fishery Products Hazards and Controls; CDC - Vibrio Infection; WHO - Food Safety",
+      "source": "CDC Yellow Book - Food Poisoning from Marine Toxins; CDC - Food Poisoning from Seafood; FDA - Fish and Fishery Products Hazards and Controls; CDC - Vibrio Infection; WHO - Food Safety | CDC Yellow Book — Paralytic Shellfish Poisoning (truy cập 11/2026)",
       "severity": "nguyhip"
     },
     {
@@ -1800,9 +2063,9 @@
         "Không cho người khó nuốt hoặc bất tỉnh uống nước",
         "Không chờ xuất hiện suy hô hấp mới đi cấp cứu"
       ],
-      "antidote": "",
+      "antidote": "Không có thuốc giải đặc hiệu — thuốc kháng histamin H1 và H2 là phương thức điều trị chính",
       "diagnosis": "Khai thác loại mắm đã sử dụng và thời điểm ăn, Tìm hiểu nguồn gốc và cách chế biến và bảo quản sản phẩm, Xác định những người cùng ăn có triệu chứng tương tự không, Đánh giá dấu hiệu sinh tồn và tình trạng mất nước, Khám thần kinh và đánh giá sức cơ và phản xạ nuốt khi nghi ngờ Botulinum, Xét nghiệm độc tố Botulinum trong huyết thanh hoặc phân hoặc thực phẩm theo chỉ định, Đánh giá histamine và các xét nghiệm liên quan khi nghi ngờ ngộ độc histamine, Xét nghiệm phân và vi sinh khi nghi ngờ nhiễm khuẩn",
-      "source": "CDC - Clinical Guidelines for Diagnosis and Treatment of Botulism, CDC - Food Poisoning Symptoms, FDA - Fish and Fishery Products Hazards and Controls Guidance",
+      "source": "CDC - Clinical Guidelines for Diagnosis and Treatment of Botulism, CDC - Food Poisoning Symptoms, FDA - Fish and Fishery Products Hazards and Controls Guidance | StatPearls — Scombroid and Histamine Toxicity, NCBI Bookshelf NBK499871 (truy cập 11/2026)",
       "severity": "nguyhip"
     },
     {
@@ -1863,7 +2126,7 @@
         "Không cho người bệnh khó nuốt hoặc bất tỉnh uống nước",
         "Không trì hoãn cấp cứu khi có dấu hiệu thần kinh"
       ],
-      "antidote": "",
+      "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
       "diagnosis": "Khai thác loại thực phẩm lên men đã sử dụng, Xác định thời gian từ khi ăn đến khi xuất hiện triệu chứng, Tìm hiểu phương pháp chế biến và bảo quản thực phẩm, Xác định những người cùng ăn có biểu hiện tương tự không, Đánh giá dấu hiệu sinh tồn và tình trạng mất nước, Khám thần kinh và đánh giá chức năng nuốt và hô hấp, Xét nghiệm độc tố Botulinum trong huyết thanh hoặc phân hoặc thực phẩm theo chỉ định, Xét nghiệm phân và vi sinh để xác định tác nhân gây bệnh khi cần thiết",
       "source": "CDC - Clinical Guidelines for Diagnosis and Treatment of Botulism, CDC - Treatment of Botulism, WHO - Food Safety",
       "severity": "nguyhip"
@@ -1925,7 +2188,7 @@
         "Không tiếp tục ăn thực phẩm nghi nhiễm khuẩn",
         "Không trì hoãn khám khi có dấu hiệu mất nước nặng"
       ],
-      "antidote": "",
+      "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
       "diagnosis": "Khai thác loại thức ăn sống hoặc chưa nấu chín đã sử dụng, Xác định thời gian từ khi ăn đến khi xuất hiện triệu chứng, Tìm hiểu những người cùng ăn có bị bệnh tương tự không, Đánh giá dấu hiệu sinh tồn và tình trạng mất nước, Khám bụng và đánh giá tình trạng tiêu hóa, Xét nghiệm phân tìm vi khuẩn hoặc virus hoặc ký sinh trùng khi có chỉ định, Cấy phân khi nghi ngờ nhiễm khuẩn nặng, Xét nghiệm máu và chức năng thận khi có dấu hiệu biến chứng, Đánh giá điện giải và đường huyết khi cần thiết",
       "source": "CDC - Food Poisoning Symptoms, WHO - Food Safety Fact Sheet, CDC - Foodborne Germs and Illnesses",
       "severity": "nang"
@@ -1988,7 +2251,7 @@
         "Không tự sử dụng thuốc giải độc",
         "Không trì hoãn cấp cứu khi có biểu hiện co giật hoặc rối loạn nhịp tim"
       ],
-      "antidote": "",
+      "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
       "diagnosis": "Khai thác tiền sử sử dụng cà phê và các sản phẩm chứa caffeine, Xác định loại sản phẩm và thời điểm sử dụng, Đánh giá dấu hiệu sinh tồn và tri giác, Đo mạch và huyết áp và nhịp thở và SpO2, Điện tâm đồ để phát hiện rối loạn nhịp tim, Xét nghiệm điện giải và đường huyết, Xét nghiệm chức năng thận khi có chỉ định, Đánh giá các nguyên nhân khác gây hồi hộp hoặc kích động",
       "source": "MedlinePlus - Caffeine Overdose, NCBI Bookshelf - Caffeine Toxicity, Poison Control - Caffeine",
       "severity": "nang"
@@ -2051,7 +2314,7 @@
         "Không tự ý sử dụng thuốc giải độc",
         "Không trì hoãn cấp cứu khi xuất hiện co giật hoặc rối loạn ý thức"
       ],
-      "antidote": "",
+      "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
       "diagnosis": "Khai thác loại trà và sản phẩm trà đã sử dụng, Xác định lượng sử dụng và thời điểm xuất hiện triệu chứng, Tìm hiểu việc sử dụng đồng thời cà phê hoặc nước tăng lực hoặc sản phẩm chứa caffeine, Đánh giá dấu hiệu sinh tồn và tri giác, Đo mạch và huyết áp và SpO2, Điện tâm đồ khi có biểu hiện hồi hộp hoặc tim đập nhanh, Xét nghiệm điện giải và đường huyết khi có chỉ định, Xét nghiệm vi sinh hoặc độc chất khi nghi ngờ trà nhiễm bẩn",
       "source": "MedlinePlus - Caffeine Overdose, NCBI Bookshelf - Caffeine Toxicity, CDC - Food Poisoning Symptoms",
       "severity": "nang"
@@ -2115,9 +2378,9 @@
         "Không tiếp tục sử dụng măng nghi ngờ còn độc tố",
         "Không tự xử trí tại nhà khi có chóng mặt nhiều — nôn liên tục — lú lẫn — khó thở — co giật hoặc bất tỉnh"
       ],
-      "antidote": "",
+      "antidote": "Không có thuốc giải đặc hiệu — trường hợp nặng xử trí như ngộ độc cyanid với hydroxocobalamin do bác sĩ chỉ định",
       "diagnosis": "Khai thác tiền sử ăn măng và thời điểm xuất hiện triệu chứng, xác định loại măng và cách sơ chế nếu biết, đánh giá tri giác và dấu hiệu sinh tồn, đánh giá đường thở và hô hấp, đo SpO2 và theo dõi điện tim, xét nghiệm khí máu và lactate để đánh giá tình trạng toan chuyển hóa và thiếu oxy mô, xét nghiệm điện giải và chức năng cơ quan theo chỉ định, xét nghiệm cyanide nếu có điều kiện nhưng không trì hoãn cấp cứu để chờ kết quả",
-      "source": "Tổ chức Y tế Thế giới (WHO) — Natural toxins in food, 2023, Cục An toàn thực phẩm Việt Nam — Ngộ độc măng, Viện Kiểm nghiệm an toàn vệ sinh thực phẩm quốc gia — Prevention of cyanogenic glycoside poisoning, 2023, CDC — Cyanide Chemical Emergencies, 2026",
+      "source": "Tổ chức Y tế Thế giới (WHO) — Natural toxins in food, 2023, Cục An toàn thực phẩm Việt Nam — Ngộ độc măng, Viện Kiểm nghiệm an toàn vệ sinh thực phẩm quốc gia — Prevention of cyanogenic glycoside poisoning, 2023, CDC — Cyanide Chemical Emergencies, 2026 | StatPearls — Cyanide Toxicity, NCBI Bookshelf NBK507796 (truy cập 11/2026)",
       "severity": "nguyhip"
     },
     {
@@ -2139,8 +2402,21 @@
         "da"
       ],
       "symptoms": [],
-      "earlySymptoms": [],
-      "severeSymptoms": [],
+      "earlySymptoms": [
+        "không có triệu chứng vài ngày đầu",
+        "sau đó chảy máu lợi",
+        "chảy máu cam",
+        "tiểu ra máu",
+        "bầm tím",
+        "kinh nguyệt ra nhiều"
+      ],
+      "severeSymptoms": [
+        "xuất huyết tiêu hóa",
+        "xuất huyết não",
+        "tụt huyết áp",
+        "sốc",
+        "giảm thể tích máu tuần hoàn"
+      ],
       "firstAid": [
         "Bảo đảm an toàn cho người sơ cứu — tránh tiếp xúc trực tiếp với bả chuột hoặc chất nôn",
         "Ngừng phơi nhiễm — đưa nạn nhân ra khỏi khu vực có hóa chất nếu bảo đảm an toàn",
@@ -2168,9 +2444,9 @@
         "Dùng tay trần thu gom bả chuột hoặc chất nôn",
         "Tự điều trị tại nhà khi nghi ngờ đã nuốt phải thuốc diệt chuột"
       ],
-      "antidote": "",
+      "antidote": "Vitamin K1 (phytomenadione) uống hoặc truyền — truyền huyết tương tươi đông lạnh khi đang xuất huyết nặng",
       "diagnosis": "",
-      "source": "WHO/IPCS - Brodifacoum (PIM 077); EPA - Recognition and Management of Pesticide Poisonings, 6th Edition; New England Journal of Medicine - Vitamin K1 Treatment Duration in Patients with Brodifacoum Poisoning (2020); Bệnh viện Hữu nghị Đa khoa Nghệ An - Chẩn đoán và điều trị ngộ độc thuốc diệt chuột kháng vitamin K",
+      "source": "WHO/IPCS - Brodifacoum (PIM 077); EPA - Recognition and Management of Pesticide Poisonings, 6th Edition; New England Journal of Medicine - Vitamin K1 Treatment Duration in Patients with Brodifacoum Poisoning (2020); Bệnh viện Hữu nghị Đa khoa Nghệ An - Chẩn đoán và điều trị ngộ độc thuốc diệt chuột kháng vitamin K | Austin Health — Long-acting Anticoagulant Rodenticides Guideline (truy cập 11/2026)",
       "severity": "nguyhip"
     },
     {
@@ -2195,8 +2471,23 @@
         "mat"
       ],
       "symptoms": [],
-      "earlySymptoms": [],
-      "severeSymptoms": [],
+      "earlySymptoms": [
+        "buồn nôn",
+        "nôn",
+        "tiêu chảy",
+        "đau bụng",
+        "nhức đầu — vài giờ sau khi nuốt"
+      ],
+      "severeSymptoms": [
+        "lú lẫn",
+        "ảo giác",
+        "co giật",
+        "hôn mê",
+        "giảm tiểu cầu và bạch cầu",
+        "suy thận",
+        "suy gan",
+        "viêm đa dây thần kinh ngoại biên kéo dài"
+      ],
       "firstAid": [
         "Bảo đảm an toàn cho người sơ cứu — tránh tiếp xúc trực tiếp với nhựa cây hoặc chế phẩm chứa Podophyllin",
         "Ngừng phơi nhiễm — đưa nạn nhân ra khỏi nguồn độc",
@@ -2225,9 +2516,9 @@
         "Cho người bất tỉnh uống bất cứ thứ gì",
         "Trì hoãn cấp cứu khi xuất hiện rối loạn tri giác hoặc yếu cơ"
       ],
-      "antidote": "",
+      "antidote": "Không có thuốc giải đặc hiệu — than hoạt sớm, thẩm phân máu trong ngộ độc nặng",
       "diagnosis": "",
-      "source": "ATSDR - Toxicological information on Podophyllotoxin; PubMed - Podophyllin poisoning case reports; WHO - Poisoning prevention and management; Jain MK et al. - A Rare Case of Podophyllin Poisoning: Early Intervention is Lifesaving, Indian Journal of Critical Care Medicine, 2020",
+      "source": "ATSDR - Toxicological information on Podophyllotoxin; PubMed - Podophyllin poisoning case reports; WHO - Poisoning prevention and management; Jain MK et al. - A Rare Case of Podophyllin Poisoning: Early Intervention is Lifesaving, Indian Journal of Critical Care Medicine, 2020 | PMC7435106 — A Rare Case of Podophyllin Poisoning (truy cập 11/2026)",
       "severity": "nguyhip"
     },
     {
@@ -2252,8 +2543,20 @@
         "hohap"
       ],
       "symptoms": [],
-      "earlySymptoms": [],
-      "severeSymptoms": [],
+      "earlySymptoms": [
+        "sưng và bỏng miệng",
+        "chảy nhiều nước bọt",
+        "nôn",
+        "tiêu chảy",
+        "tê và co rút cơ do hạ canxi máu"
+      ],
+      "severeSymptoms": [
+        "co giật",
+        "kéo dài QT",
+        "rối loạn nhịp tim",
+        "suy thận cấp",
+        "ngừng tim"
+      ],
       "firstAid": [
         "Bảo đảm an toàn cho người sơ cứu — tránh tiếp xúc trực tiếp với hóa chất",
         "Ngừng phơi nhiễm — đưa nạn nhân ra khỏi nguồn hóa chất nếu thực hiện an toàn",
@@ -2280,9 +2583,9 @@
         "Tiếp xúc tay trần với hóa chất",
         "Trì hoãn cấp cứu khi có co giật hoặc rối loạn nhịp tim"
       ],
-      "antidote": "",
+      "antidote": "Canxi gluconat hoặc canxi clorid truyền tĩnh mạch do bác sĩ chỉ định",
       "diagnosis": "",
-      "source": "ATSDR - Toxicological Profile for Oxalic Acid; NCBI Bookshelf - Oxalate Toxicity and Oxalosis; Poison Control - Oxalic Acid Exposure",
+      "source": "ATSDR - Toxicological Profile for Oxalic Acid; NCBI Bookshelf - Oxalate Toxicity and Oxalosis; Poison Control - Oxalic Acid Exposure | Goldfrank Toxicologic Emergencies (AccessMedicine) — Oxalic Acid (truy cập 11/2026)",
       "severity": "nguyhip"
     },
     {
@@ -2302,8 +2605,22 @@
         "anuong"
       ],
       "symptoms": [],
-      "earlySymptoms": [],
-      "severeSymptoms": [],
+      "earlySymptoms": [
+        "đắng miệng",
+        "buồn nôn",
+        "nôn",
+        "đau bụng",
+        "tiêu chảy",
+        "nhức đầu"
+      ],
+      "severeSymptoms": [
+        "lú lẫn",
+        "uể oải",
+        "yếu cơ",
+        "nhìn mờ",
+        "rối loạn nhịp tim",
+        "khó thở — chỉ khi ăn lượng rất lớn"
+      ],
       "firstAid": [
         "Ngừng ăn cà chua xanh hoặc sản phẩm nghi gây triệu chứng",
         "Ghi nhận loại thực phẩm lượng ăn ước tính và thời điểm ăn",
@@ -2329,9 +2646,9 @@
         "Nhầm lẫn α-tomatine trong cà chua với α-solanine trong khoai tây",
         "Chủ quan khi có triệu chứng nặng hoặc kéo dài"
       ],
-      "antidote": "",
+      "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
       "diagnosis": "",
-      "source": "EFSA - Risk Assessment of Glycoalkaloids in Feed and Food, in Particular in Potatoes and Potato-derived Products; Singapore Food Agency - Are Tomatoes Truly Trouble?; Naturally Occurring Food Toxins - Tomatine in Tomatoes",
+      "source": "EFSA - Risk Assessment of Glycoalkaloids in Feed and Food, in Particular in Potatoes and Potato-derived Products; Singapore Food Agency - Are Tomatoes Truly Trouble?; Naturally Occurring Food Toxins - Tomatine in Tomatoes | Finnish Food Authority — Glycoalkaloids in potatoes and raw tomatoes; AGES — Glycoalkaloids (truy cập 11/2026)",
       "severity": "nhe"
     }
   ]

@@ -21,8 +21,22 @@
         "tiem"
       ],
       "symptoms": [],
-      "earlySymptoms": [],
-      "severeSymptoms": [],
+      "earlySymptoms": [
+        "nôn nhiều lần hoặc tiêu chảy nhiều",
+        "lừ đừ",
+        "lú lẫn",
+        "đau dữ dội",
+        "khó thở",
+        "tiểu ít"
+      ],
+      "severeSymptoms": [
+        "mất ý thức",
+        "co giật",
+        "tím tái",
+        "ngừng thở",
+        "ngừng tim",
+        "sốc — cần cấp cứu 115 ngay"
+      ],
       "firstAid": [
         "Bảo đảm an toàn hiện trường trước — không để người sơ cứu thành nạn nhân thứ hai",
         "Ngừng phơi nhiễm — đưa nạn nhân ra khỏi nguồn độc đến nơi thoáng khí nếu làm được an toàn",
@@ -72,8 +86,18 @@
         "anuong"
       ],
       "symptoms": [],
-      "earlySymptoms": [],
-      "severeSymptoms": [],
+      "earlySymptoms": [
+        "kích ứng đỏ rát da hoặc mắt",
+        "ho",
+        "hắt hơi",
+        "chảy nước mắt sau khi tiếp xúc hóa chất"
+      ],
+      "severeSymptoms": [
+        "phù phổi cấp",
+        "khó thở dữ dội",
+        "bỏng hóa học rộng",
+        "ngừng thở"
+      ],
       "firstAid": [
         "Hô hấp — đưa nạn nhân khỏi vùng độc đến nơi thoáng khí và bảo đảm an toàn cho người cứu hộ",
         "Hô hấp — hỗ trợ hô hấp và cho oxy theo tình trạng",

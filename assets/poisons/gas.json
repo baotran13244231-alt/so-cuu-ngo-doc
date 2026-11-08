@@ -16,8 +16,18 @@
         "hohap"
       ],
       "symptoms": [],
-      "earlySymptoms": [],
-      "severeSymptoms": [],
+      "earlySymptoms": [
+        "ho",
+        "rát họng",
+        "tức ngực",
+        "đau rát ngực khi hít sâu",
+        "khò khè",
+        "khó thở"
+      ],
+      "severeSymptoms": [
+        "tổn thương phổi và suy hô hấp — có thể xuất hiện chậm 12 đến 24 giờ",
+        "tím tái"
+      ],
       "firstAid": [
         "Đưa nạn nhân ra khỏi khu vực ô nhiễm đến nơi có không khí sạch nếu thực hiện an toàn",
         "Gọi 115 nếu khó thở nhiều đau ngực tím tái hoặc triệu chứng tăng nhanh",
@@ -33,9 +43,9 @@
         "Không gắng sức khi đang khó thở",
         "Không tự ý sử dụng thuốc giãn phế quản hoặc corticosteroid của người khác"
       ],
-      "antidote": "",
+      "antidote": "Không có thuốc giải đặc hiệu — đưa ra khỏi nguồn phơi nhiễm và điều trị hỗ trợ",
       "diagnosis": "",
-      "source": "US EPA — Health Effects of Ozone in the General Population; tài liệu hướng dẫn y tế về phơi nhiễm ozone.",
+      "source": "US EPA — Health Effects of Ozone in the General Population; tài liệu hướng dẫn y tế về phơi nhiễm ozone. | EPA — Health Effects of Ozone in the General Population; NOAA CAMEO Chemicals — Ozone (truy cập 11/2026)",
       "severity": "nang"
     },
     {
@@ -55,8 +65,16 @@
         "hohap"
       ],
       "symptoms": [],
-      "earlySymptoms": [],
-      "severeSymptoms": [],
+      "earlySymptoms": [
+        "khó thở khi gắng sức",
+        "ho khan",
+        "tức ngực — xuất hiện muộn 10 đến 20 năm sau phơi nhiễm"
+      ],
+      "severeSymptoms": [
+        "suy hô hấp tiến triển",
+        "tăng áp phổi và suy tim phải",
+        "ung thư phổi hoặc ung thư màng phổi (mesothelioma)"
+      ],
       "firstAid": [
         "Nếu phát hiện bụi amiăng phát tán thì rời khỏi khu vực theo lối an toàn và tránh làm bụi bay thêm",
         "Không tự thu gom hoặc xử lý vật liệu nghi chứa amiăng",
@@ -74,9 +92,9 @@
         "Không tự kết luận mắc bệnh chỉ dựa trên một lần tiếp xúc",
         "Không hút thuốc lá"
       ],
-      "antidote": "",
+      "antidote": "Không có thuốc giải — ngắt phơi nhiễm và theo dõi y tế lâu dài",
       "diagnosis": "",
-      "source": "ATSDR — Asbestos Public Health Statement and Clinical Assessment; UK Health Security Agency — Asbestos Toxicological Overview.",
+      "source": "ATSDR — Asbestos Public Health Statement and Clinical Assessment; UK Health Security Agency — Asbestos Toxicological Overview. | StatPearls — Asbestosis, NCBI Bookshelf NBK555985 (truy cập 11/2026)",
       "severity": "nguyhip"
     },
     {
@@ -96,8 +114,16 @@
         "hohap"
       ],
       "symptoms": [],
-      "earlySymptoms": [],
-      "severeSymptoms": [],
+      "earlySymptoms": [
+        "ho khan",
+        "khó thở khi gắng sức — có thể không có triệu chứng nhiều năm"
+      ],
+      "severeSymptoms": [
+        "khó thở nặng và suy hô hấp",
+        "tăng áp phổi",
+        "suy tim phải",
+        "dễ mắc lao phổi"
+      ],
       "firstAid": [
         "Khi xảy ra sự cố phát tán bụi",
         "đưa người bị phơi nhiễm ra nơi có không khí sạch nếu an toàn",
@@ -115,9 +141,9 @@
         "Không hút thuốc lá",
         "Không bỏ qua triệu chứng ho kéo dài hoặc khó thở tiến triển"
       ],
-      "antidote": "",
+      "antidote": "Không có thuốc giải đặc hiệu — ngắt phơi nhiễm và theo dõi y tế",
       "diagnosis": "",
-      "source": "CDC/NIOSH — Silica: Symptoms and Medical Monitoring; ATSDR — Silica ToxFAQs.",
+      "source": "CDC/NIOSH — Silica: Symptoms and Medical Monitoring; ATSDR — Silica ToxFAQs. | StatPearls — Silicosis, NCBI Bookshelf NBK594245 (truy cập 11/2026)",
       "severity": "nguyhip"
     },
     {
@@ -138,8 +164,20 @@
         "da"
       ],
       "symptoms": [],
-      "earlySymptoms": [],
-      "severeSymptoms": [],
+      "earlySymptoms": [
+        "ho",
+        "khó thở",
+        "mệt mỏi",
+        "sụt cân",
+        "đau khớp",
+        "đổ mồ hôi đêm"
+      ],
+      "severeSymptoms": [
+        "suy hô hấp tiến triển",
+        "xơ phổi",
+        "tăng áp phổi",
+        "suy tim phải"
+      ],
       "firstAid": [
         "Đưa nạn nhân ra khỏi khu vực có bụi hoặc khói chứa beryllium đến nơi có không khí sạch nếu thực hiện an toàn",
         "Gọi 115 nếu khó thở nhiều đau ngực tím tái hoặc rối loạn ý thức",
@@ -158,9 +196,9 @@
         "Không tự ý dùng corticosteroid hoặc thuốc điều trị",
         "Không bỏ qua triệu chứng hô hấp xuất hiện muộn sau phơi nhiễm"
       ],
-      "antidote": "",
+      "antidote": "Không có thuốc giải đặc hiệu — corticoid do bác sĩ chỉ định",
       "diagnosis": "",
-      "source": "OSHA — Beryllium FAQs and Health Effects; American Thoracic Society — Diagnosis and Management of Beryllium Sensitivity and Chronic Beryllium Disease.",
+      "source": "OSHA — Beryllium FAQs and Health Effects; American Thoracic Society — Diagnosis and Management of Beryllium Sensitivity and Chronic Beryllium Disease. | PMC11617341 — Pathology and Mineralogy of the Pneumoconioses (truy cập 11/2026)",
       "severity": "nguyhip"
     },
     {
@@ -179,8 +217,15 @@
         "hohap"
       ],
       "symptoms": [],
-      "earlySymptoms": [],
-      "severeSymptoms": [],
+      "earlySymptoms": [
+        "không có triệu chứng cấp tính sau phơi nhiễm"
+      ],
+      "severeSymptoms": [
+        "ung thư phổi sau nhiều năm phơi nhiễm — ho kéo dài",
+        "ho ra máu",
+        "khó thở",
+        "sụt cân"
+      ],
       "firstAid": [
         "Nếu nghi ngờ nồng độ radon trong công trình cao thì rời khỏi khu vực và thông báo người phụ trách an toàn",
         "Không tự ý vào hầm hoặc khu vực kín để kiểm tra",
@@ -196,9 +241,9 @@
         "Không tự ý sửa chữa hệ thống thông khí hoặc kết cấu nền móng khi chưa có chuyên môn",
         "Không hút thuốc lá vì hút thuốc làm tăng đáng kể nguy cơ ung thư phổi liên quan radon"
       ],
-      "antidote": "",
+      "antidote": "Không có thuốc giải — tránh phơi nhiễm lâu dài, cai thuốc lá",
       "diagnosis": "",
-      "source": "WHO — Radon and Health (2023); National Cancer Institute — Radon and Cancer; CDC — Radon and Your Health (2026).",
+      "source": "WHO — Radon and Health (2023); National Cancer Institute — Radon and Cancer; CDC — Radon and Your Health (2026). | WHO — Handbook on Indoor Radon (truy cập 11/2026)",
       "severity": "nguyhip"
     },
     {
@@ -221,8 +266,20 @@
         "anuong"
       ],
       "symptoms": [],
-      "earlySymptoms": [],
-      "severeSymptoms": [],
+      "earlySymptoms": [
+        "chảy nước mắt và bỏng rát mắt",
+        "ho",
+        "ngạt mũi",
+        "rát họng",
+        "thở chậm lại"
+      ],
+      "severeSymptoms": [
+        "co thắt phế quản",
+        "phù phổi",
+        "xuất huyết phổi",
+        "khó thở dữ dội",
+        "ngừng thở"
+      ],
       "firstAid": [
         "Nhanh chóng rời khỏi khu vực có khói hoặc hơi acrolein đến nơi có không khí sạch nếu thực hiện an toàn",
         "Không quay lại khu vực có khói để lấy đồ hoặc cứu người khi không có bảo hộ phù hợp",
@@ -243,9 +300,9 @@
         "Không trì hoãn khám khi có ho khó thở hoặc đau ngực sau phơi nhiễm",
         "Không hô hấp nhân tạo trực tiếp miệng-miệng khi chưa loại trừ nguy cơ nhiễm bẩn"
       ],
-      "antidote": "",
+      "antidote": "Không có thuốc giải đặc hiệu — đưa ra khỏi nguồn phơi nhiễm và điều trị hỗ trợ",
       "diagnosis": "",
-      "source": "ATSDR — Acrolein ToxFAQs and ToxGuide; CDC/NIOSH — Pocket Guide to Chemical Hazards: Acrolein; NOAA — CAMEO Chemicals: Acrolein.",
+      "source": "ATSDR — Acrolein ToxFAQs and ToxGuide; CDC/NIOSH — Pocket Guide to Chemical Hazards: Acrolein; NOAA — CAMEO Chemicals: Acrolein. | Air Alliance Houston — Air Pollutant Fact Sheet (EPA data) (truy cập 11/2026)",
       "severity": "nang"
     },
     {
@@ -267,8 +324,25 @@
         "mat"
       ],
       "symptoms": [],
-      "earlySymptoms": [],
-      "severeSymptoms": [],
+      "earlySymptoms": [
+        "nuốt: nôn",
+        "tiêu chảy có thể ra máu",
+        "đau quặn bụng",
+        "mất nước nặng",
+        "hít: ho",
+        "sốt",
+        "tức ngực",
+        "khó thở"
+      ],
+      "severeSymptoms": [
+        "tụt huyết áp và sốc",
+        "co giật",
+        "tiểu ra máu",
+        "suy thận",
+        "suy gan",
+        "phù phổi",
+        "ngừng thở"
+      ],
       "firstAid": [
         "Nhanh chóng gọi 115 khi nghi ngờ phơi nhiễm ricin",
         "Đưa người bệnh rời khỏi khu vực nghi nhiễm nếu có thể thực hiện an toàn",
@@ -291,9 +365,9 @@
         "Tự sử dụng thuốc giải độc",
         "Chờ xuất hiện triệu chứng nặng mới đi cấp cứu"
       ],
-      "antidote": "",
+      "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ tích cực tại bệnh viện",
       "diagnosis": "",
-      "source": "CDC - Ricin Chemical Fact Sheet, CDC/NIOSH - Ricin Emergency Response Card",
+      "source": "CDC - Ricin Chemical Fact Sheet, CDC/NIOSH - Ricin Emergency Response Card | StatPearls — Ricin Toxicity, NCBI Bookshelf NBK441948; CDC — Ricin Chemical Emergencies (truy cập 11/2026)",
       "severity": "nguyhip"
     },
     {
@@ -315,8 +389,21 @@
         "da"
       ],
       "symptoms": [],
-      "earlySymptoms": [],
-      "severeSymptoms": [],
+      "earlySymptoms": [
+        "buồn nôn",
+        "nôn",
+        "tiêu chảy",
+        "chán ăn",
+        "sốt",
+        "mệt mỏi — xuất hiện trong vài giờ đến vài ngày"
+      ],
+      "severeSymptoms": [
+        "suy tủy xương: nhiễm trùng nặng",
+        "xuất huyết dưới da và niêm mạc",
+        "mất nước và rối loạn điện giải",
+        "sốc",
+        "tử vong"
+      ],
       "firstAid": [
         "Gọi 115 và thông báo rõ nghi ngờ phơi nhiễm chất phóng xạ",
         "Không tự tiếp xúc hoặc thu gom vật liệu nghi chứa polonium",
@@ -339,9 +426,9 @@
         "Cho rằng không có triệu chứng ban đầu nghĩa là không bị nhiễm",
         "Đưa người không có bảo hộ vào khu vực nghi nhiễm"
       ],
-      "antidote": "",
+      "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ, ghép tủy trong ca nặng",
       "diagnosis": "",
-      "source": "CDC - Facts About Polonium-210, CDC - Polonium-210 Radiation Emergency Guidance",
+      "source": "CDC - Facts About Polonium-210, CDC - Polonium-210 Radiation Emergency Guidance | PMC3550089 — Polonium 210, exposed; MSD Manual — Radiation Exposure and Contamination (truy cập 11/2026)",
       "severity": "nguyhip"
     },
     {
@@ -362,8 +449,20 @@
         "da"
       ],
       "symptoms": [],
-      "earlySymptoms": [],
-      "severeSymptoms": [],
+      "earlySymptoms": [
+        "nhìn đôi",
+        "sụp mi",
+        "khó nuốt",
+        "nói khó",
+        "khô miệng",
+        "liệt dây thần kinh sọ đối xứng"
+      ],
+      "severeSymptoms": [
+        "yếu cơ đối xứng lan từ trên xuống",
+        "liệt mềm toàn thân",
+        "suy hô hấp",
+        "ngừng thở"
+      ],
       "firstAid": [
         "Gọi 115 ngay khi nghi ngờ ngộ độc botulinum",
         "Đưa người bệnh đến cơ sở y tế có khả năng hồi sức hô hấp",
@@ -389,9 +488,9 @@
         "Chờ kết quả xét nghiệm mới đến bệnh viện",
         "Chủ quan khi người bệnh vẫn tỉnh táo nhưng xuất hiện nói khó hoặc sụp mi"
       ],
-      "antidote": "",
+      "antidote": "Kháng độc tố botulinum (huyết thanh ngựa 7 giá với người trên 1 tuổi, immunoglobulin người với trẻ nhỏ) do bác sĩ chỉ định sớm",
       "diagnosis": "",
-      "source": "CDC - Clinical Overview of Botulism, CDC - Clinical Guidelines for Diagnosis and Treatment of Botulism",
+      "source": "CDC - Clinical Overview of Botulism, CDC - Clinical Guidelines for Diagnosis and Treatment of Botulism | StatPearls — Botulism, NCBI Bookshelf NBK459273 (truy cập 11/2026)",
       "severity": "nguyhip"
     },
     {
@@ -412,8 +511,21 @@
         "anuong"
       ],
       "symptoms": [],
-      "earlySymptoms": [],
-      "severeSymptoms": [],
+      "earlySymptoms": [
+        "tê và bỏng rát môi miệng",
+        "đắng miệng",
+        "buồn nôn",
+        "chóng mặt",
+        "yếu cơ",
+        "vã mồ hôi",
+        "chảy nhiều nước bọt"
+      ],
+      "severeSymptoms": [
+        "co giật cơ",
+        "rung thất và loạn nhịp tim",
+        "ngừng tim",
+        "ngừng thở"
+      ],
       "firstAid": [
         "Ngừng tiếp xúc với động vật hoặc vật liệu nghi nhiễm và gọi 115",
         "Không tiếp tục cầm nắm hoặc kiểm tra động vật nghi có độc",
@@ -436,9 +548,9 @@
         "Ăn hoặc nếm động vật không rõ nguồn gốc",
         "Trì hoãn cấp cứu khi có tê yếu cơ hoặc hồi hộp bất thường"
       ],
-      "antidote": "",
+      "antidote": "Không có thuốc giải đặc hiệu — hồi sức tim phổi, điều trị hỗ trợ",
       "diagnosis": "",
-      "source": "PubChem - Batrachotoxin, Encyclopedia of Toxicology - Batrachotoxin, ACMT Toxicology Visual Pearl - Poison Dart Frog",
+      "source": "PubChem - Batrachotoxin, Encyclopedia of Toxicology - Batrachotoxin, ACMT Toxicology Visual Pearl - Poison Dart Frog | PubChem — Batrachotoxin, CID 6324647; Journal of Medical Toxicology — Avian Toxins and Poisoning Mechanisms (2022) (truy cập 11/2026)",
       "severity": "nguyhip"
     }
   ]

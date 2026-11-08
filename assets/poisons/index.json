@@ -1,41 +1,41 @@
 {
-  "version": "2026-11-07",
-  "files": [
-    {
-      "file": "general.json",
-      "label": "Nguyên tắc chung"
-    },
-    {
-      "file": "chemicals.json",
-      "label": "Hóa chất gia dụng"
-    },
-    {
-      "file": "chem.json",
-      "label": "Chất độc công nghiệp & vũ khí hóa học"
-    },
-    {
-      "file": "drugs.json",
-      "label": "Thuốc"
-    },
-    {
-      "file": "pesticides.json",
-      "label": "Thuốc BVTV & diệt chuột"
-    },
-    {
-      "file": "natural.json",
-      "label": "Độc chất tự nhiên"
-    },
-    {
-      "file": "solvents.json",
-      "label": "Dung môi, khí, kim loại"
-    },
-    {
-      "file": "food.json",
-      "label": "Thực phẩm & đồ uống"
-    },
-    {
-      "file": "gas.json",
-      "label": "Khí độc & phóng xạ"
-    }
-  ]
+ "version": "2026-11-08",
+ "files": [
+  {
+   "file": "general.json",
+   "label": "Nguyên tắc chung"
+  },
+  {
+   "file": "chemicals.json",
+   "label": "Hóa chất gia dụng"
+  },
+  {
+   "file": "chem.json",
+   "label": "Chất độc công nghiệp & vũ khí hóa học"
+  },
+  {
+   "file": "drugs.json",
+   "label": "Thuốc"
+  },
+  {
+   "file": "pesticides.json",
+   "label": "Thuốc BVTV & diệt chuột"
+  },
+  {
+   "file": "natural.json",
+   "label": "Độc chất tự nhiên"
+  },
+  {
+   "file": "solvents.json",
+   "label": "Dung môi, khí, kim loại"
+  },
+  {
+   "file": "food.json",
+   "label": "Thực phẩm & đồ uống"
+  },
+  {
+   "file": "gas.json",
+   "label": "Khí độc & phóng xạ"
+  }
+ ]
 }

@@ -21,6 +21,7 @@
 - description: Ức chế thần kinh trung ương gây hạ đường huyết, hạ thân nhiệt và nguy cơ sặc. Nặng hơn khi phối hợp với opioid, barbiturat hoặc benzodiazepin.
 - routes: anuong, hohap
 - severity: nang
+- antidote: Không có thuốc giải đặc hiệu — điều trị hỗ trợ
 - source: Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)
 - earlySymptoms: nói nhiều, mất ức chế, giảm phối hợp vận động, đi loạng choạng, rung giật nhãn cầu, buồn nôn, nôn
 - severeSymptoms: ngủ gà, hôn mê, mất phản xạ bảo vệ đường thở, thở chậm, hạ thân nhiệt, hạ đường huyết, tụt huyết áp, suy hô hấp
@@ -62,6 +63,7 @@
 - description: Nhóm chất kích thích gây kích động, tăng thân nhiệt và biến chứng tim mạch, thần kinh. Sản phẩm bất hợp pháp thường không rõ thành phần.
 - routes: hohap, anuong, tiem
 - severity: nang
+- antidote: Không có thuốc giải đặc hiệu — điều trị hỗ trợ
 - source: Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)
 - earlySymptoms: kích động, bồn chồn, mất ngủ, giãn đồng tử, vã mồ hôi, tim đập nhanh, tăng huyết áp
 - severeSymptoms: tăng thân nhiệt, đau ngực, loạn nhịp, co giật, hoang tưởng, rối loạn tâm thần, đột quỵ, tiêu cơ vân
@@ -89,6 +91,7 @@
 - description: Alcaloid có trong một số loài Aconitum và phụ tử. Ngộ độc do dùng nhầm cây, chế biến dược liệu không đúng hoặc dùng quá liều.
 - routes: anuong
 - severity: nguyhip
+- antidote: Không có thuốc giải đặc hiệu — điều trị hỗ trợ
 - source: Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)
 - earlySymptoms: tê ran ở miệng, tê lưỡi, tê đầu chi, dị cảm, chóng mặt, buồn nôn, nôn
 - severeSymptoms: hạ thân nhiệt, tụt huyết áp, rối loạn nhịp tim nguy hiểm, suy hô hấp, ngừng tuần hoàn
@@ -116,6 +119,7 @@
 - description: Sinh ra từ khói thải xe cộ, đốt nhiên liệu, hàn hồ quang và sản xuất acid nitric. NO₂ gây kích ứng và tổn thương phổi, có thể tiến triển muộn sau vài giờ đến vài ngày.
 - routes: hohap
 - severity: nang
+- antidote: Không có thuốc giải đặc hiệu — điều trị hỗ trợ
 - source: Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)
 - earlySymptoms: ho, khó thở, đau ngực, khàn tiếng, nhức đầu, buồn nôn, mệt
 - severeSymptoms: viêm phổi, co thắt phế quản, giảm oxy máu, phù phổi, tím tái, suy hô hấp, rối loạn tri giác, trụy tuần hoàn
@@ -132,6 +136,7 @@
 - diagnosis: Khai thác hoàn cảnh phơi nhiễm và thời gian tiếp xúc, đánh giá tri giác và dấu hiệu sinh tồn, đánh giá đường thở và hô hấp, đo SpO2, khí máu động mạch và lactate để đánh giá tình trạng thiếu oxy và toan chuyển hóa, điện tâm đồ để phát hiện rối loạn nhịp, X-quang ngực khi nghi tổn thương phổi, chẩn đoán chủ yếu dựa vào tiền sử phơi nhiễm và biểu hiện lâm sàng
 - routes: hohap, mat, da
 - severity: nguyhip
+- antidote: Không có thuốc giải đặc hiệu — điều trị hỗ trợ
 - source: ATSDR Medical Management Guidelines - Hydrogen Sulfide, CDC/NIOSH Emergency Response Information
 - firstAid: Đảm bảo an toàn người cứu hộ — tuyệt đối không tự đi vào cống rãnh hoặc không gian kín nghi có H2S, Gọi 115 và lực lượng cứu hộ chuyên trách, Chỉ di chuyển nạn nhân ra nơi thoáng khí khi có thể thực hiện an toàn từ khu vực không nhiễm khí, Đặt nạn nhân ở nơi an toàn và đánh giá ABC, Nếu nạn nhân bất tỉnh hoặc khó thở gọi cấp cứu ngay và hỗ trợ hô hấp tuần hoàn theo hướng dẫn của nhân viên cấp cứu, Chỉ người được huấn luyện và có thiết bị bảo hộ hô hấp phù hợp mới được tiếp cận khu vực nguy hiểm, Nhân viên y tế đánh giá oxy hóa máu và điều trị hỗ trợ hô hấp tuần hoàn, Chuyển đến bệnh viện ngay cả khi nạn nhân có vẻ hồi phục sau phơi nhiễm đáng kể vì tổn thương phổi có thể xuất hiện muộn
 - avoid: Không dựa vào mùi để xác định khí đã hết, Không tự ý vào hầm giếng cống rãnh để cứu người, Không dùng khẩu trang thông thường thay cho thiết bị bảo hộ chuyên dụng, Không tự ý sử dụng thuốc giải độc hoặc thuốc điều trị tại nhà, Không trì hoãn cấp cứu khi có rối loạn tri giác hoặc khó thở
@@ -146,6 +151,7 @@
 - diagnosis: Khai thác nguồn hóa chất và đường phơi nhiễm, đánh giá ABC và dấu hiệu sinh tồn, khám mắt da và niêm mạc, đo SpO2, khí máu động mạch khi có suy hô hấp, X-quang ngực khi nghi tổn thương phổi, đánh giá phù nề đường thở và co thắt phế quản, theo dõi diễn biến hô hấp vì tổn thương phổi có thể tiến triển sau phơi nhiễm
 - routes: hohap, mat, da, anuong
 - severity: nguyhip
+- antidote: Không có thuốc giải đặc hiệu — điều trị hỗ trợ
 - source: CDC Chemical Emergencies - Ammonia, ATSDR Medical Management Guidelines - Ammonia, CDC/NIOSH Emergency Response Information
 - firstAid: Đưa nạn nhân rời khỏi khu vực nhiễm khí đến nơi có không khí trong lành nếu có thể thực hiện an toàn, Gọi 115 khi có khó thở đau ngực ho nhiều hoặc tổn thương mắt da, Không cho người không có bảo hộ đi vào khu vực rò rỉ, Nếu hóa chất lỏng dính vào quần áo hoặc da thì người hỗ trợ phải tránh tiếp xúc trực tiếp và thực hiện loại bỏ quần áo nhiễm bẩn khi an toàn, Rửa vùng da tiếp xúc bằng nhiều nước sạch, Nếu mắt tiếp xúc với hóa chất rửa liên tục bằng nước sạch ít nhất 15 phút và chuyển đi khám khẩn cấp, Giữ nạn nhân nghỉ ngơi và theo dõi hô hấp, Nhân viên y tế hỗ trợ oxy và thông khí khi cần, Chuyển viện khẩn cấp nếu có khàn tiếng khó thở khò khè đau ngực hoặc bỏng hóa chất
 - avoid: Không trộn ammonia với thuốc tẩy hoặc các chất tẩy rửa khác, Không tự ý trung hòa hóa chất bằng acid, Không dụi mắt hoặc chà xát vùng da tổn thương, Không tự bôi hóa chất hoặc thuốc lên vùng bỏng, Không gây nôn nếu nuốt phải dung dịch ammonia, Không tự ý sử dụng thuốc giải độc, Không quay lại khu vực rò rỉ khi chưa được xác nhận an toàn
@@ -160,6 +166,7 @@
 - diagnosis: Khai thác hoàn cảnh và thời gian phơi nhiễm, đánh giá ABC và dấu hiệu sinh tồn, khám mắt và đường hô hấp, đo SpO2, khí máu động mạch khi có biểu hiện suy hô hấp, X-quang ngực khi nghi tổn thương phổi hoặc phù phổi, đánh giá co thắt phế quản và tình trạng hen, theo dõi diễn biến hô hấp vì tổn thương phổi có thể tiến triển sau phơi nhiễm
 - routes: hohap, mat, da
 - severity: nang
+- antidote: Không có thuốc giải đặc hiệu — điều trị hỗ trợ
 - source: ATSDR Medical Management Guidelines - Sulfur Dioxide, CDC/NIOSH Chemical Safety Information
 - firstAid: Đưa nạn nhân ra khỏi khu vực có khí đến nơi thoáng khí nếu có thể thực hiện an toàn, Gọi 115 khi có khó thở đau ngực ho kéo dài hoặc khò khè, Không để người cứu hộ tiếp xúc với khu vực nhiễm khí khi chưa có bảo hộ phù hợp, Nếu tiếp xúc với khí đơn thuần và không có hóa chất lỏng bám trên người thì ưu tiên đưa ra nơi an toàn và đánh giá hô hấp, Nếu tiếp xúc với lưu huỳnh đioxit dạng lỏng hoặc quần áo bị nhiễm hóa chất thì tránh tiếp xúc trực tiếp và thực hiện loại bỏ quần áo nhiễm bẩn khi an toàn, Rửa da hoặc mắt bị tiếp xúc với hóa chất lỏng bằng nhiều nước sạch, Giữ nạn nhân nghỉ ngơi và theo dõi tình trạng hô hấp, Nhân viên y tế hỗ trợ oxy thuốc giãn phế quản và thông khí khi có chỉ định, Chuyển viện để theo dõi nếu có triệu chứng hô hấp sau phơi nhiễm đáng kể
 - avoid: Không tự ý vào khu vực rò rỉ để cứu người, Không dựa vào mùi để đánh giá mức độ an toàn, Không tự ý dùng thuốc xịt hen hoặc thuốc khác của người khác, Không tự ý sử dụng thuốc giải độc, Không trì hoãn cấp cứu khi có khó thở hoặc đau ngực
@@ -257,6 +264,7 @@
 - description: Kiến lửa thường đốt nhiều lần khi tổ bị động chạm. Nọc gây đau rát, sẩn phù và mụn mủ tại chỗ; một số trường hợp có phản ứng dị ứng toàn thân hoặc phản vệ.
 - routes: da, tiem
 - severity: nang
+- antidote: Không có thuốc giải đặc hiệu — điều trị hỗ trợ
 - source: CDC — Fire Ants; tài liệu hướng dẫn xử trí phản vệ và côn trùng đốt
 - earlySymptoms: đau rát đột ngột, đỏ da, sưng, ngứa, nổi sẩn hoặc mụn nước/mụn mủ nhỏ tại vị trí đốt
 - severeSymptoms: mề đay lan rộng, phù môi hoặc lưỡi, khàn tiếng, khó thở, khò khè, nôn đau bụng, chóng mặt, tụt huyết áp, ngất
@@ -270,6 +278,7 @@
 - description: Dịch cơ thể kiến ba khoang chứa pederin gây viêm da tiếp xúc kích ứng/độc tế bào. Tổn thương thường xuất hiện sau khi nghiền hoặc chà xát côn trùng lên da; không phải do kiến đốt hay truyền nọc qua vết cắn.
 - routes: da, mat
 - severity: nang
+- antidote: Không có thuốc giải đặc hiệu — điều trị hỗ trợ
 - source: DermNet — Paederus dermatitis; tài liệu da liễu về viêm da tiếp xúc do Paederus
 - earlySymptoms: nóng rát, đỏ da, dát hoặc mảng đỏ thành vệt, mụn nước hoặc mụn mủ nhỏ, tổn thương có thể thành hai dải đối xứng ở vùng da tiếp xúc
 - severeSymptoms: phỏng rộp rộng, đau nhiều, tổn thương vùng mặt hoặc sinh dục, sưng đau mắt, đỏ mắt, chảy nước mắt, nhìn mờ hoặc tổn thương giác mạc
@@ -283,6 +292,7 @@
 - description: Đa số vết nhện cắn chỉ gây phản ứng tại chỗ; một số loài có nọc gây đau cơ, co cứng cơ, triệu chứng thần kinh hoặc hoại tử da. Nhận diện loài thường không chắc chắn, không dựa riêng vào hình dạng vết thương để kết luận.
 - routes: da, tiem
 - severity: nang
+- antidote: Không có thuốc giải đặc hiệu — điều trị hỗ trợ; thuốc giải nọc nhện chỉ dùng trong ca nặng tại cơ sở có sẵn
 - source: CDC — Venomous Spiders; hướng dẫn sơ cứu vết cắn và ngộ độc nọc
 - earlySymptoms: đau hoặc châm chích tại chỗ, đỏ, sưng, ngứa, đôi khi có hai dấu chấm nhỏ
 - severeSymptoms: đau cơ lan tỏa hoặc co thắt cơ, vã mồ hôi, đau bụng, buồn nôn nôn, tăng huyết áp, đau ngực, khó thở, sốt, vùng da phồng rộp hoặc hoại tử tiến triển, rối loạn ý thức
@@ -296,6 +306,7 @@
 - description: Nọc bò cạp tác động lên kênh ion thần kinh. Đa số gây đau và dị cảm tại chỗ; một số loài hoặc trường hợp, nhất là trẻ nhỏ, có thể gây kích thích thần kinh tự chủ, rối loạn tim mạch và suy hô hấp.
 - routes: da, tiem
 - severity: nguyhip
+- antidote: Không có thuốc giải đặc hiệu — điều trị hỗ trợ
 - source: WHO — Scorpion envenoming; tài liệu độc chất học lâm sàng về scorpionism
 - earlySymptoms: đau buốt hoặc bỏng rát tại chỗ, tê ran, dị cảm, sưng nhẹ, vã mồ hôi hoặc bồn chồn
 - severeSymptoms: co giật cơ hoặc giật nhãn cầu, tăng tiết nước bọt, nôn, tim nhanh hoặc loạn nhịp, tăng hoặc tụt huyết áp, khó thở, phù phổi, rối loạn ý thức
@@ -311,7 +322,8 @@
 - description: Phơi nhiễm đồng có thể xảy ra khi nuốt muối đồng, tiếp xúc nghề nghiệp hoặc dùng nguồn nước nhiễm đồng. Nuốt lượng lớn muối đồng có thể gây kích ứng tiêu hóa, tan máu và tổn thương gan thận.
 - routes: anuong, hohap, da
 - severity: nang
-- source: ATSDR — Toxicological Profile for Copper; tài liệu độc chất học kim loại
+- antidote: D-penicillamin hoặc DMPS (chất tạo phức kim loại) do bác sĩ chỉ định
+- source: ATSDR — Toxicological Profile for Copper; tài liệu độc chất học kim loại | Merck Manual — General Principles of Poisoning (bảng chất tạo phúc kim loại) (truy cập 11/2026)
 - earlySymptoms: vị kim loại trong miệng, buồn nôn, nôn, đau bụng, tiêu chảy, đau đầu
 - severeSymptoms: nôn dịch xanh hoặc xanh lam, tan máu, vàng da, thiếu máu, tiểu sẫm màu, suy thận cấp, tổn thương gan, tụt huyết áp, rối loạn ý thức
 - firstAid: Ngừng phơi nhiễm và đưa người bệnh khỏi nguồn hóa chất, Nếu dính da thì cởi bỏ quần áo nhiễm và rửa bằng nhiều nước, Nếu dính mắt thì rửa liên tục bằng nước sạch hoặc NaCl 0.9%, Không gây nôn khi nuốt phải, Gọi 115 hoặc đến cơ sở y tế ngay nếu nuốt muối đồng hoặc có triệu chứng, Mang theo nhãn hóa chất hoặc ảnh bao bì, Việc xét nghiệm và điều trị thải kim loại do bác sĩ hoặc chuyên gia chống độc quyết định
@@ -324,6 +336,7 @@
 - description: Ngộ độc kẽm cấp thường do nuốt lượng lớn muối kẽm hoặc hít khói oxit kẽm khi hàn mạ kim loại. Khói oxit kẽm có thể gây sốt khói kim loại; nuốt muối kẽm gây kích ứng tiêu hóa và trường hợp nặng có thể gây tổn thương toàn thân.
 - routes: anuong, hohap, da
 - severity: nang
+- antidote: Không có thuốc giải đặc hiệu — điều trị hỗ trợ
 - source: ATSDR — Toxicological Profile for Zinc; NIOSH — Metal Fume Fever
 - earlySymptoms: buồn nôn, nôn, đau bụng, tiêu chảy, vị kim loại, ho, sốt, rét run, đau cơ sau phơi nhiễm khói
 - severeSymptoms: nôn tiêu chảy dữ dội, mất nước, tụt huyết áp, khó thở, tổn thương phổi, rối loạn ý thức, tổn thương tụy hoặc thận trong trường hợp nặng
@@ -337,6 +350,7 @@
 - description: Hợp chất crom hóa trị sáu có trong một số quy trình mạ, hàn thép không gỉ, sản xuất pigment và xử lý kim loại. Có thể gây bỏng/kích ứng da mắt, tổn thương đường hô hấp và độc tính toàn thân; phơi nhiễm nghề nghiệp kéo dài làm tăng nguy cơ ung thư phổi.
 - routes: hohap, da, mat, anuong
 - severity: nguyhip
+- antidote: Không có thuốc giải đặc hiệu — điều trị hỗ trợ
 - source: ATSDR — Toxicological Profile for Chromium; OSHA — Hexavalent Chromium
 - earlySymptoms: kích ứng mũi họng, ho, khó thở, đau rát da, viêm loét da, đỏ mắt, đau mắt, buồn nôn hoặc đau bụng nếu nuốt phải
 - severeSymptoms: co thắt phế quản, phù phổi, bỏng hóa chất, loét vách ngăn mũi, tổn thương thận hoặc gan, sốc, rối loạn ý thức
@@ -350,6 +364,7 @@
 - description: Độc tính phụ thuộc hợp chất và đường phơi nhiễm. Muối nhôm có thể gây kích ứng tiêu hóa; phơi nhiễm nghề nghiệp hoặc tích lũy ở người suy thận có thể liên quan độc tính thần kinh, xương và thiếu máu. Phosphua nhôm là độc chất riêng đã có mục trong nhóm thuốc BVTV và diệt chuột.
 - routes: anuong, hohap, da
 - severity: nang
+- antidote: Không có thuốc giải đặc hiệu — điều trị hỗ trợ
 - source: ATSDR — Toxicological Profile for Aluminum; tài liệu độc chất học lâm sàng
 - earlySymptoms: buồn nôn, nôn, đau bụng, táo bón hoặc tiêu chảy tùy hợp chất, mệt mỏi
 - severeSymptoms: lú lẫn, co giật, bệnh lý thần kinh, thiếu máu, đau xương hoặc bệnh xương do tích lũy kéo dài, suy thận hoặc rối loạn đa cơ quan
@@ -363,6 +378,7 @@
 - description: Độc tính thay đổi đáng kể theo dạng thiếc vô cơ hay hữu cơ. Muối thiếc vô cơ thường gây kích ứng tiêu hóa; một số hợp chất thiếc hữu cơ có thể gây độc thần kinh, gan và da.
 - routes: anuong, hohap, da
 - severity: nang
+- antidote: Không có thuốc giải đặc hiệu — điều trị hỗ trợ
 - source: WHO — Environmental Health Criteria: Tin and Organotin Compounds; ATSDR/độc chất học môi trường
 - earlySymptoms: buồn nôn, nôn, đau bụng, tiêu chảy, kích ứng da hoặc mắt
 - severeSymptoms: đau đầu, chóng mặt, lú lẫn, co giật, yếu cơ, tổn thương gan, rối loạn ý thức hoặc suy hô hấp trong phơi nhiễm nặng
@@ -376,7 +392,8 @@
 - description: Kim loại nặng rất độc, có thể hấp thu qua tiêu hóa, hô hấp hoặc da. Thallium phân bố rộng và gây độc thần kinh, tiêu hóa, tim mạch; rụng tóc có thể xuất hiện muộn.
 - routes: anuong, hohap, da
 - severity: nguyhip
-- source: ATSDR — Toxicological Profile for Thallium; tài liệu chống độc kim loại nặng
+- antidote: Phổ xanh Berlin (Prussian blue) uống 250 mg/kg/ngày chia 2 đến 4 lần — thuốc giải chọn lọc do bác sĩ chỉ định
+- source: ATSDR — Toxicological Profile for Thallium; tài liệu chống độc kim loại nặng | StatPearls — Thallium Toxicity, NCBI Bookshelf NBK513240 (truy cập 11/2026)
 - earlySymptoms: đau bụng, buồn nôn, nôn, tiêu chảy hoặc táo bón, đau rát đầu chi, dị cảm, đau cơ, mệt mỏi
 - severeSymptoms: bệnh lý thần kinh ngoại biên đau dữ dội, yếu liệt, rối loạn ý thức, co giật, loạn nhịp, suy đa cơ quan, rụng tóc muộn
 - firstAid: Gọi 115 hoặc chuyển viện khẩn khi nghi phơi nhiễm, Ngừng tiếp xúc và bảo vệ người sơ cứu khỏi bụi hoặc chất nhiễm, Cởi bỏ quần áo nhiễm và rửa da bằng nước cùng xà phòng, Không gây nôn và không tự cho than hoạt, Giữ lại bao bì hoặc mẫu nghi nhiễm trong điều kiện an toàn, Báo rõ nghi thallium để cơ sở y tế liên hệ chuyên gia chống độc và xét nghiệm chuyên biệt
@@ -389,7 +406,8 @@
 - description: Antimon và hợp chất của nó có thể gây kích ứng da, mắt và đường hô hấp; nuốt phải lượng lớn có thể gây triệu chứng tiêu hóa, tim mạch và tổn thương gan thận. Độc tính phụ thuộc dạng hóa học.
 - routes: anuong, hohap, da, mat
 - severity: nang
-- source: ATSDR — Toxicological Profile for Antimony; tài liệu độc chất học môi trường
+- antidote: Dimercaprol (BAL) tiêm bắp hoặc DMPS do bác sĩ chỉ định
+- source: ATSDR — Toxicological Profile for Antimony; tài liệu độc chất học môi trường | Merck Manual — General Principles of Poisoning (bảng chất tạo phúc kim loại) (truy cập 11/2026)
 - earlySymptoms: kích ứng mắt mũi họng, ho, đau đầu, buồn nôn, nôn, đau bụng, tiêu chảy
 - severeSymptoms: khó thở, viêm phổi, rối loạn nhịp tim, tụt huyết áp, tổn thương gan thận, rối loạn ý thức
 - firstAid: Đưa người bệnh khỏi vùng phơi nhiễm nếu an toàn, Cởi bỏ quần áo nhiễm và rửa da bằng nước, Rửa mắt liên tục nếu bị bắn hóa chất, Không gây nôn, Gọi 115 hoặc đến cơ sở y tế khi nuốt phải hợp chất antimon hoặc có triệu chứng toàn thân, Mang nhãn hóa chất để xác định dạng hợp chất
