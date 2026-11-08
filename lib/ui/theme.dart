@@ -21,6 +21,26 @@ abstract final class AppColors {
   static const dangerBg = Color(0xFFFBECEC);
   static const dangerInk = Color(0xFF8E1717);
 
+  /// Bộ màu cấp cứu (GĐ1 — gom token, không rải mã màu trong widget).
+  /// Đỏ CHỈ dùng cho 115 và tình trạng nguy hiểm.
+  static const emergencyRed = danger;
+  static const emergencyBg = Color(0xFFFBEDEB);
+  static const emergencyInk = Color(0xFF7B1D17);
+
+  /// Chữ phụ nằm trên nền đỏ — đủ tương phản, không chói.
+  static const textOnRed = Color(0xFFFFDCDC);
+
+  /// Nền trắng của trang (thay nền xám cũ #F6F7F9) & đường phân mục.
+  static const pageBackground = Color(0xFFFFFFFF);
+  static const sectionDivider = Color(0xFFEDEAE0);
+
+  /// Card nội dung và nút hành động chính (đen mực).
+  static const surfaceCard = Color(0xFFFFFFFF);
+  static const buttonPrimary = ink;
+
+  /// Trắng mờ dùng cho vạch/chấm trang trí trên nền đậm (20% trắng).
+  static const whiteFaint = Color(0x33FFFFFF);
+
   static const teal = Color(0xFF58AEBE);
   static const tealDark = Color(0xFF2F7F8C);
   static const tealBg = Color(0xFFE8F3F5);

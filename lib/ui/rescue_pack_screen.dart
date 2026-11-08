@@ -337,7 +337,7 @@ class _RescuePackScreenState extends State<RescuePackScreen> with WidgetsBinding
                 Text('GỌI 115',
                     style: TextStyle(fontSize: 26, fontWeight: FontWeight.w800, color: Colors.white)),
                 Text('Đọc tên chất và thời điểm tiếp xúc',
-                    style: TextStyle(fontSize: 12, color: Color(0xFFFFD9D5))),
+                    style: TextStyle(fontSize: 12, color: AppColors.textOnRed)),
               ],
             ),
           ],

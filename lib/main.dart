@@ -21,12 +21,12 @@ Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   // Thanh trạng thái rõ ràng (không chìm vào nội dung), chữ tối trên nền trắng.
   SystemChrome.setSystemUIOverlayStyle(const SystemUiOverlayStyle(
-    statusBarColor: Color(0xFFFFFFFF),
+    statusBarColor: AppColors.pageBackground,
     statusBarIconBrightness: Brightness.dark,
     statusBarBrightness: Brightness.light,
-    systemNavigationBarColor: Color(0xFFFFFFFF),
+    systemNavigationBarColor: AppColors.pageBackground,
     systemNavigationBarIconBrightness: Brightness.dark,
-    systemNavigationBarDividerColor: Color(0xFFEDEAE0),
+    systemNavigationBarDividerColor: AppColors.sectionDivider,
   ));
   try {
     await dotenv.load(fileName: '.env');

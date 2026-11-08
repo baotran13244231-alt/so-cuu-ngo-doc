@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
 
+import '../ui/theme.dart';
+
 /// Checklist 6 mục cần đọc khi gọi tổng đài 115.
 class CallScript extends StatelessWidget {
   final String toxinName;
@@ -33,7 +35,7 @@ class CallScript extends StatelessWidget {
     ];
 
     return Card(
-      color: const Color(0xFFFBEDEB),
+      color: AppColors.emergencyBg,
       child: Padding(
         padding: const EdgeInsets.all(12),
         child: Column(
@@ -41,7 +43,7 @@ class CallScript extends StatelessWidget {
           children: [
             const Row(
               children: [
-                Icon(Icons.phone_in_talk, color: Color(0xFF7B1D17)),
+                Icon(Icons.phone_in_talk, color: AppColors.emergencyInk),
                 SizedBox(width: 8),
                 Expanded(
                   child: Text(
@@ -58,7 +60,7 @@ class CallScript extends StatelessWidget {
                 child: Row(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    Icon(it.$1, size: 22, color: const Color(0xFF7B1D17)),
+                    Icon(it.$1, size: 22, color: AppColors.emergencyInk),
                     const SizedBox(width: 8),
                     Expanded(
                       child: Text(it.$2, style: const TextStyle(fontSize: 16)),

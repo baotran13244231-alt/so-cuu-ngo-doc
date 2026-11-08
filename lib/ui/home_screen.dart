@@ -128,7 +128,7 @@ class _HomeScreenState extends State<HomeScreen> {
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
                           Text('Gọi cấp cứu ngay',
-                              style: TextStyle(fontSize: 12.5, color: Color(0xFFFFDCDC))),
+                              style: TextStyle(fontSize: 12.5, color: AppColors.textOnRed)),
                           SizedBox(height: 3),
                           Text('GỌI 115 NGAY',
                               maxLines: 1,
@@ -145,7 +145,7 @@ class _HomeScreenState extends State<HomeScreen> {
                       width: 46,
                       height: 46,
                       decoration: const BoxDecoration(
-                          color: Color(0x33FFFFFF), shape: BoxShape.circle),
+                          color: AppColors.whiteFaint, shape: BoxShape.circle),
                       child: const Icon(Icons.call, color: Colors.white, size: 23),
                     ),
                   ],
@@ -153,7 +153,7 @@ class _HomeScreenState extends State<HomeScreen> {
               ),
             ),
           ),
-          Container(height: 1, color: const Color(0x33FFFFFF)),
+          Container(height: 1, color: AppColors.whiteFaint),
           Material(
             color: Colors.transparent,
             child: InkWell(
@@ -179,7 +179,7 @@ class _HomeScreenState extends State<HomeScreen> {
                           SizedBox(height: 2),
                           Text('Gửi vị trí cho người thân · đọc to hướng dẫn',
                               style:
-                                  TextStyle(fontSize: 12, color: Color(0xFFFFDCDC))),
+                                  TextStyle(fontSize: 12, color: AppColors.textOnRed)),
                         ],
                       ),
                     ),
