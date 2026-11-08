@@ -16,6 +16,8 @@
 
 > Đồ án lớp. Nội dung y tế do đội wiki biên soạn và có ghi nguồn từng chất.
 
+📘 **Cần sửa/thêm chất độc?** Đọc [`HUONG-DAN-CAP-NHAT-WIKI.md`](HUONG-DAN-CAP-NHAT-WIKI.md) — bản một trang: 4 file cần giữ, 3 lệnh, ràng buộc và bảng lỗi. Chi tiết sâu ở [`docs/WIKI-QUY-TRINH.md`](docs/WIKI-QUY-TRINH.md) và [`docs/WIKI-OTA.md`](docs/WIKI-OTA.md).
+
 ## Yêu cầu môi trường
 
 | Thành phần | Phiên bản / ghi chú |
