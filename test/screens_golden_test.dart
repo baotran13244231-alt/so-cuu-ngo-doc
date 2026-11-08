@@ -12,6 +12,7 @@ import 'package:poison_help/ui/emergency_screen.dart';
 import 'package:poison_help/ui/first_aid/countdown_screen.dart';
 import 'package:poison_help/ui/first_aid/session_screen.dart';
 import 'package:poison_help/ui/home_screen.dart';
+import 'package:poison_help/ui/library_detail_screen.dart';
 import 'package:poison_help/ui/library_screen.dart';
 import 'package:poison_help/ui/theme.dart';
 import 'package:provider/provider.dart';
@@ -107,4 +108,5 @@ void main() {
   testWidgets('session', (t) => shoot(t, FirstAidSessionScreen(toxin: _toxin), '05-session'));
   testWidgets('countdown', (t) => shoot(t, const CountdownScreen(label: 'Rửa mắt bằng nước sạch', duration: Duration(minutes: 15)), '06-countdown'));
   testWidgets('chat', (t) => shoot(t, const ChatScreen(), '07-chat'));
+  testWidgets('detail', (t) => shoot(t, LibraryDetailScreen(toxin: _toxin), '08-detail'));
 }

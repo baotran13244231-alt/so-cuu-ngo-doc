@@ -8,11 +8,6 @@ import '../export/case_share.dart';
 import 'library_detail_screen.dart';
 import 'theme.dart';
 
-String _fmt(DateTime d) {
-  String two(int v) => v.toString().padLeft(2, '0');
-  return '${two(d.day)}/${two(d.month)}/${d.year} ${two(d.hour)}:${two(d.minute)}';
-}
-
 String _time(DateTime d) {
   String two(int v) => v.toString().padLeft(2, '0');
   return '${two(d.hour)}:${two(d.minute)}';
@@ -30,6 +25,9 @@ String _dayLabel(DateTime d) {
 }
 
 /// Danh sách các ca đã ghi lại (mới nhất lên đầu).
+///
+/// Mỗi ca là một dòng phẳng: tiêu đề 16 px + giờ + mức độ, ngăn bằng đường
+/// phân mục — không khung lồng khung.
 class HistoryScreen extends StatelessWidget {
   final bool embedded;
   const HistoryScreen({super.key, this.embedded = false});
@@ -97,17 +95,28 @@ class HistoryScreen extends StatelessWidget {
     }
 
     return Scaffold(
-      appBar: embedded ? null : AppBar(
-        title: const Text('Lịch sử ca'),
-        actions: [
-          if (cases.isNotEmpty)
-            IconButton(
-              tooltip: 'Xóa tất cả',
-              icon: const Icon(Icons.delete_sweep),
-              onPressed: () => _confirmClearAll(context),
+      backgroundColor: AppColors.pageBackground,
+      appBar: embedded
+          ? null
+          : AppBar(
+              toolbarHeight: 56,
+              elevation: 0,
+              scrolledUnderElevation: 0,
+              backgroundColor: AppColors.pageBackground,
+              surfaceTintColor: Colors.transparent,
+              titleTextStyle: AppText.title.copyWith(fontSize: 20),
+              title: const Text('Lịch sử ca'),
+              actions: [
+                if (cases.isNotEmpty)
+                  IconButton(
+                    tooltip: 'Xóa tất cả',
+                    icon: const Icon(Icons.delete_sweep_outlined,
+                        color: AppColors.ink2),
+                    onPressed: () => _confirmClearAll(context),
+                  ),
+                const SizedBox(width: 4),
+              ],
             ),
-        ],
-      ),
       body: cases.isEmpty
           ? const Center(
               child: Padding(
@@ -120,7 +129,10 @@ class HistoryScreen extends StatelessWidget {
               children: [
                 for (final g in groups.entries) ...[
                   SectionLabel(_dayLabel(g.key)),
-                  for (final c in g.value) _row(context, repo, c),
+                  for (var i = 0; i < g.value.length; i++) ...[
+                    if (i > 0) const _RowDivider(),
+                    _row(context, repo, g.value[i]),
+                  ],
                 ],
               ],
             ),
@@ -129,72 +141,89 @@ class HistoryScreen extends StatelessWidget {
 
   Widget _row(BuildContext context, PoisonRepo repo, ExposureCase c) {
     final toxin = c.toxinId == null ? null : repo.byId(c.toxinId!);
-    return Padding(
-      padding: const EdgeInsets.fromLTRB(AppSpace.screen, 0, AppSpace.screen, 8),
-      child: Card(
-        child: SizedBox(
-          height: 60,
-          child: Padding(
-            padding: const EdgeInsets.symmetric(horizontal: 12),
-            child: Row(
-              children: [
-                SizedBox(
-                  width: 38,
-                  child: Text(
-                    _time(c.created),
-                    maxLines: 1,
-                    style: const TextStyle(
-                      fontSize: 11.5,
-                      fontWeight: FontWeight.w500,
-                      color: AppColors.muted,
+
+    return InkWell(
+      onTap: toxin == null
+          ? null
+          : () => Navigator.push(
+                context,
+                MaterialPageRoute(
+                  builder: (_) => LibraryDetailScreen(toxin: toxin),
+                ),
+              ),
+      child: Padding(
+        padding: const EdgeInsets.fromLTRB(AppSpace.screen, 12, 12, 12),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Padding(
+              padding: const EdgeInsets.only(right: 8),
+              child: Row(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Expanded(
+                    child: Text(
+                      c.summary,
+                      maxLines: 2,
+                      overflow: TextOverflow.ellipsis,
+                      style: const TextStyle(
+                        fontSize: 16,
+                        fontWeight: FontWeight.w600,
+                        color: AppColors.ink,
+                        height: 1.35,
+                      ),
                     ),
                   ),
-                ),
-                const SizedBox(width: 8),
+                  if (toxin != null) ...[
+                    const SizedBox(width: 8),
+                    _SeverityPill(toxin.severity),
+                  ],
+                ],
+              ),
+            ),
+            const SizedBox(height: 2),
+            Row(
+              children: [
                 Expanded(
-                  child: Column(
-                    mainAxisAlignment: MainAxisAlignment.center,
-                    crossAxisAlignment: CrossAxisAlignment.start,
+                  child: Row(
                     children: [
-                      Text(
-                        c.summary,
-                        maxLines: 1,
-                        overflow: TextOverflow.ellipsis,
-                        style: const TextStyle(
-                          fontSize: 13.5,
-                          fontWeight: FontWeight.w600,
-                          color: AppColors.ink,
-                          height: 1.25,
+                      const Icon(Icons.schedule,
+                          size: 14, color: AppColors.muted),
+                      const SizedBox(width: 5),
+                      Flexible(
+                        child: Text(
+                          _time(c.created),
+                          maxLines: 1,
+                          overflow: TextOverflow.ellipsis,
+                          style: const TextStyle(
+                            fontSize: 14,
+                            color: AppColors.muted,
+                            height: 1.3,
+                          ),
                         ),
                       ),
-                      const SizedBox(height: 3),
-                      Text(
-                        _fmt(c.created),
-                        maxLines: 1,
-                        overflow: TextOverflow.ellipsis,
-                        style: const TextStyle(
-                          fontSize: 10.5,
-                          color: AppColors.muted,
-                          height: 1.2,
+                      if (toxin == null) ...[
+                        const SizedBox(width: 8),
+                        const Flexible(
+                          child: Text(
+                            'Chất đã xóa dữ liệu',
+                            maxLines: 1,
+                            overflow: TextOverflow.ellipsis,
+                            style: TextStyle(
+                              fontSize: 13,
+                              color: AppColors.muted,
+                            ),
+                          ),
                         ),
-                      ),
+                      ],
                     ],
                   ),
                 ),
-                if (toxin != null) ...[
-                  Padding(
-                    padding: const EdgeInsets.only(left: 6),
-                    child: _SeverityPill(toxin.severity),
-                  ),
-                  IconButton(
+                if (toxin != null)
+                  _RowAction(
                     tooltip: 'Xem chất độc',
-                    iconSize: 18,
-                    padding: EdgeInsets.zero,
-                    constraints:
-                        const BoxConstraints.tightFor(width: 32, height: 32),
-                    visualDensity: VisualDensity.compact,
-                    icon: const Icon(Icons.menu_book_outlined,
-                        color: AppColors.ink2),
+                    icon: Icons.menu_book_outlined,
+                    color: AppColors.ink2,
                     onPressed: () => Navigator.push(
                       context,
                       MaterialPageRoute(
@@ -202,23 +231,10 @@ class HistoryScreen extends StatelessWidget {
                       ),
                     ),
                   ),
-                ] else
-                  const Padding(
-                    padding: EdgeInsets.only(left: 6),
-                    child: Text(
-                      'Chất đã xóa dữ liệu',
-                      maxLines: 1,
-                      style: TextStyle(fontSize: 10.5, color: AppColors.muted),
-                    ),
-                  ),
-                IconButton(
+                _RowAction(
                   tooltip: 'Xuất phiếu PDF',
-                  iconSize: 18,
-                  padding: EdgeInsets.zero,
-                  constraints:
-                      const BoxConstraints.tightFor(width: 32, height: 32),
-                  visualDensity: VisualDensity.compact,
-                  icon: const Icon(Icons.ios_share, color: AppColors.info),
+                  icon: Icons.ios_share,
+                  color: AppColors.tealDark,
                   onPressed: () async {
                     try {
                       await shareCase(c);
@@ -232,22 +248,48 @@ class HistoryScreen extends StatelessWidget {
                     }
                   },
                 ),
-                IconButton(
+                _RowAction(
                   tooltip: 'Xóa ca này',
-                  iconSize: 18,
-                  padding: EdgeInsets.zero,
-                  constraints: const BoxConstraints.tightFor(width: 32, height: 32),
-                  visualDensity: VisualDensity.compact,
-                  icon: const Icon(Icons.delete_outline, color: AppColors.ink2),
+                  icon: Icons.delete_outline,
+                  color: AppColors.ink2,
                   onPressed: () => _confirmRemove(context, c),
                 ),
               ],
             ),
-          ),
+          ],
         ),
       ),
     );
   }
+}
+
+/// Nút icon gọn trong một dòng lịch sử.
+class _RowAction extends StatelessWidget {
+  final String tooltip;
+  final IconData icon;
+  final Color color;
+  final VoidCallback onPressed;
+
+  const _RowAction({
+    required this.tooltip,
+    required this.icon,
+    required this.color,
+    required this.onPressed,
+  });
+
+  @override
+  Widget build(BuildContext context) => IconButton(
+        tooltip: tooltip,
+        iconSize: 18,
+        padding: EdgeInsets.zero,
+        constraints: const BoxConstraints.tightFor(width: 36, height: 36),
+        visualDensity: VisualDensity.compact,
+        style: IconButton.styleFrom(
+          tapTargetSize: MaterialTapTargetSize.shrinkWrap,
+        ),
+        icon: Icon(icon, color: color),
+        onPressed: onPressed,
+      );
 }
 
 class _SeverityPill extends StatelessWidget {
@@ -263,8 +305,8 @@ class _SeverityPill extends StatelessWidget {
       Severity.nguyhip => ('Nguy hiểm', AppColors.dangerBg, AppColors.danger),
     };
     return Container(
-      height: 20,
-      padding: const EdgeInsets.symmetric(horizontal: 8),
+      height: 22,
+      padding: const EdgeInsets.symmetric(horizontal: 9),
       alignment: Alignment.center,
       decoration: BoxDecoration(
         color: bg,
@@ -274,7 +316,7 @@ class _SeverityPill extends StatelessWidget {
         label,
         maxLines: 1,
         style: TextStyle(
-          fontSize: 10,
+          fontSize: 11.5,
           fontWeight: FontWeight.w600,
           color: fg,
           height: 1.1,
@@ -282,6 +324,21 @@ class _SeverityPill extends StatelessWidget {
       ),
     );
   }
+}
+
+/// Đường phân mục giữa hai ca trong cùng một ngày.
+class _RowDivider extends StatelessWidget {
+  const _RowDivider();
+
+  @override
+  Widget build(BuildContext context) => const Padding(
+        padding: EdgeInsets.symmetric(horizontal: AppSpace.screen),
+        child: Divider(
+          height: 1,
+          thickness: 1,
+          color: AppColors.sectionDivider,
+        ),
+      );
 }
 
 class _EmptyHistory extends StatelessWidget {
@@ -298,26 +355,30 @@ class _EmptyHistory extends StatelessWidget {
         width: double.infinity,
         padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 24),
         decoration: BoxDecoration(
-          color: AppColors.surface,
+          color: AppColors.surfaceCard,
           borderRadius: BorderRadius.circular(AppRadius.card),
         ),
         child: Column(
           mainAxisSize: MainAxisSize.min,
           children: [
             Container(
-              width: 44,
-              height: 44,
+              width: 48,
+              height: 48,
               decoration: const BoxDecoration(
                 color: AppColors.neutral,
                 shape: BoxShape.circle,
               ),
-              child: const Icon(Icons.history, size: 22, color: AppColors.muted),
+              child: const Icon(Icons.history, size: 24, color: AppColors.muted),
             ),
             const SizedBox(height: 12),
             const Text(
               'Chưa có ca nào.\nKhi cần sơ cứu, dùng nút GỌI 115 NGAY trên trang chính.',
               textAlign: TextAlign.center,
-              style: TextStyle(fontSize: 11.5, height: 1.5, color: AppColors.muted),
+              style: TextStyle(
+                fontSize: 16,
+                height: 1.5,
+                color: AppColors.muted,
+              ),
             ),
           ],
         ),

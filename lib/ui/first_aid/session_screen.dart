@@ -16,6 +16,11 @@ import 'countdown_screen.dart';
 
 /// Checklist "Đang sơ cứu": tick từng bước, bấm giờ cho bước cần thời gian,
 /// chặn thoát nhầm, tự lưu ca vào lịch sử khi kết thúc.
+///
+/// Bố cục dành cho người đang hoảng và tay run:
+/// - Chữ nội dung chính tối thiểu 18 px, giãn dòng thoáng.
+/// - Mọi hành động (đọc to, báo người thân, hoàn tất) gom xuống vùng đáy
+///   màn hình để bấm được bằng một tay, không rải giữa màn.
 class FirstAidSessionScreen extends StatefulWidget {
   final Toxin toxin;
 
@@ -29,6 +34,23 @@ class _FirstAidSessionScreenState extends State<FirstAidSessionScreen> {
   late final FirstAidSession _session = FirstAidSession(widget.toxin);
   final VoiceGuide _voice = VoiceGuide();
   bool _saved = false;
+
+  /// Tiêu đề khối — cùng nhịp với màn chi tiết chất.
+  static const _blockTitle = TextStyle(
+    fontSize: 24,
+    fontWeight: FontWeight.w700,
+    color: AppColors.ink,
+    height: 1.2,
+    letterSpacing: -0.3,
+  );
+
+  /// Chữ của từng bước sơ cứu: 19 px vì người dùng đang hoảng, tay run.
+  static const _stepText = TextStyle(
+    fontSize: 19,
+    fontWeight: FontWeight.w600,
+    color: AppColors.ink,
+    height: 1.45,
+  );
 
   @override
   void initState() {
@@ -102,6 +124,16 @@ class _FirstAidSessionScreenState extends State<FirstAidSessionScreen> {
     }
   }
 
+  /// Đọc to bước kế tiếp chưa làm — dùng chung cho vùng hành động ở đáy màn.
+  void _speakCurrent() {
+    if (_session.steps.isEmpty) return;
+    final i = _session.doneIndexes.isEmpty
+        ? 0
+        : (_session.doneIndexes.reduce((a, b) => a > b ? a : b) + 1)
+            .clamp(0, _session.steps.length - 1);
+    _voice.speak(buildVoiceScript(widget.toxin, step: i));
+  }
+
   Future<void> _smsGuardian() async {
     String? phone;
     try {
@@ -155,86 +187,6 @@ class _FirstAidSessionScreenState extends State<FirstAidSessionScreen> {
     }
   }
 
-  Widget _voiceBar() {
-    return ListenableBuilder(
-      listenable: _voice,
-      builder: (context, _) {
-        final speaking = _voice.speaking;
-        return Container(
-          padding: const EdgeInsets.fromLTRB(14, 12, 14, 12),
-          decoration: BoxDecoration(
-            color: AppColors.tealBg,
-            borderRadius: BorderRadius.circular(AppRadius.card),
-            border: Border.all(color: AppColors.teal.withValues(alpha: 0.35)),
-          ),
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              Row(
-                children: [
-                  Icon(speaking ? Icons.graphic_eq : Icons.volume_up_outlined,
-                      size: 18, color: AppColors.tealDark),
-                  const SizedBox(width: 8),
-                  Expanded(
-                    child: Text(
-                      speaking ? 'Đang đọc to hướng dẫn' : 'Đọc to hướng dẫn',
-                      style: const TextStyle(
-                          fontSize: 14.5,
-                          fontWeight: FontWeight.w700,
-                          color: AppColors.tealDark),
-                    ),
-                  ),
-                  Switch(
-                    value: _voice.autoOn,
-                    onChanged: (v) => _voice.setAuto(v),
-                  ),
-                ],
-              ),
-              const SizedBox(height: 2),
-              Text(
-                _voice.autoOn
-                    ? 'Tự đọc mỗi bước — dùng khi tay run hoặc sắp ngất.'
-                    : 'Đã tắt tự đọc. Bấm "Đọc" để nghe từng bước.',
-                style: const TextStyle(fontSize: 12, color: AppColors.ink2),
-              ),
-              const SizedBox(height: 8),
-              Row(
-                children: [
-                  Expanded(
-                    child: OutlinedButton.icon(
-                      onPressed: () {
-                        final i = _session.doneIndexes.isEmpty
-                            ? 0
-                            : (_session.doneIndexes.reduce((a, b) => a > b ? a : b) + 1)
-                                .clamp(0, _session.steps.length - 1);
-                        _voice.speak(buildVoiceScript(widget.toxin, step: i));
-                      },
-                      icon: const Icon(Icons.play_arrow, size: 18),
-                      label: const Text('Đọc bước'),
-                    ),
-                  ),
-                  const SizedBox(width: 8),
-                  OutlinedButton.icon(
-                    onPressed: () => _voice.repeat(),
-                    icon: const Icon(Icons.replay, size: 17),
-                    label: const Text('Lặp lại'),
-                  ),
-                  const SizedBox(width: 8),
-                  IconButton(
-                    tooltip: _voice.rate < 0.4 ? 'Đọc chậm' : 'Đọc thường',
-                    onPressed: () => _voice.setRate(_voice.rate < 0.4 ? 0.45 : 0.3),
-                    icon: Icon(_voice.rate < 0.4 ? Icons.speed : Icons.slow_motion_video,
-                        size: 20),
-                  ),
-                ],
-              ),
-            ],
-          ),
-        );
-      },
-    );
-  }
-
   @override
   Widget build(BuildContext context) {
     final steps = _session.steps;
@@ -249,7 +201,9 @@ class _FirstAidSessionScreenState extends State<FirstAidSessionScreen> {
         }
       },
       child: Scaffold(
+        backgroundColor: AppColors.pageBackground,
         appBar: AppBar(
+          backgroundColor: AppColors.pageBackground,
           title: const Text('Đang sơ cứu'),
           automaticallyImplyLeading: false,
           leading: IconButton(
@@ -265,68 +219,218 @@ class _FirstAidSessionScreenState extends State<FirstAidSessionScreen> {
           ),
         ),
         body: ListView(
-          padding: const EdgeInsets.fromLTRB(16, 8, 16, 120),
+          padding: const EdgeInsets.fromLTRB(
+              AppSpace.screen, 4, AppSpace.screen, 24),
           children: [
-            Text(widget.toxin.name, style: AppText.title),
-            const SizedBox(height: 4),
+            // --- Đầu trang: tên chất + tiến độ ---------------------------
+            Text(widget.toxin.name, style: _blockTitle),
+            const SizedBox(height: 6),
             Text(
               'Đã làm ${_session.doneIndexes.length}/${steps.length} bước',
-              style: AppText.bodyMuted,
+              style: AppText.bodyMuted.copyWith(fontSize: 15),
             ),
             const SizedBox(height: 10),
             ClipRRect(
-              borderRadius: BorderRadius.circular(99),
+              borderRadius: BorderRadius.circular(AppRadius.pill),
               child: LinearProgressIndicator(
                 value: _session.progress,
-                minHeight: 8,
+                minHeight: 10,
                 backgroundColor: AppColors.neutral,
                 color: AppColors.safe,
               ),
             ),
-            const SizedBox(height: 14),
-            _voiceBar(),
-            const SizedBox(height: 14),
-            for (var i = 0; i < steps.length; i++) _stepTile(steps[i], i),
-            const SizedBox(height: 18),
-            OutlinedButton.icon(
-              onPressed: _smsGuardian,
-              icon: const Icon(Icons.sms_outlined, size: 18),
-              label: const Text('Báo người thân (SMS soạn sẵn)'),
+            const SizedBox(height: 8),
+            Text(
+              'Chạm vào một bước khi bạn đã làm xong bước đó.',
+              style: AppText.small.copyWith(fontSize: 13.5),
             ),
+            const SizedBox(height: 18),
+
+            // --- Các bước sơ cứu -----------------------------------------
+            for (var i = 0; i < steps.length; i++) _stepBlock(steps[i], i),
+
+            const SizedBox(height: 10),
+            _voiceBlock(),
           ],
         ),
-        bottomNavigationBar: SafeArea(
-          child: Padding(
-            padding: const EdgeInsets.fromLTRB(16, 8, 16, 16),
-            child: FilledButton.icon(
-              icon: const Icon(Icons.check_circle_outline),
-              label: const Text('Hoàn tất và lưu ca'),
-              style: FilledButton.styleFrom(
-                minimumSize: const Size(0, 56),
-                backgroundColor: AppColors.safe,
+        bottomNavigationBar: _actionBar(),
+      ),
+    );
+  }
+
+  /// Vùng hành động dưới đáy màn hình — mọi nút chính nằm trong tầm ngón tay
+  /// cái, không phải với lên giữa màn.
+  Widget _actionBar() {
+    return Container(
+      decoration: const BoxDecoration(
+        color: AppColors.pageBackground,
+        border: Border(top: BorderSide(color: AppColors.sectionDivider)),
+      ),
+      child: SafeArea(
+        top: false,
+        child: Padding(
+          padding: const EdgeInsets.fromLTRB(
+              AppSpace.screen, 10, AppSpace.screen, 12),
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              Row(
+                children: [
+                  Expanded(
+                    child: SizedBox(
+                      height: 52,
+                      child: OutlinedButton.icon(
+                        onPressed: _speakCurrent,
+                        style: OutlinedButton.styleFrom(
+                          padding: const EdgeInsets.symmetric(horizontal: 10),
+                          side: BorderSide(
+                              color: AppColors.teal.withValues(alpha: 0.5)),
+                          foregroundColor: AppColors.tealDark,
+                          textStyle: const TextStyle(
+                              fontSize: 14.5, fontWeight: FontWeight.w700),
+                        ),
+                        icon: const Icon(Icons.volume_up_outlined, size: 18),
+                        label: const Text('Đọc bước',
+                            maxLines: 1, overflow: TextOverflow.ellipsis),
+                      ),
+                    ),
+                  ),
+                  const SizedBox(width: 10),
+                  Expanded(
+                    child: SizedBox(
+                      height: 52,
+                      child: OutlinedButton.icon(
+                        onPressed: _smsGuardian,
+                        style: OutlinedButton.styleFrom(
+                          padding: const EdgeInsets.symmetric(horizontal: 10),
+                          textStyle: const TextStyle(
+                              fontSize: 14.5, fontWeight: FontWeight.w700),
+                        ),
+                        icon: const Icon(Icons.sms_outlined, size: 18),
+                        label: const Text('SMS người thân',
+                            maxLines: 1, overflow: TextOverflow.ellipsis),
+                      ),
+                    ),
+                  ),
+                ],
               ),
-              onPressed: () async {
-                await _saveIfNeeded();
-                // ignore: use_build_context_synchronously
-                if (mounted) Navigator.of(context).pop();
-              },
-            ),
+              const SizedBox(height: 10),
+              SizedBox(
+                width: double.infinity,
+                height: 56,
+                child: FilledButton.icon(
+                  icon: const Icon(Icons.check_circle_outline, size: 20),
+                  label: const Text(
+                    'Hoàn tất và lưu ca',
+                    style: TextStyle(fontSize: 16, fontWeight: FontWeight.w700),
+                  ),
+                  onPressed: () async {
+                    await _saveIfNeeded();
+                    // ignore: use_build_context_synchronously
+                    if (mounted) Navigator.of(context).pop();
+                  },
+                ),
+              ),
+            ],
           ),
         ),
       ),
     );
   }
 
-  Widget _stepTile(FirstAidStep step, int index) {
+  /// Khối cài đặt giọng đọc — đặt cuối nội dung, không chiếm vùng nút chính.
+  Widget _voiceBlock() {
+    return ListenableBuilder(
+      listenable: _voice,
+      builder: (context, _) {
+        final speaking = _voice.speaking;
+        return Container(
+          padding: const EdgeInsets.all(16),
+          decoration: BoxDecoration(
+            color: AppColors.surfaceCard,
+            borderRadius: BorderRadius.circular(AppRadius.card),
+            border: Border.all(color: AppColors.line),
+          ),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Row(
+                children: [
+                  Icon(speaking ? Icons.graphic_eq : Icons.volume_up_outlined,
+                      size: 20, color: AppColors.tealDark),
+                  const SizedBox(width: 10),
+                  Expanded(
+                    child: Text(
+                      speaking ? 'Đang đọc to hướng dẫn' : 'Đọc to hướng dẫn',
+                      style: const TextStyle(
+                          fontSize: 17,
+                          fontWeight: FontWeight.w700,
+                          color: AppColors.ink),
+                    ),
+                  ),
+                  Switch(
+                    value: _voice.autoOn,
+                    onChanged: (v) => _voice.setAuto(v),
+                  ),
+                ],
+              ),
+              const SizedBox(height: 4),
+              Text(
+                _voice.autoOn
+                    ? 'Tự đọc mỗi bước — dùng khi tay run hoặc sắp ngất.'
+                    : 'Đã tắt tự đọc. Bấm "Đọc bước" dưới màn hình để nghe.',
+                style: AppText.bodyMuted.copyWith(fontSize: 13.5),
+              ),
+              const SizedBox(height: 12),
+              Row(
+                children: [
+                  Expanded(
+                    child: SizedBox(
+                      height: 48,
+                      child: OutlinedButton.icon(
+                        onPressed: () => _voice.repeat(),
+                        icon: const Icon(Icons.replay, size: 18),
+                        label: const Text('Lặp lại bước vừa đọc'),
+                      ),
+                    ),
+                  ),
+                  const SizedBox(width: 8),
+                  SizedBox(
+                    height: 48,
+                    child: OutlinedButton.icon(
+                      onPressed: () =>
+                          _voice.setRate(_voice.rate < 0.4 ? 0.45 : 0.3),
+                      icon: Icon(
+                          _voice.rate < 0.4
+                              ? Icons.speed
+                              : Icons.slow_motion_video,
+                          size: 18),
+                      label: Text(_voice.rate < 0.4 ? 'Chậm' : 'Thường'),
+                    ),
+                  ),
+                ],
+              ),
+            ],
+          ),
+        );
+      },
+    );
+  }
+
+  /// Một bước sơ cứu: chạm cả khối để tick, nút bấm giờ nằm ngay trong bước.
+  Widget _stepBlock(FirstAidStep step, int index) {
     final done = _session.doneIndexes.contains(index);
     return Padding(
-      padding: const EdgeInsets.only(bottom: 10),
+      padding: const EdgeInsets.only(bottom: AppSpace.gap),
       child: Container(
         decoration: BoxDecoration(
-          color: done ? AppColors.safeBg : AppColors.surface,
+          color: done ? AppColors.safeBg : AppColors.surfaceCard,
           borderRadius: BorderRadius.circular(AppRadius.card),
           border: Border.all(
-              color: done ? AppColors.safe.withValues(alpha: 0.35) : AppColors.line),
+            color: done
+                ? AppColors.safe.withValues(alpha: 0.4)
+                : AppColors.line,
+          ),
         ),
         child: Column(
           children: [
@@ -343,7 +447,7 @@ class _FirstAidSessionScreenState extends State<FirstAidSessionScreen> {
                 }
               },
               child: Padding(
-                padding: const EdgeInsets.fromLTRB(12, 12, 12, 12),
+                padding: const EdgeInsets.all(16),
                 child: Row(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
@@ -351,19 +455,17 @@ class _FirstAidSessionScreenState extends State<FirstAidSessionScreen> {
                       done
                           ? Icons.check_circle
                           : Icons.radio_button_unchecked,
-                      size: 24,
+                      size: 26,
                       color: done ? AppColors.safe : AppColors.chevron,
                     ),
                     const SizedBox(width: 12),
                     Expanded(
                       child: Text(
                         '${index + 1}. ${step.text}',
-                        style: TextStyle(
-                          fontSize: 14.5,
-                          height: 1.4,
-                          color: AppColors.ink,
+                        style: _stepText.copyWith(
+                          color: done ? AppColors.ink2 : AppColors.ink,
                           decoration: done ? TextDecoration.lineThrough : null,
-                          fontWeight: done ? FontWeight.w400 : FontWeight.w500,
+                          fontWeight: done ? FontWeight.w400 : FontWeight.w600,
                         ),
                       ),
                     ),
@@ -373,12 +475,20 @@ class _FirstAidSessionScreenState extends State<FirstAidSessionScreen> {
             ),
             if (step.needsTimer)
               Padding(
-                padding: const EdgeInsets.fromLTRB(12, 0, 12, 12),
-                child: Align(
-                  alignment: Alignment.centerLeft,
-                  child: TextButton.icon(
+                padding: const EdgeInsets.fromLTRB(16, 0, 16, 16),
+                child: SizedBox(
+                  width: double.infinity,
+                  height: 52,
+                  child: OutlinedButton.icon(
                     onPressed: () => _openTimer(step, index),
-                    icon: const Icon(Icons.timer_outlined, size: 18),
+                    style: OutlinedButton.styleFrom(
+                      foregroundColor: AppColors.tealDark,
+                      side: BorderSide(
+                          color: AppColors.teal.withValues(alpha: 0.5)),
+                      textStyle: const TextStyle(
+                          fontSize: 15, fontWeight: FontWeight.w700),
+                    ),
+                    icon: const Icon(Icons.timer_outlined, size: 20),
                     label: Text('Bấm giờ ${step.durationMin} phút'),
                   ),
                 ),
