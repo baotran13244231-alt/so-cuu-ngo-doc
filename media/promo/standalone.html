@@ -2,7 +2,7 @@
 <html lang="vi">
 <head>
 <meta charset="utf-8" />
-<title>PoisonHelp — promo 15s</title>
+<title>PoisonHelp — trailer 32s</title>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
 <style>
   @font-face { font-family: "NotoSans"; src: url("assets/fonts/NotoSans-Regular.ttf"); font-weight: 400; }
@@ -10,113 +10,223 @@
 
   :root {
     --ground: #f3f0ea; --surface: #fbfaf7; --ink: #141518;
-    --muted: #55514a; --red: #c42b26; --teal: #0f6f66; --line: #ddd6cb;
+    --muted: #55514a; --red: #c42b26; --red-deep: #7a1d18; --teal: #0f6f66; --line: #ddd6cb;
   }
   * { margin: 0; padding: 0; box-sizing: border-box; }
-  html, body { width: 1920px; height: 1080px; overflow: hidden; background: #f3f0ea; }
+  html, body { width: 1920px; height: 1080px; overflow: hidden; background: #0e0f11; }
   body { font-family: "NotoSans", system-ui, sans-serif; color: #141518; }
   .scene { position: absolute; inset: 0; }
 
-  /* ---------- S1 ---------- */
-  #s1 { background: #f3f0ea; }
-  #s1 .pad { position: absolute; inset: 0; padding: 96px 140px; }
-  .brand { display: flex; align-items: center; gap: 16px; font-size: 30px; font-weight: 700; }
-  .brand .dot, #s4 .dot { width: 18px; height: 18px; border-radius: 50%; background: #c42b26; }
-  .lines { position: absolute; left: 140px; top: 300px; }
-  .mask { overflow: hidden; padding-bottom: 6px; }
-  .ln { font-size: 150px; line-height: 1.02; font-weight: 700; letter-spacing: -0.045em; white-space: nowrap; }
+  /* letterbox — giữ suốt video */
+  .bar { position: absolute; left: 0; width: 100%; height: 68px; background: #08090a; z-index: 50; }
+  .bar.top { top: 0; } .bar.bot { bottom: 0; }
+
+  /* ---------- S1 — hook (nền đen) ---------- */
+  #s1 { background: #0e0f11; color: #f3f0ea; }
+  #s1 .pad { position: absolute; inset: 0; padding: 140px 150px; }
+  .eyebrow { font-size: 26px; letter-spacing: 0.32em; text-transform: uppercase; color: #c42b26; font-weight: 700; }
+  #s1 .lines { position: absolute; left: 150px; top: 288px; }
+  .mask { overflow: hidden; padding-bottom: 10px; }
+  .ln { font-size: 148px; line-height: 1.04; font-weight: 700; letter-spacing: -0.045em; white-space: nowrap; }
   .ln.accent { color: #c42b26; }
-  #s1 .rule { position: absolute; left: 144px; top: 700px; width: 620px; height: 10px; background: #141518; transform-origin: left center; }
-  #s1 .tail { position: absolute; left: 144px; top: 780px; font-size: 32px; color: #55514a; }
-  #s1 .kicker { position: absolute; right: 140px; bottom: 96px; font-size: 26px; letter-spacing: 0.18em; text-transform: uppercase; color: #55514a; }
+  #s1 .rule { position: absolute; left: 154px; top: 840px; width: 560px; height: 8px; background: #c42b26; transform-origin: left center; }
+  #s1 .tail { position: absolute; left: 154px; top: 904px; font-size: 32px; color: #b3aca0; }
+  #s1 .kicker { position: absolute; right: 150px; bottom: 130px; font-size: 26px; letter-spacing: 0.18em; text-transform: uppercase; color: #8f887c; }
 
-  /* ---------- S2 ---------- */
-  #s2 { background: #efeadf; }
-  #s2 .pad { position: absolute; inset: 0; padding: 110px 140px; }
-  .eyebrow { font-size: 26px; letter-spacing: 0.2em; text-transform: uppercase; color: #c42b26; font-weight: 700; }
-  .cards { margin-top: 64px; display: flex; flex-direction: column; gap: 26px; }
-  .card { display: flex; align-items: center; gap: 40px; background: #fbfaf7; border: 1.5px solid #ddd6cb; border-radius: 26px; padding: 34px 44px; width: 1440px; }
-  .num { font-size: 30px; font-weight: 700; color: #c42b26; width: 64px; }
-  .ck-title { font-size: 46px; font-weight: 700; letter-spacing: -0.02em; }
-  .ck-sub { font-size: 27px; color: #55514a; margin-top: 8px; }
-  #s2 .note { position: absolute; left: 144px; bottom: 104px; font-size: 26px; color: #55514a; }
+  /* ---------- S2 — brand reveal (nền sáng) ---------- */
+  #s2 { background: #f3f0ea; }
+  #s2 .pad { position: absolute; inset: 0; display: grid; place-content: center; text-align: center; }
+  #s2 .mark { display: inline-flex; align-items: center; gap: 26px; justify-content: center; font-size: 150px; font-weight: 700; letter-spacing: -0.045em; line-height: 1; }
+  #s2 .dot { width: 40px; height: 40px; border-radius: 50%; background: #c42b26; }
+  #s2 .line { margin-top: 40px; font-size: 42px; color: #55514a; }
+  #s2 .rule { width: 140px; height: 6px; background: #c42b26; margin: 46px auto 0; transform-origin: center; }
+  #s2 .meta { margin-top: 40px; font-size: 27px; letter-spacing: 0.14em; text-transform: uppercase; color: #8f887c; }
 
-  /* ---------- S3 ---------- */
-  #s3 { background: #f3f0ea; }
-  #s3 .pad { position: absolute; inset: 0; padding: 110px 140px; }
-  #s3 .copy { position: absolute; left: 140px; top: 300px; width: 900px; }
-  .h { font-size: 96px; line-height: 1.04; font-weight: 700; letter-spacing: -0.04em; }
-  .h span { color: #c42b26; }
-  .sub { margin-top: 34px; font-size: 30px; line-height: 1.5; color: #55514a; width: 780px; }
-  .steps { margin-top: 42px; font-size: 26px; color: #3a3733; line-height: 1.7; }
-  .dial { position: absolute; right: 210px; top: 250px; width: 460px; height: 460px; }
+  /* ---------- S3/S4 — shot app thật ---------- */
+  .shot-scene { background: #efeadf; }
+  .shot-scene .pad { position: absolute; inset: 0; padding: 130px 150px; }
+  .shot-scene .copy { position: absolute; left: 150px; top: 300px; width: 880px; }
+  .shot-scene .h { font-size: 100px; line-height: 1.06; font-weight: 700; letter-spacing: -0.04em; }
+  .shot-scene .h span { color: #c42b26; }
+  .callouts { margin-top: 60px; display: flex; flex-direction: column; gap: 34px; }
+  .callout { display: flex; align-items: center; gap: 22px; font-size: 36px; font-weight: 700; }
+  .callout .n { color: #c42b26; font-size: 26px; width: 56px; }
+  .phone { position: absolute; right: 210px; top: 150px; width: 430px; height: 750px; border-radius: 54px; background: #101215; padding: 14px; box-shadow: 0 30px 80px rgba(20,21,24,.35); z-index: 2; }
+  .phone .screen { position: relative; width: 100%; height: 100%; border-radius: 40px; overflow: hidden; background: #f3f0ea; }
+  .phone img { position: absolute; left: 0; top: 0; width: 100%; height: auto; }
+  .shot-scene .note { position: absolute; left: 154px; top: 190px; }
+
+  /* ---------- S4b — tổng hợp tính năng bổ sung ---------- */
+  #s4b { background: #101214; color: #f3f0ea; }
+  #s4b .pad { position: absolute; inset: 0; padding: 110px 150px; }
+  #s4b .eyebrow { color: #e06758; }
+  #s4b .h { font-size: 84px; font-weight: 700; letter-spacing: -0.04em; margin-top: 24px; color: #f3f0ea; }
+  #s4b .cards { margin-top: 52px; display: flex; flex-direction: column; gap: 20px; }
+  #s4b .card { display: flex; align-items: center; gap: 34px; background: #fbfaf7; border-radius: 22px; padding: 24px 40px; width: 1500px; }
+  #s4b .num { font-size: 26px; font-weight: 700; color: #c42b26; width: 50px; }
+  #s4b .ct { font-size: 38px; font-weight: 700; letter-spacing: -0.02em; color: #141518; white-space: nowrap; }
+  #s4b .cs { font-size: 26px; color: #55514a; }
+
+  /* ---------- S5 — SƠ CỨU SAI BƯỚC (đỏ) ---------- */
+  #s5 { background: linear-gradient(120deg, #5c1512 0%, #7a1d18 55%, #8d211b 100%); color: #f7f2ea; }
+  #s5 .pad { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; text-align: left; padding: 0 150px 0 384px; }
+  #s5 .band { position: absolute; left: 0; top: 0; height: 100%; width: 260px; background: rgba(0,0,0,0.18); }
+  #s5 .nox { position: absolute; right: 60px; top: 50%; margin-top: -290px; width: 580px; height: 580px; opacity: 0.9; }
+  #s5 .nox i { position: absolute; left: 0; top: 50%; width: 580px; height: 64px; margin-top: -32px; background: rgba(0,0,0,0.16); border-radius: 32px; transform: rotate(45deg); }
+  #s5 .nox i:last-child { transform: rotate(-45deg); }
+  #s5 .big { font-size: 148px; font-weight: 700; letter-spacing: -0.045em; line-height: 1.05; white-space: nowrap; }
+  #s5 .rule5 { width: 620px; height: 8px; background: #f3f0ea; transform-origin: left center; margin-top: 30px; }
+  #s5 .sub { margin-top: 36px; font-size: 36px; line-height: 1.5; color: #f0e4dc; width: 1380px; }
+  #s5 .fine { margin-top: 28px; font-size: 26px; letter-spacing: 0.14em; text-transform: uppercase; color: #d9a49d; }
+
+  /* ---------- S6 — đồng hồ ---------- */
+  #s6 { background: #f3f0ea; }
+  #s6 .pad { position: absolute; inset: 0; padding: 130px 150px; }
+  #s6 .copy { position: absolute; left: 150px; top: 300px; width: 980px; }
+  .h6 { font-size: 104px; line-height: 1.06; font-weight: 700; letter-spacing: -0.04em; }
+  .h6 span { color: #c42b26; }
+  #s6 .sub6 { margin-top: 40px; font-size: 34px; line-height: 1.5; color: #55514a; width: 900px; }
+  #s6 .ticks { position: absolute; left: 154px; top: 210px; }
+  .dial { position: absolute; right: 190px; top: 250px; width: 520px; height: 520px; }
   .ring { transform: rotate(-90deg); transform-origin: 50% 50%; }
-  .track { fill: none; stroke: #ddd6cb; stroke-width: 18; }
-  .bar { fill: none; stroke: #0f6f66; stroke-width: 18; stroke-linecap: round; }
+  .track { fill: none; stroke: #ddd6cb; stroke-width: 20; }
+  .bar-ring { fill: none; stroke: #0f6f66; stroke-width: 20; stroke-linecap: round; }
   .read { position: absolute; inset: 0; display: grid; place-content: center; text-align: center; }
-  #time { font-size: 128px; font-weight: 700; letter-spacing: -0.05em; line-height: 1; }
-  #tlabel { font-size: 26px; letter-spacing: 0.16em; text-transform: uppercase; color: #55514a; margin-top: 12px; }
-  #alert { position: absolute; right: 210px; top: 760px; width: 460px; text-align: center; font-size: 28px; font-weight: 700; color: #c42b26; }
+  #time { font-size: 140px; font-weight: 700; letter-spacing: -0.05em; line-height: 1; }
+  #tlabel { font-size: 26px; letter-spacing: 0.16em; text-transform: uppercase; color: #55514a; margin-top: 14px; }
+  #alert { position: absolute; right: 190px; top: 820px; width: 520px; text-align: center; font-size: 30px; font-weight: 700; color: #c42b26; }
 
-  /* ---------- S4 ---------- */
-  #s4 { background: #141518; color: #f3f0ea; display: grid; place-content: center; text-align: center; }
-  #s4 .mark { display: inline-flex; align-items: center; gap: 22px; justify-content: center; font-size: 128px; font-weight: 700; letter-spacing: -0.045em; line-height: 1; }
-  #s4 .dot { width: 34px; height: 34px; }
-  #s4 .line { margin-top: 34px; font-size: 40px; color: #cfc8bc; }
-  #s4 .rule { width: 120px; height: 6px; background: #c42b26; margin: 42px auto 0; }
-  #s4 .cta { margin-top: 42px; font-size: 30px; }
-  #s4 .url { margin-top: 16px; font-size: 22px; color: #8f887c; letter-spacing: 0.04em; }
+  /* ---------- S7 — finale ---------- */
+  #s7 { background: #0e0f11; color: #f3f0ea; display: grid; place-content: center; text-align: center; }
+  #s7 .mark { display: inline-flex; align-items: center; gap: 24px; justify-content: center; font-size: 132px; font-weight: 700; letter-spacing: -0.045em; line-height: 1; }
+  #s7 .dot { width: 34px; height: 34px; border-radius: 50%; background: #c42b26; }
+  #s7 .line { margin-top: 36px; font-size: 40px; color: #cfc8bc; }
+  #s7 .rule { width: 130px; height: 6px; background: #c42b26; margin: 46px auto 0; }
+  #s7 .cta { margin-top: 44px; font-size: 32px; }
+  #s7 .url { margin-top: 18px; font-size: 25px; color: #8f887c; letter-spacing: 0.04em; }
 </style>
 </head>
 <body>
 
+<div class="bar top"></div>
+<div class="bar bot"></div>
+
+<!-- S1: hook -->
 <div class="scene" id="s1">
   <div class="pad">
-    <div class="brand" id="b1"><span class="dot"></span>PoisonHelp</div>
+    <div class="eyebrow" id="e1">Những giây đầu tiên</div>
     <div class="lines">
-      <div class="mask"><div class="ln" id="l1">Ba giây đầu</div></div>
-      <div class="mask"><div class="ln accent" id="l2">quyết định</div></div>
-      <div class="mask"><div class="ln" id="l3">tất cả.</div></div>
+      <div class="mask"><div class="ln" id="l1">Khi ngộ độc xảy ra,</div></div>
+      <div class="mask"><div class="ln accent" id="l2">giây đầu tiên</div></div>
+      <div class="mask"><div class="ln" id="l3">là giây đắt nhất.</div></div>
     </div>
     <div class="rule" id="rule1"></div>
-    <div class="tail" id="tail1">Sơ cứu ngộ độc · chạy offline</div>
-    <div class="kicker" id="kick1">Điện thoại · không cần mạng</div>
+    <div class="tail" id="tail1">Nhưng người nhà thường dành nó để lướt Google.</div>
+    <div class="kicker" id="kick1">Khẩn cấp · offline · có nguồn y tế</div>
   </div>
 </div>
 
+<!-- S2: brand -->
 <div class="scene" id="s2">
   <div class="pad">
-    <div class="eyebrow" id="e2">Ba việc quan trọng nhất</div>
-    <div class="cards">
-      <div class="card" id="c1"><div class="num">01</div><div>
-        <div class="ck-title">Gọi 115 một chạm</div>
-        <div class="ck-sub">Từ màn hình chính, từ widget, hay từ tile trong thanh thông báo.</div>
-      </div></div>
-      <div class="card" id="c2"><div class="num">02</div><div>
-        <div class="ck-title">Chặn gây nôn</div>
-        <div class="ck-sub">Acid, kiềm, dung môi, chất tẩy: banner đỏ nằm trên mọi bước sơ cứu.</div>
-      </div></div>
-      <div class="card" id="c3"><div class="num">03</div><div>
-        <div class="ck-title">Phiếu PDF cho bác sĩ</div>
-        <div class="ck-sub">Chất nghi ngờ, thời điểm, triệu chứng, đã sơ cứu gì — in hoặc gửi trong 10 giây.</div>
-      </div></div>
+    <div class="mark-line" style="display:inline-flex; text-align:center;">
+      <div class="mark" id="m2"><span class="dot"></span>PoisonHelp</div>
     </div>
-    <div class="note" id="n2">Dữ liệu nằm trên máy · 44 chất · 12 nhóm</div>
+    <div class="line" id="n2a">Sơ cứu ngộ độc — vừa tay, vừa thời điểm.</div>
+    <div class="rule" id="n2b"></div>
+    <div class="meta" id="n2c">Offline · 44 chất độc · 12 nhóm · nguồn ghi rõ</div>
   </div>
 </div>
 
-<div class="scene" id="s3">
+<!-- S3: home thật -->
+<div class="scene shot-scene" id="s3">
   <div class="pad">
+    <div class="note eyebrow" id="e3">Màn hình khởi động</div>
     <div class="copy">
-      <div class="h" id="h1">Rửa mắt <span>15 phút</span>.</div>
-      <div class="h" id="h2">Đừng đếm bằng cảm giác.</div>
-      <div class="sub" id="sub3">App giữ đồng hồ thay bạn: rung mỗi phút, màn hình không tắt, đủ 15 phút mới dừng.</div>
-      <div class="steps" id="st3">Chọn chất → mở “Đang sơ cứu” → bấm giờ ở bước rửa mắt / rửa da</div>
+      <div class="h" id="h3">Mở app là thấy<br>điều cần làm <span>nhất</span>.</div>
+      <div class="callouts">
+        <div class="callout" id="k3a"><div class="n">01</div>Gọi 115 một chạm</div>
+        <div class="callout" id="k3b"><div class="n">02</div>Khai triệu chứng — 16 câu dẫn đường</div>
+        <div class="callout" id="k3c"><div class="n">03</div>Sơ cứu theo đúng chất nghi ngờ</div>
+      </div>
+    </div>
+    <div class="phone" id="p3">
+      <div class="screen"><img src="assets/shots/home.png" id="p3img"></div>
+    </div>
+  </div>
+</div>
+
+<!-- S4: tra cứu thật -->
+<div class="scene shot-scene" id="s4">
+  <div class="pad">
+    <div class="note eyebrow" id="e4">Tra cứu theo chất</div>
+    <div class="copy">
+      <div class="h" id="h4">Gặp gì —<br>tìm <span>nấy</span>.</div>
+      <div class="callouts">
+        <div class="callout" id="k4a"><div class="n">01</div>44 chất thường gặp · 12 nhóm</div>
+        <div class="callout" id="k4b"><div class="n">02</div>Triệu chứng · sơ cứu · giải độc</div>
+        <div class="callout" id="k4c"><div class="n">03</div>Mọi chất đều ghi nguồn y tế</div>
+      </div>
+    </div>
+    <div class="phone" id="p4">
+      <div class="screen"><img src="assets/shots/library.png" id="p4img"></div>
+    </div>
+  </div>
+</div>
+
+<!-- S4b: tổng hợp tính năng bổ sung -->
+<div class="scene" id="s4b">
+  <div class="pad">
+    <div class="eyebrow" id="e5">Và những thứ đi kèm</div>
+    <div class="h" id="h5">Không chỉ là sách tay.</div>
+    <div class="cards">
+      <div class="card" id="x1"><div class="num">01</div><div>
+        <div class="ct">Phiếu PDF cho bác sĩ</div>
+        <div class="cs">Chất nghi ngờ, thời điểm, triệu chứng, đã sơ cứu gì — in hoặc gửi trong 10 giây.</div>
+      </div></div>
+      <div class="card" id="x2"><div class="num">02</div><div>
+        <div class="ct">SMS người thân một chạm</div>
+        <div class="cs">Mở sẵn app tin nhắn với nội dung ca — app không tự gửi gì.</div>
+      </div></div>
+      <div class="card" id="x3"><div class="num">03</div><div>
+        <div class="ct">Widget &amp; Quick Settings tile</div>
+        <div class="cs">Gọi 115 ngay từ màn hình chính, không cần mở app.</div>
+      </div></div>
+      <div class="card" id="x4"><div class="num">04</div><div>
+        <div class="ct">Hỏi AI khi cần giải thích</div>
+        <div class="cs">Trả lời dựa trên wiki 44 chất của app — không bịa nguồn.</div>
+      </div></div>
+    </div>
+  </div>
+</div>
+
+<!-- S5: SƠ CỨU SAI BƯỚC -->
+<div class="scene" id="s5">
+  <div class="band" id="band5"></div>
+  <div class="nox" id="nox5"><i></i><i></i></div>
+  <div class="pad">
+    <div class="big" id="big5a">SƠ CỨU SAI BƯỚC,</div>
+    <div class="big" id="big5b">LÀ HẠI LẦN HAI.</div>
+    <div class="rule5" id="rule5"></div>
+    <div class="sub" id="sub5">Acid, kiềm, xăng dầu, dung môi — gây nôn đưa chất ăn mòn qua thực quản lần thứ hai.
+App xử lý từng chất một: cấm nôn nơi phải cấm, sơ cứu đúng bước nơi được.</div>
+    <div class="fine" id="fine5">44 chất · quy trình riêng cho từng chất · nguồn y tế ghi rõ</div>
+  </div>
+</div>
+
+<!-- S6: đồng hồ -->
+<div class="scene" id="s6">
+  <div class="pad">
+    <div class="ticks eyebrow" id="t6">Bước rửa mắt</div>
+    <div class="copy">
+      <div class="h6" id="h6a">Rửa mắt <span>15 phút</span>.</div>
+      <div class="h6" id="h6b">Đừng đếm bằng cảm giác.</div>
+      <div class="sub6" id="sub6">App giữ đồng hồ thay bạn — rung nhắc từng phút, màn hình không tắt, đủ 15 phút mới dừng.</div>
     </div>
     <div class="dial" id="dial">
-      <svg class="ring" width="460" height="460" viewBox="0 0 460 460">
-        <circle class="track" cx="230" cy="230" r="190"></circle>
-        <circle class="bar" id="bar" cx="230" cy="230" r="190" stroke-dasharray="1194" stroke-dashoffset="0"></circle>
+      <svg class="ring" width="520" height="520" viewBox="0 0 520 520">
+        <circle class="track" cx="260" cy="260" r="215"></circle>
+        <circle class="bar-ring" id="bar" cx="260" cy="260" r="215" stroke-dasharray="1351" stroke-dashoffset="0"></circle>
       </svg>
       <div class="read"><div id="time">15:00</div><div id="tlabel">còn lại</div></div>
     </div>
@@ -124,62 +234,105 @@
   </div>
 </div>
 
-<div class="scene" id="s4">
-  <div class="mark" id="mark4"><span class="dot"></span>PoisonHelp</div>
-  <div class="line" id="line4">Sơ cứu ngộ độc trong một chạm.</div>
-  <div class="rule" id="rule4"></div>
-  <div class="cta" id="cta4">Dùng thử trên trình duyệt · bản Android đã sẵn sàng</div>
-  <div class="url" id="url4">poisonhelp-site-ewh4mcjd4-gb-9cd6.vercel.app</div>
+<!-- S7: finale -->
+<div class="scene" id="s7">
+  <div class="mark" id="m7"><span class="dot"></span>PoisonHelp</div>
+  <div class="line" id="n7a">Sẵn sàng trước lúc cần.</div>
+  <div class="rule" id="n7b"></div>
+  <div class="cta" id="n7c">Dùng thử trên trình duyệt · APK Android sẵn sàng</div>
+  <div class="url" id="n7d">poisonhelp-site-ewh4mcjd4-gb-9cd6.vercel.app</div>
 </div>
 
 <script>
   const master = gsap.timeline({ paused: true });
   window.__master = master;
 
-  gsap.set(["#s2", "#s3", "#s4"], { autoAlpha: 0 });
+  gsap.set(["#s2", "#s3", "#s4", "#s4b", "#s5", "#s6", "#s7"], { autoAlpha: 0 });
   gsap.set("#s1", { autoAlpha: 1 });
 
-  /* S1 — 0 → 3.8 */
-  master.fromTo("#b1", { opacity: 0, y: -12 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.05);
-  master.fromTo(["#l1", "#l2", "#l3"], { yPercent: 112 }, { yPercent: 0, duration: 0.72, ease: "power4.out", stagger: 0.11 }, 0.12);
-  master.fromTo("#rule1", { scaleX: 0 }, { scaleX: 1, duration: 0.7, ease: "power4.out" }, 0.95);
-  master.fromTo("#tail1", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out" }, 1.45);
-  master.fromTo("#kick1", { opacity: 0 }, { opacity: 1, duration: 0.5 }, 1.7);
-  master.to("#s1", { x: -220, opacity: 0, duration: 0.5, ease: "power2.in" }, 3.3);
+  /* S1 — 0 → 7.15 (nền đen, hook; m1 đọc tail1) */
+  master.fromTo("#e1", { opacity: 0, letterSpacing: "0.5em" }, { opacity: 1, letterSpacing: "0.32em", duration: 0.7, ease: "power4.out" }, 0.1);
+  master.fromTo(["#l1", "#l2", "#l3"], { yPercent: 112 }, { yPercent: 0, duration: 0.85, ease: "power4.out", stagger: 0.13 }, 0.25);
+  master.fromTo("#rule1", { scaleX: 0 }, { scaleX: 1, duration: 0.7, ease: "power4.out" }, 1.1);
+  master.fromTo("#tail1", { opacity: 0, x: 40 }, { opacity: 1, x: 0, duration: 0.8, ease: "power3.out" }, 1.6);
+  master.to("#kick1", { opacity: 0.85, duration: 0.5 }, 2.45);
+  master.to("#s1", { x: -260, opacity: 0, duration: 0.55, ease: "power2.in" }, 6.6);
 
-  /* S2 — 3.8 → 7.4 */
-  master.set("#s2", { autoAlpha: 1 }, 3.8);
-  master.set("#s1", { autoAlpha: 0 }, 3.8);
-  master.fromTo("#e2", { opacity: 0, x: 120 }, { opacity: 1, x: 0, duration: 0.5, ease: "power4.out" }, 3.85);
-  master.fromTo(["#c1", "#c2", "#c3"], { opacity: 0, x: 260 }, { opacity: 1, x: 0, duration: 0.62, ease: "power4.out", stagger: 0.12 }, 3.98);
-  master.fromTo("#n2", { opacity: 0 }, { opacity: 1, duration: 0.45 }, 5.0);
-  master.to("#s2", { x: -220, opacity: 0, duration: 0.5, ease: "power2.in" }, 6.9);
+  /* S2 — 7.15 → 15.74 (brand; l2 tagline + m2 meta offline) */
+  master.set("#s2", { autoAlpha: 1 }, 7.15);
+  master.set("#s1", { autoAlpha: 0 }, 7.15);
+  master.fromTo("#m2", { opacity: 0, scale: 0.96 }, { opacity: 1, scale: 1, duration: 0.8, ease: "power4.out" }, 7.25);
+  master.fromTo("#n2a", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.55, ease: "power3.out" }, 7.75);
+  master.fromTo("#n2b", { scaleX: 0 }, { scaleX: 1, duration: 0.5, ease: "power3.out" }, 8.05);
+  master.fromTo("#n2c", { opacity: 0 }, { opacity: 1, duration: 0.5 }, 8.35);
+  master.to("#s2", { x: -260, opacity: 0, duration: 0.55, ease: "power2.in" }, 15.19);
 
-  /* S3 — 7.4 → 11.6 */
-  master.set("#s3", { autoAlpha: 1 }, 7.4);
-  master.set("#s2", { autoAlpha: 0 }, 7.4);
-  master.fromTo("#h1", { opacity: 0, x: 260 }, { opacity: 1, x: 0, duration: 0.6, ease: "power4.out" }, 7.45);
-  master.fromTo("#h2", { opacity: 0, x: 260 }, { opacity: 1, x: 0, duration: 0.6, ease: "power4.out" }, 7.58);
-  master.fromTo(["#sub3", "#st3"], { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.5, stagger: 0.1, ease: "power2.out" }, 7.8);
-  master.fromTo("#dial", { opacity: 0, scale: 0.94 }, { opacity: 1, scale: 1, duration: 0.6, ease: "power3.out" }, 7.75);
-  master.fromTo("#bar", { strokeDashoffset: 0 }, { strokeDashoffset: 1194, duration: 3.3, ease: "none" }, 7.9);
+  /* S3 — 15.74 → 27.05 (home thật + giọng gọi 115) */
+  master.set("#s3", { autoAlpha: 1 }, 15.74);
+  master.set("#s2", { autoAlpha: 0 }, 15.74);
+  master.fromTo("#e3", { opacity: 0, x: 120 }, { opacity: 1, x: 0, duration: 0.55, ease: "power4.out" }, 15.84);
+  master.fromTo("#h3", { opacity: 0, x: 220 }, { opacity: 1, x: 0, duration: 0.7, ease: "power4.out" }, 15.94);
+  master.fromTo(["#k3a", "#k3b", "#k3c"], { opacity: 0, x: 180 }, { opacity: 1, x: 0, duration: 0.6, ease: "power4.out", stagger: 0.14 }, 16.29);
+  master.fromTo("#p3", { opacity: 0, x: 320 }, { opacity: 1, x: 0, duration: 0.8, ease: "power4.out" }, 16.04);
+  master.fromTo("#p3img", { scale: 1.06 }, { scale: 1.14, xPercent: -2, duration: 11.0, ease: "none", transformOrigin: "50% 10%" }, 15.74);
+  master.to("#s3", { x: -260, opacity: 0, duration: 0.55, ease: "power2.in" }, 26.5);
+
+  /* S4 — 27.05 → 37.10 (tra cứu thật; m4 đọc k4b+k4c) */
+  master.set("#s4", { autoAlpha: 1 }, 27.05);
+  master.set("#s3", { autoAlpha: 0 }, 27.05);
+  master.fromTo("#e4", { opacity: 0, x: 120 }, { opacity: 1, x: 0, duration: 0.5, ease: "power4.out" }, 27.15);
+  master.fromTo("#h4", { opacity: 0, x: 220 }, { opacity: 1, x: 0, duration: 0.65, ease: "power4.out" }, 27.25);
+  master.fromTo(["#k4a", "#k4b", "#k4c"], { opacity: 0, x: 180 }, { opacity: 1, x: 0, duration: 0.55, ease: "power4.out", stagger: 0.13 }, 27.55);
+  master.fromTo("#p4", { opacity: 0, x: 320 }, { opacity: 1, x: 0, duration: 0.7, ease: "power4.out" }, 27.75);
+  master.fromTo("#p4img", { scale: 1.04 }, { scale: 1.12, xPercent: -2, duration: 10.0, ease: "none", transformOrigin: "50% 8%" }, 27.05);
+  master.to("#s4", { x: -260, opacity: 0, duration: 0.55, ease: "power2.in" }, 36.55);
+
+  /* S4b — 37.10 → 44.02 (tính năng bổ sung; đợi l5 đọc xong) */
+  master.set("#s4b", { autoAlpha: 1 }, 37.1);
+  master.set("#s4", { autoAlpha: 0 }, 37.1);
+  master.fromTo("#e5", { opacity: 0, x: 120 }, { opacity: 1, x: 0, duration: 0.5, ease: "power4.out" }, 37.15);
+  master.fromTo("#h5", { opacity: 0, x: 220 }, { opacity: 1, x: 0, duration: 0.65, ease: "power4.out" }, 37.25);
+  master.fromTo(["#x1", "#x2", "#x3", "#x4"], { opacity: 0, x: 160 }, { opacity: 1, x: 0, duration: 0.6, ease: "power4.out", stagger: 0.28 }, 37.45);
+  master.to("#s4b", { x: -260, opacity: 0, duration: 0.55, ease: "power2.in" }, 43.47);
+
+  /* S5 — 44.02 → 55.15 (đỏ, SƠ CỨU SAI BƯỚC) */
+  master.set("#s5", { autoAlpha: 1 }, 44.02);
+  master.set("#s4b", { autoAlpha: 0 }, 44.02);
+  master.fromTo("#band5", { x: -260 }, { x: 0, duration: 1.1, ease: "power3.out" }, 44.07);
+  master.fromTo("#nox5", { opacity: 0, scale: 0.86, transformOrigin: "50% 50%" }, { opacity: 0.9, scale: 1, duration: 1.0, ease: "power2.out" }, 44.12);
+  master.fromTo("#big5a", { opacity: 0, x: 300 }, { opacity: 1, x: 0, duration: 0.7, ease: "power4.out" }, 44.22);
+  master.fromTo("#big5b", { opacity: 0, x: 300 }, { opacity: 1, x: 0, duration: 0.7, ease: "power4.out" }, 44.4);
+  master.fromTo("#rule5", { scaleX: 0 }, { scaleX: 1, duration: 0.6, ease: "power4.out" }, 44.92);
+  master.fromTo("#sub5", { opacity: 0, x: 160 }, { opacity: 1, x: 0, duration: 0.65, ease: "power3.out" }, 45.22);
+  master.fromTo("#fine5", { opacity: 0 }, { opacity: 1, duration: 0.5 }, 45.92);
+  master.to("#s5", { x: -260, opacity: 0, duration: 0.55, ease: "power2.in" }, 54.6);
+
+  /* S6 — 55.15 → 67.70 (đồng hồ; m7 sub6 + m9 đuôi sub6) */
+  master.set("#s6", { autoAlpha: 1 }, 55.15);
+  master.set("#s5", { autoAlpha: 0 }, 55.15);
+  master.fromTo("#t6", { opacity: 0, x: 120 }, { opacity: 1, x: 0, duration: 0.5, ease: "power4.out" }, 55.25);
+  master.fromTo("#h6a", { opacity: 0, x: 260 }, { opacity: 1, x: 0, duration: 0.6, ease: "power4.out" }, 55.3);
+  master.fromTo("#h6b", { opacity: 0, x: 260 }, { opacity: 1, x: 0, duration: 0.6, ease: "power4.out" }, 55.45);
+  master.fromTo("#sub6", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.5, ease: "power2.out" }, 55.7);
+  master.fromTo("#dial", { opacity: 0, scale: 0.94 }, { opacity: 1, scale: 1, duration: 0.6, ease: "power3.out" }, 55.5);
+  master.fromTo("#bar", { strokeDashoffset: 0 }, { strokeDashoffset: 1351, duration: 3.4, ease: "none" }, 55.65);
 
   const clock = { t: 900 };
   const timeEl = document.getElementById("time");
   const fmt = (s) => String(Math.floor(s / 60)).padStart(2, "0") + ":" + String(Math.floor(s % 60)).padStart(2, "0");
-  master.fromTo(clock, { t: 900 }, { t: 0, duration: 3.3, ease: "none", onUpdate() { timeEl.textContent = fmt(clock.t); } }, 7.9);
+  master.fromTo(clock, { t: 900 }, { t: 0, duration: 3.4, ease: "none", onUpdate() { timeEl.textContent = fmt(clock.t); } }, 55.65);
 
-  master.fromTo("#alert", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.4, ease: "power2.out" }, 11.1);
-  master.to("#bar", { stroke: "#c42b26", duration: 0.4 }, 11.1);
-  master.to("#s3", { x: -220, opacity: 0, duration: 0.5, ease: "power2.in" }, 11.1);
+  master.fromTo("#alert", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.4, ease: "power2.out" }, 58.45);
+  master.to("#bar", { stroke: "#c42b26", duration: 0.4 }, 58.45);
+  master.to("#s6", { x: -260, opacity: 0, duration: 0.55, ease: "power2.in" }, 67.15);
 
-  /* S4 — 11.6 → 15 */
-  master.set("#s4", { autoAlpha: 1 }, 11.6);
-  master.set("#s3", { autoAlpha: 0 }, 11.6);
-  master.fromTo("#mark4", { opacity: 0, scale: 0.94 }, { opacity: 1, scale: 1, duration: 0.7, ease: "power4.out" }, 11.65);
-  master.fromTo("#line4", { opacity: 0, y: 18 }, { opacity: 1, y: 0, duration: 0.55, ease: "power3.out" }, 12.05);
-  master.fromTo("#rule4", { scaleX: 0 }, { scaleX: 1, duration: 0.5, ease: "power3.out" }, 12.3);
-  master.fromTo(["#cta4", "#url4"], { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.5, stagger: 0.12, ease: "power2.out" }, 12.55);
+  /* S7 — 67.70 → 75.00 (finale đen) */
+  master.set("#s7", { autoAlpha: 1 }, 67.7);
+  master.set("#s6", { autoAlpha: 0 }, 67.7);
+  master.fromTo("#m7", { opacity: 0, scale: 0.94 }, { opacity: 1, scale: 1, duration: 0.7, ease: "power4.out" }, 67.8);
+  master.fromTo("#n7a", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.55, ease: "power3.out" }, 68.25);
+  master.fromTo("#n7b", { scaleX: 0 }, { scaleX: 1, duration: 0.5, ease: "power3.out" }, 68.5);
+  master.fromTo(["#n7c", "#n7d"], { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.5, stagger: 0.13, ease: "power2.out" }, 68.7);
 
   master.pause();
   window.__ready = true;

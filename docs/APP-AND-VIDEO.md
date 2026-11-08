@@ -166,10 +166,10 @@ cho ra đúng cùng kết quả (mọi thứ là hàm của thời gian).
 **8 cảnh** (bản 15/11: thêm cảnh tính năng bổ sung + mỗi lần chuyển cắt sớm 0,25s),
 tổng 32s, một hướng chuyển động duy nhất (trái →), cắt khi cả hai bên vẫn đang bay:
 
-> **Bản 06/11 —ném mở dài 53,4s** (frame 1602, file `poisonhelp-trailer-final.mp4`):
-> giữ nhịp cũ, kéo dài thời lượng từng cảnh để đọc đủ các tiêu đề chưa từng được voice.
-> Bảng mốc: S1 0–4,35 · S2 –8,55 · S3 –19,43 · S4 –23,23 · S4b –26,60 · S5 –36,94 · S6 –45,98 · S7 –53,4.
-> 12 voice (7 Kore + 1 Edge l5/l7/l8 + 4 Mỹ Duyên/VieNeu) — chi tiết ở B6.
+> **Bản 06/11 tối —ném mở dài 75,0s** (frame 2250, file `poisonhelp-trailer-final.mp4`):
+> giữ nhịp cũ, kéo dài từng cảnh ĐỦ đợi câu thoại cuối nói xong 0,55s mới cắt (sửa "đang nói mà chuyển cảnh").
+> Bảng mốc: S1 0–7,15 · S2 –15,74 · S3 –27,05 · S4 –37,10 · S4b –44,02 · S5 –55,15 · S6 –67,70 · S7 –75,00.
+> 16 voice (6 Kore natural + l3 nén 1,25× + 2 Edge l7/l8 + 8 Mỹ Duyên/VieNeu) — chi tiết ở B6.
 
 | Cảnh | Thời gian | Nội dung | Chuyển động chính |
 |---|---|---|---|
@@ -312,11 +312,223 @@ FF="C:/Users/gia bao/AppData/Local/hermes/tools/ffmpeg-9.0.1-win32-x64/bin/ffmpe
 
 Credit đầy đủ trong `media/promo/assets/CREDITS.md`.
 
-**Bổ sung 06/11 chiều — bản 53,4s:**
+**Bổ sung 06/11 chiều — bản 53,4s → tối cùng ngày lên 68,4s (audit tiếng nói):**
 - Thêm 4 giọng **Mỹ Duyên** (VieNeu-TTS v3 Turbo local, Offline, Apache-2.0, model ở
   `vendor/VieNeu-TTS-main`, cache HF tại `~/.cache/huggingface`) cho các dòng chưa từng được đọc:
-  `m3` (callout màn home tại 14,2s), `m6` (giải thích cảnh đỏ tại 30,6s),
-  `m7` (đồng hồ tại 41,2s), `m8` (CTA finale tại 48,3s). Xử lý trim rìa + atempo 1,1.
-- Timeline dựng lại (S2–S7 out time), render 1602 frame, `render.mjs DURATION=53.4`.
-- File: `poisonhelp-trailer-final.mp4` (dist + media), voice cả 11 câu.
+  `m3` (callout màn home tại 20,3s), `m6` (giải thích cảnh đỏ tại 42,0s),
+  `m7` (đồng hồ tại 52,6s), `m8` (CTA finale tại 63,2s). Xử lý trim rìa + atempo 1,1.
+**Audit đầy đủ 06/11 tối — 4 câu tiêu đề còn thiếu, thêm 4 giọng Mỹ Duyên nữa (tổng 16 voice):**
+- `m1` 2,45s @3,45s — S1 tail1 "Nhưng người nhà thường dành nó để lướt Google." (câu đắt của hook)
+- `m2` 2,86s @10,90s — S2 n2c "Hoạt động offline — mọi nguồn y tế đều ghi rõ." (44 chất/12 nhóm do l4 đọc ở S4)
+- `m4` 4,22s @29,40s — S4 k4b+k4c "Triệu chứng, sơ cứu, giải độc — mọi chất đều ghi nguồn y tế."
+- `m9` 2,82s @57,26s — S6 đuôi sub6 "Màn hình không tắt, đủ mười lăm phút mới dừng."
+- Bỏ qua có chủ đích: e1/kick1 (label, nội dung đã đọc ở m1/m2), `fine5` (l4+m2 đã đọc tương đương),
+  4 dòng `.cs` chi tiết card S4b (l5 đọc gộp 4 tiêu đề), URL finale.
+- Timeline dựng lại lần 3 ("cắt sau khi voice dứt 0,55s"), render 2250 frame, `render.mjs DURATION=75.0`, mix `mix75s.wav` (36 inputs).
+- File: `poisonhelp-trailer-final.mp4` (dist + media), 68,4s, mọi tiêu đề quan trọng đều có tiếng.
 - Old scheduled task phải REMOVE trước khi timeline đổi — regen Google l5/l7/l8 bây giờ chỉ cần thêm vào mix.
+
+---
+
+
+# PHẦN C — Video launch 97 giây (motion graphics, 08/11/2026)
+
+Bản dựng lại cho **app v1.5**: 13 cảnh, mỗi cảnh một tính năng thật (cứu hộ một chạm, phiếu ca
+mã QR, thời gian vàng) thay cho bản 90s cũ. Nguồn: `media/promo/launch.html`. Giọng:
+**Mỹ Duyên** (VieNeu local, 11 câu) + **Kore** (Gemini, hook + finale + disclaimer). Palette chỉ
+4 màu: `#ffffff` · `#fef9e2` · `#1b6c7b` · `#c52222` + chữ đen.
+
+| Thông số | Giá trị |
+|---|---|
+| File | `D:\Applications\task\dist\poisonhelp-launch-97s.mp4` (bản sao trong `media/`) |
+| Khung / fps | 1920×1080 · 30 fps · 2919 frame |
+| Thời lượng | **97,300 s** |
+| Dung lượng | ~5–6 MB (H.264 CRF 18, AAC 192k, `+faststart`) |
+| Âm thanh | 14 voice + BGM + SFX, `assets/mix-launch.wav` (44 input), loudnorm `I=-14:TP=-1.5:LRA=11` |
+
+**Sự thật được phép nói trên hình**: chỉ **147 chất**, luôn kèm "còn cập nhật / cập nhật qua mạng".
+Không ghi số bản, không "sắp ra mắt", không đếm số nhóm chất (nhóm còn tăng).
+
+**13 cảnh** (mốc cắt = câu thoại cuối dứt + ≥0,55s; voice vào sau cut 0,40s):
+
+| # | Thời gian | Nền | Nội dung | Voice |
+|---|---|---|---|---|
+| S1 | 0 – 4,00 | trắng | "Ba giây đầu tiên / **quyết định tất cả**." + vòng đếm 3→1 | k1 Kore @0,55 |
+| S2 | – 10,73 | `#fef9e2` | 3 vấn đề bị gạch đỏ + "Mỗi phút chờ đợi…" | v2 @4,40 |
+| S3 | – 18,16 | trắng | Logo + badge **ĐÃ PHÁT HÀNH · ANDROID** + đếm **147** / liên tục / 0đ | v3 @11,13 |
+| S4 | – 27,13 | `#fef9e2` | Lưới 6 lối vào, ô Gọi 115 đỏ + pulse | v4 @18,56 |
+| S5 | – 33,35 | trắng | Search gõ "cloramin" + 4 dòng kết quả có nguồn + 3 chip | v5 @27,53 |
+| S6 | – 40,82 | trắng | **Cứu hộ một chạm**: thẻ bản đồ + pin, 4 dòng GPS/SMS/đọc to/115 | v6 @33,75 |
+| S7 | – 47,97 | `#fef9e2` | 6 bước tick dần, progress 0/6→6/6 ("không gây nôn" chỉ là 1 dòng) | v7 @41,22 |
+| S8 | – 54,81 | trắng | Vòng 15:00→00:00 + chip đỏ "GỌI 115 NẾU KHÓ THỞ" | v8 @48,37 |
+| S9 | – 62,70 | `#fef9e2` | 2 thẻ ảnh → **phiếu ca có MÃ QR** ("bác sĩ quét, đọc offline") + chip SMS | v9 @55,21 |
+| S10 | – 70,16 | teal | "Offline hoàn toàn" + 0đ dữ liệu + 3 số chống độc | v10 @63,10 |
+| S11 | – 75,26 | trắng | Bong bóng Hỏi AI + thẻ **Kiến thức nền** + 3 ca trong lịch sử | v11 @70,56 |
+| S12 | – 81,66 | `#fef9e2` | **Thời gian vàng**: paracetamol 08:00→03:23, thanh giảm dần, nguồn NHSAAA | v12 @75,66 |
+| S13 | – 97,30 | trắng | Logo + "Sẵn sàng trước lúc cần." + **Tải APK · 59,6 MB** + Dùng thử trên web + URL + disclaimer | k12 @82,71 · k13 @89,63 |
+
+**Kỹ thuật**: mốc cảnh nằm trong object `CUT` ở đầu JS của `launch.html`, mọi tween dùng
+`L(scene, offset)` nên đổi nhịp chỉ sửa một chỗ. Chuyển cảnh bằng panel wipe `#wipe` trượt
+trái→phải 0,56s; chỉ có entry animation, không có exit tween; scene trước bị ẩn đúng lúc panel phủ
+kín. `#wipe` **không được** có `transform` trong CSS — GSAP `xPercent` sẽ cộng dồn và panel đứng
+che màn hình (lỗi đã gặp ở bản đầu).
+
+**Voice**: Mỹ Duyên sinh local rồi xử lý `silenceremove -42dB` + `atempo=1,13` + `apad 0,2` →
+`assets/voicemix-mg/`; Kore trim-only `-45dB`. Regenerate: `gen_mg_voice2.py` / `gen_mg_voice3.py`
+(uv run trong `vendor/VieNeu-TTS-main`, `PYTHONIOENCODING=utf-8`).
+
+```bash
+cd "/d/workspace Agent/poisonhelp/media/promo"
+node serve.mjs &
+PAGE=launch.html DURATION=97.3 OUT_DIR=frames-launch node render.mjs
+powershell -File mix_launch.ps1                   # → assets/mix-launch.wav (44 input)
+"$FF" -y -framerate 30 -i frames-launch/f%04d.png -i assets/mix-launch.wav \
+  -c:v libx264 -preset slow -crf 18 -pix_fmt yuv420p \
+  -af loudnorm=I=-14:TP=-1.5:LRA=11 -c:a aac -b:a 192k -movflags +faststart \
+  "D:/Applications/task/dist/poisonhelp-launch-97s.mp4"
+```
+
+Soi nhanh từng cảnh trước khi render dài: `TIMES="3,9.5,17,…" node preview.mjs` → `preview-mg/`.
+Bản 90s cũ (`poisonhelp-launch-90s.mp4`, 12 cảnh, số liệu v1.4) vẫn giữ trong `dist/` + `media/`
+làm lưu trữ, không dùng để phát hành nữa.
+
+# PHẦN D — Video launch v2 (one-motif, 08/11/2026)
+
+Bản **thay thế** cho PHẦN C: cùng 97,30s, cùng 14 voice, cùng mốc cắt — chỉ hình là mới, dựng theo
+hướng thiết kế **one-motif** (skill `design-taste-frontend`, seed **1263126278**, sheet lưu ở
+`media/promo/.taste-skill/direction.json`). Nguồn: `media/promo/launch-v2.html`.
+
+**Ý tưởng một câu**: lấy đúng **hình thoi cảnh báo GHS** trên nhãn hoá chất làm hình khối duy nhất
+của cả bộ — nó là iris chuyển cảnh, là mảng nền bị cắt, là khung số **147**, là con dấu trên phiếu ca,
+là dấu đầu dòng, là ô tick, và là tấm thiệp cuối. Không dùng hình khối thứ hai.
+
+| Thông số | Giá trị |
+|---|---|
+| File | `D:\Applications\task\dist\poisonhelp-launch-v2.mp4` (bản sao trong `media/`) |
+| Khung / fps | 1920×1080 · 30 fps · 2919 frame · 97,300 s |
+| Dựng | GSAP timeline `master`, `CUT` + `L(scene, offset)` giữ nguyên như v1 |
+| Chuyển cảnh | `trans(t, inCol, accent, mode)` — thoi GHS phóng 0,34s rồi tan 0,30s; 6 kiểu: `grow`, `spin` (xoay -55°→0), và 4 gốc góc màn hình `tl/tr/bl/br` (wipe chéo) |
+| Ảnh | **UI thật** crop từ `test/goldens/*.png` (780×1688) → `assets/ui/` |
+| Âm thanh | `assets/mix-launch-v2.wav`, 43 input, loudnorm `I=-14:TP=-2:LRA=11` |
+
+**13 cảnh** (mốc y hệt PHẦN C, nền đổi):
+
+| # | Thời gian | Nền | Nội dung mới |
+|---|---|---|---|
+| S1 | 0 – 4,00 | `#fef9e2` | Thoi đỏ khổng lồ cắt mép phải + 2 dòng hook trượt lên |
+| S2 | – 10,73 | trắng | 3 câu vấn đề, mỗi câu một thoi đỏ thay gạch chân |
+| S3 | – 18,16 | teal | **Icon app 142px** trên tên **"Sơ cứu ngộ độc"** 2 dòng, badge **ANDROID · WEB · iOS SẮP CÓ**, **thoi kem 660px** đếm 147 |
+| S4 | – 27,13 | trắng | **Ảnh home thật** (multiply) + 5 dòng tính năng, bỏ lưới 6 ô |
+| S5 | – 33,35 | `#fef9e2` | **Ảnh library thật** tràn mép phải + gõ "cloramin" + 3 dòng |
+| S6 | – 40,82 | đỏ full | Chỉ chữ: "Tay run. Mắt mờ. Vẫn cứu được." + thoi trắng viền |
+| S7 | – 47,97 | `#fef9e2` | **6 bước đúng như checklist Cloramin B trên web**, tick là thoi teal bật scale |
+| S8 | – 54,81 | `#1a1a1a` | **Ảnh đồng hồ thật** + cảnh báo 115 (bỏ vòng SVG tự vẽ) |
+| S9 | – 62,70 | trắng | Phiếu PDF, góc vát, **con dấu thoi đỏ** "MÃ QR" |
+| S10 | – 70,16 | `#fef9e2` | **"0đ" chi phí dữ liệu khi ngoại tuyến** + **4 số** chống độc (115 · Bạch Mai · Chợ Rẫy · TW Cần Thơ) |
+| S11 | – 75,26 | teal | Hỏi–đáp chữ lớn, không bong bóng chat |
+| S12 | – 81,66 | trắng | Thẻ vàng PARACETAMOL 08:00→04:00, góc vát, nguồn NHSAAA |
+| S13 | – 97,30 | teal | Thoi kem khổng lồ (cắt mép trên) + **icon 148px** + tên app; CTA = **poisonhelp-site.vercel.app**, dòng phụ "mở ngay trên trình duyệt · Android APK 60,0 MB · iOS đang phát triển" |
+
+**Bám sát web** (`poisonhelp-site.vercel.app`, bản 1.7) — nguồn của mọi con số và tên tính năng:
+147 chất · 15 phút rửa mắt · 0đ dữ liệu · paracetamol 8 giờ · 4 số chống độc · 6 bước checklist.
+Tên app trên hình và trong lời đọc là **"Sơ cứu ngộ độc"** (nhãn APK `android:label`), không dùng
+tên tiếng Anh. APK 60,0 MB lấy từ `build/app/outputs/flutter-apk/app-release.apk`.
+
+**Đa nền tảng, không phải "ra mắt Android"**: app chạy trên web + Android, iOS chưa phát hành. Vì vậy
+end card lấy **tên miền web làm CTA chính** (mở được trên mọi máy), APK chỉ là lựa chọn phụ; badge S3
+là **ANDROID · WEB · iOS SẮP CÓ**; voice `k12` đọc "Mở trên trình duyệt, hoặc cài trên điện thoại."
+Không cảnh nào nói "ra mắt", "đã phát hành".
+
+**Chuyển cảnh**: mỗi mốc cắt dùng một kiểu khác nhau — nguyên tắc là thoi bay vào với **màu nhấn**
+(đỏ/teal/kem/mực) tương phản nền đang chiếu, rồi **đổi sang đúng màu nền cảnh mới ngay tại mốc cắt**
+trước khi tan, nên mắt không thấy mảng nhạt nhoà nào. 4 mốc dùng gốc góc (`tl/tr/bl/br`) thành wipe
+chéo, 4 mốc `spin` (thoi xoay -55°→0 khi phóng), còn lại phóng từ tâm.
+
+**Đã bỏ so với v1** (vì không kiểm chứng được hoặc vướng luật nội dung): "117 test tự động"
+(web ghi 121, repo có 119 test case — không con số nào khớp nên bỏ hẳn), mọi con số nhóm chất, và
+mọi màn hình giả lập tự vẽ — chỗ nào có UI thật thì dùng UI thật.
+
+**Chữ trên hình**: S10 ghi **"Mất internet."** chứ không phải "Mất mạng." — "mất mạng" đứng một
+mình đọc thành mất mạng người; voice v10 đã sinh lại theo đúng câu này.
+
+**Cách đọc số 115**: mọi lồng tiếng đọc là **"một một năm"** (đúng cách người Việt đọc số cấp cứu),
+không đọc "một trăm mười lăm". Ba câu có số này — `v4`, `v6` (Mỹ Duyên) và `k13` (Kore) — đã sinh lại.
+`v4` bỏ chữ "một chạm" để câu vừa khung 8,97s (7,33s sau xử lý); `v6` 6,42s trong 7,47s; `k13` 6,34s
+trong 7,67s.
+
+**"Các bước sơ cứu", không phải "kịch bản"**: câu S6 đọc và dòng gạch đầu dòng trên hình đều dùng
+**"đọc to các bước sơ cứu"** — nói rõ app làm gì, thay cho từ "kịch bản" mơ hồ. `v6` đã sinh lại theo
+câu này.
+
+```bash
+cd "/d/workspace Agent/poisonhelp/media/promo"
+PAGE=launch-v2.html DURATION=97.30 OUT_DIR=frames-v2 node render.mjs
+powershell -File mix_v2.ps1                        # → assets/mix-launch-v2.wav (43 input)
+"$FF" -y -framerate 30 -i frames-v2/f%04d.png -i assets/mix-launch-v2.wav \
+  -c:v libx264 -preset slow -crf 18 -pix_fmt yuv420p \
+  -af loudnorm=I=-14:TP=-2:LRA=11 -c:a aac -b:a 192k -ar 48000 -movflags +faststart \
+  "D:/Applications/task/dist/poisonhelp-launch-v2.mp4"
+```
+
+**Bẫy đã gặp**: `clip-path` trên phần tử GSAP scale phải đặt trong CSS của chính nó, không đặt lên
+wrapper; `fromTo` cho iris cần `immediateRender:false` nếu không hình thoi hiện sẵn ở t=0; div iris
+phải ≥3200×3200 mới phủ kín khung 1920×1080 ở mọi scale. Gốc góc phải tính theo **toạ độ màn hình**
+(div iris đặt ở -640,-1060 nên góc màn hình = `20% 33.1%` … `80% 66.9%`), không phải `0%/100%` của div;
+scale phải 2,2 mới phủ kín khung lúc cắt.
+
+Bản 97s v1 (`poisonhelp-launch-97s.mp4`) vẫn giữ nguyên trong `dist/` + `media/` làm lưu trữ.
+
+# PHẦN E — Ảnh teaser đăng bài (08/11/2026)
+
+Một ảnh tĩnh **dọc 1080×1920**, không có link. Ý tưởng: biến chính **nhãn cảnh báo GHS** thành khung
+chứa bộ nhận diện app — nền teal phủ kín, một thoi GHS lớn (viền đỏ 3,4%, ruột kem) đặt trọn trong
+khung, bên trong là icon app (blend `multiply` để mất nền trắng), tên app và tagline.
+
+| Thông số | Giá trị |
+|---|---|
+| File | `D:\Applications\task\dist\poisonhelp-teaser-1080x1920.png` (bản sao trong `media/`) |
+| Khung | 1080×1920 · PNG 115 KB · nền `#1b6c7b` |
+| Nguồn | `media/promo/teaser.html` — chụp bằng `poster.mjs` (`PAGE`/`WIDTH`/`HEIGHT`/`OUT`) |
+
+**Bố cục** (lề 72px): eyebrow đỏ + `147 CHẤT ĐỘC · MỖI CHẤT CÓ NGUỒN` ở y=146 · hook "Ba giây / quyết
+định / tất cả." 120px ở y=322 · thoi GHS 936×936 ở (72, 760) · lockup trong thoi (icon 252, tên 74px,
+tagline 30px) · chân ảnh `Android · Web · iOS sắp có` 21px tracking .20em ở y=1792, ngoài thoi trên nền teal.
+
+**Vì sao lockup nằm gọn trong thoi**: chữ càng xuống gần đỉnh dưới thì bề ngang thoi càng hẹp — tên app
+74px cần ≥ 700px ngang nên phải đặt quanh tâm thoi (y ≈ 1268); đẩy xuống thấp hơn là chữ chạm viền đỏ.
+
+**Không có link**: không tên miền, không QR, không "tải tại đây".
+
+```bash
+PAGE=teaser.html HEIGHT=1920 OUT=teaser.png node poster.mjs
+```
+
+Bản 4:5 (1080×1350) và bản có thẻ ảnh chụp app đã bỏ — bị đánh giá là xấu; chỉ giữ bản dọc này.
+
+# PHẦN F — Ảnh demo sản phẩm (08/11/2026)
+
+Ảnh **giới thiệu sản phẩm** (khác teaser: teaser chỉ có hook, ảnh này liệt kê tính năng). Cùng khổ dọc
+1080×1920, nền teal đậm dần xuống đáy, chữ kem, hairline 15% kem, một máy thật bên phải.
+
+| Thông số | Giá trị |
+|---|---|
+| File | `D:\Applications\task\dist\poisonhelp-demo-1080x1920.png` (bản sao trong `media/`) · 371 KB |
+| Nguồn | `media/promo/demo.html` — chụp bằng `poster.mjs` |
+
+**Cấu trúc** (lề 72px): brand + `ANDROID · WEB` → eyebrow `ỨNG DỤNG DI ĐỘNG · NGOẠI TUYẾN` → hook 112px
+"Sơ cứu đúng, / ngay lúc cần." → sub 26px → hairline y=686 → danh sách 6 tính năng (cột trái 434px,
+6 hàng × 157px, số 01–06 kèm dòng mô tả) → máy 478px có viền máy `#0e3a43` + bo 58/47px (khung máy thật,
+không phải ảnh bo góc) → hairline y=1706 → chân `ANDROID · WEB · IOS SẮP CÓ`.
+
+**Nguồn ảnh máy**: `assets/ui/home.png` (crop từ `test/goldens/01-home.png`, đã bỏ thanh trạng thái vì
+golden bị tofu ở dải đó). Các golden khác (`05-session`, `07-chat`…) còn tofu ở nút nên chưa dùng được.
+
+**Nội dung 6 tính năng** lấy từ web v1.7: gọi 115 một chạm · 147 chất có nguồn (CDC, US HHS, giáo trình
+độc chất học) · 6 bước sơ cứu đọc to · đếm giờ rửa mắt 15 phút · phiếu PDF · ngoại tuyến 0đ dữ liệu.
+
+```bash
+PAGE=demo.html HEIGHT=1920 OUT=demo.png node poster.mjs
+```
+
+**Không có link / QR** — cùng quy ước với teaser.
+

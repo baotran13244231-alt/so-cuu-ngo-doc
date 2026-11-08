@@ -5,8 +5,9 @@ const require = createRequire(import.meta.url);
 const { chromium } = require("playwright-core");
 
 const FPS = 30;
-const DURATION = 15;
-const OUT_DIR = "frames";
+const DURATION = parseFloat(process.env.DURATION || "75.0");
+const OUT_DIR = process.env.OUT_DIR || "frames";
+const PAGE = process.env.PAGE || "standalone.html";
 
 const browser = await chromium.launch({
   executablePath: process.env.SCROLLCRAFT_CHROME,
@@ -14,7 +15,7 @@ const browser = await chromium.launch({
 });
 const page = await browser.newPage({ viewport: { width: 1920, height: 1080 }, deviceScaleFactor: 1 });
 page.on("pageerror", (e) => console.error("PAGEERROR", e.message));
-await page.goto(`http://127.0.0.1:4530/standalone.html?v=${Date.now()}`, { waitUntil: "load" });
+await page.goto(`http://127.0.0.1:4530/${PAGE}?v=${Date.now()}`, { waitUntil: "load" });
 await page.waitForFunction(() => window.__ready === true, { timeout: 30000 });
 await page.evaluate(() => document.fonts.ready);
 await page.waitForTimeout(600);
