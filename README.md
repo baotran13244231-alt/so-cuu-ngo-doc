@@ -1,6 +1,6 @@
-# PoisonHelp — Sơ cứu ngộ độc cấp tính
+# Sơ cứu ngộ độc
 
-Ứng dụng di động (Android + iOS) hỗ trợ xử lý ngộ độc: **một chạm gọi 115**, tra cứu sơ cứu theo chất độc, khai triệu chứng để khoanh vùng chất độc (chạy hoàn toàn offline), tra cứu wiki độc học, và hỏi đáp thêm với trợ lý AI khi có mạng.
+Ứng dụng di động (Android + iOS + web) hỗ trợ xử lý ngộ độc: **một chạm gọi 115**, tra cứu sơ cứu theo chất độc (**147 chất / 9 nhóm**, mỗi chất có nguồn y văn), khai triệu chứng để xếp hạng chẩn đoán phân biệt (chạy hoàn toàn offline), tra cứu wiki độc học, và hỏi đáp thêm với trợ lý AI khi có mạng.
 
 **Tính năng an toàn (đợt 2):**
 
@@ -153,7 +153,7 @@ Gemini REST đã kiểm CORS: `Access-Control-Allow-Origin` trả đúng origin 
 ## Kiểm thử
 
 ```bash
-flutter test                                        # 38 test offline
+flutter test                                        # 125 pass / 2 skip (offline)
 # test gọi API thật (cần mạng + key):
 flutter test test/gemini_live_test.dart --run-skipped --dart-define=GEMINI_API_KEY=<key>
 ```
