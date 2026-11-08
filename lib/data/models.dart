@@ -122,9 +122,23 @@ class TriageAnswer {
 class TriageResult {
   final List<Toxin> candidates;
   final List<double> scores;
+
+  /// Số triệu chứng trong wiki của chất đó khớp với câu trả lời "có".
+  /// Đây là **bằng chứng đếm được** — hiển thị cho người dùng thay cho "xác suất".
+  final List<int> hits;
+
+  /// Tổng số dấu hiệu người dùng đã khai "có" (mẫu số của [hits]).
+  final int answeredCount;
+
   final bool needsEmergency;
 
-  const TriageResult(this.candidates, this.scores, this.needsEmergency);
+  const TriageResult(
+    this.candidates,
+    this.scores,
+    this.needsEmergency, {
+    this.hits = const [],
+    this.answeredCount = 0,
+  });
 }
 
 /// Một ca phơi nhiễm đã ghi lại trong lịch sử máy (M6).

@@ -193,6 +193,50 @@ void main() {
     });
   });
 
+  group('bằng chứng khớp (không phải xác suất)', () {
+    test('hits ≤ số dấu hiệu đã khai, và sắp khớp với thứ tự ứng viên', () {
+      final engine = TriageEngine([
+        _t('a', ['nôn', 'tiêu chảy'], ['vàng da']),
+        _t('b', ['nôn'], []),
+        _t('c', ['chóng mặt'], []),
+      ]);
+      final r = engine.run([
+        TriageAnswer('nôn', true),
+        TriageAnswer('tiêu_chảy', true),
+        TriageAnswer('chóng_mặt', false),
+      ]);
+      expect(r.answeredCount, 2);
+      expect(r.hits.length, r.candidates.length);
+      for (var i = 0; i < r.hits.length; i++) {
+        expect(r.hits[i], lessThanOrEqualTo(r.answeredCount));
+        expect(r.hits[i], greaterThan(0));
+      }
+      // hits phải gắn đúng chất: a khớp 2 dấu hiệu, b khớp 1.
+      final byId = {
+        for (var i = 0; i < r.candidates.length; i++) r.candidates[i].id: r.hits[i]
+      };
+      expect(byId['a'], 2);
+      expect(byId['b'], 1);
+    });
+
+    test('điểm nội bộ có thể > 1 nhưng giao diện không in ra %', () {
+      // 6 triệu chứng nặng khớp, mẫu số chặn ở 5 → điểm 2.4. Chỉ dùng để xếp hạng.
+      final t = _t('x', [], [
+        'nôn', 'khó thở', 'chóng mặt', 'tiêu chảy', 'lú lẫn', 'vàng da',
+      ]);
+      final r = TriageEngine([t]).run([
+        TriageAnswer('nôn', true),
+        TriageAnswer('khó_thở', true),
+        TriageAnswer('chóng_mặt', true),
+        TriageAnswer('tiêu_chảy', true),
+        TriageAnswer('lú_lẫn', true),
+        TriageAnswer('vàng_da', true),
+      ]);
+      expect(r.scores.first, greaterThan(1.0));
+      expect(r.hits.first, 6);
+    });
+  });
+
   testWidgets('wizard: nôn + vàng da → Paracetamol đứng đầu + banner 115',
       (tester) async {
     final repo = _FakeRepo([

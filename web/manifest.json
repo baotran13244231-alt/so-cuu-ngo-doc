@@ -1,11 +1,11 @@
 {
-    "name": "poison_help",
-    "short_name": "poison_help",
+    "name": "Sơ cứu ngộ độc",
+    "short_name": "Sơ cứu",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
     "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "description": "Sơ cứu ngộ độc chạy offline: gọi 115 một chạm, tra 147 chất độc, khai triệu chứng, đồng hồ rửa mắt 15 phút.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [

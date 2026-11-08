@@ -15,6 +15,7 @@ import 'package:poison_help/ui/home_screen.dart';
 import 'package:poison_help/ui/library_detail_screen.dart';
 import 'package:poison_help/ui/library_screen.dart';
 import 'package:poison_help/ui/theme.dart';
+import 'package:poison_help/ui/triage_result_screen.dart';
 import 'package:provider/provider.dart';
 
 /// Chụp màn hình thật của app để dùng cho trang giới thiệu (landing page).
@@ -108,5 +109,37 @@ void main() {
   testWidgets('session', (t) => shoot(t, FirstAidSessionScreen(toxin: _toxin), '05-session'));
   testWidgets('countdown', (t) => shoot(t, const CountdownScreen(label: 'Rửa mắt bằng nước sạch', duration: Duration(minutes: 15)), '06-countdown'));
   testWidgets('chat', (t) => shoot(t, const ChatScreen(), '07-chat'));
+  testWidgets('triage-result', (t) {
+    const a = Toxin(
+      id: 'methanol', name: 'Methanol', category: 'Dung môi công nghiệp',
+      aliases: [], description: 'Cồn công nghiệp, nhiên liệu, dung môi.',
+      routes: [RouteType.anuong, RouteType.hohap],
+      earlySymptoms: ['Nhức đầu', 'Chóng mặt', 'Buồn nôn'],
+      severeSymptoms: ['Mờ mắt', 'Toan chuyển hoá', 'Hôn mê'],
+      firstAid: ['Gọi 115 ngay'], avoid: ['Không gây nôn'],
+      antidote: 'Fomepizole hoặc ethanol', source: 'StatPearls',
+      severity: Severity.nguyhip,
+    );
+    const b = Toxin(
+      id: 'cloramin-b', name: 'Cloramin B', category: 'Chất tẩy gia dụng',
+      aliases: [], description: 'Bột tẩy trắng.', routes: [RouteType.hohap],
+      earlySymptoms: ['Đau họng', 'Ho'], severeSymptoms: ['Khó thở'],
+      firstAid: ['Ra nơi thoáng'], avoid: [], antidote: 'Không có',
+      source: 'Bộ Y tế', severity: Severity.nang,
+    );
+    const c = Toxin(
+      id: 'ruou', name: 'Ethanol (rượu)', category: 'Đồ uống',
+      aliases: [], description: 'Rượu.', routes: [RouteType.anuong],
+      earlySymptoms: ['Buồn nôn', 'Chóng mặt'], severeSymptoms: [],
+      firstAid: ['Theo dõi'], avoid: [], antidote: 'Không có',
+      source: 'WHO', severity: Severity.nhe,
+    );
+    const result = TriageResult(
+      [a, b, c], [2.4, 1.2, 0.6], true,
+      hits: [8, 4, 2], answeredCount: 12,
+    );
+    return shoot(t, const TriageResultScreen(result: result), '09-triage-result');
+  });
+
   testWidgets('detail', (t) => shoot(t, LibraryDetailScreen(toxin: _toxin), '08-detail'));
 }

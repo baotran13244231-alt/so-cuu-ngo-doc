@@ -42,7 +42,7 @@ class TriageEngine {
     final no = answers.where((a) => !a.yes).map((a) => a.symptomId).toList();
     final severeAll = toxins.expand((t) => t.severeSymptoms).toList();
 
-    final scored = <MapEntry<Toxin, double>>[];
+    final scored = <(double, int, Toxin)>[];
     for (final t in toxins) {
       final earlyHits = t.earlySymptoms.where((s) => _hit(s, yes)).length;
       final severeHits = t.severeSymptoms.where((s) => _hit(s, yes)).length;
@@ -53,15 +53,21 @@ class TriageEngine {
       final score = denomCapped == 0
           ? 0.0
           : (earlyHits + 2.0 * severeHits - 0.5 * contradicts) / denomCapped;
-      if (score > 0) scored.add(MapEntry(t, score));
+      if (score > 0) scored.add((score, earlyHits + severeHits, t));
     }
 
-    scored.sort((a, b) => b.value.compareTo(a.value));
+    // Sắp theo điểm rồi theo số dấu hiệu khớp — điểm và hits không bị lệch thứ tự.
+    scored.sort((a, b) {
+      final byScore = b.$1.compareTo(a.$1);
+      return byScore != 0 ? byScore : b.$2.compareTo(a.$2);
+    });
 
     return TriageResult(
-      List<Toxin>.unmodifiable(scored.map((e) => e.key)),
-      List<double>.unmodifiable(scored.map((e) => e.value)),
+      List<Toxin>.unmodifiable(scored.map((e) => e.$3)),
+      List<double>.unmodifiable(scored.map((e) => e.$1)),
       severeAll.any((s) => _hit(s, yes)),
+      hits: List<int>.unmodifiable(scored.map((e) => e.$2)),
+      answeredCount: yes.length,
     );
   }
 

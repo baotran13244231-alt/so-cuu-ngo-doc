@@ -145,6 +145,16 @@ class _TriageResultScreenState extends State<TriageResultScreen> {
                   ? 'Chưa khớp chất độc nào'
                   : 'Chất nghi ngờ nhiều khả năng nhất',
             ),
+            if (r.candidates.isNotEmpty)
+              Padding(
+                padding: const EdgeInsets.fromLTRB(
+                    AppSpace.screen, 0, AppSpace.screen, 10),
+                child: Text(
+                  'Xếp theo số dấu hiệu khớp với ${r.answeredCount} dấu hiệu bạn đã khai '
+                  '— đây là mức khớp, không phải xác suất chẩn đoán.',
+                  style: AppText.small,
+                ),
+              ),
             Padding(
               padding: const EdgeInsets.symmetric(horizontal: AppSpace.screen),
               child: Column(
@@ -153,7 +163,12 @@ class _TriageResultScreenState extends State<TriageResultScreen> {
                     _emptyCard()
                   else
                     for (var i = 0; i < r.candidates.length; i++) ...[
-                      _candidateCard(r.candidates[i], r.scores[i]),
+                      _candidateCard(
+                        r.candidates[i],
+                        r.scores[i],
+                        i < r.hits.length ? r.hits[i] : 0,
+                        r.scores.isEmpty ? 1 : r.scores.first,
+                      ),
                       const SizedBox(height: AppSpace.gap),
                     ],
                   const SizedBox(height: 4),
@@ -267,8 +282,10 @@ class _TriageResultScreenState extends State<TriageResultScreen> {
     );
   }
 
-  Widget _candidateCard(Toxin t, double score) {
-    final percent = (score * 100).round().clamp(0, 100);
+  Widget _candidateCard(Toxin t, double score, int hits, double topScore) {
+    // Thanh tiến trình là **tương quan với chất đứng đầu**, không phải % tuyệt đối:
+    // điểm nội bộ có thể vượt 1.0 nên nếu in ra % sẽ thành "100%" cho hàng chục chất.
+    final ratio = topScore <= 0 ? 0.0 : (score / topScore).clamp(0.0, 1.0);
     final tone = _severityColor(t.severity);
 
     return Container(
@@ -293,14 +310,20 @@ class _TriageResultScreenState extends State<TriageResultScreen> {
                 ),
               ),
               const SizedBox(width: 8),
-              Text(
-                '$percent%',
-                style: TextStyle(
-                  fontSize: 20,
-                  fontWeight: FontWeight.w700,
-                  color: tone,
-                  height: 1.2,
-                ),
+              Column(
+                crossAxisAlignment: CrossAxisAlignment.end,
+                children: [
+                  Text(
+                    '$hits',
+                    style: TextStyle(
+                      fontSize: 20,
+                      fontWeight: FontWeight.w700,
+                      color: tone,
+                      height: 1.1,
+                    ),
+                  ),
+                  Text('dấu hiệu khớp', style: AppText.small),
+                ],
               ),
             ],
           ),
@@ -308,7 +331,7 @@ class _TriageResultScreenState extends State<TriageResultScreen> {
           ClipRRect(
             borderRadius: BorderRadius.circular(AppRadius.pill),
             child: LinearProgressIndicator(
-              value: percent / 100,
+              value: ratio,
               minHeight: 6,
               backgroundColor: AppColors.neutral,
               valueColor: AlwaysStoppedAnimation<Color>(tone),
