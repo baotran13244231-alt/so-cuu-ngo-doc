@@ -10,7 +10,8 @@
         "Mắt",
         "Hô hấp"
       ],
-      "mapsTo": []
+      "mapsTo": [],
+      "group": "general"
     },
     {
       "id": "vomiting",
@@ -19,7 +20,8 @@
       "mapsTo": [
         "nôn",
         "buồn nôn"
-      ]
+      ],
+      "group": "general"
     },
     {
       "id": "breath",
@@ -27,8 +29,14 @@
       "type": "yesno",
       "mapsTo": [
         "khó thở",
-        "ho"
-      ]
+        "ho",
+        "suy hô hấp",
+        "ngừng thở",
+        "thở nhanh",
+        "phù phổi",
+        "tím tái"
+      ],
+      "group": "general"
     },
     {
       "id": "burn",
@@ -37,7 +45,8 @@
       "mapsTo": [
         "bỏng rát miệng",
         "sặc"
-      ]
+      ],
+      "group": "general"
     },
     {
       "id": "eyes",
@@ -45,7 +54,8 @@
       "type": "yesno",
       "mapsTo": [
         "chảy nước mắt"
-      ]
+      ],
+      "group": "general"
     },
     {
       "id": "sweat",
@@ -53,8 +63,10 @@
       "type": "yesno",
       "mapsTo": [
         "đổ mồ hôi",
-        "mệt mỏi"
-      ]
+        "mệt mỏi",
+        "vã mồ hôi"
+      ],
+      "group": "general"
     },
     {
       "id": "jaundice",
@@ -62,15 +74,19 @@
       "type": "yesno",
       "mapsTo": [
         "vàng da"
-      ]
+      ],
+      "group": "general"
     },
     {
       "id": "drowsy",
       "text": "Có ngủ lịm hoặc hôn mê không?",
       "type": "yesno",
       "mapsTo": [
-        "hôn mê"
-      ]
+        "hôn mê",
+        "buồn ngủ",
+        "rối loạn tri giác"
+      ],
+      "group": "general"
     },
     {
       "id": "abd_pain",
@@ -80,7 +96,8 @@
         "đau bụng",
         "đau bụng dữ dội",
         "đau bụng quặn"
-      ]
+      ],
+      "group": "general"
     },
     {
       "id": "seizure",
@@ -90,7 +107,8 @@
         "co giật",
         "co giật từng cơn tái diễn",
         "giật bó cơ"
-      ]
+      ],
+      "group": "general"
     },
     {
       "id": "numb",
@@ -102,7 +120,8 @@
         "tê đầu chi",
         "tê bì",
         "tê ran ở miệng"
-      ]
+      ],
+      "group": "general"
     },
     {
       "id": "dizzy",
@@ -110,8 +129,12 @@
       "type": "yesno",
       "mapsTo": [
         "chóng mặt",
-        "choáng"
-      ]
+        "choáng",
+        "nhức đầu",
+        "đau đầu",
+        "nhìn mờ"
+      ],
+      "group": "general"
     },
     {
       "id": "hypotension",
@@ -119,8 +142,11 @@
       "type": "yesno",
       "mapsTo": [
         "ngất",
-        "tụt huyết áp"
-      ]
+        "tụt huyết áp",
+        "sốc",
+        "ngừng tim"
+      ],
+      "group": "general"
     },
     {
       "id": "confusion",
@@ -129,8 +155,11 @@
       "mapsTo": [
         "lú lẫn",
         "kích động",
-        "rối loạn ý thức"
-      ]
+        "rối loạn ý thức",
+        "ảo giác",
+        "nói nhếu"
+      ],
+      "group": "general"
     },
     {
       "id": "diarrhea",
@@ -139,7 +168,8 @@
       "mapsTo": [
         "tiêu chảy",
         "tiêu chảy nhiều"
-      ]
+      ],
+      "group": "general"
     },
     {
       "id": "secretions",
@@ -148,6 +178,108 @@
       "mapsTo": [
         "chảy nước bọt",
         "tăng tiết nước bọt"
+      ],
+      "group": "general"
+    },
+    {
+      "id": "pupil_small",
+      "text": "Đồng tử có co nhỏ như đầu đinh ghim không?",
+      "mapsTo": [
+        "đồng tử co nhỏ",
+        "co đồng tử"
+      ],
+      "type": "yesno",
+      "group": "specific"
+    },
+    {
+      "id": "bleeding",
+      "text": "Có chảy máu khó cầm, chảy máu cam hoặc bầm tím bất thường không?",
+      "mapsTo": [
+        "chảy máu khó cầm",
+        "chảy máu cam",
+        "bầm tím",
+        "máu không đông",
+        "xuất huyết tự nhiên",
+        "xuất huyết tiêu hóa"
+      ],
+      "type": "yesno",
+      "group": "specific"
+    },
+    {
+      "id": "weak_paralysis",
+      "text": "Có yếu cơ, liệt hoặc không cử động được không?",
+      "mapsTo": [
+        "yếu cơ",
+        "liệt cơ",
+        "liệt mềm",
+        "liệt cơ hô hấp"
+      ],
+      "type": "yesno",
+      "group": "specific"
+    },
+    {
+      "id": "slow_pulse",
+      "text": "Mạch có chậm dưới 50 lần mỗi phút không?",
+      "mapsTo": [
+        "nhịp tim chậm",
+        "mạch chậm",
+        "block nhĩ thất"
+      ],
+      "type": "yesno",
+      "group": "specific"
+    },
+    {
+      "id": "kidney",
+      "text": "Có đau thắt lưng, tiểu ít hoặc nước tiểu đỏ không?",
+      "mapsTo": [
+        "tiểu ít",
+        "vô niệu",
+        "tiểu ra máu",
+        "suy thận",
+        "đau thắt lưng"
+      ],
+      "type": "yesno",
+      "group": "specific"
+    },
+    {
+      "id": "airway_irritation",
+      "text": "Có rát mũi, rát họng hoặc ho co thắt sau khi hít phải khí hay hơi không?",
+      "mapsTo": [
+        "rát họng",
+        "kích thích mũi",
+        "co thắt phế quản",
+        "rát mắt",
+        "khàn tiếng"
+      ],
+      "type": "yesno",
+      "group": "specific"
+    },
+    {
+      "id": "metallic_taste",
+      "text": "Có vị kim loại trong miệng hoặc ù tai không?",
+      "mapsTo": [
+        "vị kim loại",
+        "ù tai"
+      ],
+      "type": "yesno",
+      "group": "specific"
+    },
+    {
+      "id": "temperature_reversal",
+      "text": "Nước lạnh thấy nóng, đồ nóng lại thấy lạnh?",
+      "mapsTo": [
+        "đảo ngược cảm giác"
+      ],
+      "type": "yesno",
+      "group": "specific"
+    },
+    {
+      "id": "arrhythmia",
+      "text": "Tim có đập không đều hoặc loạn nhịp không?",
+      "type": "yesno",
+      "group": "specific",
+      "mapsTo": [
+        "rối loạn nhịp tim"
       ]
     }
   ]

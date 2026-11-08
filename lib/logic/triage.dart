@@ -12,6 +12,9 @@ class TriageEngine {
 
   const TriageEngine(this.toxins);
 
+  /// Trần mẫu số khi chấm điểm — xem giải thích ở [run].
+  static const int _denomCap = 5;
+
   /// Chấm điểm overlap:
   /// - triệu chứng **sớm** khớp và được trả lời "có"  → +1
   /// - triệu chứng **nặng** khớp và được trả lời "có"  → +2 (nguy hiểm hơn)
@@ -19,10 +22,14 @@ class TriageEngine {
   ///
   /// So khớp theo **cụm từ** chứ không phải chuỗi tuyệt đối: câu trả lời
   /// "co giật" khớp với wiki ghi "co giật từng cơn tái diễn". Nhờ vậy wiki
-  /// mô tả chi tiết (258 cách viết khác nhau) vẫn dùng được với 16 câu hỏi.
+  /// mô tả chi tiết (258 cách viết khác nhau) vẫn dùng được với bộ câu hỏi.
   ///
-  /// Điểm chia cho `early.length + severe.length` để chất có ít triệu chứng
-  /// không bị xếp sau chất liệt kê dài dòng. Chỉ giữ chất có điểm > 0.
+  /// Điểm chia cho `min(early.length + severe.length, _denomCap)` để chất có ít
+  /// triệu chứng không bị xếp sau chất liệt kê dài dòng. **Chặn trần mẫu số**
+  /// (đo trên 6 ca mẫu: tổng hạng chất đúng 89 → 53) vì chất được mô tả 17
+  /// triệu chứng sẽ vĩnh viễn thua chất chỉ ghi 5 triệu chứng nếu chia hết —
+  /// trong khi việc wiki ghi *thêm* triệu chứng hiếm không làm chất đó kém
+  /// khớp hơn. Chỉ giữ chất có điểm > 0.
   ///
   /// Chỉ trừ điểm cho triệu chứng **sớm** bị trả lời "không": trả lời "không
   /// có vàng da" không loại paracetamol ngay, vì triệu chứng nặng có thể
@@ -42,9 +49,10 @@ class TriageEngine {
       if (earlyHits == 0 && severeHits == 0) continue;
       final contradicts = t.earlySymptoms.where((s) => _hit(s, no)).length;
       final denom = t.earlySymptoms.length + t.severeSymptoms.length;
-      final score = denom == 0
+      final denomCapped = denom < _denomCap ? denom : _denomCap;
+      final score = denomCapped == 0
           ? 0.0
-          : (earlyHits + 2.0 * severeHits - 0.5 * contradicts) / denom;
+          : (earlyHits + 2.0 * severeHits - 0.5 * contradicts) / denomCapped;
       if (score > 0) scored.add(MapEntry(t, score));
     }
 
@@ -71,8 +79,59 @@ class TriageEngine {
     return false;
   }
 
-  Set<String> _tokens(String s) =>
-      slugify(s).split('_').where((w) => w.isNotEmpty).toSet();
+  /// Chọn các câu hỏi **đặc thù** đáng hỏi thêm, dựa trên danh sách chất đang
+  /// nghi ngờ (kết quả sau các câu chung).
+  ///
+  /// Một câu được chọn khi có ít nhất một chất trong [candidates] mang triệu
+  /// chứng mà câu đó hỏi. Thứ tự ưu tiên: **câu khớp càng ít chất càng được
+  /// hỏi trước** — câu càng "hẹp" thì khả năng phân biệt càng cao
+  /// (vd "đồng tử co nhỏ" chỉ gặp ở nhóm phospho hữu cơ / chất độc thần kinh).
+  ///
+  /// Trả về tối đa [max] câu; danh sách rỗng nghĩa là không cần hỏi thêm.
+  List<TriageQuestion> relevantSpecific(
+    List<Toxin> candidates,
+    List<TriageQuestion> specific, {
+    int max = 6,
+  }) {
+    if (candidates.isEmpty || specific.isEmpty) return const [];
+    final scored = <MapEntry<TriageQuestion, int>>[];
+    for (final q in specific) {
+      if (q.mapsTo.isEmpty) continue;
+      var inCandidates = 0;
+      for (final t in candidates) {
+        if (_toxinHasSignal(t, q.mapsTo)) inCandidates++;
+      }
+      if (inCandidates == 0) continue;
+      scored.add(MapEntry(q, inCandidates));
+    }
+    scored.sort((a, b) => a.value.compareTo(b.value)); // hẹp trước
+    return List<TriageQuestion>.unmodifiable(
+      scored.take(max).map((e) => e.key),
+    );
+  }
+
+  bool _toxinHasSignal(Toxin t, List<String> mapped) {
+    if (mapped.isEmpty) return false;
+    for (final s in t.earlySymptoms) {
+      if (_hit(s, mapped)) return true;
+    }
+    for (final s in t.severeSymptoms) {
+      if (_hit(s, mapped)) return true;
+    }
+    return false;
+  }
+
+  /// Tách cụm từ thành tập từ, **bỏ qua dấu câu và ngoặc**.
+  ///
+  /// Bản cũ chỉ đổi khoảng trắng thành `_` nên wiki ghi
+  /// `co đồng tử (đồng tử co nhỏ)` sẽ sinh token `(đồng` và `nhỏ)` — câu hỏi
+  /// "đồng tử co nhỏ" không khớp được. Tách theo mọi ký tự không phải chữ/số
+  /// giúp `co đồng tử (đồng tử co nhỏ)` ⊇ `{đồng, tử, co, nhỏ}`.
+  Set<String> _tokens(String s) => s
+      .toLowerCase()
+      .split(RegExp(r'[^\p{L}\p{N}]+', unicode: true))
+      .where((w) => w.isNotEmpty)
+      .toSet();
 }
 
 /// Slug triệu chứng: viết thường, gộp khoảng trắng thành `_`.
@@ -93,15 +152,22 @@ class TriageQuestion {
   /// Slug triệu chứng mà câu trả lời "có" sẽ gán.
   final List<String> mapsTo;
 
+  /// `general` = hỏi cho mọi ca; `specific` = câu đặc thù, chỉ hỏi khi các
+  /// chất đang nghi ngờ thật sự có dấu hiệu đó (xem
+  /// [TriageEngine.relevantSpecific]) để không kéo dài flow khẩn cấp.
+  final String group;
+
   const TriageQuestion({
     required this.id,
     required this.text,
     required this.type,
     this.options = const [],
     this.mapsTo = const [],
+    this.group = 'general',
   });
 
   bool get isChoice => type == 'choice';
+  bool get isSpecific => group == 'specific';
 }
 
 /// Đọc danh sách câu hỏi từ chuỗi JSON (thuần Dart, dễ test).
@@ -130,6 +196,7 @@ List<TriageQuestion> parseTriageQuestions(String jsonText) {
       type: raw['type'] == 'choice' ? 'choice' : 'yesno',
       options: (raw['options'] as List? ?? const []).whereType<String>().toList(),
       mapsTo: List<String>.unmodifiable(mapsTo),
+      group: raw['group'] == 'specific' ? 'specific' : 'general',
     ));
   }
   if (out.isEmpty) {

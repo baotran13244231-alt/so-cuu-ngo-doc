@@ -27,7 +27,16 @@ class _TriageWizardScreenState extends State<TriageWizardScreen> {
   final Map<String, bool> _yesNo = {};
   final Map<String, String> _choices = {};
 
+  /// Câu hỏi chung — hỏi cho mọi ca.
   List<TriageQuestion> _questions = const [];
+
+  /// Toàn bộ câu đặc thù đọc từ JSON; chỉ một phần được chọn để hỏi ở bước 2.
+  List<TriageQuestion> _allSpecific = const [];
+
+  /// Câu đặc thù thực sự được hỏi ở bước 2 (do [TriageEngine.relevantSpecific] chọn).
+  List<TriageQuestion> _specific = const [];
+
+  bool _stage2 = false;
   int _index = 0;
   bool _loading = true;
   bool _usedFallback = false;
@@ -67,7 +76,8 @@ class _TriageWizardScreenState extends State<TriageWizardScreen> {
 
     if (!mounted) return;
     setState(() {
-      _questions = questions;
+      _questions = questions.where((q) => !q.isSpecific).toList();
+      _allSpecific = questions.where((q) => q.isSpecific).toList();
       _loading = false;
     });
   }
@@ -81,15 +91,36 @@ class _TriageWizardScreenState extends State<TriageWizardScreen> {
     }
   }
 
-  TriageQuestion get _current => _questions[_index];
-  bool get _isLast => _index == _questions.length - 1;
+  List<TriageQuestion> get _active => _stage2 ? _specific : _questions;
+  TriageQuestion get _current => _active[_index];
+  bool get _isLast => _index == _active.length - 1;
 
   void _advance() {
-    if (_isLast) {
-      _finish();
-    } else {
+    if (!_isLast) {
       setState(() => _index++);
+    } else if (!_stage2) {
+      _enterStage2();
+    } else {
+      _finish();
     }
+  }
+
+  /// Chuyển sang bước 2: chỉ hỏi những dấu hiệu **có thể xuất hiện** ở các chất
+  /// đang nghi ngờ, câu càng hẹp càng hỏi trước. Không có câu nào phù hợp →
+  /// trả kết quả luôn (không kéo dài flow khẩn cấp).
+  void _enterStage2() {
+    final engine = TriageEngine(_repo.all);
+    final provisional = engine.run(_collectAnswers(_questions));
+    final picks = engine.relevantSpecific(provisional.candidates, _allSpecific);
+    if (picks.isEmpty) {
+      _finish();
+      return;
+    }
+    setState(() {
+      _specific = picks;
+      _stage2 = true;
+      _index = 0;
+    });
   }
 
   void _answerYesNo(TriageQuestion q, bool yes) {
@@ -98,24 +129,39 @@ class _TriageWizardScreenState extends State<TriageWizardScreen> {
   }
 
   void _back() {
-    if (_index == 0) {
-      Navigator.of(context).maybePop();
-    } else {
+    if (_index > 0) {
       setState(() => _index--);
+    } else if (_stage2) {
+      // Về lại câu chung cuối cùng thay vì thoát màn hình.
+      setState(() {
+        _stage2 = false;
+        _index = _questions.length - 1;
+      });
+    } else {
+      Navigator.of(context).maybePop();
     }
   }
 
-  void _finish() {
+  List<TriageAnswer> _collectAnswers(List<TriageQuestion> from) {
     final answers = <TriageAnswer>[];
-    final yesLabels = <String>[];
-    for (final q in _questions) {
+    for (final q in from) {
       if (q.isChoice) continue; // câu chọn đường tiếp xúc không gán triệu chứng
       final value = _yesNo[q.id];
       if (value == null) continue;
-      if (value) yesLabels.add(q.text);
       for (final slug in q.mapsTo) {
         answers.add(TriageAnswer(slug, value));
       }
+    }
+    return answers;
+  }
+
+  void _finish() {
+    final answers = _collectAnswers([..._questions, ..._specific]);
+
+    final yesLabels = <String>[];
+    for (final q in [..._questions, ..._specific]) {
+      if (q.isChoice) continue;
+      if (_yesNo[q.id] == true) yesLabels.add(q.text);
     }
 
     final result = TriageEngine(_repo.all).run(answers);
@@ -162,7 +208,7 @@ class _TriageWizardScreenState extends State<TriageWizardScreen> {
     final q = _current;
     final chosen = _choices[q.id];
     final step = _index + 1;
-    final total = _questions.length;
+    final total = _active.length;
 
     return Padding(
       padding: const EdgeInsets.fromLTRB(AppSpace.screen, 8, AppSpace.screen, 12),
@@ -172,11 +218,14 @@ class _TriageWizardScreenState extends State<TriageWizardScreen> {
           Row(
             children: [
               Text(
-                'Bước $step/$total',
+                _stage2 ? 'Phân biệt $step/$total' : 'Bước $step/$total',
                 style: AppText.label.copyWith(letterSpacing: 0.4),
               ),
               const Spacer(),
-              Text('$total câu', style: AppText.label.copyWith(letterSpacing: 0.4)),
+              Text(
+                _stage2 ? 'Dấu hiệu đặc thù' : '$total câu',
+                style: AppText.label.copyWith(letterSpacing: 0.4),
+              ),
             ],
           ),
           const SizedBox(height: 8),
@@ -190,6 +239,14 @@ class _TriageWizardScreenState extends State<TriageWizardScreen> {
             ),
           ),
           const SizedBox(height: 24),
+          if (_stage2)
+            const Padding(
+              padding: EdgeInsets.only(bottom: 12),
+              child: Text(
+                'Thêm vài dấu hiệu để phân biệt các chất đang nghi ngờ.',
+                style: AppText.small,
+              ),
+            ),
           Text(q.text, style: AppText.title),
           const SizedBox(height: 20),
           Expanded(
@@ -205,6 +262,14 @@ class _TriageWizardScreenState extends State<TriageWizardScreen> {
               child: Text(
                 'Đang dùng bộ câu hỏi mặc định.',
                 style: AppText.small,
+              ),
+            ),
+          if (_stage2)
+            Padding(
+              padding: const EdgeInsets.only(bottom: 8),
+              child: TextButton(
+                onPressed: _finish,
+                child: const Text('Bỏ qua, xem kết quả ngay'),
               ),
             ),
           _buildNavBar(q, chosen),

@@ -110,6 +110,89 @@ void main() {
     expect(qs.every((q) => q.type == 'yesno' || q.type == 'choice'), isTrue);
   });
 
+  group('câu hỏi đặc thù', () {
+    const slowPulse = TriageQuestion(
+      id: 'slow_pulse',
+      text: 'Mạch chậm?',
+      type: 'yesno',
+      mapsTo: ['nhịp_tim_chậm'],
+      group: 'specific',
+    );
+    const renal = TriageQuestion(
+      id: 'kidney',
+      text: 'Tiểu ít?',
+      type: 'yesno',
+      mapsTo: ['tiểu_ít', 'suy_thận'],
+      group: 'specific',
+    );
+    const metallic = TriageQuestion(
+      id: 'metallic_taste',
+      text: 'Vị kim loại?',
+      type: 'yesno',
+      mapsTo: ['vị_kim_loại'],
+      group: 'specific',
+    );
+
+    test('chỉ chọn câu có dấu hiệu trong danh sách nghi ngờ, hẹp trước', () {
+      final engine = TriageEngine([
+        _t('a', ['nôn'], ['nhịp tim chậm', 'suy thận']),
+        _t('b', ['nôn'], ['nhịp tim chậm']),
+        _t('c', ['nôn'], []),
+      ]);
+      final picks = engine.relevantSpecific(
+        [_t('a', ['nôn'], ['nhịp tim chậm', 'suy thận']),
+         _t('b', ['nôn'], ['nhịp tim chậm']),
+         _t('c', ['nôn'], [])],
+        [slowPulse, renal, metallic],
+      );
+      // kidney trúng 1 chất (a, qua "suy thận"), slow_pulse trúng 2 chất (a, b)
+      // → hẹp hơn đứng trước.
+      expect(picks.map((q) => q.id), ['kidney', 'slow_pulse']);
+    });
+
+    test('không nghi ngờ chất nào → không hỏi thêm', () {
+      final engine = TriageEngine([_t('a', ['nôn'], [])]);
+      expect(engine.relevantSpecific([_t('a', ['nôn'], [])], [slowPulse]), isEmpty);
+    });
+
+    test('trả lời câu đặc thù đổi được thứ hạng (nặng ×2)', () {
+      final engine = TriageEngine([
+        _t('ruou', ['nôn', 'đau bụng', 'chóng mặt'], []),
+        _t('truc-dao', ['nôn', 'đau bụng', 'chóng mặt'], ['nhịp tim chậm']),
+      ]);
+      final general = [
+        TriageAnswer('nôn', true),
+        TriageAnswer('đau_bụng', true),
+        TriageAnswer('chóng_mặt', true),
+      ];
+      expect(engine.run(general).candidates.first.id, 'ruou');
+
+      final refined = [...general, TriageAnswer('nhịp_tim_chậm', true)];
+      expect(engine.run(refined).candidates.first.id, 'truc-dao');
+    });
+
+    test('symptoms.json: có câu đặc thù và mọi mapsTo khớp được wiki', () async {
+      TestWidgetsFlutterBinding.ensureInitialized();
+      final raw = await rootBundle.loadString('assets/poisons/symptoms.json');
+      final qs = parseTriageQuestions(raw);
+      final specific = qs.where((q) => q.isSpecific).toList();
+      expect(specific.length, greaterThanOrEqualTo(6));
+
+      for (final q in specific) {
+        expect(q.mapsTo, isNotEmpty, reason: '${q.id} thiếu mapsTo');
+      }
+
+      // Mỗi câu đặc thù phải thật sự trúng ít nhất 1 chất trong wiki.
+      final repo = PoisonRepo();
+      await repo.load();
+      final engine = TriageEngine(repo.all);
+      for (final q in specific) {
+        final picked = engine.relevantSpecific(repo.all, [q]);
+        expect(picked, isNotEmpty, reason: 'câu "${q.id}" không khớp chất nào');
+      }
+    });
+  });
+
   testWidgets('wizard: nôn + vàng da → Paracetamol đứng đầu + banner 115',
       (tester) async {
     final repo = _FakeRepo([
