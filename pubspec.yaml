@@ -1,7 +1,7 @@
 name: poison_help
 description: "PoisonHelp — sơ cứu ngộ độc cấp tính (đồ án lớp)."
 publish_to: 'none'
-version: 1.7.0+8
+version: 1.7.1+9
 
 environment:
   sdk: '>=3.10.0 <4.0.0'
@@ -42,6 +42,7 @@ flutter:
     - assets/poisons/
     - assets/fonts/
     - assets/data/
+    - assets/icon/icon.png
     - .env
 
 flutter_launcher_icons:

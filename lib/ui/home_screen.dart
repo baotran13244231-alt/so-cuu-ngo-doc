@@ -496,12 +496,14 @@ class _HomeScreenState extends State<HomeScreen> {
 class _BrandDot extends StatelessWidget {
   const _BrandDot();
 
+  /// Logo thật của app (assets/icon/icon.png) thay cho ô tròn chữ "+" tạm.
   @override
-  Widget build(BuildContext context) => Container(
+  Widget build(BuildContext context) => Image.asset(
+        'assets/icon/icon.png',
         width: 34,
         height: 34,
-        decoration: const BoxDecoration(color: AppColors.teal, shape: BoxShape.circle),
-        child: const Icon(Icons.add, color: Colors.white, size: 21),
+        filterQuality: FilterQuality.high,
+        semanticLabel: 'Logo Sơ cứu ngộ độc',
       );
 }
 
