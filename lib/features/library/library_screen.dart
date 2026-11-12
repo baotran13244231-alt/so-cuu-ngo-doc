@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
-import '../data/models.dart';
-import '../data/poison_repo.dart';
+import '../../data/models.dart';
+import '../../data/poison_repo.dart';
 import 'library_detail_screen.dart';
-import 'theme.dart';
+import '../../theme.dart';
 
 /// Thư viện chất độc: tìm kiếm + nhóm theo danh mục.
 class LibraryScreen extends StatefulWidget {

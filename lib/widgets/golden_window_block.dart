@@ -3,7 +3,7 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
-import '../../logic/golden_window.dart';
+import '../logic/golden_window.dart';
 import '../theme.dart';
 
 /// Khối "Thời gian vàng": nhập thời điểm tiếp xúc, đếm ngược tới mốc cần tới viện.

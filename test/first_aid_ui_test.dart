@@ -2,9 +2,9 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:poison_help/data/history_service.dart';
 import 'package:poison_help/data/models.dart';
-import 'package:poison_help/ui/first_aid/countdown_screen.dart';
-import 'package:poison_help/ui/first_aid/session_screen.dart';
-import 'package:poison_help/ui/theme.dart';
+import 'package:poison_help/features/emergency/countdown_screen.dart';
+import 'package:poison_help/features/emergency/session_screen.dart';
+import 'package:poison_help/theme.dart';
 import 'package:provider/provider.dart';
 
 Toxin _toxin() => const Toxin(

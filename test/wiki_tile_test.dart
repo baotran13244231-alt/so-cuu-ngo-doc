@@ -5,8 +5,8 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:http/testing.dart';
 import 'package:provider/provider.dart';
 import 'package:poison_help/data/wiki_updater.dart';
-import 'package:poison_help/ui/theme.dart';
-import 'package:poison_help/ui/widgets/wiki_update_tile.dart';
+import 'package:poison_help/theme.dart';
+import 'package:poison_help/widgets/wiki_update_tile.dart';
 
 Widget _wrap(WikiUpdater? u, Widget child) => MultiProvider(
       providers: [ChangeNotifierProvider<WikiUpdater?>.value(value: u)],

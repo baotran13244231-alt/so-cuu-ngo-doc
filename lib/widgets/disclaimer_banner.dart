@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 
-import '../ui/theme.dart';
+import '../theme.dart';
 
 const kDisclaimer =
     'App hỗ trợ sơ cứu ban đầu, KHÔNG thay thế bác sĩ. Tình trạng nghiêm trọng hãy gọi 115 ngay.';

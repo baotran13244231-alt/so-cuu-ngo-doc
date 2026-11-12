@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:speech_to_text/speech_to_text.dart';
 
-import '../ui/theme.dart';
+import '../theme.dart';
 
 /// Nút micro: nói để nhập câu hỏi (tay đang bẩn, đang rửa mắt, người lớn tuổi).
 ///

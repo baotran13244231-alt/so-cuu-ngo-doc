@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 
-import '../ui/theme.dart';
+import '../theme.dart';
 
 /// Nút hành động chính theo design system: cao 56, bo 14, chữ 15.5 semibold.
 /// Vẫn đủ lớn cho người đang hoảng (vùng chạm ≥ 44dp).

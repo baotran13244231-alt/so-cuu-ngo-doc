@@ -1,14 +1,14 @@
 import 'package:flutter/material.dart';
 import 'package:url_launcher/url_launcher.dart';
 
-import '../data/models.dart';
-import '../logic/contraindication.dart';
-import '../logic/voice_guide.dart';
-import '../widgets/disclaimer_banner.dart';
-import '../widgets/no_vomit_banner.dart';
-import 'emergency_screen.dart';
-import 'theme.dart';
-import 'widgets/golden_window_block.dart';
+import '../../data/models.dart';
+import '../../logic/contraindication.dart';
+import '../../logic/voice_guide.dart';
+import '../../widgets/disclaimer_banner.dart';
+import '../../widgets/no_vomit_banner.dart';
+import '../emergency/emergency_screen.dart';
+import '../../theme.dart';
+import '../../widgets/golden_window_block.dart';
 
 /// Chi tiết một chất độc.
 ///

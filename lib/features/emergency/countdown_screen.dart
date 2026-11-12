@@ -6,7 +6,7 @@ import 'package:flutter/services.dart'
 import 'package:vibration/vibration.dart';
 import 'package:wakelock_plus/wakelock_plus.dart';
 
-import '../theme.dart';
+import '../../theme.dart';
 
 /// Đồng hồ đếm ngược cho bước cần thời gian (rửa mắt/da 15 phút).
 /// - Nền tối, chữ số rất lớn: đọc được từ xa, khi mắt mờ vì hoảng.

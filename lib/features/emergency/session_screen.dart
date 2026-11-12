@@ -10,8 +10,8 @@ import '../../data/models.dart';
 import '../../logic/first_aid_session.dart';
 import '../../logic/guardian_sms.dart';
 import '../../logic/voice_guide.dart';
-import '../emergency_contacts_screen.dart';
-import '../theme.dart';
+import 'emergency_contacts_screen.dart';
+import '../../theme.dart';
 import 'countdown_screen.dart';
 
 /// Checklist "Đang sơ cứu": tick từng bước, bấm giờ cho bước cần thời gian,

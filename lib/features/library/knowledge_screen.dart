@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
-import '../data/models.dart';
-import '../data/poison_repo.dart';
-import 'emergency_contacts_screen.dart';
+import '../../data/models.dart';
+import '../../data/poison_repo.dart';
+import '../emergency/emergency_contacts_screen.dart';
 import 'library_detail_screen.dart';
-import 'theme.dart';
+import '../../theme.dart';
 
 /// Hệ thống hoá kiến thức: gom các trang nền tảng + bảng thuốc giải độc
 /// thay vì bắt người dùng nhớ nằm ở đâu trong 147 chất.

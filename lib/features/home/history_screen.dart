@@ -1,12 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
-import '../data/history_service.dart';
-import '../data/models.dart';
-import '../data/poison_repo.dart';
-import '../export/case_share.dart';
-import 'library_detail_screen.dart';
-import 'theme.dart';
+import '../../data/history_service.dart';
+import '../../data/models.dart';
+import '../../data/poison_repo.dart';
+import '../../export/case_share.dart';
+import '../library/library_detail_screen.dart';
+import '../../theme.dart';
 
 String _time(DateTime d) {
   String two(int v) => v.toString().padLeft(2, '0');

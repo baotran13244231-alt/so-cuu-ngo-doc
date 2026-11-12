@@ -2,16 +2,16 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import 'package:url_launcher/url_launcher.dart';
 
-import '../data/poison_repo.dart';
-import 'emergency_contacts_screen.dart';
+import '../../data/poison_repo.dart';
+import '../emergency/emergency_contacts_screen.dart';
 import 'history_screen.dart';
-import 'knowledge_screen.dart';
-import 'library_screen.dart';
-import 'rescue_pack_screen.dart';
+import '../library/knowledge_screen.dart';
+import '../library/library_screen.dart';
+import '../library/rescue_pack_screen.dart';
 import 'settings_screen.dart';
-import 'theme.dart';
-import 'triage_wizard_screen.dart';
-import 'widgets/wiki_update_tile.dart';
+import '../../theme.dart';
+import '../triage/triage_wizard_screen.dart';
+import '../../widgets/wiki_update_tile.dart';
 
 /// Trang chủ — hai bố cục:
 ///   • mobile (< 900px): một cột theo bộ Figma mobile (430px).

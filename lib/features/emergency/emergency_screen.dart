@@ -6,17 +6,17 @@ import 'package:image_picker/image_picker.dart';
 import 'package:provider/provider.dart';
 import 'package:url_launcher/url_launcher.dart';
 
-import '../data/history_service.dart';
-import '../data/case_images.dart';
-import 'first_aid/session_screen.dart';
-import '../data/models.dart';
-import '../logic/contraindication.dart';
-import '../widgets/no_vomit_banner.dart';
-import '../data/poison_repo.dart';
-import '../widgets/call_script.dart';
-import '../widgets/disclaimer_banner.dart';
-import '../widgets/primary_button.dart';
-import 'theme.dart';
+import '../../data/history_service.dart';
+import '../../data/case_images.dart';
+import 'session_screen.dart';
+import '../../data/models.dart';
+import '../../logic/contraindication.dart';
+import '../../widgets/no_vomit_banner.dart';
+import '../../data/poison_repo.dart';
+import '../../widgets/call_script.dart';
+import '../../widgets/disclaimer_banner.dart';
+import '../../widgets/primary_button.dart';
+import '../../theme.dart';
 
 String _fmt(DateTime d) {
   String two(int v) => v.toString().padLeft(2, '0');

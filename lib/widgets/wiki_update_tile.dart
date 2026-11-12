@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
-import '../../data/wiki_updater.dart';
+import '../data/wiki_updater.dart';
 import '../theme.dart';
 
 /// Khối "Dữ liệu wiki" trong Cài đặt: hiện version đang dùng và cho phép

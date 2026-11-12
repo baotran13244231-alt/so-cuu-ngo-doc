@@ -4,8 +4,8 @@ import 'package:flutter/material.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:url_launcher/url_launcher.dart';
 
-import '../data/emergency_contacts.dart';
-import 'theme.dart';
+import '../../data/emergency_contacts.dart';
+import '../../theme.dart';
 
 /// Danh bạ khẩn cấp: 115 + trung tâm chống độc (dữ liệu tĩnh, có nguồn)
 /// và danh bạ người thân do người dùng tự nhập (lưu máy, không gửi đi đâu).

@@ -4,9 +4,9 @@ import 'package:poison_help/data/history_service.dart';
 import 'package:poison_help/data/models.dart';
 import 'package:poison_help/data/poison_repo.dart';
 import 'package:poison_help/main.dart';
-import 'package:poison_help/ui/emergency_screen.dart';
-import 'package:poison_help/ui/home_screen.dart';
-import 'package:poison_help/ui/library_screen.dart';
+import 'package:poison_help/features/emergency/emergency_screen.dart';
+import 'package:poison_help/features/home/home_screen.dart';
+import 'package:poison_help/features/library/library_screen.dart';
 import 'package:provider/provider.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 

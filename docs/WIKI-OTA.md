@@ -6,8 +6,8 @@ Tài liệu mô tả cơ chế phát hành và nhận dữ liệu wiki mới **k
 |---|---|
 | Nguồn dữ liệu 3 tầng (asset / đĩa / phân giải) | `lib/data/wiki_source.dart` |
 | Bộ kiểm tra – tải – cài | `lib/data/wiki_updater.dart` |
-| Giao diện Cài đặt (khối "Dữ liệu wiki") | `lib/ui/widgets/wiki_update_tile.dart` |
-| Chip ở Home | `lib/ui/widgets/wiki_update_tile.dart` (`WikiUpdateChip`) |
+| Giao diện Cài đặt (khối "Dữ liệu wiki") | `lib/widgets/wiki_update_tile.dart` |
+| Chip ở Home | `lib/widgets/wiki_update_tile.dart` (`WikiUpdateChip`) |
 | Đóng gói bundle + sha256 | `tools/publish_wiki.py` |
 | Kéo Google Doc về (thô) | `tools/pull_wiki.py` |
 | Pipeline pull → sync → publish --check | `tools/wiki_pipeline.sh` |

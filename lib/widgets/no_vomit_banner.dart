@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 
-import '../ui/theme.dart';
+import '../theme.dart';
 
 /// Banner cảnh báo đỏ: chất này KHÔNG được gây nôn.
 /// Dùng chung cho trang chi tiết chất và màn sơ cứu để không lệch nội dung.

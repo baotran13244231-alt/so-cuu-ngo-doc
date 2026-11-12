@@ -6,16 +6,16 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:poison_help/data/history_service.dart';
 import 'package:poison_help/data/models.dart';
 import 'package:poison_help/data/poison_repo.dart';
-import 'package:poison_help/ui/chat_screen.dart';
-import 'package:poison_help/ui/emergency_contacts_screen.dart';
-import 'package:poison_help/ui/emergency_screen.dart';
-import 'package:poison_help/ui/first_aid/countdown_screen.dart';
-import 'package:poison_help/ui/first_aid/session_screen.dart';
-import 'package:poison_help/ui/home_screen.dart';
-import 'package:poison_help/ui/library_detail_screen.dart';
-import 'package:poison_help/ui/library_screen.dart';
-import 'package:poison_help/ui/theme.dart';
-import 'package:poison_help/ui/triage_result_screen.dart';
+import 'package:poison_help/features/home/chat_screen.dart';
+import 'package:poison_help/features/emergency/emergency_contacts_screen.dart';
+import 'package:poison_help/features/emergency/emergency_screen.dart';
+import 'package:poison_help/features/emergency/countdown_screen.dart';
+import 'package:poison_help/features/emergency/session_screen.dart';
+import 'package:poison_help/features/home/home_screen.dart';
+import 'package:poison_help/features/library/library_detail_screen.dart';
+import 'package:poison_help/features/library/library_screen.dart';
+import 'package:poison_help/theme.dart';
+import 'package:poison_help/features/triage/triage_result_screen.dart';
 import 'package:provider/provider.dart';
 
 /// Chụp màn hình thật của app để dùng cho trang giới thiệu (landing page).

@@ -36,11 +36,11 @@ Nguyên tắc thiết kế: app **không chẩn đoán**, **không thay bác sĩ
 
 | Tính năng | File | Ghi chú |
 |---|---|---|
-| Gọi 115 một chạm | `lib/ui/home_screen.dart`, `emergency_screen.dart` | `ACTION_DIAL`, không xin quyền `CALL_PHONE` |
+| Gọi 115 một chạm | `lib/features/home/home_screen.dart`, `emergency_screen.dart` | `ACTION_DIAL`, không xin quyền `CALL_PHONE` |
 | Chặn gây nôn theo chất | `lib/logic/contraindication.dart` + `lib/widgets/no_vomit_banner.dart` | acid/kiềm/xăng/dầu/dung môi/chất tẩy; cờ `neverInduceVomiting` trong JSON |
-| Danh bạ khẩn cấp | `lib/data/emergency_contacts.dart`, `lib/ui/emergency_contacts_screen.dart`, `assets/data/emergency_contacts.json` | mỗi số **bắt buộc** `sourceUrl`, test chặn nếu thiếu |
-| Phiên "Đang sơ cứu" | `lib/logic/first_aid_session.dart`, `lib/ui/first_aid/session_screen.dart` | checklist, chặn thoát nhầm, tự lưu ca |
-| Đồng hồ 15 phút | `lib/ui/first_aid/countdown_screen.dart` | rung mỗi phút, `wakelock_plus` giữ sáng |
+| Danh bạ khẩn cấp | `lib/data/emergency_contacts.dart`, `lib/features/emergency/emergency_contacts_screen.dart`, `assets/data/emergency_contacts.json` | mỗi số **bắt buộc** `sourceUrl`, test chặn nếu thiếu |
+| Phiên "Đang sơ cứu" | `lib/logic/first_aid_session.dart`, `lib/features/emergency/session_screen.dart` | checklist, chặn thoát nhầm, tự lưu ca |
+| Đồng hồ 15 phút | `lib/features/emergency/countdown_screen.dart` | rung mỗi phút, `wakelock_plus` giữ sáng |
 | SMS người thân | `lib/logic/guardian_sms.dart` | `sms:?body=`, mở app tin nhắn, **không tự gửi** |
 
 ### Ca bệnh & bằng chứng
@@ -50,15 +50,15 @@ Nguyên tắc thiết kế: app **không chẩn đoán**, **không thay bác sĩ
 | Đính ảnh | `lib/data/case_images.dart` | lưu **tên file** trong `<appDocs>/case_images/` |
 | Xuất phiếu PDF A5 | `lib/export/case_report.dart` | font NotoSans nhúng (bắt buộc để giữ dấu) |
 | Chia sẻ / in | `lib/export/case_share.dart` | `share_plus` + `printing` |
-| Lịch sử ca | `lib/data/history_service.dart`, `lib/ui/history_screen.dart` | tối đa 200 ca, parse dung sai |
+| Lịch sử ca | `lib/data/history_service.dart`, `lib/features/home/history_screen.dart` | tối đa 200 ca, parse dung sai |
 
 ### Tra cứu & AI
 
 | Tính năng | File | Ghi chú |
 |---|---|---|
-| Wiki 44 chất | `lib/data/poison_repo.dart`, `lib/ui/library_screen.dart`, `library_detail_screen.dart` | tìm theo tên + alias |
-| Khai triệu chứng | `lib/logic/triage.dart`, `lib/ui/triage_wizard_screen.dart` | 16 câu hỏi, matching theo cụm từ; phủ **40/44** chất |
-| Chat Gemini | `lib/logic/gemini_service.dart`, `lib/ui/chat_screen.dart` | `thinkingBudget: 0`, `maxOutputTokens: 1024` |
+| Wiki 44 chất | `lib/data/poison_repo.dart`, `lib/features/library/library_screen.dart`, `library_detail_screen.dart` | tìm theo tên + alias |
+| Khai triệu chứng | `lib/logic/triage.dart`, `lib/features/triage/triage_wizard_screen.dart` | 16 câu hỏi, matching theo cụm từ; phủ **40/44** chất |
+| Chat Gemini | `lib/logic/gemini_service.dart`, `lib/features/home/chat_screen.dart` | `thinkingBudget: 0`, `maxOutputTokens: 1024` |
 | Nhập giọng nói | `lib/widgets/mic_button.dart` | tự ẩn nếu máy không hỗ trợ |
 
 ### Android native
@@ -103,7 +103,7 @@ lib/
 └── main.dart  dotenv → runApp; navigatorKey; MethodChannel widget
 ```
 
-- Token thiết kế nằm duy nhất ở `lib/ui/theme.dart` (`AppColors`, `AppRadius`, `AppSpace`, `AppText`), lấy từ bộ Figma của dự án.
+- Token thiết kế nằm duy nhất ở `lib/theme.dart` (`AppColors`, `AppRadius`, `AppSpace`, `AppText`), lấy từ bộ Figma của dự án.
 - Bố cục responsive: `< 900px` một cột; `≥ 900px` hai khung (rail trái + pane phải), chữ phóng 1,12×.
 - `ExposureCase.fromJson` parse dung sai: ca lưu từ bản cũ (4 trường) vẫn đọc được.
 

@@ -8,11 +8,11 @@ import 'data/history_service.dart';
 import 'data/poison_repo.dart';
 import 'data/wiki_source.dart';
 import 'data/wiki_updater.dart';
-import 'ui/emergency_screen.dart';
-import 'ui/home_screen.dart';
-import 'ui/root_shell.dart';
-import 'ui/theme.dart';
-import 'ui/triage_wizard_screen.dart';
+import 'features/emergency/emergency_screen.dart';
+import 'features/home/home_screen.dart';
+import 'features/home/root_shell.dart';
+import 'theme.dart';
+import 'features/triage/triage_wizard_screen.dart';
 
 /// Cho phép điều hướng từ ngoài (widget màn hình chính) vào đúng màn.
 final GlobalKey<NavigatorState> navigatorKey = GlobalKey<NavigatorState>();

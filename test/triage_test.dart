@@ -3,7 +3,7 @@ import 'package:flutter/services.dart' show rootBundle;
 import 'package:flutter_test/flutter_test.dart';
 import 'package:poison_help/data/poison_repo.dart';
 import 'package:poison_help/logic/triage.dart';
-import 'package:poison_help/ui/triage_wizard_screen.dart';
+import 'package:poison_help/features/triage/triage_wizard_screen.dart';
 import 'package:poison_help/data/models.dart';
 
 Toxin _t(String id, List<String> early, List<String> severe) => Toxin(

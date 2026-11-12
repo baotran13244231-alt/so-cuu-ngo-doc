@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:poison_help/data/poison_repo.dart';
-import 'package:poison_help/ui/home_screen.dart';
-import 'package:poison_help/ui/theme.dart';
+import 'package:poison_help/features/home/home_screen.dart';
+import 'package:poison_help/theme.dart';
 import 'package:provider/provider.dart';
 
 Widget _app({required Size size, required double textScale}) {

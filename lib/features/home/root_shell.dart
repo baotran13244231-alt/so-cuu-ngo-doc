@@ -3,8 +3,8 @@ import 'package:flutter/material.dart';
 import 'chat_screen.dart';
 import 'history_screen.dart';
 import 'home_screen.dart';
-import 'library_screen.dart';
-import 'theme.dart';
+import '../library/library_screen.dart';
+import '../../theme.dart';
 
 /// Khung ứng dụng có thanh điều hướng đáy (mobile).
 /// Bố cục rộng (>= 900px) không dùng thanh này — Home tự dựng hai khung.

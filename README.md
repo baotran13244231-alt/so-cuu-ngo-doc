@@ -115,7 +115,7 @@ Không có key thì phần chat báo "chưa cấu hình", các phần sơ cứu/
 
 ## Giao diện
 
-Toàn bộ màu/kích thước lấy từ `lib/ui/theme.dart` (token của bộ Figma `docchat/design/figma/00-design-system.svg`): nền `#F6F7F9`, card trắng viền `#E4E7EC` bo 16, đỏ `#B3261E` chỉ dùng cho cấp cứu/115, vàng `#8A5B00`/`#FFF6E2` cho cảnh báo, ngọc `#0E7168` cho an toàn, xanh `#1F5FA8` cho hành động thường. Thang chữ 26/20/16/14/12/10.5, lề 20, nhịp 8pt.
+Toàn bộ màu/kích thước lấy từ `lib/theme.dart` (token của bộ Figma `docchat/design/figma/00-design-system.svg`): nền `#F6F7F9`, card trắng viền `#E4E7EC` bo 16, đỏ `#B3261E` chỉ dùng cho cấp cứu/115, vàng `#8A5B00`/`#FFF6E2` cho cảnh báo, ngọc `#0E7168` cho an toàn, xanh `#1F5FA8` cho hành động thường. Thang chữ 26/20/16/14/12/10.5, lề 20, nhịp 8pt.
 
 **Không hard-code màu trong màn hình** — thêm màu mới thì bổ sung vào `AppColors` rồi dùng lại.
 

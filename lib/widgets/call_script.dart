@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 
-import '../ui/theme.dart';
+import '../theme.dart';
 
 /// Checklist 6 mục cần đọc khi gọi tổng đài 115.
 class CallScript extends StatelessWidget {

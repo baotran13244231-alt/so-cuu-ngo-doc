@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
-import '../data/poison_repo.dart';
-import 'emergency_contacts_screen.dart';
-import 'widgets/wiki_update_tile.dart';
-import '../widgets/disclaimer_banner.dart';
-import 'theme.dart';
+import '../../data/poison_repo.dart';
+import '../emergency/emergency_contacts_screen.dart';
+import '../../widgets/wiki_update_tile.dart';
+import '../../widgets/disclaimer_banner.dart';
+import '../../theme.dart';
 
 const kAppVersion = '1.0.0';
 

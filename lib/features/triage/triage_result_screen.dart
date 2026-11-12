@@ -3,12 +3,12 @@ import 'package:provider/provider.dart';
 import 'package:url_launcher/url_launcher.dart';
 import 'package:uuid/uuid.dart';
 
-import '../data/history_service.dart';
-import '../data/models.dart';
-import '../widgets/disclaimer_banner.dart';
-import '../widgets/primary_button.dart';
-import 'library_detail_screen.dart';
-import 'theme.dart';
+import '../../data/history_service.dart';
+import '../../data/models.dart';
+import '../../widgets/disclaimer_banner.dart';
+import '../../widgets/primary_button.dart';
+import '../library/library_detail_screen.dart';
+import '../../theme.dart';
 
 /// Nhắc miễn trừ bắt buộc của màn kết quả khai triệu chứng.
 const kTriageDisclaimer =

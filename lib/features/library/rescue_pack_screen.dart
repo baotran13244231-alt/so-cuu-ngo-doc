@@ -5,9 +5,9 @@ import 'package:share_plus/share_plus.dart';
 import 'package:url_launcher/url_launcher.dart';
 import 'package:vibration/vibration.dart';
 
-import '../data/poison_repo.dart';
-import '../logic/rescue_kit.dart';
-import 'theme.dart';
+import '../../data/poison_repo.dart';
+import '../../logic/rescue_kit.dart';
+import '../../theme.dart';
 
 /// Gói cứu hộ 1 chạm: vị trí + SMS cho người thân + đọc to kịch bản + gọi 115.
 /// Mở ra là chạy song song: lấy vị trí, chuẩn bị tin nhắn, dựng nút gọi.

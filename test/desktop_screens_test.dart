@@ -2,13 +2,13 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:poison_help/data/history_service.dart';
 import 'package:poison_help/data/poison_repo.dart';
-import 'package:poison_help/ui/chat_screen.dart';
-import 'package:poison_help/ui/emergency_screen.dart';
-import 'package:poison_help/ui/history_screen.dart';
-import 'package:poison_help/ui/library_screen.dart';
-import 'package:poison_help/ui/settings_screen.dart';
-import 'package:poison_help/ui/theme.dart';
-import 'package:poison_help/ui/triage_wizard_screen.dart';
+import 'package:poison_help/features/home/chat_screen.dart';
+import 'package:poison_help/features/emergency/emergency_screen.dart';
+import 'package:poison_help/features/home/history_screen.dart';
+import 'package:poison_help/features/library/library_screen.dart';
+import 'package:poison_help/features/home/settings_screen.dart';
+import 'package:poison_help/theme.dart';
+import 'package:poison_help/features/triage/triage_wizard_screen.dart';
 import 'package:provider/provider.dart';
 
 /// Web/desktop: chữ phóng 1.12 lần ở màn ≥ 900px. Test này chặn hồi quy

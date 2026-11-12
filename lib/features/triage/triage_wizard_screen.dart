@@ -2,10 +2,10 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart' show rootBundle;
 import 'package:provider/provider.dart';
 
-import '../data/models.dart';
-import '../data/poison_repo.dart';
-import '../logic/triage.dart';
-import 'theme.dart';
+import '../../data/models.dart';
+import '../../data/poison_repo.dart';
+import '../../logic/triage.dart';
+import '../../theme.dart';
 import 'triage_result_screen.dart';
 
 /// M4 — Màn khai triệu chứng từng bước (offline, không gọi AI).
