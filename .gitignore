@@ -64,3 +64,6 @@ tools/raw_source/
 media/
 vendor/
 
+
+# Ảnh diff do flutter_test sinh khi golden trượt — không phải nguồn.
+test/failures/

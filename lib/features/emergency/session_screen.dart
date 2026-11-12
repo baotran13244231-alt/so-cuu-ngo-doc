@@ -201,9 +201,9 @@ class _FirstAidSessionScreenState extends State<FirstAidSessionScreen> {
         }
       },
       child: Scaffold(
-        backgroundColor: AppColors.pageBackground,
+        backgroundColor: Colors.transparent,
         appBar: AppBar(
-          backgroundColor: AppColors.pageBackground,
+          backgroundColor: Colors.transparent,
           title: const Text('Đang sơ cứu'),
           automaticallyImplyLeading: false,
           leading: IconButton(
@@ -263,7 +263,7 @@ class _FirstAidSessionScreenState extends State<FirstAidSessionScreen> {
   Widget _actionBar() {
     return Container(
       decoration: const BoxDecoration(
-        color: AppColors.pageBackground,
+        color: Colors.transparent,
         border: Border(top: BorderSide(color: AppColors.sectionDivider)),
       ),
       child: SafeArea(

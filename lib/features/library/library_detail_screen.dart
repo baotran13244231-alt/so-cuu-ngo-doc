@@ -85,7 +85,7 @@ class LibraryDetailScreen extends StatelessWidget {
     final noVomitReason = noInduceVomitingReason(toxin);
 
     return Scaffold(
-      backgroundColor: AppColors.pageBackground,
+      backgroundColor: Colors.transparent,
       appBar: AppBar(),
       body: ListView(
         padding: const EdgeInsets.only(bottom: 28),
@@ -517,7 +517,7 @@ class _CallBar extends StatelessWidget {
   Widget build(BuildContext context) {
     return Container(
       decoration: const BoxDecoration(
-        color: AppColors.pageBackground,
+        color: Colors.transparent,
         border: Border(top: BorderSide(color: AppColors.sectionDivider)),
       ),
       child: SafeArea(

@@ -17,6 +17,7 @@ import '../../widgets/call_script.dart';
 import '../../widgets/disclaimer_banner.dart';
 import '../../widgets/primary_button.dart';
 import '../../theme.dart';
+import '../../widgets/glass.dart';
 
 String _fmt(DateTime d) {
   String two(int v) => v.toString().padLeft(2, '0');
@@ -213,56 +214,50 @@ class _EmergencyScreenState extends State<EmergencyScreen> {
   }
 
   Widget _toxinTile(Toxin x) {
-    return Material(
-      color: AppColors.surface,
-      borderRadius: BorderRadius.circular(AppRadius.card),
-      child: InkWell(
-        onTap: () => setState(() => _toxin = x),
-        borderRadius: BorderRadius.circular(AppRadius.card),
-        child: Container(
-          constraints: const BoxConstraints(minHeight: 64),
-          padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 10),
-          decoration: BoxDecoration(
-            borderRadius: BorderRadius.circular(AppRadius.card),
-            border: Border.all(color: AppColors.line),
-          ),
-          child: Row(
-            children: [
-              Container(
-                width: 36,
-                height: 36,
-                decoration: BoxDecoration(
-                  color: AppColors.dangerBg,
-                  borderRadius: BorderRadius.circular(AppRadius.button),
-                ),
-                child: const Icon(Icons.warning_amber_rounded,
-                    size: 20, color: AppColors.danger),
+    return GlassPanel(
+      tintAlpha: 0.6,
+      blur: false,
+      shadow: false,
+      onTap: () => setState(() => _toxin = x),
+      padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 10),
+      child: ConstrainedBox(
+        constraints: const BoxConstraints(minHeight: 44),
+        child: Row(
+          children: [
+            Container(
+              width: 36,
+              height: 36,
+              decoration: BoxDecoration(
+                color: AppColors.dangerBg,
+                borderRadius: BorderRadius.circular(AppRadius.button),
               ),
-              const SizedBox(width: 12),
-              Expanded(
-                child: Column(
-                  mainAxisAlignment: MainAxisAlignment.center,
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Text(
-                      x.name,
-                      maxLines: 1,
-                      overflow: TextOverflow.ellipsis,
-                      style: AppText.heading,
-                    ),
-                    const SizedBox(height: 2),
-                    Text(
-                      x.category,
-                      maxLines: 1,
-                      overflow: TextOverflow.ellipsis,
-                      style: AppText.small,
-                    ),
-                  ],
-                ),
+              child: const Icon(Icons.warning_amber_rounded,
+                  size: 20, color: AppColors.danger),
+            ),
+            const SizedBox(width: 12),
+            Expanded(
+              child: Column(
+                mainAxisAlignment: MainAxisAlignment.center,
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(
+                    x.name,
+                    maxLines: 1,
+                    overflow: TextOverflow.ellipsis,
+                    style: AppText.heading,
+                  ),
+                  const SizedBox(height: 2),
+                  Text(
+                    x.category,
+                    maxLines: 1,
+                    overflow: TextOverflow.ellipsis,
+                    style: AppText.small,
+                  ),
+                ],
               ),
-              const Icon(Icons.chevron_right, size: 20, color: AppColors.chevron),
-            ],
-          ),
+            ),
+            const Icon(Icons.chevron_right, size: 20, color: AppColors.chevron),
+          ],
         ),
       ),
     );

@@ -13,6 +13,7 @@ import 'features/home/home_screen.dart';
 import 'features/home/root_shell.dart';
 import 'theme.dart';
 import 'features/triage/triage_wizard_screen.dart';
+import 'widgets/glass.dart';
 
 /// Cho phép điều hướng từ ngoài (widget màn hình chính) vào đúng màn.
 final GlobalKey<NavigatorState> navigatorKey = GlobalKey<NavigatorState>();
@@ -147,7 +148,9 @@ class _PoisonHelpAppState extends State<PoisonHelpApp> {
               textScaler:
                   wide ? const TextScaler.linear(1.12) : TextScaler.noScaling,
             ),
-            child: child ?? const SizedBox.shrink(),
+            // Nền không gian đặt MỘT lần ở đây, sau Navigator: mọi màn đều
+            // trong suốt nên kính ở bất kỳ đâu cũng có nền để nhoè.
+            child: GlassBackdrop(child: child ?? const SizedBox.shrink()),
           );
         },
         home: const RootShell(),

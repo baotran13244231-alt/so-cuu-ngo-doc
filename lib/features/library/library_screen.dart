@@ -5,6 +5,7 @@ import '../../data/models.dart';
 import '../../data/poison_repo.dart';
 import 'library_detail_screen.dart';
 import '../../theme.dart';
+import '../../widgets/glass.dart';
 
 /// Thư viện chất độc: tìm kiếm + nhóm theo danh mục.
 class LibraryScreen extends StatefulWidget {
@@ -161,17 +162,19 @@ class _LibraryScreenState extends State<LibraryScreen> {
 
     return Padding(
       padding: const EdgeInsets.fromLTRB(AppSpace.screen, 0, AppSpace.screen, 8),
-      child: Card(
-        child: InkWell(
-          borderRadius: BorderRadius.circular(AppRadius.card),
-          onTap: () => Navigator.push(
-            context,
-            MaterialPageRoute(builder: (_) => LibraryDetailScreen(toxin: t)),
-          ),
-          child: SizedBox(
-            height: 62,
-            child: Padding(
-              padding: const EdgeInsets.symmetric(horizontal: 12),
+      child: GlassPanel(
+        tintAlpha: 0.58,
+        blur: false,
+        shadow: false,
+        radius: AppRadius.card,
+        onTap: () => Navigator.push(
+          context,
+          MaterialPageRoute(builder: (_) => LibraryDetailScreen(toxin: t)),
+        ),
+        child: SizedBox(
+          height: 62,
+          child: Padding(
+            padding: const EdgeInsets.symmetric(horizontal: 12),
               child: Row(
                 children: [
                   Container(
@@ -243,7 +246,6 @@ class _LibraryScreenState extends State<LibraryScreen> {
             ),
           ),
         ),
-      ),
     );
   }
 }

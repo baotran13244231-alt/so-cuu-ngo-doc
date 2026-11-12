@@ -138,14 +138,14 @@ class _ChatScreenState extends State<ChatScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: AppColors.pageBackground,
+      backgroundColor: Colors.transparent,
       appBar: widget.embedded
           ? null
           : AppBar(
               toolbarHeight: 56,
               elevation: 0,
               scrolledUnderElevation: 0,
-              backgroundColor: AppColors.pageBackground,
+              backgroundColor: Colors.transparent,
               surfaceTintColor: Colors.transparent,
               titleTextStyle: AppText.title.copyWith(fontSize: 20),
               title: const Text('Hỏi trợ lý AI'),
@@ -418,7 +418,7 @@ class _InputBar extends StatelessWidget {
     return Container(
       padding: const EdgeInsets.fromLTRB(16, 10, 16, 12),
       decoration: const BoxDecoration(
-        color: AppColors.pageBackground,
+        color: Colors.transparent,
         border: Border(top: BorderSide(color: AppColors.sectionDivider)),
       ),
       child: Row(

@@ -39,12 +39,12 @@ class SettingsScreen extends StatelessWidget {
     final version = repo.dataVersion.isEmpty ? 'đang tải...' : repo.dataVersion;
 
     return Scaffold(
-      backgroundColor: AppColors.pageBackground,
+      backgroundColor: Colors.transparent,
       appBar: AppBar(
         toolbarHeight: 56,
         elevation: 0,
         scrolledUnderElevation: 0,
-        backgroundColor: AppColors.pageBackground,
+        backgroundColor: Colors.transparent,
         surfaceTintColor: Colors.transparent,
         titleTextStyle: AppText.title.copyWith(fontSize: 20),
         title: const Text('Cài đặt'),

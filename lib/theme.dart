@@ -11,7 +11,8 @@ abstract final class AppColors {
   static const muted = Color(0xFF8A8A86);
   static const line = Color(0xFFEDEAE0);
   static const canvas = Color(0xFFFFFFFF);
-  static const surface = Color(0xFFFFFFFF);
+  // Kính: trắng 88% — thẻ vẫn đọc rõ, nền màu vẫn xuyên qua.
+  static const surface = Color(0xE0FFFFFF);
 
   /// Kem — card hành động, ghi chú.
   static const cream = Color(0xFFFEF9E2);
@@ -35,7 +36,7 @@ abstract final class AppColors {
   static const sectionDivider = Color(0xFFEDEAE0);
 
   /// Card nội dung và nút hành động chính (đen mực).
-  static const surfaceCard = Color(0xFFFFFFFF);
+  static const surfaceCard = Color(0xD9FFFFFF);
   static const buttonPrimary = ink;
 
   /// Trắng mờ dùng cho vạch/chấm trang trí trên nền đậm (20% trắng).
@@ -58,6 +59,28 @@ abstract final class AppColors {
   static const neutral = Color(0xFFF4F3EE);
   static const chevron = Color(0xFFB9B7AE);
   static const dashed = Color(0xFFDDD9CC);
+
+  // --- Kính mờ (giữ nguyên bộ kem/ngọc/đỏ ở trên) --------------------------
+  /// Nền canvas ấm hơn để kính có thứ để nhoè.
+  static const canvasWarm = Color(0xFFF7F4EC);
+
+  /// Ba vệt sáng của nền không gian.
+  static const glowTeal = Color(0xA658AEBE);
+  static const glowTealSoft = Color(0x7358AEBE);
+  static const glowCream = Color(0xCCFEF0C0);
+  static const glowRed = Color(0x66C52222);
+
+  /// Viền kính: trắng đục ở trên, xám ấm ở dưới — tạo cảm giác mặt kính dày.
+  static const glassEdge = Color(0x8CFFFFFF);
+  static const glassEdgeDark = Color(0x1A3A3A3A);
+  static const glassShadow = Color(0x141A1A1A);
+  static const glassSplash = Color(0x1F1A1A1A);
+
+  /// Nền thẻ kính — trắng đục vừa đủ đọc chữ, vẫn thấy nền màu xuyên qua.
+  static const glassCard = Color(0x47FFFFFF);
+
+  /// Nền tối phía sau kính ở màn cấp cứu.
+  static const charcoal = Color(0xFF16181C);
 }
 
 abstract final class AppRadius {
@@ -124,27 +147,33 @@ ThemeData buildAppTheme() {
       surface: AppColors.surface,
       error: AppColors.danger,
     ),
-    scaffoldBackgroundColor: AppColors.canvas,
+    // Trong suốt để nền không gian (GlassBackdrop, đặt sau Navigator) hiện ra
+    // dưới mọi màn. Màn nào muốn nền đặc thì tự tô.
+    scaffoldBackgroundColor: Colors.transparent,
     splashFactory: InkRipple.splashFactory,
   );
 
   return base.copyWith(
     appBarTheme: const AppBarTheme(
-      backgroundColor: AppColors.canvas,
+      backgroundColor: Colors.transparent,
       surfaceTintColor: Colors.transparent,
       elevation: 0,
+      scrolledUnderElevation: 0,
       centerTitle: false,
       iconTheme: IconThemeData(color: AppColors.ink),
       titleTextStyle: TextStyle(
           fontSize: 20, fontWeight: FontWeight.w700, color: AppColors.ink, height: 1.3),
     ),
     cardTheme: CardThemeData(
-      color: AppColors.surface,
+      // Kính: trắng đục một phần + viền sáng. Không BackdropFilter ở đây vì
+      // Card nằm trong danh sách dài — nhoè thật sẽ tụt khung hình.
+      color: AppColors.glassCard,
+      surfaceTintColor: Colors.transparent,
       elevation: 0,
       margin: EdgeInsets.zero,
       shape: RoundedRectangleBorder(
         borderRadius: BorderRadius.circular(AppRadius.card),
-        side: const BorderSide(color: AppColors.line),
+        side: const BorderSide(color: AppColors.glassEdge),
       ),
     ),
     dividerTheme: const DividerThemeData(color: AppColors.line, thickness: 1),

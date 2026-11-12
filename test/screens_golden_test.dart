@@ -15,6 +15,7 @@ import 'package:poison_help/features/home/home_screen.dart';
 import 'package:poison_help/features/library/library_detail_screen.dart';
 import 'package:poison_help/features/library/library_screen.dart';
 import 'package:poison_help/theme.dart';
+import 'package:poison_help/widgets/glass.dart';
 import 'package:poison_help/features/triage/triage_result_screen.dart';
 import 'package:provider/provider.dart';
 
@@ -49,6 +50,10 @@ Widget _app(Widget screen, PoisonRepo repo) => MultiProvider(
       child: MaterialApp(
         debugShowCheckedModeBanner: false,
         theme: buildAppTheme(),
+        // Nền không gian như app thật (main.dart đặt sau Navigator) — thiếu nó
+        // thì kính không có gì để nhoè và golden sai.
+        builder: (context, child) =>
+            GlassBackdrop(child: child ?? const SizedBox.shrink()),
         home: screen,
       ),
     );

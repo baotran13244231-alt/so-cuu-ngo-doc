@@ -100,7 +100,7 @@ class _RescuePackScreenState extends State<RescuePackScreen> with WidgetsBinding
   Widget build(BuildContext context) {
     final repo = context.watch<PoisonRepo>();
     return Scaffold(
-      backgroundColor: AppColors.canvas,
+      backgroundColor: Colors.transparent,
       appBar: AppBar(title: const Text('Cứu hộ khẩn cấp')),
       body: ListView(
         padding: const EdgeInsets.fromLTRB(AppSpace.screen, 8, AppSpace.screen, 24),

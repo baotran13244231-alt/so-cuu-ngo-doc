@@ -7,6 +7,7 @@ import 'package:vibration/vibration.dart';
 import 'package:wakelock_plus/wakelock_plus.dart';
 
 import '../../theme.dart';
+import '../../widgets/glass.dart';
 
 /// Đồng hồ đếm ngược cho bước cần thời gian (rửa mắt/da 15 phút).
 /// - Nền tối, chữ số rất lớn: đọc được từ xa, khi mắt mờ vì hoảng.
@@ -115,7 +116,7 @@ class _CountdownScreenState extends State<CountdownScreen> {
     final done = _remaining == Duration.zero;
 
     return Scaffold(
-      backgroundColor: AppColors.ink,
+      backgroundColor: Colors.transparent,
       appBar: AppBar(
         backgroundColor: Colors.transparent,
         foregroundColor: Colors.white,
@@ -129,143 +130,171 @@ class _CountdownScreenState extends State<CountdownScreen> {
           ),
         ),
       ),
-      body: SafeArea(
-        child: Padding(
-          padding: const EdgeInsets.fromLTRB(
-              AppSpace.screen, 4, AppSpace.screen, AppSpace.screen),
-          child: Column(
-            children: [
-              // Bước đang bấm giờ — nhắc người dùng đang rửa gì.
-              Text(
-                widget.label,
-                style: TextStyle(
-                  fontSize: 15,
-                  height: 1.4,
-                  fontWeight: FontWeight.w500,
-                  color: Colors.white.withValues(alpha: 0.72),
+      // Kính tối: nền không gian vẫn xuyên qua, nhưng tối đủ để chữ số trắng
+      // đọc được khi mắt mờ vì hoảng.
+      body: GlassBackdrop(
+        scrim: true,
+        child: SafeArea(
+          child: Padding(
+            padding: const EdgeInsets.fromLTRB(
+              AppSpace.screen,
+              4,
+              AppSpace.screen,
+              AppSpace.screen,
+            ),
+            child: Column(
+              children: [
+                // Bước đang bấm giờ — nhắc người dùng đang rửa gì.
+                Text(
+                  widget.label,
+                  style: TextStyle(
+                    fontSize: 15,
+                    height: 1.4,
+                    fontWeight: FontWeight.w500,
+                    color: Colors.white.withValues(alpha: 0.72),
+                  ),
+                  textAlign: TextAlign.center,
+                  maxLines: 3,
+                  overflow: TextOverflow.ellipsis,
                 ),
-                textAlign: TextAlign.center,
-                maxLines: 3,
-                overflow: TextOverflow.ellipsis,
-              ),
-              const SizedBox(height: 8),
+                const SizedBox(height: 8),
 
-              // --- Chữ số đếm ngược, rất lớn ----------------------------
-              Expanded(
-                child: Center(
-                  child: FittedBox(
-                    fit: BoxFit.scaleDown,
-                    child: Column(
-                      mainAxisSize: MainAxisSize.min,
-                      children: [
-                        Text(_label, style: _digits),
-                        const SizedBox(height: 10),
-                        Text(
-                          done ? 'XONG' : 'còn lại',
-                          style: TextStyle(
-                            fontSize: 16,
-                            fontWeight: FontWeight.w700,
-                            letterSpacing: 1.6,
-                            color: Colors.white.withValues(alpha: 0.7),
-                          ),
+                // --- Chữ số đếm ngược, rất lớn, trên tấm kính tối ---------
+                Expanded(
+                  child: Center(
+                    child: GlassPanel(
+                      tint: AppColors.charcoal,
+                      tintAlpha: 0.42,
+                      blurSigma: 28,
+                      radius: AppRadius.hero,
+                      padding: const EdgeInsets.symmetric(
+                        horizontal: 26,
+                        vertical: 22,
+                      ),
+                      child: FittedBox(
+                        fit: BoxFit.scaleDown,
+                        child: Column(
+                          mainAxisSize: MainAxisSize.min,
+                          children: [
+                            Text(_label, style: _digits),
+                            const SizedBox(height: 10),
+                            Text(
+                              done ? 'XONG' : 'còn lại',
+                              style: TextStyle(
+                                fontSize: 16,
+                                fontWeight: FontWeight.w700,
+                                letterSpacing: 1.6,
+                                color: Colors.white.withValues(alpha: 0.7),
+                              ),
+                            ),
+                          ],
                         ),
-                      ],
+                      ),
                     ),
                   ),
                 ),
-              ),
 
-              // --- Vòng tiến độ dạng thanh mảnh -------------------------
-              ClipRRect(
-                borderRadius: BorderRadius.circular(AppRadius.pill),
-                child: LinearProgressIndicator(
-                  value: value,
-                  minHeight: 10,
-                  backgroundColor: Colors.white.withValues(alpha: 0.12),
-                  color: done ? Colors.white : AppColors.teal,
-                ),
-              ),
-              const SizedBox(height: 18),
-
-              // --- Hành động: cao >= 56 px, nằm trong tầm ngón cái -------
-              if (!done)
-                Row(
-                  children: [
-                    Expanded(
-                      child: SizedBox(
-                        height: 56,
-                        child: OutlinedButton(
-                          style: OutlinedButton.styleFrom(
-                            foregroundColor: Colors.white,
-                            side: BorderSide(
-                                color: Colors.white.withValues(alpha: 0.35)),
-                            minimumSize: const Size(0, 56),
-                            shape: RoundedRectangleBorder(
-                              borderRadius:
-                                  BorderRadius.circular(AppRadius.button),
-                            ),
-                            textStyle: const TextStyle(
-                                fontSize: 15, fontWeight: FontWeight.w700),
-                          ),
-                          onPressed: () => _confirmStop(),
-                          child: const Text('Kết thúc'),
-                        ),
-                      ),
-                    ),
-                    const SizedBox(width: 12),
-                    Expanded(
-                      child: SizedBox(
-                        height: 56,
-                        child: FilledButton(
-                          style: FilledButton.styleFrom(
-                            backgroundColor: Colors.white,
-                            foregroundColor: AppColors.ink,
-                            minimumSize: const Size(0, 56),
-                            shape: RoundedRectangleBorder(
-                              borderRadius:
-                                  BorderRadius.circular(AppRadius.button),
-                            ),
-                            textStyle: const TextStyle(
-                                fontSize: 16, fontWeight: FontWeight.w700),
-                          ),
-                          onPressed: () =>
-                              setState(() => _running = !_running),
-                          child: Text(_running ? 'Tạm dừng' : 'Tiếp tục'),
-                        ),
-                      ),
-                    ),
-                  ],
-                )
-              else
-                SizedBox(
-                  width: double.infinity,
-                  height: 56,
-                  child: FilledButton(
-                    style: FilledButton.styleFrom(
-                      backgroundColor: Colors.white,
-                      foregroundColor: AppColors.ink,
-                      minimumSize: const Size(0, 56),
-                      shape: RoundedRectangleBorder(
-                        borderRadius: BorderRadius.circular(AppRadius.button),
-                      ),
-                      textStyle: const TextStyle(
-                          fontSize: 16, fontWeight: FontWeight.w700),
-                    ),
-                    onPressed: () => Navigator.pop(context, true),
-                    child: const Text('Đã xong — quay lại các bước'),
+                // --- Vòng tiến độ dạng thanh mảnh -------------------------
+                ClipRRect(
+                  borderRadius: BorderRadius.circular(AppRadius.pill),
+                  child: LinearProgressIndicator(
+                    value: value,
+                    minHeight: 10,
+                    backgroundColor: Colors.white.withValues(alpha: 0.12),
+                    color: done ? Colors.white : AppColors.teal,
                   ),
                 ),
-              const SizedBox(height: 12),
-              Text(
-                'Rung nhắc mỗi phút. Màn hình sẽ sáng trong suốt quá trình.',
-                style: TextStyle(
-                  fontSize: 12.5,
-                  height: 1.4,
-                  color: Colors.white.withValues(alpha: 0.55),
+                const SizedBox(height: 18),
+
+                // --- Hành động: cao >= 56 px, nằm trong tầm ngón cái -------
+                if (!done)
+                  Row(
+                    children: [
+                      Expanded(
+                        child: SizedBox(
+                          height: 56,
+                          child: OutlinedButton(
+                            style: OutlinedButton.styleFrom(
+                              foregroundColor: Colors.white,
+                              side: BorderSide(
+                                color: Colors.white.withValues(alpha: 0.35),
+                              ),
+                              minimumSize: const Size(0, 56),
+                              shape: RoundedRectangleBorder(
+                                borderRadius: BorderRadius.circular(
+                                  AppRadius.button,
+                                ),
+                              ),
+                              textStyle: const TextStyle(
+                                fontSize: 15,
+                                fontWeight: FontWeight.w700,
+                              ),
+                            ),
+                            onPressed: () => _confirmStop(),
+                            child: const Text('Kết thúc'),
+                          ),
+                        ),
+                      ),
+                      const SizedBox(width: 12),
+                      Expanded(
+                        child: SizedBox(
+                          height: 56,
+                          child: FilledButton(
+                            style: FilledButton.styleFrom(
+                              backgroundColor: Colors.white,
+                              foregroundColor: AppColors.ink,
+                              minimumSize: const Size(0, 56),
+                              shape: RoundedRectangleBorder(
+                                borderRadius: BorderRadius.circular(
+                                  AppRadius.button,
+                                ),
+                              ),
+                              textStyle: const TextStyle(
+                                fontSize: 16,
+                                fontWeight: FontWeight.w700,
+                              ),
+                            ),
+                            onPressed: () =>
+                                setState(() => _running = !_running),
+                            child: Text(_running ? 'Tạm dừng' : 'Tiếp tục'),
+                          ),
+                        ),
+                      ),
+                    ],
+                  )
+                else
+                  SizedBox(
+                    width: double.infinity,
+                    height: 56,
+                    child: FilledButton(
+                      style: FilledButton.styleFrom(
+                        backgroundColor: Colors.white,
+                        foregroundColor: AppColors.ink,
+                        minimumSize: const Size(0, 56),
+                        shape: RoundedRectangleBorder(
+                          borderRadius: BorderRadius.circular(AppRadius.button),
+                        ),
+                        textStyle: const TextStyle(
+                          fontSize: 16,
+                          fontWeight: FontWeight.w700,
+                        ),
+                      ),
+                      onPressed: () => Navigator.pop(context, true),
+                      child: const Text('Đã xong — quay lại các bước'),
+                    ),
+                  ),
+                const SizedBox(height: 12),
+                Text(
+                  'Rung nhắc mỗi phút. Màn hình sẽ sáng trong suốt quá trình.',
+                  style: TextStyle(
+                    fontSize: 12.5,
+                    height: 1.4,
+                    color: Colors.white.withValues(alpha: 0.55),
+                  ),
+                  textAlign: TextAlign.center,
                 ),
-                textAlign: TextAlign.center,
-              ),
-            ],
+              ],
+            ),
           ),
         ),
       ),
@@ -278,8 +307,10 @@ class _CountdownScreenState extends State<CountdownScreen> {
       context: context,
       builder: (ctx) => AlertDialog(
         title: const Text('Kết thúc sớm?'),
-        content: const Text('Chỉ kết thúc khi đã rửa đủ lâu. '
-            'Kết thúc sớm có thể làm chất độc tiếp tục gây bỏng.'),
+        content: const Text(
+          'Chỉ kết thúc khi đã rửa đủ lâu. '
+          'Kết thúc sớm có thể làm chất độc tiếp tục gây bỏng.',
+        ),
         actions: [
           TextButton(
             onPressed: () => Navigator.pop(ctx, false),
