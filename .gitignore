@@ -67,3 +67,8 @@ vendor/
 
 # Ảnh diff do flutter_test sinh khi golden trượt — không phải nguồn.
 test/failures/
+
+# backup + build chuc nang
+.bak/
+android/build/
+build/

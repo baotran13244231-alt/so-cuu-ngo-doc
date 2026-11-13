@@ -542,7 +542,9 @@
         "buồn nôn",
         "yếu cơ",
         "mất phối hợp vận động",
-        "lú lẫn",
+        "lú lẫn"
+      ],
+      "severeSymptoms": [
         "rối loạn tri giác",
         "co giật",
         "hôn mê",
@@ -550,7 +552,6 @@
         "rối loạn nhịp tim",
         "ngừng tuần hoàn trong trường hợp nặng"
       ],
-      "severeSymptoms": [],
       "firstAid": [
         "Đảm bảo an toàn người cứu hộ — tuyệt đối không tự đi vào cống rãnh hoặc không gian kín nghi có H2S",
         "Gọi 115 và lực lượng cứu hộ chuyên trách",
@@ -605,12 +606,13 @@
         "nôn",
         "đau đầu",
         "bỏng hóa chất ở mắt hoặc da",
+        "co thắt phế quản"
+      ],
+      "severeSymptoms": [
         "phù nề đường thở",
-        "co thắt phế quản",
         "phù phổi",
         "suy hô hấp trong trường hợp nặng"
       ],
-      "severeSymptoms": [],
       "firstAid": [
         "Đưa nạn nhân rời khỏi khu vực nhiễm khí đến nơi có không khí trong lành nếu có thể thực hiện an toàn",
         "Gọi 115 khi có khó thở đau ngực ho nhiều hoặc tổn thương mắt da",
@@ -669,11 +671,12 @@
         "khò khè",
         "co thắt phế quản",
         "buồn nôn",
-        "đau đầu",
+        "đau đầu"
+      ],
+      "severeSymptoms": [
         "phù phổi",
         "suy hô hấp trong trường hợp nặng"
       ],
-      "severeSymptoms": [],
       "firstAid": [
         "Đưa nạn nhân ra khỏi khu vực có khí đến nơi thoáng khí nếu có thể thực hiện an toàn",
         "Gọi 115 khi có khó thở đau ngực ho kéo dài hoặc khò khè",

@@ -113,7 +113,8 @@
 - avoid: Không tự gây nôn hoặc móc họng, Không tự rửa dạ dày, Không tự ý sử dụng than hoạt hoặc thuốc giải độc, Không cho người bệnh uống sữa — rượu — nước chanh hoặc các chất khác để giải độc, Không cho người bệnh bất tỉnh hoặc co giật uống bất cứ thứ gì, Không trì hoãn cấp cứu để chờ triệu chứng tự hết, Không tiếp tục ăn phần sắn nghi ngờ còn độc tố, Không tự điều trị tại nhà khi có chóng mặt nhiều — nôn liên tục — lú lẫn — khó thở — co giật hoặc bất tỉnh
 
 
-- earlySymptoms: Cảm giác khó chịu hoặc nóng rát miệng và họng, buồn nôn, nôn, đau bụng, chóng mặt, đau đầu, mệt mỏi, thở nhanh hoặc thở sâu, hồi hộp, tim đập nhanh, tụt huyết áp, lú lẫn, rối loạn ý thức, co giật, hôn mê, suy hô hấp, ngừng tuần hoàn
+- earlySymptoms: Cảm giác khó chịu hoặc nóng rát miệng và họng, buồn nôn, nôn, đau bụng, chóng mặt, đau đầu, mệt mỏi, thở nhanh hoặc thở sâu, hồi hộp, tim đập nhanh, lú lẫn
+- severeSymptoms: tụt huyết áp, rối loạn ý thức, co giật, hôn mê, suy hô hấp, ngừng tuần hoàn
 ### Ngộ độc do tiếp xúc với dầu vỏ hạt điều
 - id: ngo-doc-dau-vo-hat-dieu
 - aliases: ngộ độc dầu vỏ hạt điều, kích ứng dầu vỏ điều, tiếp xúc dầu vỏ hạt điều, bỏng dầu vỏ điều, CNSL
@@ -126,7 +127,8 @@
 - source: PubChem — Anacardic Acid — https://pubchem.ncbi.nlm.nih.gov/compound/Anacardic-acid — truy cập 2026-11-13PubChem — Urushiol — https://pubchem.ncbi.nlm.nih.gov/compound/Urushiol — truy cập 2026-11-13
 - firstAid: Ngừng ngay việc tiếp xúc với dầu vỏ hạt điều, Đưa người bị nạn ra khỏi khu vực phơi nhiễm nếu bảo đảm an toàn, Người sơ cứu sử dụng găng tay và phương tiện bảo hộ phù hợp, Nếu dính vào da thì cởi bỏ quần áo hoặc vật dụng nhiễm dầu và rửa vùng da bằng nhiều nước sạch và xà phòng, Nếu bắn vào mắt thì rửa mắt liên tục bằng nước sạch hoặc nước muối sinh lý trong ít nhất 15 đến 20 phút và đến cơ sở y tế để kiểm tra, Nếu nuốt phải thì súc miệng nhẹ nhàng nếu người bệnh tỉnh và có thể thực hiện an toàn, Gọi 115 hoặc đưa đến cơ sở y tế ngay nếu đau nhiều — tổn thương mắt — phồng rộp diện rộng — nôn nhiều — khó thở hoặc rối loạn ý thức, Giữ lại nhãn sản phẩm hoặc thông tin về loại dầu để cung cấp cho nhân viên y tế, Nhân viên y tế đánh giá tổn thương và điều trị hỗ trợ theo mức độ phơi nhiễm, Không tự gây nôn, không móc họng và không tự cho uống than hoạt hoặc chất trung hòa khi chưa có hướng dẫn của nhân viên y tế
 - avoid: Không dùng tay trần tiếp xúc với dầu vỏ điều, Không chà xát vùng da hoặc mắt bị dính dầu, Không tự ý bôi hóa chất hoặc dung môi để tẩy dầu trên da, Không dùng giấm hoặc chất kiềm để trung hòa, Không tự gây nôn khi nuốt phải, Không tự cho uống sữa hoặc dầu ăn để giải độc, Không trì hoãn khám mắt khi dầu bắn vào mắt
-- earlySymptoms: Da đỏ, nóng rát, đau, ngứa, viêm da tiếp xúc, phồng rộp hoặc tổn thương da, đau mắt, đỏ mắt, chảy nước mắt, nhìn mờ khi dầu bắn vào mắt, buồn nôn, nôn, đau bụng khi nuốt phải, ho hoặc khó thở nếu có kích ứng đường hô hấp
+- earlySymptoms: Da đỏ, nóng rát, đau, ngứa, viêm da tiếp xúc, đau mắt, đỏ mắt, chảy nước mắt, nhìn mờ khi dầu bắn vào mắt, buồn nôn, nôn, đau bụng khi nuốt phải
+- severeSymptoms: phồng rộp hoặc tổn thương da, ho hoặc khó thở nếu có kích ứng đường hô hấp
 ### Cây cần nước (chưa xác định loài)
 - id: can-nuoc-chua-xac-dinh
 - aliases: ngộ độc cây cần nước, ngộ độc rau cần nước, ngộ độc Oenanthe, water dropwort poisoning
@@ -359,7 +361,8 @@
 - avoid: Không tiếp tục cho người bệnh ăn hạt điều, Không tự ý thử lại thực phẩm để kiểm tra dị ứng, Không chờ phát ban xuất hiện mới gọi cấp cứu nếu đã có dấu hiệu khó thở hoặc tụt huyết áp, Không cho người khó nuốt uống thuốc hoặc nước, Không tự thay thế adrenaline bằng thuốc kháng histamine khi nghi phản vệ, Không để người có dấu hiệu choáng tự đứng dậy hoặc đi lại, Tự gây nôn hoặc móc họng
 
 
-- earlySymptoms: Ngứa miệng, ngứa môi, nổi mề đay, phát ban, sưng môi, sưng mặt, đau bụng, buồn nôn, nôn, tiêu chảy, khàn tiếng, cảm giác nghẹn họng, khó thở, khò khè, chóng mặt, tụt huyết áp, ngất, phản vệ
+- earlySymptoms: Ngứa miệng, ngứa môi, nổi mề đay, phát ban, sưng môi, sưng mặt, đau bụng, buồn nôn, nôn, tiêu chảy, khàn tiếng, cảm giác nghẹn họng, khó thở, khò khè, chóng mặt, ngất
+- severeSymptoms: tụt huyết áp, phản vệ
 ### Rối loạn tiêu hóa do củ cải trắng nhiễm bẩn hoặc hư hỏng
 - id: ngo-doc-cu-cai-trang
 - aliases: ngộ độc củ cải trắng, ngộ độc thực phẩm do củ cải, rối loạn tiêu hóa sau ăn củ cải, nhiễm khuẩn từ củ cải trắng
@@ -374,7 +377,8 @@
 - avoid: Không tự gây nôn, Không tự ý dùng kháng sinh hoặc thuốc cầm tiêu chảy, Không uống oresol pha đặc hoặc pha sai hướng dẫn, Không cho người bất tỉnh hoặc khó nuốt uống nước, Không tiếp tục ăn củ cải có mùi lạ — nhớt — mốc hoặc dấu hiệu hư hỏng, Không trì hoãn khám khi có dấu hiệu mất nước nặng hoặc tiêu chảy ra máu
 
 
-- earlySymptoms: Buồn nôn, nôn, đau bụng, co thắt bụng, tiêu chảy, sốt, mệt mỏi, chán ăn, mất nước, khô miệng, khát nước, tiểu ít, chóng mặt, tiêu chảy ra máu hoặc rối loạn ý thức trong trường hợp nặng
+- earlySymptoms: Buồn nôn, nôn, đau bụng, co thắt bụng, tiêu chảy, sốt, mệt mỏi, chán ăn, khô miệng, khát nước, tiểu ít, chóng mặt
+- severeSymptoms: mất nước, tiêu chảy ra máu hoặc rối loạn ý thức trong trường hợp nặng
 ### Dị ứng dứa
 - id: di-ung-dua
 - aliases: dị ứng thơm, dị ứng trái thơm, bromelain, phản vệ do dứa
@@ -479,7 +483,8 @@
 - avoid: Không tiếp tục ăn mắm nghi ngờ nhiễm độc, Không nếm thử sản phẩm để kiểm tra, Không tự gây nôn, Không tự ý dùng thuốc điều trị, Không cho người khó nuốt hoặc bất tỉnh uống nước, Không chờ xuất hiện suy hô hấp mới đi cấp cứu
 
 
-- earlySymptoms: Buồn nôn, nôn ói, đau bụng, tiêu chảy, đỏ bừng mặt, nổi mẩn đỏ, ngứa da, đau đầu, hồi hộp, tim đập nhanh trong ngộ độc histamine, Nhìn mờ hoặc nhìn đôi, sụp mi mắt, khô miệng, khó nói, khó nuốt, yếu cơ tiến triển trong ngộ độc Botulinum, Khó thở, suy hô hấp trong trường hợp nặng
+- earlySymptoms: Buồn nôn, nôn ói, đau bụng, tiêu chảy, đỏ bừng mặt, nổi mẩn đỏ, ngứa da, đau đầu, hồi hộp, tim đập nhanh trong ngộ độc histamine, Nhìn mờ hoặc nhìn đôi, sụp mi mắt, khô miệng, Khó thở
+- severeSymptoms: khó nói, khó nuốt, yếu cơ tiến triển trong ngộ độc Botulinum, suy hô hấp trong trường hợp nặng
 ### Ngộ độc thức ăn lên men
 - id: ngo-doc-thuc-an-len-men
 - aliases: ngộ độc thực phẩm lên men, ngộ độc dưa muối, ngộ độc cà muối, ngộ độc nem chua, ngộ độc thực phẩm ủ chua, ngộ độc Botulinum
@@ -494,7 +499,8 @@
 - avoid: Không tiếp tục ăn thực phẩm nghi nhiễm độc, Không nếm thử thực phẩm có dấu hiệu bất thường, Không tự gây nôn, Không tự rửa dạ dày, Không tự ý sử dụng kháng sinh hoặc thuốc giải độc, Không cho người bệnh khó nuốt hoặc bất tỉnh uống nước, Không trì hoãn cấp cứu khi có dấu hiệu thần kinh
 
 
-- earlySymptoms: Buồn nôn, nôn ói, đau bụng, tiêu chảy, sốt, mệt mỏi, đau bụng và rối loạn tiêu hóa tùy theo tác nhân, nhìn mờ hoặc nhìn đôi, sụp mi mắt, khô miệng, khó nuốt, khó nói, yếu cơ, yếu cơ tiến triển, khó thở, suy hô hấp trong trường hợp ngộ độc Botulinum
+- earlySymptoms: Buồn nôn, nôn ói, đau bụng, tiêu chảy, sốt, mệt mỏi, đau bụng và rối loạn tiêu hóa tùy theo tác nhân, nhìn mờ hoặc nhìn đôi, sụp mi mắt, khô miệng, yếu cơ, khó thở
+- severeSymptoms: khó nuốt, khó nói, yếu cơ tiến triển, suy hô hấp trong trường hợp ngộ độc Botulinum
 ### Ngộ độc thức ăn sống hoặc chưa nấu chín
 - id: ngo-doc-thuc-an-song
 - aliases: ngộ độc thức ăn sống, ngộ độc gỏi cá, ngộ độc hải sản sống, ngộ độc thịt tái, ngộ độc trứng sống, ngộ độc thực phẩm chưa nấu chín
@@ -508,7 +514,8 @@
 - firstAid: Ngừng ăn thực phẩm nghi ngờ gây ngộ độc, Đưa người bệnh đến cơ sở y tế nếu tiêu chảy ra máu hoặc sốt cao hoặc nôn liên tục hoặc có dấu hiệu mất nước, Gọi 115 nếu người bệnh bất tỉnh hoặc co giật hoặc khó thở hoặc có dấu hiệu sốc, Nếu người bệnh tỉnh táo và nuốt bình thường thì cho uống Oresol pha đúng hướng dẫn, Cho uống từng ngụm nhỏ và thường xuyên nếu buồn nôn, Theo dõi lượng nước tiểu và tình trạng tri giác, Giữ lại mẫu thức ăn hoặc bao bì nếu có thể, Thông báo cho nhân viên y tế nếu có nhiều người cùng mắc bệnh, Điều trị bù dịch và điều trị nguyên nhân tại cơ sở y tế theo chỉ định, Không tự gây nôn, không móc họng và không tự cho uống than hoạt hoặc chất trung hòa khi chưa có hướng dẫn của nhân viên y tế
 - avoid: Không tự gây nôn, Không tự ý dùng kháng sinh, Không tự ý dùng thuốc cầm tiêu chảy khi có sốt cao hoặc tiêu chảy ra máu, Không cho người bất tỉnh uống nước hoặc Oresol, Không tiếp tục ăn thực phẩm nghi nhiễm khuẩn, Không trì hoãn khám khi có dấu hiệu mất nước nặng
 
-- earlySymptoms: Buồn nôn, nôn ói, đau bụng, đau quặn bụng, tiêu chảy, tiêu chảy phân lỏng hoặc phân có máu, sốt, ớn lạnh, đau đầu, mệt mỏi, mất nước, khô miệng, khát nước, tiểu ít, chóng mặt, Trường hợp nặng có thể xuất hiện rối loạn ý thức, suy thận hoặc nhiễm khuẩn huyết
+- earlySymptoms: Buồn nôn, nôn ói, đau bụng, đau quặn bụng, tiêu chảy, tiêu chảy phân lỏng hoặc phân có máu, sốt, ớn lạnh, đau đầu, mệt mỏi, khô miệng, khát nước, tiểu ít, chóng mặt
+- severeSymptoms: mất nước, Trường hợp nặng có thể xuất hiện rối loạn ý thức, suy thận hoặc nhiễm khuẩn huyết
 ## Ngộ độc đồ uống chứa Caffeine
 
 
@@ -526,7 +533,8 @@
 - avoid: Không tiếp tục uống cà phê hoặc nước tăng lực, Không tự gây nôn, Không tự ý sử dụng thuốc an thần hoặc thuốc điều trị tim mạch, Không vận động gắng sức, Không cho người bất tỉnh uống nước, Không tự sử dụng thuốc giải độc, Không trì hoãn cấp cứu khi có biểu hiện co giật hoặc rối loạn nhịp tim
 
 
-- earlySymptoms: Bồn chồn, lo lắng, kích động, run tay chân, mất ngủ, đau đầu, chóng mặt, buồn nôn, nôn ói, đau bụng, tim đập nhanh, hồi hộp, tăng huyết áp, tiểu nhiều, rối loạn nhịp tim, lú lẫn, co giật trong trường hợp nặng
+- earlySymptoms: Bồn chồn, lo lắng, kích động, run tay chân, mất ngủ, đau đầu, chóng mặt, buồn nôn, nôn ói, đau bụng, tim đập nhanh, hồi hộp, tăng huyết áp, tiểu nhiều, lú lẫn
+- severeSymptoms: rối loạn nhịp tim, co giật trong trường hợp nặng
 ### Ngộ độc trà
 - id: ngo-doc-tra
 - aliases: ngộ độc trà đặc, ngộ độc nước trà, ngộ độc caffeine từ trà, ngộ độc chiết xuất trà, quá liều caffeine từ trà
@@ -540,7 +548,8 @@
 - firstAid: Ngừng ngay việc sử dụng loại trà nghi ngờ gây ngộ độc, Ngừng sử dụng các sản phẩm khác chứa caffeine, Gọi 115 nếu người bệnh có đau ngực hoặc khó thở hoặc co giật hoặc rối loạn ý thức, Đưa người bệnh đến cơ sở y tế nếu nôn ói nhiều hoặc tim đập nhanh kéo dài, Giữ lại bao bì và nhãn sản phẩm để cung cấp cho nhân viên y tế, Nếu tỉnh táo và nuốt bình thường có thể uống nước từng ngụm nhỏ, Theo dõi tri giác và nhịp tim, Nếu bất tỉnh nhưng còn thở thì đặt nằm nghiêng an toàn, Nếu ngừng thở hoặc không có dấu hiệu tuần hoàn bình thường thì hồi sức tim phổi nếu đã được huấn luyện, Điều trị hỗ trợ và theo dõi tim mạch tại bệnh viện theo chỉ định, Không tự gây nôn, không móc họng và không tự cho uống than hoạt hoặc chất trung hòa khi chưa có hướng dẫn của nhân viên y tế
 - avoid: Không tiếp tục uống trà nghi ngờ nhiễm bẩn, Không sử dụng thêm cà phê hoặc nước tăng lực, Không tự gây nôn, Không tự ý dùng thuốc điều trị tim mạch, Không cho người bất tỉnh uống nước, Không tự ý sử dụng thuốc giải độc, Không trì hoãn cấp cứu khi xuất hiện co giật hoặc rối loạn ý thức
 
-- earlySymptoms: Bồn chồn, lo lắng, run tay chân, mất ngủ, đau đầu, chóng mặt, buồn nôn, nôn ói, đau bụng, tim đập nhanh, hồi hộp, tăng huyết áp, tiểu nhiều, rối loạn nhịp tim, lú lẫn, co giật trong trường hợp nặng, tiêu chảy và đau bụng nếu trà bị nhiễm vi sinh vật
+- earlySymptoms: Bồn chồn, lo lắng, run tay chân, mất ngủ, đau đầu, chóng mặt, buồn nôn, nôn ói, đau bụng, tim đập nhanh, hồi hộp, tăng huyết áp, tiểu nhiều, lú lẫn, tiêu chảy và đau bụng nếu trà bị nhiễm vi sinh vật
+- severeSymptoms: rối loạn nhịp tim, co giật trong trường hợp nặng
 ## Ngộ độc thực phẩm có độc tố tự nhiên
 
 
@@ -558,7 +567,8 @@
 - avoid: Không tự gây nôn hoặc móc họng, Không tự rửa dạ dày, Không tự ý sử dụng than hoạt hoặc thuốc giải độc, Không cho người bệnh uống sữa — rượu — nước chanh hoặc các chất khác để giải độc, Không cho người bệnh bất tỉnh hoặc co giật uống bất cứ thứ gì, Không trì hoãn việc gọi cấp cứu để chờ triệu chứng tự hết, Không tiếp tục sử dụng măng nghi ngờ còn độc tố, Không tự xử trí tại nhà khi có chóng mặt nhiều — nôn liên tục — lú lẫn — khó thở — co giật hoặc bất tỉnh
 
 
-- earlySymptoms: Buồn nôn, nôn, đau bụng, chóng mặt, đau đầu, mệt mỏi, lo lắng, thở nhanh, hồi hộp, lú lẫn, rối loạn ý thức, tụt huyết áp, co giật, hôn mê, rối loạn nhịp tim, suy hô hấp, ngừng tuần hoàn
+- earlySymptoms: Buồn nôn, nôn, đau bụng, chóng mặt, đau đầu, mệt mỏi, lo lắng, thở nhanh, hồi hộp, lú lẫn
+- severeSymptoms: rối loạn ý thức, tụt huyết áp, co giật, hôn mê, rối loạn nhịp tim, suy hô hấp, ngừng tuần hoàn
 ### Brodifacoum – Thuốc diệt chuột chống đông máu thế hệ mới
 - id: brodifacoum
 - aliases: Brodifacoum, thuốc diệt chuột chống đông máu, siêu warfarin, superwarfarin, thuốc diệt chuột thế hệ mới, ngộ độc brodifacoum

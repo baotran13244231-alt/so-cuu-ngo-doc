@@ -452,15 +452,16 @@
         "thở nhanh hoặc thở sâu",
         "hồi hộp",
         "tim đập nhanh",
+        "lú lẫn"
+      ],
+      "severeSymptoms": [
         "tụt huyết áp",
-        "lú lẫn",
         "rối loạn ý thức",
         "co giật",
         "hôn mê",
         "suy hô hấp",
         "ngừng tuần hoàn"
       ],
-      "severeSymptoms": [],
       "firstAid": [
         "Ngừng ngay việc ăn sắn và không sử dụng tiếp phần thực phẩm nghi ngờ",
         "Gọi 115 hoặc đưa người bệnh đến cơ sở cấp cứu gần nhất ngay khi nghi ngờ ngộ độc",
@@ -518,17 +519,18 @@
         "đau",
         "ngứa",
         "viêm da tiếp xúc",
-        "phồng rộp hoặc tổn thương da",
         "đau mắt",
         "đỏ mắt",
         "chảy nước mắt",
         "nhìn mờ khi dầu bắn vào mắt",
         "buồn nôn",
         "nôn",
-        "đau bụng khi nuốt phải",
+        "đau bụng khi nuốt phải"
+      ],
+      "severeSymptoms": [
+        "phồng rộp hoặc tổn thương da",
         "ho hoặc khó thở nếu có kích ứng đường hô hấp"
       ],
-      "severeSymptoms": [],
       "firstAid": [
         "Ngừng ngay việc tiếp xúc với dầu vỏ hạt điều",
         "Đưa người bị nạn ra khỏi khu vực phơi nhiễm nếu bảo đảm an toàn",
@@ -1554,11 +1556,12 @@
         "khó thở",
         "khò khè",
         "chóng mặt",
+        "ngất"
+      ],
+      "severeSymptoms": [
         "tụt huyết áp",
-        "ngất",
         "phản vệ"
       ],
-      "severeSymptoms": [],
       "firstAid": [
         "Ngừng ngay việc ăn hạt điều và loại bỏ thực phẩm còn trong miệng nếu người bệnh tỉnh và có thể thực hiện an toàn",
         "Gọi 115 ngay khi xuất hiện khó thở — sưng lưỡi hoặc họng — khàn tiếng — chóng mặt nhiều — ngất hoặc nghi phản vệ",
@@ -1611,14 +1614,15 @@
         "sốt",
         "mệt mỏi",
         "chán ăn",
-        "mất nước",
         "khô miệng",
         "khát nước",
         "tiểu ít",
-        "chóng mặt",
+        "chóng mặt"
+      ],
+      "severeSymptoms": [
+        "mất nước",
         "tiêu chảy ra máu hoặc rối loạn ý thức trong trường hợp nặng"
       ],
-      "severeSymptoms": [],
       "firstAid": [
         "Ngừng ăn củ cải nghi ngờ gây bệnh và không sử dụng phần thực phẩm còn lại",
         "Ghi nhận thời điểm ăn — cách chế biến — nguồn gốc thực phẩm và các món ăn dùng cùng",
@@ -2050,13 +2054,14 @@
         "Nhìn mờ hoặc nhìn đôi",
         "sụp mi mắt",
         "khô miệng",
+        "Khó thở"
+      ],
+      "severeSymptoms": [
         "khó nói",
         "khó nuốt",
         "yếu cơ tiến triển trong ngộ độc Botulinum",
-        "Khó thở",
         "suy hô hấp trong trường hợp nặng"
       ],
-      "severeSymptoms": [],
       "firstAid": [
         "Ngừng ngay việc sử dụng mắm nghi ngờ gây ngộ độc",
         "Gọi 115 ngay nếu xuất hiện nhìn đôi hoặc sụp mi hoặc khó nuốt hoặc yếu cơ hoặc khó thở",
@@ -2113,14 +2118,15 @@
         "nhìn mờ hoặc nhìn đôi",
         "sụp mi mắt",
         "khô miệng",
+        "yếu cơ",
+        "khó thở"
+      ],
+      "severeSymptoms": [
         "khó nuốt",
         "khó nói",
-        "yếu cơ",
         "yếu cơ tiến triển",
-        "khó thở",
         "suy hô hấp trong trường hợp ngộ độc Botulinum"
       ],
-      "severeSymptoms": [],
       "firstAid": [
         "Ngừng ngay việc sử dụng thực phẩm nghi ngờ",
         "Gọi 115 nếu có dấu hiệu nhìn đôi hoặc sụp mi hoặc khó nuốt hoặc yếu cơ hoặc khó thở",
@@ -2178,15 +2184,16 @@
         "ớn lạnh",
         "đau đầu",
         "mệt mỏi",
-        "mất nước",
         "khô miệng",
         "khát nước",
         "tiểu ít",
-        "chóng mặt",
+        "chóng mặt"
+      ],
+      "severeSymptoms": [
+        "mất nước",
         "Trường hợp nặng có thể xuất hiện rối loạn ý thức",
         "suy thận hoặc nhiễm khuẩn huyết"
       ],
-      "severeSymptoms": [],
       "firstAid": [
         "Ngừng ăn thực phẩm nghi ngờ gây ngộ độc",
         "Đưa người bệnh đến cơ sở y tế nếu tiêu chảy ra máu hoặc sốt cao hoặc nôn liên tục hoặc có dấu hiệu mất nước",
@@ -2245,11 +2252,12 @@
         "hồi hộp",
         "tăng huyết áp",
         "tiểu nhiều",
+        "lú lẫn"
+      ],
+      "severeSymptoms": [
         "rối loạn nhịp tim",
-        "lú lẫn",
         "co giật trong trường hợp nặng"
       ],
-      "severeSymptoms": [],
       "firstAid": [
         "Ngừng ngay việc sử dụng cà phê và các sản phẩm chứa caffeine",
         "Gọi 115 nếu xuất hiện đau ngực hoặc tim đập bất thường hoặc khó thở hoặc co giật hoặc rối loạn ý thức",
@@ -2309,12 +2317,13 @@
         "hồi hộp",
         "tăng huyết áp",
         "tiểu nhiều",
-        "rối loạn nhịp tim",
         "lú lẫn",
-        "co giật trong trường hợp nặng",
         "tiêu chảy và đau bụng nếu trà bị nhiễm vi sinh vật"
       ],
-      "severeSymptoms": [],
+      "severeSymptoms": [
+        "rối loạn nhịp tim",
+        "co giật trong trường hợp nặng"
+      ],
       "firstAid": [
         "Ngừng ngay việc sử dụng loại trà nghi ngờ gây ngộ độc",
         "Ngừng sử dụng các sản phẩm khác chứa caffeine",
@@ -2369,7 +2378,9 @@
         "lo lắng",
         "thở nhanh",
         "hồi hộp",
-        "lú lẫn",
+        "lú lẫn"
+      ],
+      "severeSymptoms": [
         "rối loạn ý thức",
         "tụt huyết áp",
         "co giật",
@@ -2378,7 +2389,6 @@
         "suy hô hấp",
         "ngừng tuần hoàn"
       ],
-      "severeSymptoms": [],
       "firstAid": [
         "Ngừng ngay việc ăn măng và không sử dụng tiếp phần măng hoặc nước luộc măng nghi nhiễm độc",
         "Gọi 115 hoặc đưa người bệnh đến cơ sở cấp cứu gần nhất ngay khi nghi ngờ ngộ độc — không chờ xuất hiện triệu chứng nặng",

@@ -56,7 +56,8 @@
 
 
 
-- earlySymptoms: Buồn nôn, nôn, đau bụng, đau vùng thượng vị, khó chịu đường tiêu hóa, tiêu chảy, chóng mặt, đau đầu, buồn ngủ, lơ mơ, ù tai, xuất huyết tiêu hóa, nôn ra máu, đi ngoài phân đen, tiểu ít, suy thận cấp, rối loạn điện giải, toan chuyển hóa, co giật, tụt huyết áp, hôn mê, suy tuần hoàn
+- earlySymptoms: Buồn nôn, nôn, đau bụng, đau vùng thượng vị, khó chịu đường tiêu hóa, tiêu chảy, chóng mặt, đau đầu, buồn ngủ, lơ mơ, ù tai, tiểu ít
+- severeSymptoms: xuất huyết tiêu hóa, nôn ra máu, đi ngoài phân đen, suy thận cấp, rối loạn điện giải, toan chuyển hóa, co giật, tụt huyết áp, hôn mê, suy tuần hoàn
 ### Ngộ độc thuốc chống trầm cảm ba vòng (TCA)
 - id: ngo-doc-thuoc-chong-tram-cam-ba-vong
 - aliases: ngộ độc TCA, ngộ độc thuốc chống trầm cảm ba vòng, quá liều amitriptyline, quá liều imipramine, quá liều clomipramine, ngộ độc nortriptyline, ngộ độc doxepin
@@ -71,7 +72,8 @@
 - avoid: Không tự gây nôn, Không tự rửa dạ dày, Không tự cho uống than hoạt vì nguy cơ sặc khi giảm tri giác, Không tự ý dùng thuốc chống loạn nhịp hoặc thuốc an thần, Không tự sử dụng sodium bicarbonate tại nhà, Không cho người bệnh bất tỉnh uống nước hoặc thuốc, Không để người bệnh ở một mình hoặc tự đi lại khi đang lú lẫn hoặc chóng mặt, Không trì hoãn cấp cứu dù người bệnh ban đầu vẫn tỉnh táo
 
 
-- earlySymptoms: Khô miệng, da khô nóng, đỏ da, giãn đồng tử, nhìn mờ, bí tiểu, giảm nhu động ruột, tim đập nhanh, kích động, lú lẫn, ảo giác, buồn ngủ, giảm tri giác, co giật, tụt huyết áp, rối loạn dẫn truyền tim, QRS giãn rộng trên điện tâm đồ, rối loạn nhịp thất, hôn mê, suy hô hấp
+- earlySymptoms: Khô miệng, da khô nóng, đỏ da, giãn đồng tử, nhìn mờ, bí tiểu, giảm nhu động ruột, tim đập nhanh, kích động, lú lẫn, ảo giác, buồn ngủ, rối loạn dẫn truyền tim
+- severeSymptoms: giảm tri giác, co giật, tụt huyết áp, QRS giãn rộng trên điện tâm đồ, rối loạn nhịp thất, hôn mê, suy hô hấp
 ### Ngộ độc kháng sinh
 - id: ngo-doc-khang-sinh
 - aliases: ngộ độc thuốc kháng sinh, quá liều kháng sinh, uống nhầm kháng sinh, ngộ độc amoxicillin, ngộ độc cephalosporin, ngộ độc macrolide, ngộ độc fluoroquinolone, ngộ độc aminoglycoside
@@ -86,7 +88,8 @@
 - avoid: Không tự gây nôn, Không tự rửa dạ dày, Không tự ý uống than hoạt hoặc thuốc giải độc, Không tự dùng thuốc cầm tiêu chảy hoặc kháng sinh khác để xử trí, Không tự ý ngừng hoặc đổi phác đồ điều trị kéo dài nếu chưa được nhân viên y tế tư vấn, Không dùng thuốc của người khác hoặc dùng lại kháng sinh còn thừa, Không cho người bất tỉnh uống nước hoặc thuốc, Không trì hoãn cấp cứu khi có khó thở — co giật — ngất hoặc rối loạn ý thức
 
 
-- earlySymptoms: Buồn nôn, nôn, đau bụng, tiêu chảy, chán ăn, phát ban, ngứa, nổi mề đay, phù môi hoặc mặt, khó thở, chóng mặt, đau đầu, lú lẫn, buồn ngủ, run cơ, co giật, giảm lượng nước tiểu, tổn thương thận, rối loạn điện giải, hồi hộp, ngất, rối loạn nhịp tim, kéo dài khoảng QT, phản vệ
+- earlySymptoms: Buồn nôn, nôn, đau bụng, tiêu chảy, chán ăn, phát ban, ngứa, nổi mề đay, khó thở, chóng mặt, đau đầu, lú lẫn, buồn ngủ, run cơ, giảm lượng nước tiểu, hồi hộp, ngất
+- severeSymptoms: phù môi hoặc mặt, co giật, tổn thương thận, rối loạn điện giải, rối loạn nhịp tim, kéo dài khoảng QT, phản vệ
 ### Dioxin
 - id: dioxin
 - aliases: TCDD, chất da cam, dioxin trong thuốc diệt cỏ
@@ -189,7 +192,8 @@
 - avoid: Không tự gây nôn hoặc móc họng, Không tự rửa dạ dày, Không tự ý cho uống than hoạt, Không tự dùng thuốc làm tăng nhịp tim hoặc nâng huyết áp, Không tự ý dùng calcium hoặc insulin để giải độc, Không cho người bất tỉnh uống nước hoặc thuốc, Không trì hoãn cấp cứu dù người bệnh chưa có triệu chứng, Không để người bệnh tự lái xe hoặc tự di chuyển khi chóng mặt hoặc tụt huyết áp
 
 
-- earlySymptoms: Chóng mặt, đau đầu, buồn nôn, nôn, mệt mỏi, yếu cơ, đỏ bừng mặt, tụt huyết áp, nhịp tim nhanh hoặc chậm, hồi hộp, ngất, lú lẫn, tăng đường huyết, rối loạn dẫn truyền nhĩ thất, phù phổi, sốc tim mạch, hôn mê, ngừng tuần hoàn
+- earlySymptoms: Chóng mặt, đau đầu, buồn nôn, nôn, mệt mỏi, yếu cơ, đỏ bừng mặt, nhịp tim nhanh hoặc chậm, hồi hộp, ngất, lú lẫn, tăng đường huyết, rối loạn dẫn truyền nhĩ thất
+- severeSymptoms: tụt huyết áp, phù phổi, sốc tim mạch, hôn mê, ngừng tuần hoàn
 ### Ngộ độc thuốc chẹn beta
 - id: ngo-doc-thuoc-chen-beta
 - aliases: ngộ độc beta blocker, ngộ độc thuốc chẹn beta, quá liều thuốc chẹn beta, ngộ độc propranolol, ngộ độc metoprolol, ngộ độc atenolol, ngộ độc bisoprolol, ngộ độc carvedilol, ngộ độc sotalol
@@ -203,7 +207,8 @@
 - firstAid: Ngừng sử dụng thuốc nghi ngờ gây ngộ độc, Gọi 115 hoặc đưa người bệnh đến bệnh viện ngay khi nghi uống quá liều, Ghi nhận tên thuốc — hàm lượng — dạng giải phóng và thời điểm sử dụng, Giữ lại vỏ thuốc và đơn thuốc để cung cấp cho nhân viên y tế, Theo dõi tri giác — nhịp thở và mạch trong khi chờ cấp cứu, Nếu người bệnh bất tỉnh nhưng còn thở thì đặt nằm nghiêng an toàn và theo dõi hô hấp, Nếu người bệnh co giật thì bảo vệ khỏi va đập — không ghì giữ và không đưa vật vào miệng, Nếu người bệnh ngừng thở hoặc không có dấu hiệu tuần hoàn thì tiến hành hồi sức tim phổi nếu người sơ cứu đã được huấn luyện, Nhân viên y tế ưu tiên bảo đảm đường thở — hô hấp và tuần hoàn, Theo dõi điện tim liên tục và đường huyết, Điều trị tại bệnh viện có thể bao gồm glucagon — thuốc vận mạch và insulin liều cao kèm glucose theo chỉ định chuyên môn, Theo dõi sát kali — glucose và các chỉ số huyết động trong quá trình điều trị, Chuyển đến cơ sở hồi sức tích cực khi có nhịp tim chậm nghiêm trọng — tụt huyết áp — co giật hoặc sốc, Không tự gây nôn, không móc họng và không tự cho uống than hoạt hoặc chất trung hòa khi chưa có hướng dẫn của nhân viên y tế
 - avoid: Không tự gây nôn hoặc móc họng, Không tự rửa dạ dày, Không tự ý cho uống than hoạt, Không tự dùng glucagon hoặc insulin để giải độc, Không tự ý dùng thuốc kích thích tim, Không cho người bất tỉnh uống nước hoặc thuốc, Không trì hoãn cấp cứu khi người bệnh chóng mặt — ngất — nhịp tim chậm hoặc khó thở, Không tự ý ngừng hoặc thay đổi thuốc điều trị bệnh nền sau khi đã qua giai đoạn cấp cứu mà chưa được bác sĩ tư vấn
 
-- earlySymptoms: Mệt mỏi, yếu cơ, chóng mặt, buồn nôn, nôn, nhịp tim chậm, tụt huyết áp, ngất, lú lẫn, buồn ngủ, hạ đường huyết, co thắt phế quản, khó thở, rối loạn dẫn truyền tim, kéo dài QRS ở một số thuốc, rối loạn nhịp thất, co giật, hôn mê, sốc tim mạch, ngừng tuần hoàn
+- earlySymptoms: Mệt mỏi, yếu cơ, chóng mặt, buồn nôn, nôn, nhịp tim chậm, ngất, lú lẫn, buồn ngủ, co thắt phế quản, khó thở, rối loạn dẫn truyền tim
+- severeSymptoms: tụt huyết áp, hạ đường huyết, kéo dài QRS ở một số thuốc, rối loạn nhịp thất, co giật, hôn mê, sốc tim mạch, ngừng tuần hoàn
 ## Ngộ độc do sử dụng dung dịch điện giải không đúng cách
 
 
@@ -220,7 +225,8 @@
 - firstAid: Ngừng sử dụng dung dịch oresol đã pha sai hoặc không rõ nồng độ, Giữ lại gói oresol và bao bì để nhân viên y tế kiểm tra, Ghi nhận thể tích nước dùng để pha — lượng dung dịch đã uống và thời điểm sử dụng, Liên hệ cơ sở y tế để được hướng dẫn nếu đã uống dung dịch pha sai nồng độ, Đưa người bệnh đến bệnh viện ngay nếu có nôn nhiều — yếu cơ — tiểu ít — phù — đau đầu dữ dội hoặc thay đổi tri giác, Gọi 115 nếu người bệnh co giật — bất tỉnh — khó thở hoặc có dấu hiệu rối loạn tuần hoàn, Nếu người bệnh bất tỉnh nhưng còn thở thì đặt nằm nghiêng an toàn và theo dõi hô hấp, Không tự ý điều chỉnh nồng độ natri hoặc cho uống thêm dung dịch điện giải khác, Nhân viên y tế đánh giá tình trạng dịch và điện giải — xét nghiệm natri máu và điều chỉnh rối loạn điện giải theo nguyên nhân, Theo dõi sát tri giác — lượng nước tiểu và điện giải trong quá trình điều trị, Không tự gây nôn, không móc họng và không tự cho uống than hoạt hoặc chất trung hòa khi chưa có hướng dẫn của nhân viên y tế
 - avoid: Không pha oresol bằng cách ước lượng lượng nước, Không chia gói bột nếu nhà sản xuất không hướng dẫn, Không tự ý thêm đường — muối — sữa hoặc nước trái cây vào dung dịch, Không pha đặc để tăng hiệu quả bù nước, Không pha loãng tùy ý làm thay đổi nồng độ điện giải, Không dùng dung dịch đã pha quá thời gian bảo quản ghi trên hướng dẫn, Không tự ý cho người bệnh uống lượng lớn dung dịch khi có bệnh tim hoặc thận, Không tự điều trị rối loạn natri máu tại nhà, Không cho người bất tỉnh hoặc khó nuốt uống oresol, Tự gây nôn hoặc móc họng
 
-- earlySymptoms: Khát nhiều, khô miệng, buồn nôn, nôn, đau bụng, mệt mỏi, yếu cơ, kích thích, bứt rứt, đau đầu, chóng mặt, tiểu ít, dấu hiệu mất nước, phù hoặc tăng cân nhanh khi thừa dịch, rối loạn tri giác, co giật trong trường hợp rối loạn natri máu nghiêm trọng
+- earlySymptoms: Khát nhiều, khô miệng, buồn nôn, nôn, đau bụng, mệt mỏi, yếu cơ, kích thích, bứt rứt, đau đầu, chóng mặt, tiểu ít, dấu hiệu mất nước, phù hoặc tăng cân nhanh khi thừa dịch
+- severeSymptoms: rối loạn tri giác, co giật trong trường hợp rối loạn natri máu nghiêm trọng
 ## Ngộ độc thuốc điều trị lao
 
 
@@ -237,7 +243,8 @@
 - firstAid: Gọi 115 ngay khi nghi ngờ uống nhầm hoặc quá liều isoniazid — không chờ xuất hiện co giật, Ngừng sử dụng thuốc nghi ngờ gây ngộ độc và giữ lại vỏ thuốc — đơn thuốc để cung cấp cho nhân viên y tế, Ghi nhận thời điểm sử dụng và các thuốc điều trị lao dùng kèm, Theo dõi tri giác và hô hấp trong khi chờ cấp cứu, Nếu người bệnh co giật thì bảo vệ khỏi va đập — dọn vật cứng xung quanh — không ghì giữ và không đưa vật vào miệng, Nếu người bệnh bất tỉnh nhưng còn thở thì đặt nằm nghiêng an toàn và theo dõi hô hấp, Nếu người bệnh ngừng thở hoặc không có dấu hiệu tuần hoàn thì tiến hành hồi sức tim phổi nếu người sơ cứu đã được huấn luyện, Chuyển người bệnh đến bệnh viện có khả năng hồi sức và điều trị ngộ độc, Nhân viên y tế ưu tiên kiểm soát đường thở — hỗ trợ hô hấp và tuần hoàn, Điều trị đặc hiệu bằng pyridoxine (vitamin B6) theo chỉ định của bác sĩ và hướng dẫn của chuyên gia chống độc, Điều trị co giật và toan chuyển hóa theo phác đồ hồi sức, Theo dõi chức năng gan — thận — điện giải — lactate và các biến chứng trong quá trình điều trị, Không tự gây nôn, không móc họng và không tự cho uống than hoạt hoặc chất trung hòa khi chưa có hướng dẫn của nhân viên y tế
 - avoid: Không tự gây nôn hoặc móc họng, Không tự rửa dạ dày, Không tự ý cho uống than hoạt, Không tự mua hoặc sử dụng pyridoxine liều cao để điều trị ngộ độc, Không tự dùng thuốc chống co giật, Không cho người đang co giật hoặc bất tỉnh uống nước hay thuốc, Không trì hoãn cấp cứu để chờ triệu chứng tự hết, Không tự ý ngừng hoặc thay đổi phác đồ điều trị lao kéo dài sau khi qua giai đoạn cấp cứu mà chưa được bác sĩ hướng dẫn
 
-- earlySymptoms: Buồn nôn, nôn, chóng mặt, đau đầu, nói khó, đi loạng choạng, kích thích, lú lẫn, run cơ, co giật, co giật kéo dài hoặc khó kiểm soát, giảm tri giác, hôn mê, thở nhanh, toan chuyển hóa lactic, tăng thân nhiệt, tiêu cơ vân, suy hô hấp, viêm gan, vàng da khi có tổn thương gan
+- earlySymptoms: Buồn nôn, nôn, chóng mặt, đau đầu, nói khó, đi loạng choạng, kích thích, lú lẫn, run cơ, thở nhanh, tăng thân nhiệt
+- severeSymptoms: co giật, co giật kéo dài hoặc khó kiểm soát, giảm tri giác, hôn mê, toan chuyển hóa lactic, tiêu cơ vân, suy hô hấp, viêm gan, vàng da khi có tổn thương gan
 ## Ngộ độc thuốc đường tiêu hóa
 
 
@@ -255,7 +262,8 @@
 - avoid: Không tự gây nôn hoặc móc họng, Không tự rửa dạ dày, Không tự ý sử dụng than hoạt hoặc thuốc giải độc, Không uống thêm thuốc kháng acid để trung hòa thuốc đã dùng, Không tự dùng thuốc lợi tiểu hoặc thuốc điều chỉnh điện giải, Không cho người bất tỉnh uống nước hoặc sữa, Không trì hoãn cấp cứu khi có lú lẫn — ngất — co giật hoặc rối loạn nhịp tim
 
 
-- earlySymptoms: Buồn nôn, nôn, đau bụng, tiêu chảy, táo bón, khô miệng, khát nước, yếu cơ, mệt mỏi, chóng mặt, lú lẫn, buồn ngủ, giảm phản xạ, rối loạn điện giải, kiềm chuyển hóa, tụt huyết áp, rối loạn nhịp tim, giảm tri giác
+- earlySymptoms: Buồn nôn, nôn, đau bụng, tiêu chảy, táo bón, khô miệng, khát nước, yếu cơ, mệt mỏi, chóng mặt, lú lẫn, buồn ngủ, giảm phản xạ
+- severeSymptoms: rối loạn điện giải, kiềm chuyển hóa, tụt huyết áp, rối loạn nhịp tim, giảm tri giác
 ### Ngộ độc thuốc trị tiêu chảy
 - id: ngo-doc-thuoc-tri-tieu-chay
 - aliases: ngộ độc thuốc cầm tiêu chảy, quá liều loperamide, ngộ độc diphenoxylate, ngộ độc thuốc giảm nhu động ruột, quá liều thuốc tiêu chảy
@@ -270,7 +278,8 @@
 - avoid: Không tự gây nôn, Không tự rửa dạ dày, Không tự ý sử dụng than hoạt, Không tự uống thêm thuốc cầm tiêu chảy, Không tự dùng thuốc chống loạn nhịp hoặc thuốc an thần, Không cho người bất tỉnh uống nước hoặc thuốc, Không trì hoãn cấp cứu khi có ngất — co giật — thở chậm hoặc hồi hộp bất thường
 
 
-- earlySymptoms: Buồn nôn, nôn, đau bụng, táo bón, chướng bụng, bí tiểu, khô miệng, đỏ da, đồng tử thay đổi kích thước, chóng mặt, buồn ngủ, lú lẫn, kích động, ảo giác, co giật, nhịp tim bất thường, ngất, thở chậm hoặc nông, suy hô hấp, liệt ruột
+- earlySymptoms: Buồn nôn, nôn, đau bụng, táo bón, chướng bụng, bí tiểu, khô miệng, đỏ da, đồng tử thay đổi kích thước, chóng mặt, buồn ngủ, lú lẫn, kích động, ảo giác, nhịp tim bất thường, ngất
+- severeSymptoms: co giật, thở chậm hoặc nông, suy hô hấp, liệt ruột
 ### Ngộ độc thuốc nhuận tràng trị táo bón
 - id: ngo-doc-thuoc-nhuan-trang
 - aliases: ngộ độc thuốc trị táo bón, quá liều thuốc nhuận tràng, ngộ độc bisacodyl, ngộ độc senna, quá liều lactulose, ngộ độc thuốc xổ, ngộ độc thuốc làm mềm phân
@@ -284,7 +293,8 @@
 - firstAid: Ngừng sử dụng thêm thuốc nhuận tràng nghi ngờ gây ngộ độc, Gọi 115 nếu người bệnh ngất — lú lẫn — co giật — yếu liệt rõ — khó thở hoặc có dấu hiệu sốc, Liên hệ cơ sở y tế nếu uống nhầm hoặc dùng quá liều kể cả khi triệu chứng còn nhẹ, Ghi nhận tên thuốc — thành phần — thời điểm và số lần sử dụng, Giữ lại bao bì thuốc và toa thuốc để cung cấp cho nhân viên y tế, Theo dõi số lần tiêu chảy — nôn — lượng nước tiểu và tri giác, Nếu người bệnh tỉnh táo và nuốt bình thường thì có thể bù nước bằng dung dịch phù hợp theo hướng dẫn y tế, Không cho người bệnh bất tỉnh hoặc khó nuốt uống bất cứ thứ gì, Nếu người bệnh bất tỉnh nhưng còn thở thì đặt nằm nghiêng an toàn và theo dõi hô hấp, Nhân viên y tế đánh giá mất nước — điện giải — chức năng thận và điều trị bù dịch hoặc điều chỉnh điện giải theo kết quả xét nghiệm, Không tự gây nôn, không móc họng và không tự cho uống than hoạt hoặc chất trung hòa khi chưa có hướng dẫn của nhân viên y tế
 - avoid: Không tự gây nôn, Không tự rửa dạ dày, Không tiếp tục dùng thuốc xổ để cố làm sạch ruột, Không tự ý uống thuốc cầm tiêu chảy, Không tự pha dung dịch bù nước quá đặc hoặc quá loãng, Không tự bổ sung kali — magnesi hoặc các chất điện giải liều cao, Không cho người bất tỉnh uống nước hoặc thuốc, Không trì hoãn cấp cứu khi có tiểu ít — ngất — yếu cơ nặng hoặc rối loạn ý thức
 
-- earlySymptoms: Đau quặn bụng, buồn nôn, nôn, tiêu chảy nhiều lần, mót rặn, chướng bụng, khát nước, khô miệng, chóng mặt, mệt mỏi, yếu cơ, chuột rút, tiểu ít, tụt huyết áp, rối loạn natri — kali — magnesi — phosphat, rối loạn nhịp tim, giảm tri giác
+- earlySymptoms: Đau quặn bụng, buồn nôn, nôn, tiêu chảy nhiều lần, mót rặn, chướng bụng, khát nước, khô miệng, chóng mặt, mệt mỏi, yếu cơ, chuột rút, tiểu ít, rối loạn natri — kali — magnesi — phosphat
+- severeSymptoms: tụt huyết áp, rối loạn nhịp tim, giảm tri giác
 ## Ngộ độc thuốc chống ký sinh trùng
 
 
@@ -301,7 +311,8 @@
 - firstAid: Ngừng sử dụng thêm thuốc trị giun nghi ngờ gây ngộ độc, Liên hệ cơ sở y tế để được đánh giá khi uống nhầm hoặc dùng quá liều, Gọi 115 nếu người bệnh co giật — khó thở — ngất — lú lẫn nặng hoặc phù lưỡi và họng, Ghi nhận tên thuốc — hoạt chất — hàm lượng — thời điểm và số lần sử dụng, Giữ lại bao bì — toa thuốc và thông tin về nguồn gốc thuốc, Theo dõi tri giác — hô hấp — khả năng vận động và biểu hiện nôn hoặc tiêu chảy, Nếu người bệnh bất tỉnh nhưng còn thở thì đặt nằm nghiêng an toàn, Không cho người bệnh bất tỉnh hoặc khó nuốt ăn uống bất cứ thứ gì, Nếu người bệnh ngừng thở hoặc không có dấu hiệu tuần hoàn thì gọi cấp cứu và hồi sức tim phổi nếu người sơ cứu đã được huấn luyện, Nhân viên y tế đánh giá thần kinh — chức năng gan — thận và điều trị hỗ trợ theo hoạt chất, Không tự gây nôn, không móc họng và không tự cho uống than hoạt hoặc chất trung hòa khi chưa có hướng dẫn của nhân viên y tế
 - avoid: Không tự gây nôn, Không tự rửa dạ dày, Không tự ý sử dụng than hoạt hoặc thuốc giải độc, Không dùng thêm thuốc trị giun để bù liều hoặc lặp lại liều, Không sử dụng thuốc thú y cho người, Không tự ý dùng thuốc chống co giật hoặc thuốc an thần, Không cho người bất tỉnh uống nước hoặc thuốc, Không trì hoãn cấp cứu khi có co giật — khó thở hoặc rối loạn ý thức
 
-- earlySymptoms: Buồn nôn, nôn, đau bụng, tiêu chảy, chán ăn, chóng mặt, đau đầu, mệt mỏi, phát ban, ngứa, nổi mề đay, phù mặt, rối loạn phối hợp vận động, yếu cơ, lú lẫn, co giật, khó thở, giảm tri giác, vàng da hoặc biểu hiện tổn thương gan trong một số trường hợp
+- earlySymptoms: Buồn nôn, nôn, đau bụng, tiêu chảy, chán ăn, chóng mặt, đau đầu, mệt mỏi, phát ban, ngứa, nổi mề đay, rối loạn phối hợp vận động, yếu cơ, lú lẫn, khó thở
+- severeSymptoms: phù mặt, co giật, giảm tri giác, vàng da hoặc biểu hiện tổn thương gan trong một số trường hợp
 ## Ngộ độc thuốc kháng virus
 
 
@@ -318,7 +329,8 @@
 - firstAid: Ngừng sử dụng thêm liều thuốc nghi ngờ gây ngộ độc và liên hệ cơ sở y tế để được hướng dẫn, Gọi 115 nếu người bệnh co giật — lú lẫn nặng — ngất — khó thở hoặc không thể đánh thức, Ghi nhận tên thuốc — hoạt chất — đường dùng — thời điểm và số lần sử dụng, Giữ lại vỏ thuốc — toa thuốc và thông tin về thuốc dùng kèm, Theo dõi tri giác — hô hấp và lượng nước tiểu trong khi chờ hỗ trợ y tế, Nếu người bệnh bất tỉnh nhưng còn thở thì đặt nằm nghiêng an toàn, Không cho người bệnh bất tỉnh hoặc khó nuốt uống bất cứ thứ gì, Nếu người bệnh ngừng thở hoặc không có dấu hiệu tuần hoàn thì gọi cấp cứu và hồi sức tim phổi nếu người sơ cứu đã được huấn luyện, Nhân viên y tế đánh giá chức năng thận — thần kinh — điện giải và điều trị hỗ trợ theo từng hoạt chất, Trường hợp tổn thương thận nặng do một số thuốc kháng virus có thể cần biện pháp điều trị chuyên sâu tại bệnh viện, Không tự gây nôn, không móc họng và không tự cho uống than hoạt hoặc chất trung hòa khi chưa có hướng dẫn của nhân viên y tế
 - avoid: Không tự gây nôn, Không tự rửa dạ dày, Không tự ý sử dụng than hoạt hoặc thuốc giải độc, Không uống bù liều hoặc uống thêm thuốc kháng virus, Không tự ý thay đổi liều điều trị bệnh nền khi chưa được nhân viên y tế tư vấn, Không cho người bất tỉnh uống nước hoặc thuốc, Không trì hoãn cấp cứu khi có co giật — lú lẫn — tiểu ít hoặc giảm tri giác
 
-- earlySymptoms: Buồn nôn, nôn, đau bụng, tiêu chảy, đau đầu, chóng mặt, mệt mỏi, kích động, lú lẫn, buồn ngủ, run, rối loạn phối hợp vận động, co giật, giảm tri giác, tiểu ít, phù, tăng creatinine, tổn thương thận cấp, phản ứng dị ứng hoặc khó thở
+- earlySymptoms: Buồn nôn, nôn, đau bụng, tiêu chảy, đau đầu, chóng mặt, mệt mỏi, kích động, lú lẫn, buồn ngủ, run, rối loạn phối hợp vận động, tiểu ít, phù
+- severeSymptoms: co giật, giảm tri giác, tăng creatinine, tổn thương thận cấp, phản ứng dị ứng hoặc khó thở
 ## Ngộ độc thuốc điều trị rối loạn lipid máu
 
 
@@ -335,7 +347,8 @@
 - firstAid: Ngừng sử dụng thêm liều thuốc nghi ngờ gây ngộ độc và liên hệ cơ sở y tế để được đánh giá, Gọi 115 nếu người bệnh yếu cơ nghiêm trọng — ngất — lú lẫn — khó thở hoặc có dấu hiệu tuần hoàn không ổn định, Đặc biệt cần đi khám ngay khi xuất hiện đau cơ nhiều kèm nước tiểu sẫm màu hoặc tiểu ít, Ghi nhận tên thuốc — hoạt chất — hàm lượng — thời điểm và số lần sử dụng, Giữ lại bao bì — toa thuốc và danh sách các thuốc dùng phối hợp, Theo dõi tri giác — hô hấp — lượng nước tiểu và mức độ đau cơ, Không tự ý uống thêm thuốc giảm đau hoặc thuốc khác để xử trí, Nếu người bệnh bất tỉnh nhưng còn thở thì đặt nằm nghiêng an toàn, Nhân viên y tế đánh giá CK — chức năng thận — điện giải — chức năng gan và điều trị hỗ trợ theo mức độ tổn thương cơ, Điều chỉnh dịch truyền và rối loạn điện giải tại cơ sở y tế theo tình trạng người bệnh, Không tự gây nôn, không móc họng và không tự cho uống than hoạt hoặc chất trung hòa khi chưa có hướng dẫn của nhân viên y tế
 - avoid: Không tự gây nôn, Không tự rửa dạ dày, Không tự ý sử dụng than hoạt hoặc thuốc giải độc, Không tự uống thêm thuốc hạ lipid máu để bù liều, Không tự bổ sung điện giải hoặc dùng thuốc lợi tiểu, Không tiếp tục tự dùng phối hợp statin và fibrate khi có dấu hiệu độc tính cơ, Không cho người bất tỉnh uống nước hoặc thuốc, Không trì hoãn khám khi có đau cơ nhiều — yếu cơ — nước tiểu sẫm màu hoặc tiểu ít
 
-- earlySymptoms: Buồn nôn, nôn, đau bụng, tiêu chảy, mệt mỏi, đau cơ, yếu cơ, chuột rút, đau cơ lan tỏa, yếu cơ tiến triển, nước tiểu sẫm màu, tiểu ít, vàng da, ngứa, tăng men gan, tiêu cơ vân, tổn thương thận cấp, rối loạn điện giải, rối loạn nhịp tim trong trường hợp biến chứng nặng
+- earlySymptoms: Buồn nôn, nôn, đau bụng, tiêu chảy, mệt mỏi, đau cơ, yếu cơ, chuột rút, đau cơ lan tỏa, yếu cơ tiến triển, tiểu ít, ngứa
+- severeSymptoms: nước tiểu sẫm màu, vàng da, tăng men gan, tiêu cơ vân, tổn thương thận cấp, rối loạn điện giải, rối loạn nhịp tim trong trường hợp biến chứng nặng
 ## Ngộ độc thuốc và hóa chất điều trị
 
 

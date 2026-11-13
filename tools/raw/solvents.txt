@@ -143,7 +143,8 @@
 - avoid: Không dựa vào mùi để xác định khí đã hết, Không tự ý vào hầm giếng cống rãnh để cứu người, Không dùng khẩu trang thông thường thay cho thiết bị bảo hộ chuyên dụng, Không tự ý sử dụng thuốc giải độc hoặc thuốc điều trị tại nhà, Không trì hoãn cấp cứu khi có rối loạn tri giác hoặc khó thở
 
 
-- earlySymptoms: Cay mắt, kích ứng mũi họng, ho, khó thở, đau đầu, chóng mặt, buồn nôn, yếu cơ, mất phối hợp vận động, lú lẫn, rối loạn tri giác, co giật, hôn mê, suy hô hấp, rối loạn nhịp tim, ngừng tuần hoàn trong trường hợp nặng
+- earlySymptoms: Cay mắt, kích ứng mũi họng, ho, khó thở, đau đầu, chóng mặt, buồn nôn, yếu cơ, mất phối hợp vận động, lú lẫn
+- severeSymptoms: rối loạn tri giác, co giật, hôn mê, suy hô hấp, rối loạn nhịp tim, ngừng tuần hoàn trong trường hợp nặng
 ### Ammonia (NH₃)
 - id: ngo-doc-ammonia
 - aliases: amoniac, khí amoniac, NH3, ammonia
@@ -158,7 +159,8 @@
 - avoid: Không trộn ammonia với thuốc tẩy hoặc các chất tẩy rửa khác, Không tự ý trung hòa hóa chất bằng acid, Không dụi mắt hoặc chà xát vùng da tổn thương, Không tự bôi hóa chất hoặc thuốc lên vùng bỏng, Không gây nôn nếu nuốt phải dung dịch ammonia, Không tự ý sử dụng thuốc giải độc, Không quay lại khu vực rò rỉ khi chưa được xác nhận an toàn
 
 
-- earlySymptoms: Cay xót mắt, chảy nước mắt, kích ứng mũi họng, ho, khàn tiếng, đau tức ngực, khó thở, khò khè, buồn nôn, nôn, đau đầu, bỏng hóa chất ở mắt hoặc da, phù nề đường thở, co thắt phế quản, phù phổi, suy hô hấp trong trường hợp nặng
+- earlySymptoms: Cay xót mắt, chảy nước mắt, kích ứng mũi họng, ho, khàn tiếng, đau tức ngực, khó thở, khò khè, buồn nôn, nôn, đau đầu, bỏng hóa chất ở mắt hoặc da, co thắt phế quản
+- severeSymptoms: phù nề đường thở, phù phổi, suy hô hấp trong trường hợp nặng
 ### Lưu huỳnh đioxit (SO₂)
 - id: ngo-doc-luu-huynh-dioxit
 - aliases: sulfur dioxide, sulfurous anhydride, khí SO2, khí lưu huỳnh dioxit
@@ -173,7 +175,8 @@
 - avoid: Không tự ý vào khu vực rò rỉ để cứu người, Không dựa vào mùi để đánh giá mức độ an toàn, Không tự ý dùng thuốc xịt hen hoặc thuốc khác của người khác, Không tự ý sử dụng thuốc giải độc, Không trì hoãn cấp cứu khi có khó thở hoặc đau ngực
 
 
-- earlySymptoms: Cay mắt, chảy nước mắt, kích ứng mũi họng, chảy nước mũi, ho, khàn tiếng, đau họng, tức ngực, khó thở, khò khè, co thắt phế quản, buồn nôn, đau đầu, phù phổi, suy hô hấp trong trường hợp nặng
+- earlySymptoms: Cay mắt, chảy nước mắt, kích ứng mũi họng, chảy nước mũi, ho, khàn tiếng, đau họng, tức ngực, khó thở, khò khè, co thắt phế quản, buồn nôn, đau đầu
+- severeSymptoms: phù phổi, suy hô hấp trong trường hợp nặng
 ### Chất gây methemoglobin
 - id: methemoglobin
 - aliases: metHb, methemoglobin, nitrit, nitrat, anilin, dẫn xuất nitro thơm, clorat

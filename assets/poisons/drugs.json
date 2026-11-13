@@ -160,10 +160,12 @@
         "buồn ngủ",
         "lơ mơ",
         "ù tai",
+        "tiểu ít"
+      ],
+      "severeSymptoms": [
         "xuất huyết tiêu hóa",
         "nôn ra máu",
         "đi ngoài phân đen",
-        "tiểu ít",
         "suy thận cấp",
         "rối loạn điện giải",
         "toan chuyển hóa",
@@ -172,7 +174,6 @@
         "hôn mê",
         "suy tuần hoàn"
       ],
-      "severeSymptoms": [],
       "firstAid": [
         "Ngừng sử dụng NSAID nghi ngờ gây ngộ độc",
         "Gọi 115 hoặc đưa người bệnh đến cơ sở y tế nếu uống nhầm hoặc nghi sử dụng quá liều — đặc biệt khi có triệu chứng",
@@ -235,16 +236,17 @@
         "lú lẫn",
         "ảo giác",
         "buồn ngủ",
+        "rối loạn dẫn truyền tim"
+      ],
+      "severeSymptoms": [
         "giảm tri giác",
         "co giật",
         "tụt huyết áp",
-        "rối loạn dẫn truyền tim",
         "QRS giãn rộng trên điện tâm đồ",
         "rối loạn nhịp thất",
         "hôn mê",
         "suy hô hấp"
       ],
-      "severeSymptoms": [],
       "firstAid": [
         "Gọi 115 ngay khi nghi ngờ người bệnh uống nhầm hoặc sử dụng quá liều thuốc TCA — không chờ xuất hiện triệu chứng",
         "Ngừng sử dụng thuốc nghi ngờ gây ngộ độc",
@@ -306,24 +308,25 @@
         "phát ban",
         "ngứa",
         "nổi mề đay",
-        "phù môi hoặc mặt",
         "khó thở",
         "chóng mặt",
         "đau đầu",
         "lú lẫn",
         "buồn ngủ",
         "run cơ",
-        "co giật",
         "giảm lượng nước tiểu",
+        "hồi hộp",
+        "ngất"
+      ],
+      "severeSymptoms": [
+        "phù môi hoặc mặt",
+        "co giật",
         "tổn thương thận",
         "rối loạn điện giải",
-        "hồi hộp",
-        "ngất",
         "rối loạn nhịp tim",
         "kéo dài khoảng QT",
         "phản vệ"
       ],
-      "severeSymptoms": [],
       "firstAid": [
         "Ngừng sử dụng liều kháng sinh tiếp theo cho đến khi được nhân viên y tế hoặc dược sĩ đánh giá",
         "Gọi 115 nếu có khó thở — phù lưỡi hoặc họng — ngất — co giật — rối loạn ý thức hoặc dấu hiệu phản vệ",
@@ -706,19 +709,20 @@
         "mệt mỏi",
         "yếu cơ",
         "đỏ bừng mặt",
-        "tụt huyết áp",
         "nhịp tim nhanh hoặc chậm",
         "hồi hộp",
         "ngất",
         "lú lẫn",
         "tăng đường huyết",
-        "rối loạn dẫn truyền nhĩ thất",
+        "rối loạn dẫn truyền nhĩ thất"
+      ],
+      "severeSymptoms": [
+        "tụt huyết áp",
         "phù phổi",
         "sốc tim mạch",
         "hôn mê",
         "ngừng tuần hoàn"
       ],
-      "severeSymptoms": [],
       "firstAid": [
         "Ngừng sử dụng thuốc nghi ngờ gây ngộ độc",
         "Gọi 115 hoặc đưa người bệnh đến bệnh viện ngay khi nghi uống quá liều — không chờ xuất hiện triệu chứng",
@@ -778,14 +782,16 @@
         "buồn nôn",
         "nôn",
         "nhịp tim chậm",
-        "tụt huyết áp",
         "ngất",
         "lú lẫn",
         "buồn ngủ",
-        "hạ đường huyết",
         "co thắt phế quản",
         "khó thở",
-        "rối loạn dẫn truyền tim",
+        "rối loạn dẫn truyền tim"
+      ],
+      "severeSymptoms": [
+        "tụt huyết áp",
+        "hạ đường huyết",
         "kéo dài QRS ở một số thuốc",
         "rối loạn nhịp thất",
         "co giật",
@@ -793,7 +799,6 @@
         "sốc tim mạch",
         "ngừng tuần hoàn"
       ],
-      "severeSymptoms": [],
       "firstAid": [
         "Ngừng sử dụng thuốc nghi ngờ gây ngộ độc",
         "Gọi 115 hoặc đưa người bệnh đến bệnh viện ngay khi nghi uống quá liều",
@@ -858,11 +863,12 @@
         "chóng mặt",
         "tiểu ít",
         "dấu hiệu mất nước",
-        "phù hoặc tăng cân nhanh khi thừa dịch",
+        "phù hoặc tăng cân nhanh khi thừa dịch"
+      ],
+      "severeSymptoms": [
         "rối loạn tri giác",
         "co giật trong trường hợp rối loạn natri máu nghiêm trọng"
       ],
-      "severeSymptoms": [],
       "firstAid": [
         "Ngừng sử dụng dung dịch oresol đã pha sai hoặc không rõ nồng độ",
         "Giữ lại gói oresol và bao bì để nhân viên y tế kiểm tra",
@@ -922,19 +928,20 @@
         "kích thích",
         "lú lẫn",
         "run cơ",
+        "thở nhanh",
+        "tăng thân nhiệt"
+      ],
+      "severeSymptoms": [
         "co giật",
         "co giật kéo dài hoặc khó kiểm soát",
         "giảm tri giác",
         "hôn mê",
-        "thở nhanh",
         "toan chuyển hóa lactic",
-        "tăng thân nhiệt",
         "tiêu cơ vân",
         "suy hô hấp",
         "viêm gan",
         "vàng da khi có tổn thương gan"
       ],
-      "severeSymptoms": [],
       "firstAid": [
         "Gọi 115 ngay khi nghi ngờ uống nhầm hoặc quá liều isoniazid — không chờ xuất hiện co giật",
         "Ngừng sử dụng thuốc nghi ngờ gây ngộ độc và giữ lại vỏ thuốc — đơn thuốc để cung cấp cho nhân viên y tế",
@@ -997,14 +1004,15 @@
         "chóng mặt",
         "lú lẫn",
         "buồn ngủ",
-        "giảm phản xạ",
+        "giảm phản xạ"
+      ],
+      "severeSymptoms": [
         "rối loạn điện giải",
         "kiềm chuyển hóa",
         "tụt huyết áp",
         "rối loạn nhịp tim",
         "giảm tri giác"
       ],
-      "severeSymptoms": [],
       "firstAid": [
         "Ngừng sử dụng thêm liều thuốc nghi ngờ gây ngộ độc và liên hệ cơ sở y tế để được hướng dẫn",
         "Gọi 115 nếu người bệnh khó thở — ngất — co giật — rối loạn ý thức hoặc có dấu hiệu tuần hoàn không ổn định",
@@ -1065,14 +1073,15 @@
         "lú lẫn",
         "kích động",
         "ảo giác",
-        "co giật",
         "nhịp tim bất thường",
-        "ngất",
+        "ngất"
+      ],
+      "severeSymptoms": [
+        "co giật",
         "thở chậm hoặc nông",
         "suy hô hấp",
         "liệt ruột"
       ],
-      "severeSymptoms": [],
       "firstAid": [
         "Ngừng sử dụng thêm thuốc trị tiêu chảy nghi ngờ gây ngộ độc",
         "Gọi 115 ngay nếu người bệnh ngất — co giật — khó thở — thở chậm — lú lẫn hoặc có biểu hiện tim đập bất thường",
@@ -1134,12 +1143,13 @@
         "yếu cơ",
         "chuột rút",
         "tiểu ít",
+        "rối loạn natri — kali — magnesi — phosphat"
+      ],
+      "severeSymptoms": [
         "tụt huyết áp",
-        "rối loạn natri — kali — magnesi — phosphat",
         "rối loạn nhịp tim",
         "giảm tri giác"
       ],
-      "severeSymptoms": [],
       "firstAid": [
         "Ngừng sử dụng thêm thuốc nhuận tràng nghi ngờ gây ngộ độc",
         "Gọi 115 nếu người bệnh ngất — lú lẫn — co giật — yếu liệt rõ — khó thở hoặc có dấu hiệu sốc",
@@ -1199,16 +1209,17 @@
         "phát ban",
         "ngứa",
         "nổi mề đay",
-        "phù mặt",
         "rối loạn phối hợp vận động",
         "yếu cơ",
         "lú lẫn",
+        "khó thở"
+      ],
+      "severeSymptoms": [
+        "phù mặt",
         "co giật",
-        "khó thở",
         "giảm tri giác",
         "vàng da hoặc biểu hiện tổn thương gan trong một số trường hợp"
       ],
-      "severeSymptoms": [],
       "firstAid": [
         "Ngừng sử dụng thêm thuốc trị giun nghi ngờ gây ngộ độc",
         "Liên hệ cơ sở y tế để được đánh giá khi uống nhầm hoặc dùng quá liều",
@@ -1270,15 +1281,16 @@
         "buồn ngủ",
         "run",
         "rối loạn phối hợp vận động",
+        "tiểu ít",
+        "phù"
+      ],
+      "severeSymptoms": [
         "co giật",
         "giảm tri giác",
-        "tiểu ít",
-        "phù",
         "tăng creatinine",
         "tổn thương thận cấp",
         "phản ứng dị ứng hoặc khó thở"
       ],
-      "severeSymptoms": [],
       "firstAid": [
         "Ngừng sử dụng thêm liều thuốc nghi ngờ gây ngộ độc và liên hệ cơ sở y tế để được hướng dẫn",
         "Gọi 115 nếu người bệnh co giật — lú lẫn nặng — ngất — khó thở hoặc không thể đánh thức",
@@ -1338,17 +1350,18 @@
         "chuột rút",
         "đau cơ lan tỏa",
         "yếu cơ tiến triển",
-        "nước tiểu sẫm màu",
         "tiểu ít",
+        "ngứa"
+      ],
+      "severeSymptoms": [
+        "nước tiểu sẫm màu",
         "vàng da",
-        "ngứa",
         "tăng men gan",
         "tiêu cơ vân",
         "tổn thương thận cấp",
         "rối loạn điện giải",
         "rối loạn nhịp tim trong trường hợp biến chứng nặng"
       ],
-      "severeSymptoms": [],
       "firstAid": [
         "Ngừng sử dụng thêm liều thuốc nghi ngờ gây ngộ độc và liên hệ cơ sở y tế để được đánh giá",
         "Gọi 115 nếu người bệnh yếu cơ nghiêm trọng — ngất — lú lẫn — khó thở hoặc có dấu hiệu tuần hoàn không ổn định",
