@@ -43,16 +43,19 @@
         "Không chạm trực tiếp vào quần áo hoặc dịch tiết nhiễm độc",
         "Cởi bỏ quần áo nhiễm và rửa da bằng nhiều nước sạch",
         "Hỗ trợ đường thở và cho thở oxy nếu có",
-        "Đưa ngay cơ sở y tế để dùng thuốc giải độc"
+        "Đưa ngay cơ sở y tế để dùng thuốc giải độc",
+        "Không tự gây nôn",
+        "không móc họng và không tự cho uống than hoạt hoặc chất trung hòa khi chưa có hướng dẫn của nhân viên y tế"
       ],
       "avoid": [
         "Tự pha hoặc dùng bộ thuốc giải độc cyanid tại nhà",
         "Chạm trực tiếp vào dịch tiết của nạn nhân",
-        "Chờ triệu chứng nặng mới đi viện"
+        "Chờ triệu chứng nặng mới đi viện",
+        "Tự gây nôn hoặc móc họng"
       ],
       "antidote": "Hydroxocobalamin hoặc phác đồ giải độc khác do nhân viên y tế quyết định",
       "diagnosis": "",
-      "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
+      "source": "StatPearls, NCBI Bookshelf NBK507796 — Cyanide Toxicity — https://www.ncbi.nlm.nih.gov/books/NBK507796/ — truy cập 2026-11-13",
       "severity": "nguyhip"
     },
     {
@@ -98,17 +101,20 @@
         "Không để người say một mình",
         "Theo dõi đường thở và nhịp thở liên tục",
         "Báo nhân viên y tế về lượng và thời điểm uống cùng chất uống kèm",
-        "Đưa đi viện để kiểm tra đường huyết và điện giải"
+        "Đưa đi viện để kiểm tra đường huyết và điện giải",
+        "Không tự gây nôn",
+        "không móc họng và không tự cho uống than hoạt hoặc chất trung hòa khi chưa có hướng dẫn của nhân viên y tế"
       ],
       "avoid": [
         "Để người say một mình",
         "Cố làm tỉnh bằng cà phê",
         "Tắm lạnh hoặc ép vận động",
-        "Cho ăn uống khi lơ mơ"
+        "Cho ăn uống khi lơ mơ",
+        "Tự gây nôn hoặc móc họng"
       ],
       "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
       "diagnosis": "",
-      "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
+      "source": "StatPearls, NCBI Bookshelf NBK557381 — Ethanol Toxicity — https://www.ncbi.nlm.nih.gov/books/NBK557381/ — truy cập 2026-11-13",
       "severity": "nang"
     },
     {
@@ -162,7 +168,7 @@
       ],
       "antidote": "Fomepizole hoặc ethanol theo phác đồ của bác sĩ, kèm bicarbonat và folinic acid khi có chỉ định",
       "diagnosis": "",
-      "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
+      "source": "StatPearls, NCBI Bookshelf NBK482121 — Methanol Toxicity — https://www.ncbi.nlm.nih.gov/books/NBK482121/ — truy cập 2026-11-13",
       "severity": "nguyhip"
     },
     {
@@ -206,16 +212,19 @@
         "Cho dùng naloxone theo hướng dẫn nếu có sẵn",
         "Không để nạn nhân một mình",
         "Không cho ăn uống khi lơ mơ",
-        "Theo dõi sát vì tác dụng giải độc có thể ngắn hơn tác dụng của thuốc"
+        "Theo dõi sát vì tác dụng giải độc có thể ngắn hơn tác dụng của thuốc",
+        "Không tự gây nôn",
+        "không móc họng và không tự cho uống than hoạt hoặc chất trung hòa khi chưa có hướng dẫn của nhân viên y tế"
       ],
       "avoid": [
         "Để nạn nhân một mình",
         "Cho ăn uống khi lơ mơ",
-        "Dùng thuốc hoặc chất không rõ nguồn gốc"
+        "Dùng thuốc hoặc chất không rõ nguồn gốc",
+        "Tự gây nôn hoặc móc họng"
       ],
       "antidote": "Naloxone do người được huấn luyện hoặc nhân viên y tế sử dụng theo hướng dẫn",
       "diagnosis": "",
-      "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
+      "source": "StatPearls, NCBI Bookshelf NBK470415 — Opioid Toxicity — https://www.ncbi.nlm.nih.gov/books/NBK470415/ — truy cập 2026-11-13",
       "severity": "nguyhip"
     },
     {
@@ -263,17 +272,20 @@
         "Theo dõi thân nhiệt và nhịp tim",
         "Làm mát cơ thể nếu thân nhiệt tăng cao",
         "Không giữ chặt hoặc trói nạn nhân đang kích động",
-        "Đưa đi viện để xử trí co giật và biến chứng tim mạch"
+        "Đưa đi viện để xử trí co giật và biến chứng tim mạch",
+        "Không tự gây nôn",
+        "không móc họng và không tự cho uống than hoạt hoặc chất trung hòa khi chưa có hướng dẫn của nhân viên y tế"
       ],
       "avoid": [
         "Tự dùng thuốc an thần",
         "Tự dùng thuốc tim mạch",
         "Để nạn nhân một mình khi đang kích động",
-        "Ủ ấm hoặc để nơi nóng"
+        "Ủ ấm hoặc để nơi nóng",
+        "Tự gây nôn hoặc móc họng"
       ],
       "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
       "diagnosis": "",
-      "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
+      "source": "StatPearls, NCBI Bookshelf NBK430976 — Cocaine Toxicity — https://www.ncbi.nlm.nih.gov/books/NBK430976/ — truy cập 2026-11-13 | StatPearls, NCBI Bookshelf NBK470276 — Amphetamine Toxicity — https://www.ncbi.nlm.nih.gov/books/NBK470276/ — truy cập 2026-11-13",
       "severity": "nang"
     },
     {
@@ -329,7 +341,7 @@
       ],
       "antidote": "Thuốc giải độc đặc hiệu chỉ dùng khi bác sĩ đánh giá và theo dõi",
       "diagnosis": "",
-      "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
+      "source": "StatPearls, NCBI Bookshelf NBK534798 — Anticholinergic Toxicity — https://www.ncbi.nlm.nih.gov/books/NBK534798/ — truy cập 2026-11-13",
       "severity": "nang"
     },
     {
@@ -371,17 +383,20 @@
         "Theo dõi mạch và nhịp thở liên tục",
         "Mang theo mẫu dược liệu hoặc thang thuốc đã dùng",
         "Không tự dùng thêm thuốc nam",
-        "Đưa đi viện để theo dõi tim mạch liên tục"
+        "Đưa đi viện để theo dõi tim mạch liên tục",
+        "Không tự gây nôn",
+        "không móc họng và không tự cho uống than hoạt hoặc chất trung hòa khi chưa có hướng dẫn của nhân viên y tế"
       ],
       "avoid": [
         "Tự dùng thêm thuốc nam",
         "Tự uống chất gọi là giải độc tại nhà",
         "Chờ hết tê mới đi viện",
-        "Ép nạn nhân vận động"
+        "Ép nạn nhân vận động",
+        "Tự gây nôn hoặc móc họng"
       ],
       "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
       "diagnosis": "",
-      "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
+      "source": "PMC8314510 — The toxicology and detoxification of Aconitum: traditional and modern views — https://pmc.ncbi.nlm.nih.gov/articles/PMC8314510/ — truy cập 2026-11-13",
       "severity": "nguyhip"
     },
     {
@@ -423,11 +438,11 @@
         "di chứng trí nhớ và vận động"
       ],
       "firstAid": [
-        "Mở cửa và tắt nguồn đốt nếu làm được an toàn",
-        "Chỉ vào vùng nhiễm khi đã có bảo hộ và huấn luyện",
-        "Đưa nạn nhân ra nơi thoáng khí",
-        "Gọi 115 ngay",
-        "Cho thở oxy nồng độ cao nếu có",
+        "Rời khỏi khu vực nhiễm khí ngay và đưa nạn nhân ra nơi thoáng khí",
+        "Gọi 115",
+        "Không quay lại vùng nghi nhiễm để tắt nguồn đốt hoặc mở cửa",
+        "Không quay lại cho đến khi lực lượng chuyên trách xác nhận an toàn",
+        "Cho thở oxy nồng độ cao nếu có và làm được an toàn",
         "Đưa đi viện kể cả khi đã tỉnh táo"
       ],
       "avoid": [
@@ -437,8 +452,8 @@
         "Ngủ lại trong phòng có nguồn đốt"
       ],
       "antidote": "Oxy nồng độ cao và oxy cao áp theo chỉ định",
-      "diagnosis": "",
-      "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
+      "diagnosis": "Chẩn đoán dựa trên bệnh sử phơi nhiễm và định lượng carboxyhemoglobin (COHb) bằng co-oximetry. SpO₂ đo bằng pulse oximeter đầu ngón tay không phát hiện và không loại trừ ngộ độc CO. Ca nặng cần điện tâm đồ, troponin và đánh giá thần kinh. Di chứng thần kinh muộn có thể xuất hiện sau khi hồi phục ban đầu.",
+      "source": "StatPearls, NCBI Bookshelf NBK557888 — Carboxyhemoglobin Toxicity — https://www.ncbi.nlm.nih.gov/books/NBK557888/ — truy cập 2026-11-13",
       "severity": "nguyhip"
     },
     {
@@ -453,7 +468,7 @@
         "hơi acid nitric",
         "khói hàn"
       ],
-      "description": "Sinh ra từ khói thải xe cộ, đốt nhiên liệu, hàn hồ quang và sản xuất acid nitric. NO₂ gây kích ứng và tổn thương phổi, có thể tiến triển muộn sau vài giờ đến vài ngày.",
+      "description": "Hỗn hợp nitric oxide (NO) và nitrogen dioxide (NO₂) sinh ra từ khói thải, đốt nhiên liệu, hàn hồ quang và sản xuất acid nitric. Hai khí có độc tính trọng tâm khác nhau: NO gây methemoglobinemia nhanh và mạnh; NO₂ gây kích ứng và tổn thương phổi, có thể tiến triển muộn sau vài giờ đến vài ngày.",
       "cause": "",
       "routes": [
         "hohap"
@@ -466,17 +481,19 @@
         "khàn tiếng",
         "nhức đầu",
         "buồn nôn",
-        "mệt"
+        "mệt",
+        "tím tái không đáp ứng oxy khi ngộ độc NO do methemoglobinemia"
       ],
       "severeSymptoms": [
         "viêm phổi",
         "co thắt phế quản",
         "giảm oxy máu",
-        "phù phổi",
+        "phù phổi không do tim xuất hiện muộn",
         "tím tái",
         "suy hô hấp",
         "rối loạn tri giác",
-        "trụy tuần hoàn"
+        "trụy tuần hoàn",
+        "methemoglobinemia"
       ],
       "firstAid": [
         "Đưa nạn nhân ra khỏi khu vực nhiễm khí",
@@ -493,8 +510,8 @@
         "Về nhà ngay sau khi hết triệu chứng"
       ],
       "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
-      "diagnosis": "",
-      "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
+      "diagnosis": "Khai thác nguồn phơi nhiễm và thời gian tiếp xúc; khí máu động mạch và SpO₂; đo methemoglobin bằng co-oximetry khi nghi ngộ độc NO; X-quang ngực. Người có triệu chứng cần theo dõi hô hấp trong môi trường kiểm soát vì phù phổi có thể xuất hiện muộn. Nitrit và nitrat niệu không có giá trị quyết định điều trị.",
+      "source": "ATSDR — Medical Management Guidelines for Nitrogen Oxides — https://wwwn.cdc.gov/TSP/MMG/MMGDetails.aspx?mmgid=394&toxid=69 — truy cập 2026-11-13",
       "severity": "nang"
     },
     {
@@ -514,7 +531,8 @@
         "mat",
         "da"
       ],
-      "symptoms": [
+      "symptoms": [],
+      "earlySymptoms": [
         "Cay mắt",
         "kích ứng mũi họng",
         "ho",
@@ -532,7 +550,6 @@
         "rối loạn nhịp tim",
         "ngừng tuần hoàn trong trường hợp nặng"
       ],
-      "earlySymptoms": [],
       "severeSymptoms": [],
       "firstAid": [
         "Đảm bảo an toàn người cứu hộ — tuyệt đối không tự đi vào cống rãnh hoặc không gian kín nghi có H2S",
@@ -553,7 +570,7 @@
       ],
       "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
       "diagnosis": "Khai thác hoàn cảnh phơi nhiễm và thời gian tiếp xúc, đánh giá tri giác và dấu hiệu sinh tồn, đánh giá đường thở và hô hấp, đo SpO2, khí máu động mạch và lactate để đánh giá tình trạng thiếu oxy và toan chuyển hóa, điện tâm đồ để phát hiện rối loạn nhịp, X-quang ngực khi nghi tổn thương phổi, chẩn đoán chủ yếu dựa vào tiền sử phơi nhiễm và biểu hiện lâm sàng",
-      "source": "ATSDR Medical Management Guidelines - Hydrogen Sulfide, CDC/NIOSH Emergency Response Information",
+      "source": "ATSDR — Hydrogen Sulfide — Medical Management Guidelines — https://wwwn.cdc.gov/TSP/MMG/MMGDetails.aspx?mmgid=387&toxid=67 — truy cập 2026-11-13",
       "severity": "nguyhip"
     },
     {
@@ -574,7 +591,8 @@
         "da",
         "anuong"
       ],
-      "symptoms": [
+      "symptoms": [],
+      "earlySymptoms": [
         "Cay xót mắt",
         "chảy nước mắt",
         "kích ứng mũi họng",
@@ -592,7 +610,6 @@
         "phù phổi",
         "suy hô hấp trong trường hợp nặng"
       ],
-      "earlySymptoms": [],
       "severeSymptoms": [],
       "firstAid": [
         "Đưa nạn nhân rời khỏi khu vực nhiễm khí đến nơi có không khí trong lành nếu có thể thực hiện an toàn",
@@ -603,7 +620,9 @@
         "Nếu mắt tiếp xúc với hóa chất rửa liên tục bằng nước sạch ít nhất 15 phút và chuyển đi khám khẩn cấp",
         "Giữ nạn nhân nghỉ ngơi và theo dõi hô hấp",
         "Nhân viên y tế hỗ trợ oxy và thông khí khi cần",
-        "Chuyển viện khẩn cấp nếu có khàn tiếng khó thở khò khè đau ngực hoặc bỏng hóa chất"
+        "Chuyển viện khẩn cấp nếu có khàn tiếng khó thở khò khè đau ngực hoặc bỏng hóa chất",
+        "Không tự gây nôn",
+        "không móc họng và không tự cho uống than hoạt hoặc chất trung hòa khi chưa có hướng dẫn của nhân viên y tế"
       ],
       "avoid": [
         "Không trộn ammonia với thuốc tẩy hoặc các chất tẩy rửa khác",
@@ -616,7 +635,7 @@
       ],
       "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
       "diagnosis": "Khai thác nguồn hóa chất và đường phơi nhiễm, đánh giá ABC và dấu hiệu sinh tồn, khám mắt da và niêm mạc, đo SpO2, khí máu động mạch khi có suy hô hấp, X-quang ngực khi nghi tổn thương phổi, đánh giá phù nề đường thở và co thắt phế quản, theo dõi diễn biến hô hấp vì tổn thương phổi có thể tiến triển sau phơi nhiễm",
-      "source": "CDC Chemical Emergencies - Ammonia, ATSDR Medical Management Guidelines - Ammonia, CDC/NIOSH Emergency Response Information",
+      "source": "ATSDR — Ammonia — Medical Management Guidelines — https://wwwn.cdc.gov/TSP/MMG/MMGDetails.aspx?mmgid=7&toxid=2 — truy cập 2026-11-13",
       "severity": "nguyhip"
     },
     {
@@ -636,7 +655,8 @@
         "mat",
         "da"
       ],
-      "symptoms": [
+      "symptoms": [],
+      "earlySymptoms": [
         "Cay mắt",
         "chảy nước mắt",
         "kích ứng mũi họng",
@@ -653,7 +673,6 @@
         "phù phổi",
         "suy hô hấp trong trường hợp nặng"
       ],
-      "earlySymptoms": [],
       "severeSymptoms": [],
       "firstAid": [
         "Đưa nạn nhân ra khỏi khu vực có khí đến nơi thoáng khí nếu có thể thực hiện an toàn",
@@ -675,7 +694,7 @@
       ],
       "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
       "diagnosis": "Khai thác hoàn cảnh và thời gian phơi nhiễm, đánh giá ABC và dấu hiệu sinh tồn, khám mắt và đường hô hấp, đo SpO2, khí máu động mạch khi có biểu hiện suy hô hấp, X-quang ngực khi nghi tổn thương phổi hoặc phù phổi, đánh giá co thắt phế quản và tình trạng hen, theo dõi diễn biến hô hấp vì tổn thương phổi có thể tiến triển sau phơi nhiễm",
-      "source": "ATSDR Medical Management Guidelines - Sulfur Dioxide, CDC/NIOSH Chemical Safety Information",
+      "source": "ATSDR — Sulfur Dioxide — Medical Management Guidelines — https://wwwn.cdc.gov/TSP/MMG/MMGDetails.aspx?mmgid=249&toxid=46 — truy cập 2026-11-13",
       "severity": "nang"
     },
     {
@@ -730,8 +749,8 @@
         "Cho uống khi đã rối loạn ý thức"
       ],
       "antidote": "Methylene blue do bác sĩ chỉ định và cần lưu ý chống chỉ định như thiếu G6PD và tương tác thuốc",
-      "diagnosis": "",
-      "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
+      "diagnosis": "Đo methemoglobin bằng co-oximetry, dùng máy khí máu có co-oximetry hoặc máy đo methemoglobin chuyên dụng. Pulse oximeter thường cho SpO₂ giả bình thường nên không loại trừ. Khai thác tác nhân oxy hóa như nitrit, nitrat, anilin, dẫn xuất nitro thơm, clorat, benzocain, dapsone; đánh giá thiếu oxy mô và khí máu. Methylene blue là quyết định điều trị của bác sĩ, không dùng cho mọi trường hợp tím tái; phải cân nhắc thiếu G6PD, bệnh lý mạch vành và tương tác thuốc.",
+      "source": "StatPearls, NCBI Bookshelf NBK537317 — Methemoglobinemia — https://www.ncbi.nlm.nih.gov/books/NBK537317/ — truy cập 2026-11-13",
       "severity": "nang"
     },
     {
@@ -745,7 +764,7 @@
         "sơn chì",
         "ắc quy chì"
       ],
-      "description": "Nguồn phơi nhiễm gồm sản xuất và tái chế ắc quy, luyện kim, hàn, sơn và vật liệu chứa chì, bụi đất và nước nhiễm chì. Trẻ em có nguy cơ tổn thương phát triển thần kinh.",
+      "description": "Kim loại nặng tích lũy trong xương và mô mềm. Chì vô cơ (sơn, bụi, ắc quy, luyện kim, nước nhiễm) hấp thu qua đường hô hấp và tiêu hóa. Chì hữu cơ (tetraethyl chì trong xăng cũ) hấp thu cả qua da và gây độc thần kinh trung ương nặng hơn. Trẻ em có nguy cơ tổn thương phát triển thần kinh ngay ở mức chì máu thấp và không có ngưỡng an toàn.",
       "cause": "",
       "routes": [
         "hohap",
@@ -775,17 +794,20 @@
         "Rửa tay và vệ sinh nhà bằng khăn ẩm thay vì quét khô",
         "Đưa đến cơ sở y tế để định lượng chì máu",
         "Mang theo vật hoặc mẫu nghi chứa chì",
-        "Không tự dùng thuốc chelat"
+        "Không tự dùng thuốc chelat",
+        "Không tự gây nôn",
+        "không móc họng và không tự cho uống than hoạt hoặc chất trung hòa khi chưa có hướng dẫn của nhân viên y tế"
       ],
       "avoid": [
         "Tự dùng thuốc chelat",
         "Hút bụi khô hoặc quét bụi sơn chì",
         "Cho trẻ chơi ở khu vực có bụi sơn cũ",
-        "Ăn uống tại nơi làm việc có bụi chì"
+        "Ăn uống tại nơi làm việc có bụi chì",
+        "Tự gây nôn hoặc móc họng"
       ],
       "antidote": "EDTA calci dinatri hoặc DMSA do bác sĩ chỉ định theo nồng độ chì và triệu chứng",
-      "diagnosis": "",
-      "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
+      "diagnosis": "Định lượng chì trong máu toàn phần; công thức máu tìm thiếu máu hồng cầu nhỏ và hồng cầu có hạt base ưa kiềm; đánh giá chức năng thận và thần kinh. Chẩn đoán phơi nhiễm mạn dựa trên chì máu, không dựa trên triệu chứng. Ca có triệu chứng thần kinh cần xử trí cấp cứu. Chelat do bác sĩ chỉ định theo mức chì máu và triệu chứng.",
+      "source": "StatPearls, NCBI Bookshelf NBK541097 — Lead Toxicity — https://www.ncbi.nlm.nih.gov/books/NBK541097/ — truy cập 2026-11-13",
       "severity": "nang"
     },
     {
@@ -826,21 +848,27 @@
       ],
       "firstAid": [
         "Ngừng phơi nhiễm ngay",
-        "Gọi 115 nếu nôn nhiều hoặc li bì",
-        "Bù nước bằng dung dịch oresol nếu còn tỉnh",
+        "Gọi 115 nếu nôn nhiều đau bụng dữ dội hoặc li bì",
+        "Đánh giá đường thở hô hấp tuần hoàn trước",
+        "Đưa đi viện để xét nghiệm arsen nước tiểu và đánh giá điện giải",
+        "Không cho uống bất cứ thứ gì nếu người bệnh lơ mơ co giật nôn liên tục khó nuốt hoặc có nguy cơ sặc",
+        "Bù dịch do cơ sở y tế quyết định",
         "Giữ ấm và theo dõi nhịp tim",
         "Mang theo mẫu nước hoặc thực phẩm nghi nhiễm",
-        "Đưa đi viện để xét nghiệm arsen nước tiểu"
+        "Không tự gây nôn",
+        "không móc họng và không tự cho uống than hoạt hoặc chất trung hòa khi chưa có hướng dẫn của nhân viên y tế"
       ],
       "avoid": [
         "Tự dùng thuốc chelat",
         "Tự gây nôn khi đã nôn nhiều",
+        "Tự bù nước bằng oresol khi còn nôn liên tục hoặc rối loạn ý thức",
+        "Cho uống khi đang lơ mơ hoặc co giật",
         "Uống nước giếng nghi nhiễm chưa được xét nghiệm",
         "Chờ đỡ đau bụng mới đi viện"
       ],
       "antidote": "Dimercaprol (BAL) hoặc DMSA do chuyên gia chống độc cân nhắc tùy dạng arsen và thời điểm",
-      "diagnosis": "",
-      "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
+      "diagnosis": "Định lượng arsen trong nước tiểu 24 giờ và trong máu khi cấp; đánh giá điện giải, chức năng gan thận, điện tâm đồ. Arsen hữu cơ từ hải sản làm arsen niệu tăng mà không phản ánh ngộ độc, nên diễn giải kết quả do chuyên gia chống độc thực hiện. Chelat do bác sĩ chỉ định.",
+      "source": "StatPearls, NCBI Bookshelf NBK541125 — Arsenic Toxicity — https://www.ncbi.nlm.nih.gov/books/NBK541125/ — truy cập 2026-11-13",
       "severity": "nguyhip"
     },
     {
@@ -891,17 +919,20 @@
         "Cởi bỏ quần áo nhiễm và rửa da bằng nhiều nước",
         "Mở cửa thông khí và không hút bụi thủy ngân tràn",
         "Thu gom thủy ngân theo hướng dẫn môi trường hoặc y tế",
-        "Đưa đi viện để đánh giá hô hấp và thận"
+        "Đưa đi viện để đánh giá hô hấp và thận",
+        "Không tự gây nôn",
+        "không móc họng và không tự cho uống than hoạt hoặc chất trung hòa khi chưa có hướng dẫn của nhân viên y tế"
       ],
       "avoid": [
         "Hút bụi hoặc quét thủy ngân đổ tràn bằng dụng cụ gia đình",
         "Tự dùng BAL",
         "Đun nóng hoặc đốt thủy ngân",
-        "Mang thai mà ăn nhiều cá lớn ăn thịt nghi nhiễm"
+        "Mang thai mà ăn nhiều cá lớn ăn thịt nghi nhiễm",
+        "Tự gây nôn hoặc móc họng"
       ],
       "antidote": "DMSA hoặc thuốc tạo phức khác do chuyên khoa cân nhắc; không dùng BAL với hơi thủy ngân và thủy ngân hữu cơ",
       "diagnosis": "",
-      "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
+      "source": "StatPearls, NCBI Bookshelf NBK499935 — Mercury Toxicity — https://www.ncbi.nlm.nih.gov/books/NBK499935/ — truy cập 2026-11-13",
       "severity": "nang"
     },
     {
@@ -919,7 +950,7 @@
         "HF",
         "nước ắc quy"
       ],
-      "description": "Gồm acid sulfuric, nitric, clohydric và hydrofluoric có trong công nghiệp phân bón, ắc quy, tẩy rửa và xử lý kim loại. Gây bỏng ăn mòn đường tiêu hóa, da, mắt và đường thở.",
+      "description": "Gồm acid sulfuric, nitric, clohydric và hydrofluoric trong công nghiệp phân bón, ắc quy, tẩy rửa và xử lý kim loại. Gây bỏng ăn mòn đường tiêu hóa, da, mắt và đường thở. Acid flohydric (HF) khác các acid khác: dung dịch loãng vẫn ngấm sâu vào mô, gắn calci và magnesi, gây hạ calci máu, hạ magnesi máu, tăng kali máu và rối loạn nhịp tim có thể đe dọa tính mạng; biểu hiện toàn thân có thể xuất hiện chậm sau nhiều giờ.",
       "cause": "",
       "routes": [
         "anuong",
@@ -932,7 +963,10 @@
         "đau rát miệng và họng",
         "đau rát ngực và bụng",
         "khó nuốt",
-        "nôn"
+        "nôn",
+        "với HF: đau da dữ dội",
+        "da nhợt",
+        "tê vùng tiếp xúc"
       ],
       "severeSymptoms": [
         "nôn ra máu",
@@ -943,7 +977,11 @@
         "bỏng và loét da",
         "tổn thương giác mạc",
         "giảm thị lực",
-        "hạ calci và rối loạn nhịp khi ngộ độc HF"
+        "với HF: hạ calci máu",
+        "hạ magnesi máu",
+        "tăng kali máu",
+        "khoảng QT kéo dài",
+        "loạn nhịp thất"
       ],
       "firstAid": [
         "Cởi bỏ ngay quần áo nhiễm và rửa da bằng nhiều nước sạch",
@@ -960,9 +998,9 @@
         "Cho uống sữa hoặc nước chanh",
         "Chờ đỡ đau mới đi viện"
       ],
-      "antidote": "Không có chất trung hòa an toàn; điều trị đặc hiệu tại bệnh viện tùy loại acid",
-      "diagnosis": "",
-      "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
+      "antidote": "Không có chất trung hòa an toàn. Với HF, calci là điều trị đặc hiệu và chỉ thực hiện tại cơ sở y tế, không tự làm tại nhà.",
+      "diagnosis": "Đánh giá ABC và nội soi tiêu hóa khi có chỉ định. Với HF phải đo calci, magnesi, kali máu và làm điện tâm đồ, theo dõi tim mạch liên tục vì điện giải có thể còn bình thường lúc đầu dù nguy cơ loạn nhịp đã có.",
+      "source": "StatPearls, NCBI Bookshelf NBK557442 — Caustic Ingestions — https://www.ncbi.nlm.nih.gov/books/NBK557442/ — truy cập 2026-11-13",
       "severity": "nguyhip"
     },
     {
@@ -979,7 +1017,7 @@
         "xi măng",
         "hóa chất hồ bơi"
       ],
-      "description": "Gồm NaOH, KOH, amoniac và các chất tẩy rửa, tẩy trắng, sản phẩm vệ sinh công nghiệp, hóa chất hồ bơi và xi măng. Kiềm ăn mòn gây tổn thương sâu và lan rộng.",
+      "description": "Gồm NaOH, KOH, amoniac và các chất tẩy rửa, tẩy trắng, sản phẩm vệ sinh công nghiệp, hóa chất hồ bơi và xi măng. Kiềm ăn mòn gây tổn thương sâu và lan rộng hơn acid vì ngấm sâu vào mô. Hóa chất hồ bơi và xi măng là nguồn thường gặp ở trẻ em. Không dùng acid hoặc giấm để trung hòa.",
       "cause": "",
       "routes": [
         "anuong",
@@ -1023,7 +1061,7 @@
       ],
       "antidote": "Không có chất trung hòa an toàn; điều trị đặc hiệu tại bệnh viện",
       "diagnosis": "",
-      "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
+      "source": "StatPearls, NCBI Bookshelf NBK557442 — Caustic Ingestions — https://www.ncbi.nlm.nih.gov/books/NBK557442/ — truy cập 2026-11-13",
       "severity": "nguyhip"
     },
     {
@@ -1078,7 +1116,7 @@
       ],
       "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
       "diagnosis": "",
-      "source": "CDC — Fire Ants; tài liệu hướng dẫn xử trí phản vệ và côn trùng đốt",
+      "source": "CDC — Insects and Scorpions at Work — https://www.cdc.gov/niosh/outdoor-workers/about/insects-and-scorpions.html — truy cập 2026-11-13",
       "severity": "nang"
     },
     {
@@ -1130,7 +1168,7 @@
       ],
       "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
       "diagnosis": "",
-      "source": "DermNet — Paederus dermatitis; tài liệu da liễu về viêm da tiếp xúc do Paederus",
+      "source": "DermNet — Paederus dermatitis — https://dermnetnz.org/topics/paederus-dermatitis — truy cập 2026-11-13",
       "severity": "nang"
     },
     {
@@ -1187,7 +1225,7 @@
       ],
       "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ; thuốc giải nọc nhện chỉ dùng trong ca nặng tại cơ sở có sẵn",
       "diagnosis": "",
-      "source": "CDC — Venomous Spiders; hướng dẫn sơ cứu vết cắn và ngộ độc nọc",
+      "source": "CDC — Venomous Spiders at Work — https://www.cdc.gov/niosh/outdoor-workers/about/venomous-spiders.html — truy cập 2026-11-13",
       "severity": "nang"
     },
     {
@@ -1242,7 +1280,7 @@
       ],
       "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
       "diagnosis": "",
-      "source": "WHO — Scorpion envenoming; tài liệu độc chất học lâm sàng về scorpionism",
+      "source": "PMC — Management of scorpion envenoming — systematic review and meta-analysis — https://pmc.ncbi.nlm.nih.gov/articles/PMC5385045/ — truy cập 2026-11-13",
       "severity": "nguyhip"
     },
     {
@@ -1300,7 +1338,7 @@
       ],
       "antidote": "D-penicillamin hoặc DMPS (chất tạo phức kim loại) do bác sĩ chỉ định",
       "diagnosis": "",
-      "source": "ATSDR — Toxicological Profile for Copper; tài liệu độc chất học kim loại | Merck Manual — General Principles of Poisoning (bảng chất tạo phúc kim loại) (truy cập 11/2026)",
+      "source": "ATSDR — Copper — Toxicological Profile — https://wwwn.cdc.gov/TSP/ToxProfiles/ToxProfiles.aspx?id=206&tid=37 — truy cập 2026-11-13",
       "severity": "nang"
     },
     {
@@ -1359,7 +1397,7 @@
       ],
       "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
       "diagnosis": "",
-      "source": "ATSDR — Toxicological Profile for Zinc; NIOSH — Metal Fume Fever",
+      "source": "ATSDR — Zinc — Toxicological Profile — https://wwwn.cdc.gov/TSP/ToxProfiles/ToxProfiles.aspx?id=302&tid=54 — truy cập 2026-11-13",
       "severity": "nang"
     },
     {
@@ -1415,11 +1453,12 @@
         "Quét khô hoặc thổi bụi crom",
         "Chạm tay trần vào hóa chất",
         "Tự trung hòa acid/kiềm",
-        "Tự dùng thuốc giải độc hoặc thuốc chelat"
+        "Tự dùng thuốc giải độc hoặc thuốc chelat",
+        "Tự gây nôn hoặc móc họng"
       ],
       "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
       "diagnosis": "",
-      "source": "ATSDR — Toxicological Profile for Chromium; OSHA — Hexavalent Chromium",
+      "source": "ATSDR — Chromium — Toxicological Profile — https://wwwn.cdc.gov/TSP/ToxProfiles/ToxProfiles.aspx?id=62&tid=17 — truy cập 2026-11-13OSHA — Hexavalent Chromium — Overview — https://www.osha.gov/hexavalent-chromium — truy cập 2026-11-13",
       "severity": "nguyhip"
     },
     {
@@ -1473,7 +1512,7 @@
       ],
       "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
       "diagnosis": "",
-      "source": "ATSDR — Toxicological Profile for Aluminum; tài liệu độc chất học lâm sàng",
+      "source": "ATSDR — Aluminum — Toxicological Profile — https://wwwn.cdc.gov/TSP/ToxProfiles/ToxProfiles.aspx?id=191&tid=34 — truy cập 2026-11-13",
       "severity": "nang"
     },
     {
@@ -1527,7 +1566,7 @@
       ],
       "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
       "diagnosis": "",
-      "source": "WHO — Environmental Health Criteria: Tin and Organotin Compounds; ATSDR/độc chất học môi trường",
+      "source": "ATSDR — Tin and Compounds — Toxicological Profile — https://wwwn.cdc.gov/TSP/ToxProfiles/ToxProfiles.aspx?id=543&tid=98 — truy cập 2026-11-13",
       "severity": "nang"
     },
     {
@@ -1579,11 +1618,12 @@
         "Chờ rụng tóc mới đi viện",
         "Tự dùng thuốc giải độc hoặc thuốc chelat",
         "Chạm trực tiếp vào bột/chất nghi nhiễm",
-        "Tự thu gom chất độc không có bảo hộ"
+        "Tự thu gom chất độc không có bảo hộ",
+        "Tự gây nôn hoặc móc họng"
       ],
       "antidote": "Phổ xanh Berlin (Prussian blue) uống 250 mg/kg/ngày chia 2 đến 4 lần — thuốc giải chọn lọc do bác sĩ chỉ định",
       "diagnosis": "",
-      "source": "ATSDR — Toxicological Profile for Thallium; tài liệu chống độc kim loại nặng | StatPearls — Thallium Toxicity, NCBI Bookshelf NBK513240 (truy cập 11/2026)",
+      "source": "ATSDR — Thallium — Toxicological Profile — https://wwwn.cdc.gov/TSP/ToxProfiles/ToxProfiles.aspx?id=309&tid=49 — truy cập 2026-11-13StatPearls, NCBI Bookshelf — Thallium Toxicity — https://www.ncbi.nlm.nih.gov/books/NBK513240/ — truy cập 2026-11-13",
       "severity": "nguyhip"
     },
     {
@@ -1638,7 +1678,7 @@
       ],
       "antidote": "Dimercaprol (BAL) tiêm bắp hoặc DMPS do bác sĩ chỉ định",
       "diagnosis": "",
-      "source": "ATSDR — Toxicological Profile for Antimony; tài liệu độc chất học môi trường | Merck Manual — General Principles of Poisoning (bảng chất tạo phúc kim loại) (truy cập 11/2026)",
+      "source": "ATSDR — Antimony — Toxicological Profile — https://wwwn.cdc.gov/TSP/ToxProfiles/ToxProfiles.aspx?id=332&tid=58 — truy cập 2026-11-13",
       "severity": "nang"
     }
   ]

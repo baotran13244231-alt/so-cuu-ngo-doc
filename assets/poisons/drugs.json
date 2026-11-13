@@ -41,7 +41,7 @@
       ],
       "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
       "diagnosis": "",
-      "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
+      "source": "StatPearls, NCBI Bookshelf NBK499875 — Barbiturate Toxicity — https://www.ncbi.nlm.nih.gov/books/NBK499875/ — truy cập 2026-11-13",
       "severity": "nguyhip"
     },
     {
@@ -85,7 +85,7 @@
       ],
       "antidote": "Flumazenil (chỉ dùng trong trường hợp chọn lọc do nguy cơ co giật và loạn nhịp)",
       "diagnosis": "",
-      "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
+      "source": "StatPearls, NCBI Bookshelf NBK482238 — Benzodiazepine Toxicity — https://www.ncbi.nlm.nih.gov/books/NBK482238/ — truy cập 2026-11-13",
       "severity": "nang"
     },
     {
@@ -126,7 +126,7 @@
       ],
       "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
       "diagnosis": "",
-      "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
+      "source": "Nguyen DD và cs — Clinical characteristics and predictors of severe toxicity following acute rotundine poisoning: retrospective study of 37 patients in Vietnam — Toxicology Reports 2026;17:102312 — https://pubmed.ncbi.nlm.nih.gov/42519822/ — truy cập 2026-11-13",
       "severity": "nang"
     },
     {
@@ -147,7 +147,8 @@
       "routes": [
         "anuong"
       ],
-      "symptoms": [
+      "symptoms": [],
+      "earlySymptoms": [
         "Buồn nôn",
         "nôn",
         "đau bụng",
@@ -171,7 +172,6 @@
         "hôn mê",
         "suy tuần hoàn"
       ],
-      "earlySymptoms": [],
       "severeSymptoms": [],
       "firstAid": [
         "Ngừng sử dụng NSAID nghi ngờ gây ngộ độc",
@@ -184,7 +184,9 @@
         "Nếu người bệnh co giật — khó thở — nôn ra máu — đi ngoài phân đen — tiểu rất ít hoặc rối loạn ý thức thì gọi cấp cứu ngay",
         "Nếu người bệnh ngừng thở hoặc không có dấu hiệu tuần hoàn thì tiến hành hồi sức tim phổi nếu người sơ cứu đã được huấn luyện",
         "Nhân viên y tế đánh giá chức năng thận — điện giải — tình trạng toan kiềm và xuất huyết tiêu hóa",
-        "Điều trị tại bệnh viện chủ yếu là hỗ trợ chức năng sống — bù dịch phù hợp — kiểm soát biến chứng và theo dõi chức năng thận"
+        "Điều trị tại bệnh viện chủ yếu là hỗ trợ chức năng sống — bù dịch phù hợp — kiểm soát biến chứng và theo dõi chức năng thận",
+        "Không tự gây nôn",
+        "không móc họng và không tự cho uống than hoạt hoặc chất trung hòa khi chưa có hướng dẫn của nhân viên y tế"
       ],
       "avoid": [
         "Không tự gây nôn hoặc móc họng",
@@ -198,7 +200,7 @@
       ],
       "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
       "diagnosis": "Khai thác tên thuốc — dạng bào chế — thời điểm sử dụng và khả năng dùng phối hợp thuốc khác, đánh giá tri giác và dấu hiệu sinh tồn, khám bụng và đánh giá dấu hiệu xuất huyết tiêu hóa, xét nghiệm công thức máu, ure và creatinine để đánh giá chức năng thận, xét nghiệm điện giải và khí máu khi nghi ngộ độc nặng, xét nghiệm chức năng gan khi có chỉ định, tổng phân tích nước tiểu và theo dõi lượng nước tiểu, điện tâm đồ khi có biểu hiện tim mạch hoặc rối loạn điện giải, cân nhắc xét nghiệm các thuốc dùng kèm nếu nghi ngờ ngộ độc phối hợp",
-      "source": "Royal Children's Hospital Melbourne — Clinical Practice Guideline: Nonsteroidal Anti-inflammatory Drug (NSAID) Poisoning, Poison Control — Medication Overdose and Poisoning",
+      "source": "Royal Children's Hospital Melbourne — NSAID poisoning — Clinical Practice Guideline — https://www.rch.org.au/clinicalguide/guideline_index/Nonsteroidal_Anti-inflammatory_Drug_NSAID_poisoning/ — truy cập 2026-11-13StatPearls, NCBI Bookshelf — Nonsteroidal Anti-Inflammatory Drugs (NSAIDs) — https://www.ncbi.nlm.nih.gov/books/NBK547742/ — truy cập 2026-11-13",
       "severity": "nang"
     },
     {
@@ -219,7 +221,8 @@
       "routes": [
         "anuong"
       ],
-      "symptoms": [
+      "symptoms": [],
+      "earlySymptoms": [
         "Khô miệng",
         "da khô nóng",
         "đỏ da",
@@ -241,7 +244,6 @@
         "hôn mê",
         "suy hô hấp"
       ],
-      "earlySymptoms": [],
       "severeSymptoms": [],
       "firstAid": [
         "Gọi 115 ngay khi nghi ngờ người bệnh uống nhầm hoặc sử dụng quá liều thuốc TCA — không chờ xuất hiện triệu chứng",
@@ -255,7 +257,9 @@
         "Nhân viên y tế ưu tiên bảo đảm đường thở — oxy hóa — thông khí và ổn định tuần hoàn",
         "Theo dõi điện tim liên tục và đánh giá điện tâm đồ nhiều lần theo diễn biến",
         "Điều trị tại bệnh viện có thể cần sodium bicarbonate đường tĩnh mạch khi có giãn QRS — tụt huyết áp hoặc rối loạn nhịp thất theo chỉ định của bác sĩ",
-        "Điều trị co giật và các biến chứng tim mạch theo phác đồ hồi sức và tư vấn chuyên gia chống độc"
+        "Điều trị co giật và các biến chứng tim mạch theo phác đồ hồi sức và tư vấn chuyên gia chống độc",
+        "Không tự gây nôn",
+        "không móc họng và không tự cho uống than hoạt hoặc chất trung hòa khi chưa có hướng dẫn của nhân viên y tế"
       ],
       "avoid": [
         "Không tự gây nôn",
@@ -269,7 +273,7 @@
       ],
       "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
       "diagnosis": "Khai thác tên thuốc — thời điểm sử dụng — dạng bào chế và các thuốc dùng kèm, đánh giá đường thở — hô hấp — tuần hoàn và tri giác, đo huyết áp — mạch — nhiệt độ và SpO2, thực hiện điện tâm đồ 12 chuyển đạo và theo dõi điện tim liên tục, đánh giá khoảng PR — QRS — QT và các dấu hiệu rối loạn dẫn truyền, xét nghiệm đường huyết, điện giải và khí máu để phát hiện toan chuyển hóa, xét nghiệm chức năng thận và gan theo chỉ định, cân nhắc xét nghiệm paracetamol và các thuốc dùng kèm khi nghi ngộ độc phối hợp, chẩn đoán chủ yếu dựa vào bệnh sử — biểu hiện lâm sàng và biến đổi điện tâm đồ",
-      "source": "Royal Children's Hospital Melbourne — Clinical Practice Guideline: Tricyclic Antidepressant (TCA) Poisoning, Perth Children's Hospital — Poisoning: Tricyclic Antidepressant, American Association of Poison Control Centers — Tricyclic Antidepressant Poisoning Consensus Guideline",
+      "source": "Royal Children's Hospital Melbourne — Tricyclic Antidepressant (TCA) Poisoning — Clinical Practice Guideline — https://www.rch.org.au/clinicalguide/guideline_index/Tricyclic_Antidepressant_(TCA)_Poisoning/ — truy cập 2026-11-13StatPearls, NCBI Bookshelf — Tricyclic Antidepressant Toxicity — https://www.ncbi.nlm.nih.gov/books/NBK430931/ — truy cập 2026-11-13",
       "severity": "nguyhip"
     },
     {
@@ -292,7 +296,8 @@
         "anuong",
         "tiem"
       ],
-      "symptoms": [
+      "symptoms": [],
+      "earlySymptoms": [
         "Buồn nôn",
         "nôn",
         "đau bụng",
@@ -318,7 +323,6 @@
         "kéo dài khoảng QT",
         "phản vệ"
       ],
-      "earlySymptoms": [],
       "severeSymptoms": [],
       "firstAid": [
         "Ngừng sử dụng liều kháng sinh tiếp theo cho đến khi được nhân viên y tế hoặc dược sĩ đánh giá",
@@ -333,7 +337,9 @@
         "Nhân viên y tế đánh giá chức năng thận — gan — điện giải và nguy cơ rối loạn nhịp tim theo loại kháng sinh",
         "Theo dõi điện tâm đồ khi nghi độc tính trên tim",
         "Điều trị hỗ trợ và xử trí biến chứng theo từng nhóm kháng sinh",
-        "Điều chỉnh hoặc thay đổi kháng sinh chỉ thực hiện theo chỉ định của bác sĩ"
+        "Điều chỉnh hoặc thay đổi kháng sinh chỉ thực hiện theo chỉ định của bác sĩ",
+        "Không tự gây nôn",
+        "không móc họng và không tự cho uống than hoạt hoặc chất trung hòa khi chưa có hướng dẫn của nhân viên y tế"
       ],
       "avoid": [
         "Không tự gây nôn",
@@ -347,7 +353,7 @@
       ],
       "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
       "diagnosis": "Xác định tên kháng sinh — nhóm thuốc — hàm lượng — đường dùng và thời điểm sử dụng, khai thác số lần dùng và các thuốc phối hợp, đánh giá dấu hiệu sinh tồn và tri giác, kiểm tra biểu hiện dị ứng và phản vệ, xét nghiệm công thức máu — điện giải — ure — creatinine và chức năng gan theo chỉ định, xét nghiệm nước tiểu khi nghi tổn thương thận, thực hiện điện tâm đồ khi nghi sử dụng quá liều macrolide hoặc fluoroquinolone hoặc có hồi hộp và ngất, đánh giá khí máu khi có biểu hiện nặng, cân nhắc đánh giá độc tính thần kinh khi sử dụng beta-lactam ở người suy thận, chẩn đoán dựa trên bệnh sử — biểu hiện lâm sàng — xét nghiệm và đặc điểm độc tính của từng nhóm thuốc",
-      "source": "Poison Control — Antibiotics: Overdose vs. Misuse, NCBI Bookshelf — Beta-Lactam Antibiotics, NHS Specialist Pharmacy Service — Medicines Associated with QT Interval Prolongation, DailyMed — Moxifloxacin Prescribing Information",
+      "source": "StatPearls, NCBI Bookshelf — Beta-Lactam Antibiotics — https://www.ncbi.nlm.nih.gov/books/NBK545311/ — truy cập 2026-11-13Poison Control — Antibiotics: Overdose vs. misuse — https://www.poison.org/articles/antibiotics-overdose-vs-misuse — truy cập 2026-11-13",
       "severity": "nang"
     },
     {
@@ -359,7 +365,7 @@
         "chất da cam",
         "dioxin trong thuốc diệt cỏ"
       ],
-      "description": "Chất bền tan trong lipid và tích lũy trong cơ thể; gây đột biến và ung thư, tác hại môi trường kéo dài.",
+      "description": "Chất ô nhiễm hữu cơ bền, tan trong lipid và tích lũy trong chuỗi thức ăn. Phơi nhiễm cấp liều cao gây chloracne và thay đổi chức năng gan. Phơi nhiễm kéo dài liên quan đến ung thư, suy giảm miễn dịch, rối loạn nội tiết tuyến giáp, suy giảm sinh sản và ảnh hưởng phát triển thần kinh ở trẻ. TCDD là chất gây ung thư ở người nhưng không tác động trực tiếp lên vật liệu di truyền, nên không mô tả là gây đột biến.",
       "cause": "",
       "routes": [
         "da",
@@ -367,10 +373,19 @@
         "hohap"
       ],
       "symptoms": [],
-      "earlySymptoms": [],
+      "earlySymptoms": [
+        "chloracne ở mặt và cổ và lưng",
+        "sạm da",
+        "mệt mỏi",
+        "buồn nôn",
+        "đau đầu"
+      ],
       "severeSymptoms": [
-        "đột biến",
-        "ung thư"
+        "tổn thương gan tiến triển",
+        "tăng men gan",
+        "rối loạn chuyển hóa porphyrin",
+        "viêm da nặng lan rộng",
+        "suy nhược kéo dài"
       ],
       "firstAid": [
         "Cởi bỏ quần áo nhiễm bẩn",
@@ -386,8 +401,8 @@
         "Tự cho than hoạt"
       ],
       "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
-      "diagnosis": "",
-      "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
+      "diagnosis": "Khai thác nguồn và thời gian phơi nhiễm, khám da tìm chloracne, xét nghiệm men gan và chức năng tuyến giáp. Ung thư và rối loạn nội tiết là hậu quả dài hạn, không phải triệu chứng cấp và không dùng để chẩn đoán phơi nhiễm cấp.",
+      "source": "ATSDR — Toxicological Profile for Chlorinated Dibenzo-p-Dioxins (CDDs), ToxFAQs — https://www.atsdr.cdc.gov/toxfaqs/tfacts104.pdf — truy cập 2026-11-13 | WHO — Dioxins and their effects on human health — https://www.who.int/news-room/fact-sheets/detail/dioxins-and-their-effects-on-human-health — truy cập 2026-11-13",
       "severity": "nang"
     },
     {
@@ -433,7 +448,7 @@
       ],
       "antidote": "N-acetylcysteine (NAC)",
       "diagnosis": "",
-      "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
+      "source": "StatPearls, NCBI Bookshelf NBK441917 — Acetaminophen Toxicity — https://www.ncbi.nlm.nih.gov/books/NBK441917/ — truy cập 2026-11-13",
       "severity": "nguyhip"
     },
     {
@@ -491,7 +506,7 @@
       ],
       "antidote": "Không có thuốc giải độc đặc hiệu thường quy; xử trí hỗ trợ và điều trị biến chứng tại bệnh viện",
       "diagnosis": "",
-      "source": "Poison Control — Dextromethorphan; FDA — Drug Safety/OTC Cough and Cold Medicines",
+      "source": "StatPearls, NCBI Bookshelf — Dextromethorphan Toxicity — https://www.ncbi.nlm.nih.gov/books/NBK538502/ — truy cập 2026-11-13Poison Control — Dextromethorphan abuse: When to seek help — https://www.poison.org/articles/dextromethorphan — truy cập 2026-11-13",
       "severity": "nguyhip"
     },
     {
@@ -547,7 +562,7 @@
       ],
       "antidote": "Physostigmine chỉ cân nhắc trong trường hợp chọn lọc tại bệnh viện; không tự sử dụng",
       "diagnosis": "",
-      "source": "Poison Control — Antihistamine overdose; tài liệu độc chất học lâm sàng",
+      "source": "StatPearls, NCBI Bookshelf — Antihistamine Toxicity — https://www.ncbi.nlm.nih.gov/books/NBK482318/ — truy cập 2026-11-13Royal Children's Hospital Melbourne — Antihistamine poisoning — Clinical Practice Guideline — https://www.rch.org.au/clinicalguide/guideline_index/Antihistamine_poisoning/ — truy cập 2026-11-13",
       "severity": "nguyhip"
     },
     {
@@ -592,17 +607,20 @@
         "Không tự ý ngừng đột ngột corticosteroid nếu đã dùng kéo dài",
         "Liên hệ bác sĩ để đánh giá khi dùng nhầm liều hoặc xuất hiện tác dụng bất lợi",
         "Đến cấp cứu nếu nôn ra máu đi cầu phân đen đau bụng dữ dội rối loạn ý thức hoặc dấu hiệu nhiễm trùng nặng",
-        "Người dùng kéo dài cần được bác sĩ lập kế hoạch giảm liều và hướng dẫn khi mắc bệnh cấp tính"
+        "Người dùng kéo dài cần được bác sĩ lập kế hoạch giảm liều và hướng dẫn khi mắc bệnh cấp tính",
+        "Không tự gây nôn",
+        "không móc họng và không tự cho uống than hoạt hoặc chất trung hòa khi chưa có hướng dẫn của nhân viên y tế"
       ],
       "avoid": [
         "Tự tăng liều hoặc dùng kéo dài không có chỉ định",
         "Tự ngừng đột ngột sau điều trị kéo dài",
         "Dùng chung nhiều chế phẩm corticoid mà không rà soát",
-        "Dùng corticoid để tự điều trị nhiễm trùng"
+        "Dùng corticoid để tự điều trị nhiễm trùng",
+        "Tự gây nôn hoặc móc họng"
       ],
       "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
       "diagnosis": "",
-      "source": "Endocrine Society — Glucocorticoid-Induced Adrenal Insufficiency; hướng dẫn sử dụng corticosteroid toàn thân",
+      "source": "StatPearls, NCBI Bookshelf — Corticosteroid Adverse Effects — https://www.ncbi.nlm.nih.gov/books/NBK531462/ — truy cập 2026-11-13MedlinePlus — Prednisone — https://medlineplus.gov/druginfo/meds/a601102.html — truy cập 2026-11-13",
       "severity": "nang"
     },
     {
@@ -659,7 +677,7 @@
       ],
       "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ tích cực, than hoạt và lọc máu",
       "diagnosis": "",
-      "source": "CDC/NIOSH — Emergency Response Card: Colchicine; MHRA — Colchicine: Extremely Toxic in Overdose; Dược thư Quốc gia Việt Nam; Medsafe — Factors Contributing to Colchicine Toxicity (2025) | StatPearls — Colchicine, NCBI Bookshelf NBK431102 (truy cập 11/2026)",
+      "source": "StatPearls, NCBI Bookshelf — Colchicine — https://www.ncbi.nlm.nih.gov/books/NBK431102/ — truy cập 2026-11-13CDC — Colchicine: Biotoxin — Emergency Response Card — https://www.cdc.gov/niosh/ershdb/EmergencyResponseCard_29750016.html — truy cập 2026-11-13",
       "severity": "nguyhip"
     },
     {
@@ -679,7 +697,8 @@
       "routes": [
         "anuong"
       ],
-      "symptoms": [
+      "symptoms": [],
+      "earlySymptoms": [
         "Chóng mặt",
         "đau đầu",
         "buồn nôn",
@@ -699,7 +718,6 @@
         "hôn mê",
         "ngừng tuần hoàn"
       ],
-      "earlySymptoms": [],
       "severeSymptoms": [],
       "firstAid": [
         "Ngừng sử dụng thuốc nghi ngờ gây ngộ độc",
@@ -713,7 +731,9 @@
         "Theo dõi điện tim liên tục và đánh giá huyết động",
         "Điều trị tại bệnh viện có thể bao gồm calcium đường tĩnh mạch — thuốc vận mạch và insulin liều cao kèm glucose theo chỉ định chuyên môn",
         "Theo dõi đường huyết — kali và các điện giải trong quá trình điều trị",
-        "Chuyển đến cơ sở hồi sức tích cực khi có tụt huyết áp kéo dài — rối loạn nhịp hoặc sốc"
+        "Chuyển đến cơ sở hồi sức tích cực khi có tụt huyết áp kéo dài — rối loạn nhịp hoặc sốc",
+        "Không tự gây nôn",
+        "không móc họng và không tự cho uống than hoạt hoặc chất trung hòa khi chưa có hướng dẫn của nhân viên y tế"
       ],
       "avoid": [
         "Không tự gây nôn hoặc móc họng",
@@ -727,7 +747,7 @@
       ],
       "antidote": "Canxi gluconat hoặc canxi clorid truyền tĩnh mạch, insulin liều cao, glucagon do bác sĩ chỉ định",
       "diagnosis": "Khai thác tên thuốc — hàm lượng — dạng giải phóng và thời điểm sử dụng, đánh giá tri giác và dấu hiệu sinh tồn, đo huyết áp và theo dõi mạch liên tục, thực hiện điện tâm đồ 12 chuyển đạo và theo dõi điện tim liên tục, đánh giá đường huyết, xét nghiệm điện giải — chức năng thận — khí máu và lactate, đánh giá chức năng tim bằng siêu âm tim khi có tụt huyết áp hoặc nghi suy tim, xét nghiệm các thuốc dùng kèm khi nghi ngộ độc phối hợp, không chờ xét nghiệm định lượng thuốc để bắt đầu xử trí cấp cứu",
-      "source": "American Heart Association (AHA) — Guidelines for CPR and ECC, Part 10: Adult and Pediatric Special Circumstances, StatPearls — Calcium Channel Blocker Toxicity, 2025 | StatPearls — Glucagon, NCBI Bookshelf NBK559195 (truy cập 11/2026)",
+      "source": "StatPearls, NCBI Bookshelf — Calcium Channel Blocker Toxicity — https://www.ncbi.nlm.nih.gov/books/NBK537147/ — truy cập 2026-11-13MedlinePlus — Calcium-channel blocker overdose — https://medlineplus.gov/ency/article/002580.htm — truy cập 2026-11-13",
       "severity": "nguyhip"
     },
     {
@@ -750,7 +770,8 @@
       "routes": [
         "anuong"
       ],
-      "symptoms": [
+      "symptoms": [],
+      "earlySymptoms": [
         "Mệt mỏi",
         "yếu cơ",
         "chóng mặt",
@@ -772,7 +793,6 @@
         "sốc tim mạch",
         "ngừng tuần hoàn"
       ],
-      "earlySymptoms": [],
       "severeSymptoms": [],
       "firstAid": [
         "Ngừng sử dụng thuốc nghi ngờ gây ngộ độc",
@@ -787,7 +807,9 @@
         "Theo dõi điện tim liên tục và đường huyết",
         "Điều trị tại bệnh viện có thể bao gồm glucagon — thuốc vận mạch và insulin liều cao kèm glucose theo chỉ định chuyên môn",
         "Theo dõi sát kali — glucose và các chỉ số huyết động trong quá trình điều trị",
-        "Chuyển đến cơ sở hồi sức tích cực khi có nhịp tim chậm nghiêm trọng — tụt huyết áp — co giật hoặc sốc"
+        "Chuyển đến cơ sở hồi sức tích cực khi có nhịp tim chậm nghiêm trọng — tụt huyết áp — co giật hoặc sốc",
+        "Không tự gây nôn",
+        "không móc họng và không tự cho uống than hoạt hoặc chất trung hòa khi chưa có hướng dẫn của nhân viên y tế"
       ],
       "avoid": [
         "Không tự gây nôn hoặc móc họng",
@@ -801,7 +823,7 @@
       ],
       "antidote": "Glucagon liều cao truyền tĩnh mạch, kết hợp insulin liều cao đường tĩnh mạch do bác sĩ chỉ định",
       "diagnosis": "Khai thác tên thuốc — hàm lượng — dạng giải phóng và thời điểm sử dụng, đánh giá tri giác — hô hấp — tuần hoàn, đo huyết áp — mạch — SpO2 và đường huyết tại giường, thực hiện điện tâm đồ 12 chuyển đạo và theo dõi điện tim liên tục, xét nghiệm điện giải — chức năng thận — khí máu và lactate, đánh giá chức năng tim khi có dấu hiệu suy tim hoặc sốc, xem xét nguy cơ hạ đường huyết đặc biệt ở trẻ em, đánh giá nguy cơ rối loạn nhịp thất với các thuốc như propranolol và sotalol, kiểm tra các thuốc dùng kèm để phát hiện ngộ độc phối hợp",
-      "source": "American Heart Association (AHA) — Guidelines for CPR and ECC, Part 10: Adult and Pediatric Special Circumstances, MedlinePlus — Beta-blockers overdose, British Columbia Emergency Health Services — Beta Blocker Toxicity | StatPearls — Beta-Blocker Toxicity; StatPearls — Glucagon, NBK559195 (truy cập 11/2026)",
+      "source": "StatPearls, NCBI Bookshelf — Beta-Blocker Toxicity — https://www.ncbi.nlm.nih.gov/books/NBK448097/ — truy cập 2026-11-13MedlinePlus — Beta-blockers overdose — https://medlineplus.gov/ency/article/002578.htm — truy cập 2026-11-13",
       "severity": "nguyhip"
     },
     {
@@ -821,7 +843,8 @@
       "routes": [
         "anuong"
       ],
-      "symptoms": [
+      "symptoms": [],
+      "earlySymptoms": [
         "Khát nhiều",
         "khô miệng",
         "buồn nôn",
@@ -839,7 +862,6 @@
         "rối loạn tri giác",
         "co giật trong trường hợp rối loạn natri máu nghiêm trọng"
       ],
-      "earlySymptoms": [],
       "severeSymptoms": [],
       "firstAid": [
         "Ngừng sử dụng dung dịch oresol đã pha sai hoặc không rõ nồng độ",
@@ -851,7 +873,9 @@
         "Nếu người bệnh bất tỉnh nhưng còn thở thì đặt nằm nghiêng an toàn và theo dõi hô hấp",
         "Không tự ý điều chỉnh nồng độ natri hoặc cho uống thêm dung dịch điện giải khác",
         "Nhân viên y tế đánh giá tình trạng dịch và điện giải — xét nghiệm natri máu và điều chỉnh rối loạn điện giải theo nguyên nhân",
-        "Theo dõi sát tri giác — lượng nước tiểu và điện giải trong quá trình điều trị"
+        "Theo dõi sát tri giác — lượng nước tiểu và điện giải trong quá trình điều trị",
+        "Không tự gây nôn",
+        "không móc họng và không tự cho uống than hoạt hoặc chất trung hòa khi chưa có hướng dẫn của nhân viên y tế"
       ],
       "avoid": [
         "Không pha oresol bằng cách ước lượng lượng nước",
@@ -862,11 +886,12 @@
         "Không dùng dung dịch đã pha quá thời gian bảo quản ghi trên hướng dẫn",
         "Không tự ý cho người bệnh uống lượng lớn dung dịch khi có bệnh tim hoặc thận",
         "Không tự điều trị rối loạn natri máu tại nhà",
-        "Không cho người bất tỉnh hoặc khó nuốt uống oresol"
+        "Không cho người bất tỉnh hoặc khó nuốt uống oresol",
+        "Tự gây nôn hoặc móc họng"
       ],
       "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
       "diagnosis": "Khai thác loại oresol — cách pha — thể tích nước và lượng dung dịch đã uống, kiểm tra bao bì và hướng dẫn pha của sản phẩm, đánh giá tri giác — dấu hiệu sinh tồn và tình trạng mất nước hoặc thừa dịch, xét nghiệm natri — kali — chloride và các điện giải khác, xét nghiệm ure — creatinine và chức năng thận, đo áp lực thẩm thấu huyết thanh khi nghi rối loạn natri máu, đánh giá đường huyết và khí máu khi có biểu hiện nặng, phân biệt rối loạn điện giải do oresol với rối loạn điện giải do tiêu chảy hoặc bệnh lý nền",
-      "source": "WHO — Oral Rehydration Salts: Production of the New ORS, WHO Model Formulary — Oral Rehydration, Médecins Sans Frontières — Oral Rehydration Salts, 2024",
+      "source": "WHO — Oral rehydration salts — production of ORS — https://www.who.int/publications/i/item/WHO-FCH-CAH-06.1 — truy cập 2026-11-13",
       "severity": "nang"
     },
     {
@@ -886,7 +911,8 @@
       "routes": [
         "anuong"
       ],
-      "symptoms": [
+      "symptoms": [],
+      "earlySymptoms": [
         "Buồn nôn",
         "nôn",
         "chóng mặt",
@@ -908,7 +934,6 @@
         "viêm gan",
         "vàng da khi có tổn thương gan"
       ],
-      "earlySymptoms": [],
       "severeSymptoms": [],
       "firstAid": [
         "Gọi 115 ngay khi nghi ngờ uống nhầm hoặc quá liều isoniazid — không chờ xuất hiện co giật",
@@ -922,7 +947,9 @@
         "Nhân viên y tế ưu tiên kiểm soát đường thở — hỗ trợ hô hấp và tuần hoàn",
         "Điều trị đặc hiệu bằng pyridoxine (vitamin B6) theo chỉ định của bác sĩ và hướng dẫn của chuyên gia chống độc",
         "Điều trị co giật và toan chuyển hóa theo phác đồ hồi sức",
-        "Theo dõi chức năng gan — thận — điện giải — lactate và các biến chứng trong quá trình điều trị"
+        "Theo dõi chức năng gan — thận — điện giải — lactate và các biến chứng trong quá trình điều trị",
+        "Không tự gây nôn",
+        "không móc họng và không tự cho uống than hoạt hoặc chất trung hòa khi chưa có hướng dẫn của nhân viên y tế"
       ],
       "avoid": [
         "Không tự gây nôn hoặc móc họng",
@@ -936,7 +963,7 @@
       ],
       "antidote": "Pyridoxin (vitamin B6) truyền tĩnh mạch liều gram-trên-gram isoniazid đã uống — thuốc giải đặc hiệu do bác sĩ chỉ định",
       "diagnosis": "Khai thác tiền sử sử dụng thuốc lao — tên thuốc — hàm lượng — thời điểm và lượng thuốc đã sử dụng nếu biết, đánh giá đường thở — hô hấp — tuần hoàn và tri giác, nhận diện co giật và dấu hiệu kích thích thần kinh trung ương, xét nghiệm khí máu và lactate để đánh giá toan chuyển hóa, xét nghiệm điện giải — đường huyết — chức năng thận và chức năng gan, xét nghiệm creatine kinase khi nghi tiêu cơ vân, theo dõi điện tim và dấu hiệu sinh tồn, xét nghiệm nồng độ isoniazid nếu có điều kiện nhưng không trì hoãn điều trị để chờ kết quả",
-      "source": "NCBI Bookshelf — Isoniazid Toxicity, StatPearls, Austin Clinical Toxicology Service — Isoniazid Overdose Guideline, 2025, Queensland Poisons Information Centre — Pyridoxine Antidote Recommendations | StatPearls — Isoniazid, NCBI Bookshelf NBK557617; StatPearls — Vitamin B6, NBK557436 (truy cập 11/2026)",
+      "source": "StatPearls, NCBI Bookshelf — Isoniazid — https://www.ncbi.nlm.nih.gov/books/NBK557617/ — truy cập 2026-11-13StatPearls, NCBI Bookshelf — Vitamin B6 (Pyridoxine) — https://www.ncbi.nlm.nih.gov/books/NBK557436/ — truy cập 2026-11-13",
       "severity": "nguyhip"
     },
     {
@@ -956,7 +983,8 @@
       "routes": [
         "anuong"
       ],
-      "symptoms": [
+      "symptoms": [],
+      "earlySymptoms": [
         "Buồn nôn",
         "nôn",
         "đau bụng",
@@ -976,7 +1004,6 @@
         "rối loạn nhịp tim",
         "giảm tri giác"
       ],
-      "earlySymptoms": [],
       "severeSymptoms": [],
       "firstAid": [
         "Ngừng sử dụng thêm liều thuốc nghi ngờ gây ngộ độc và liên hệ cơ sở y tế để được hướng dẫn",
@@ -988,7 +1015,9 @@
         "Không cho người bệnh bất tỉnh hoặc khó nuốt ăn uống bất cứ thứ gì",
         "Nếu người bệnh ngừng thở hoặc không có dấu hiệu tuần hoàn thì gọi cấp cứu và hồi sức tim phổi nếu người sơ cứu đã được huấn luyện",
         "Nhân viên y tế đánh giá điện giải — chức năng thận — tình trạng toan kiềm và điện tim",
-        "Điều trị hỗ trợ và điều chỉnh rối loạn điện giải theo hoạt chất và mức độ ngộ độc"
+        "Điều trị hỗ trợ và điều chỉnh rối loạn điện giải theo hoạt chất và mức độ ngộ độc",
+        "Không tự gây nôn",
+        "không móc họng và không tự cho uống than hoạt hoặc chất trung hòa khi chưa có hướng dẫn của nhân viên y tế"
       ],
       "avoid": [
         "Không tự gây nôn hoặc móc họng",
@@ -1001,7 +1030,7 @@
       ],
       "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
       "diagnosis": "Khai thác tên thuốc — thành phần — hàm lượng — thời điểm và số lần sử dụng, xác định thuốc kháng acid hay PPI hay thuốc kháng H2, đánh giá tri giác và dấu hiệu sinh tồn, xét nghiệm điện giải đồ — calci — magnesi — natri và kali theo thành phần thuốc, xét nghiệm ure và creatinine để đánh giá chức năng thận, xét nghiệm khí máu khi nghi rối loạn toan kiềm, điện tâm đồ khi có hồi hộp — ngất hoặc rối loạn điện giải, đánh giá các thuốc dùng phối hợp và bệnh nền",
-      "source": "MedlinePlus — Omeprazole Drug Information, Poison Control — Are Over-the-Counter Antacids Safe?, MedlinePlus — Calcium Carbonate with Magnesium Overdose",
+      "source": "MedlinePlus — Omeprazole — https://medlineplus.gov/druginfo/meds/a693050.html — truy cập 2026-11-13Poison Control — Are over-the-counter antacids safe? — https://www.poison.org/articles/antacids — truy cập 2026-11-13",
       "severity": "nang"
     },
     {
@@ -1020,7 +1049,8 @@
       "routes": [
         "anuong"
       ],
-      "symptoms": [
+      "symptoms": [],
+      "earlySymptoms": [
         "Buồn nôn",
         "nôn",
         "đau bụng",
@@ -1042,7 +1072,6 @@
         "suy hô hấp",
         "liệt ruột"
       ],
-      "earlySymptoms": [],
       "severeSymptoms": [],
       "firstAid": [
         "Ngừng sử dụng thêm thuốc trị tiêu chảy nghi ngờ gây ngộ độc",
@@ -1054,7 +1083,9 @@
         "Nếu người bệnh bất tỉnh nhưng còn thở thì đặt nằm nghiêng an toàn",
         "Không cho người bệnh bất tỉnh hoặc khó nuốt uống nước hay thuốc",
         "Nếu người bệnh ngừng thở hoặc không có dấu hiệu tuần hoàn thì gọi cấp cứu và hồi sức tim phổi nếu người sơ cứu đã được huấn luyện",
-        "Nhân viên y tế theo dõi điện tâm đồ — hô hấp — điện giải và điều trị hỗ trợ theo biểu hiện ngộ độc"
+        "Nhân viên y tế theo dõi điện tâm đồ — hô hấp — điện giải và điều trị hỗ trợ theo biểu hiện ngộ độc",
+        "Không tự gây nôn",
+        "không móc họng và không tự cho uống than hoạt hoặc chất trung hòa khi chưa có hướng dẫn của nhân viên y tế"
       ],
       "avoid": [
         "Không tự gây nôn",
@@ -1067,7 +1098,7 @@
       ],
       "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
       "diagnosis": "Khai thác tên thuốc — hoạt chất — thời điểm và số lượng sử dụng, xác định có phối hợp loperamide với thuốc khác hay không, đánh giá tri giác — nhịp thở — huyết áp và mạch, theo dõi điện tâm đồ để phát hiện kéo dài QT — QRS và rối loạn nhịp, xét nghiệm điện giải và đường huyết, đánh giá chức năng thận và tình trạng mất nước, đánh giá nhu động ruột và dấu hiệu chướng bụng hoặc liệt ruột, cân nhắc đánh giá ngộ độc phối hợp khi bệnh sử không rõ",
-      "source": "MedlinePlus — Antidiarrheal Medicine Overdose, StatPearls — Loperamide, DailyMed — Loperamide Hydrochloride Prescribing Information",
+      "source": "StatPearls, NCBI Bookshelf — Loperamide — https://www.ncbi.nlm.nih.gov/books/NBK557885/ — truy cập 2026-11-13",
       "severity": "nguyhip"
     },
     {
@@ -1088,7 +1119,8 @@
       "routes": [
         "anuong"
       ],
-      "symptoms": [
+      "symptoms": [],
+      "earlySymptoms": [
         "Đau quặn bụng",
         "buồn nôn",
         "nôn",
@@ -1107,7 +1139,6 @@
         "rối loạn nhịp tim",
         "giảm tri giác"
       ],
-      "earlySymptoms": [],
       "severeSymptoms": [],
       "firstAid": [
         "Ngừng sử dụng thêm thuốc nhuận tràng nghi ngờ gây ngộ độc",
@@ -1119,7 +1150,9 @@
         "Nếu người bệnh tỉnh táo và nuốt bình thường thì có thể bù nước bằng dung dịch phù hợp theo hướng dẫn y tế",
         "Không cho người bệnh bất tỉnh hoặc khó nuốt uống bất cứ thứ gì",
         "Nếu người bệnh bất tỉnh nhưng còn thở thì đặt nằm nghiêng an toàn và theo dõi hô hấp",
-        "Nhân viên y tế đánh giá mất nước — điện giải — chức năng thận và điều trị bù dịch hoặc điều chỉnh điện giải theo kết quả xét nghiệm"
+        "Nhân viên y tế đánh giá mất nước — điện giải — chức năng thận và điều trị bù dịch hoặc điều chỉnh điện giải theo kết quả xét nghiệm",
+        "Không tự gây nôn",
+        "không móc họng và không tự cho uống than hoạt hoặc chất trung hòa khi chưa có hướng dẫn của nhân viên y tế"
       ],
       "avoid": [
         "Không tự gây nôn",
@@ -1133,7 +1166,7 @@
       ],
       "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
       "diagnosis": "Khai thác loại thuốc nhuận tràng — thành phần — thời điểm và tần suất sử dụng, đánh giá số lần tiêu chảy và tình trạng mất nước, đo huyết áp — mạch và đánh giá tri giác, xét nghiệm điện giải đồ — magnesi — phosphat và calci theo loại thuốc, xét nghiệm ure — creatinine và đánh giá chức năng thận, xét nghiệm khí máu khi nghi rối loạn toan kiềm, điện tâm đồ khi có rối loạn điện giải hoặc triệu chứng tim mạch, đánh giá các thuốc và bệnh nền phối hợp",
-      "source": "MedlinePlus — Laxative Overdose, StatPearls — Bisacodyl, Poison Control — Magnesium Overdose",
+      "source": "StatPearls, NCBI Bookshelf — Bisacodyl — https://www.ncbi.nlm.nih.gov/books/NBK547733/ — truy cập 2026-11-13MedlinePlus — Laxative overdose — https://medlineplus.gov/ency/article/002586.htm — truy cập 2026-11-13",
       "severity": "nang"
     },
     {
@@ -1153,7 +1186,8 @@
       "routes": [
         "anuong"
       ],
-      "symptoms": [
+      "symptoms": [],
+      "earlySymptoms": [
         "Buồn nôn",
         "nôn",
         "đau bụng",
@@ -1174,7 +1208,6 @@
         "giảm tri giác",
         "vàng da hoặc biểu hiện tổn thương gan trong một số trường hợp"
       ],
-      "earlySymptoms": [],
       "severeSymptoms": [],
       "firstAid": [
         "Ngừng sử dụng thêm thuốc trị giun nghi ngờ gây ngộ độc",
@@ -1186,7 +1219,9 @@
         "Nếu người bệnh bất tỉnh nhưng còn thở thì đặt nằm nghiêng an toàn",
         "Không cho người bệnh bất tỉnh hoặc khó nuốt ăn uống bất cứ thứ gì",
         "Nếu người bệnh ngừng thở hoặc không có dấu hiệu tuần hoàn thì gọi cấp cứu và hồi sức tim phổi nếu người sơ cứu đã được huấn luyện",
-        "Nhân viên y tế đánh giá thần kinh — chức năng gan — thận và điều trị hỗ trợ theo hoạt chất"
+        "Nhân viên y tế đánh giá thần kinh — chức năng gan — thận và điều trị hỗ trợ theo hoạt chất",
+        "Không tự gây nôn",
+        "không móc họng và không tự cho uống than hoạt hoặc chất trung hòa khi chưa có hướng dẫn của nhân viên y tế"
       ],
       "avoid": [
         "Không tự gây nôn",
@@ -1200,7 +1235,7 @@
       ],
       "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
       "diagnosis": "Khai thác tên thuốc — hoạt chất — hàm lượng — thời điểm và số lần sử dụng, xác định thuốc dùng cho người hay chế phẩm thú y, đánh giá tri giác — dấu hiệu sinh tồn và biểu hiện thần kinh, kiểm tra dấu hiệu dị ứng và phản vệ, xét nghiệm công thức máu và chức năng gan khi có chỉ định, xét nghiệm điện giải và chức năng thận nếu nôn hoặc tiêu chảy nhiều, đánh giá chức năng thần kinh và khả năng phối hợp vận động, cân nhắc xét nghiệm bổ sung theo hoạt chất và mức độ phơi nhiễm",
-      "source": "MedlinePlus — Mebendazole Drug Information, MedlinePlus — Ivermectin Drug Information, StatPearls — Albendazole, American College of Emergency Physicians — Ivermectin Toxicity",
+      "source": "StatPearls, NCBI Bookshelf — Albendazole — https://www.ncbi.nlm.nih.gov/books/NBK553082/ — truy cập 2026-11-13MedlinePlus — Mebendazole — https://medlineplus.gov/druginfo/meds/a682315.html — truy cập 2026-11-13",
       "severity": "nang"
     },
     {
@@ -1221,7 +1256,8 @@
         "anuong",
         "tiem"
       ],
-      "symptoms": [
+      "symptoms": [],
+      "earlySymptoms": [
         "Buồn nôn",
         "nôn",
         "đau bụng",
@@ -1242,7 +1278,6 @@
         "tổn thương thận cấp",
         "phản ứng dị ứng hoặc khó thở"
       ],
-      "earlySymptoms": [],
       "severeSymptoms": [],
       "firstAid": [
         "Ngừng sử dụng thêm liều thuốc nghi ngờ gây ngộ độc và liên hệ cơ sở y tế để được hướng dẫn",
@@ -1254,7 +1289,9 @@
         "Không cho người bệnh bất tỉnh hoặc khó nuốt uống bất cứ thứ gì",
         "Nếu người bệnh ngừng thở hoặc không có dấu hiệu tuần hoàn thì gọi cấp cứu và hồi sức tim phổi nếu người sơ cứu đã được huấn luyện",
         "Nhân viên y tế đánh giá chức năng thận — thần kinh — điện giải và điều trị hỗ trợ theo từng hoạt chất",
-        "Trường hợp tổn thương thận nặng do một số thuốc kháng virus có thể cần biện pháp điều trị chuyên sâu tại bệnh viện"
+        "Trường hợp tổn thương thận nặng do một số thuốc kháng virus có thể cần biện pháp điều trị chuyên sâu tại bệnh viện",
+        "Không tự gây nôn",
+        "không móc họng và không tự cho uống than hoạt hoặc chất trung hòa khi chưa có hướng dẫn của nhân viên y tế"
       ],
       "avoid": [
         "Không tự gây nôn",
@@ -1267,7 +1304,7 @@
       ],
       "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
       "diagnosis": "Khai thác tên thuốc — hoạt chất — đường dùng — hàm lượng — thời điểm và số lần sử dụng, xác định có dùng acyclovir — valacyclovir — oseltamivir hoặc thuốc kháng virus khác, đánh giá tri giác và dấu hiệu thần kinh, kiểm tra dấu hiệu sinh tồn và lượng nước tiểu, xét nghiệm ure — creatinine và điện giải để đánh giá chức năng thận, xét nghiệm công thức máu và chức năng gan theo chỉ định, đánh giá khí máu hoặc điện tâm đồ nếu có biểu hiện nặng, xem xét bệnh thận nền và các thuốc dùng kèm, chẩn đoán dựa trên bệnh sử — biểu hiện lâm sàng và xét nghiệm phù hợp",
-      "source": "MedlinePlus — Acyclovir Drug Information, DailyMed — Acyclovir Prescribing Information, DailyMed — Oseltamivir Prescribing Information",
+      "source": "MedlinePlus — Acyclovir — https://medlineplus.gov/druginfo/meds/a681045.html — truy cập 2026-11-13MedlinePlus — Oseltamivir — https://medlineplus.gov/druginfo/meds/a699040.html — truy cập 2026-11-13",
       "severity": "nang"
     },
     {
@@ -1289,7 +1326,8 @@
       "routes": [
         "anuong"
       ],
-      "symptoms": [
+      "symptoms": [],
+      "earlySymptoms": [
         "Buồn nôn",
         "nôn",
         "đau bụng",
@@ -1310,7 +1348,6 @@
         "rối loạn điện giải",
         "rối loạn nhịp tim trong trường hợp biến chứng nặng"
       ],
-      "earlySymptoms": [],
       "severeSymptoms": [],
       "firstAid": [
         "Ngừng sử dụng thêm liều thuốc nghi ngờ gây ngộ độc và liên hệ cơ sở y tế để được đánh giá",
@@ -1322,7 +1359,9 @@
         "Không tự ý uống thêm thuốc giảm đau hoặc thuốc khác để xử trí",
         "Nếu người bệnh bất tỉnh nhưng còn thở thì đặt nằm nghiêng an toàn",
         "Nhân viên y tế đánh giá CK — chức năng thận — điện giải — chức năng gan và điều trị hỗ trợ theo mức độ tổn thương cơ",
-        "Điều chỉnh dịch truyền và rối loạn điện giải tại cơ sở y tế theo tình trạng người bệnh"
+        "Điều chỉnh dịch truyền và rối loạn điện giải tại cơ sở y tế theo tình trạng người bệnh",
+        "Không tự gây nôn",
+        "không móc họng và không tự cho uống than hoạt hoặc chất trung hòa khi chưa có hướng dẫn của nhân viên y tế"
       ],
       "avoid": [
         "Không tự gây nôn",
@@ -1336,7 +1375,7 @@
       ],
       "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
       "diagnosis": "Khai thác tên thuốc — hoạt chất — hàm lượng — thời điểm và số lần sử dụng, xác định có phối hợp statin với fibrate hoặc thuốc làm tăng độc tính hay không, đánh giá đau cơ — yếu cơ và màu sắc nước tiểu, xét nghiệm creatine kinase (CK) để đánh giá tổn thương cơ, xét nghiệm ure — creatinine và tổng phân tích nước tiểu để đánh giá tổn thương thận, xét nghiệm kali — calci — phosphat và các điện giải khác, xét nghiệm AST — ALT và bilirubin để đánh giá chức năng gan, điện tâm đồ khi có rối loạn điện giải hoặc triệu chứng tim mạch, đánh giá mức độ tiêu cơ vân và biến chứng toàn thân",
-      "source": "StatPearls — Lipid-Lowering Drug Therapy, StatPearls — Statin Medications, StatPearls — Fibrate Medications",
+      "source": "StatPearls, NCBI Bookshelf — Statin Medications — https://www.ncbi.nlm.nih.gov/books/NBK430940/ — truy cập 2026-11-13StatPearls, NCBI Bookshelf — Fibrate Medications — https://www.ncbi.nlm.nih.gov/books/NBK547756/ — truy cập 2026-11-13",
       "severity": "nang"
     },
     {
@@ -1388,7 +1427,7 @@
       ],
       "antidote": "Protamin sulfat truyền tĩnh mạch chậm do bác sĩ chỉ định",
       "diagnosis": "",
-      "source": "DailyMed - Heparin Sodium Injection, Overdosage; NCBI Bookshelf - Heparin Toxicity; Management of intentional overdose of low-molecular-weight heparin (2022) | StatPearls — Heparin, NCBI Bookshelf NBK538247 (truy cập 11/2026)",
+      "source": "StatPearls, NCBI Bookshelf — Heparin — https://www.ncbi.nlm.nih.gov/books/NBK538247/ — truy cập 2026-11-13DailyMed — HEPARIN SODIUM IN SODIUM CHLORIDE injection — https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8b030692-fc66-4c53-85aa-6f865e635618 — truy cập 2026-11-13",
       "severity": "nguyhip"
     },
     {
@@ -1446,7 +1485,7 @@
       ],
       "antidote": "Glucose ưu trương truyền tĩnh mạch hoặc glucagon tiêm bắp do cấp cứu chỉ định",
       "diagnosis": "",
-      "source": "American Diabetes Association - Standards of Care in Diabetes 2026; Treatment of sulfonylurea and insulin overdose (British Journal of Clinical Pharmacology); NSW Health - Hypoglycaemia Emergency Care Protocol | StatPearls — Regular Insulin, NCBI Bookshelf NBK553094 (truy cập 11/2026)",
+      "source": "StatPearls, NCBI Bookshelf — Regular Insulin — https://www.ncbi.nlm.nih.gov/books/NBK553094/ — truy cập 2026-11-13MedlinePlus — Human Insulin Injection — https://medlineplus.gov/druginfo/meds/a682611.html — truy cập 2026-11-13",
       "severity": "nguyhip"
     },
     {
@@ -1496,7 +1535,7 @@
       ],
       "antidote": "Sugammadex (hoặc neostigmin) do bác sĩ gây mê chỉ định",
       "diagnosis": "",
-      "source": "DailyMed - Rocuronium Bromide Injection, Overdosage and Warnings; Australian Commission on Safety and Quality in Health Care - Rocuronium Bromide Medicine Information | StatPearls — Sugammadex, NCBI Bookshelf NBK470263 (truy cập 11/2026)",
+      "source": "StatPearls, NCBI Bookshelf — Sugammadex — https://www.ncbi.nlm.nih.gov/books/NBK470263/ — truy cập 2026-11-13DailyMed — ROCURONIUM BROMIDE injection, solution — https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a18fce42-0f3d-4354-845e-57c37ac3a147 — truy cập 2026-11-13",
       "severity": "nguyhip"
     },
     {
@@ -1550,7 +1589,7 @@
       ],
       "antidote": "Không có thuốc giải đặc hiệu — thông khí hỗ trợ; dantrolene cho sốt ác tính",
       "diagnosis": "",
-      "source": "DailyMed - Anectine (Succinylcholine Chloride) Injection, Warnings and Overdosage; NCBI Bookshelf - Succinylcholine Chloride | StatPearls — Succinylcholine Chloride, NCBI Bookshelf NBK499984 (truy cập 11/2026)",
+      "source": "StatPearls, NCBI Bookshelf — Succinylcholine Chloride — https://www.ncbi.nlm.nih.gov/books/NBK499984/ — truy cập 2026-11-13DailyMed — ANECTINE- succinylcholine chloride injection, solution — https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=04a4e6f5-6fa1-42e1-a3f9-21fca7786b15 — truy cập 2026-11-13",
       "severity": "nguyhip"
     },
     {
@@ -1593,7 +1632,9 @@
         "Nếu thuốc dính vào da hoặc mắt cần báo nhân viên y tế và thực hiện quy trình xử trí phơi nhiễm thuốc độc tế bào tại cơ sở y tế",
         "Tại bệnh viện đánh giá công thức máu chức năng thận chức năng gan điện giải và nồng độ methotrexate trong máu theo thời điểm sử dụng",
         "Bác sĩ có thể chỉ định leucovorin hoặc levoleucovorin để giảm độc tính và glucarpidase trong một số trường hợp nồng độ methotrexate độc tính kèm thải trừ chậm do suy giảm chức năng thận",
-        "Theo dõi nguy cơ suy tủy nhiễm trùng xuất huyết tổn thương thận và viêm loét đường tiêu hóa"
+        "Theo dõi nguy cơ suy tủy nhiễm trùng xuất huyết tổn thương thận và viêm loét đường tiêu hóa",
+        "Không tự gây nôn",
+        "không móc họng và không tự cho uống than hoạt hoặc chất trung hòa khi chưa có hướng dẫn của nhân viên y tế"
       ],
       "avoid": [
         "Tự dùng leucovorin hoặc glucarpidase",
@@ -1604,7 +1645,7 @@
       ],
       "antidote": "Acid folinic (leucovorin) là thuốc giải đặc hiệu — glucarpidase trong ca nặng",
       "diagnosis": "",
-      "source": "DailyMed - Methotrexate Tablets, Overdosage; Pfizer Prescribing Information - Methotrexate; FDA/DailyMed - Glucarpidase prescribing information | StatPearls — Methotrexate, NCBI Bookshelf NBK556114; StatPearls — Folinic Acid, NBK545232 (truy cập 11/2026)",
+      "source": "StatPearls, NCBI Bookshelf — Methotrexate — https://www.ncbi.nlm.nih.gov/books/NBK556114/ — truy cập 2026-11-13DailyMed — METHOTREXATE injection, solution — https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0e30eaef-5a09-4104-8a11-c32933eadeab — truy cập 2026-11-13StatPearls, NCBI Bookshelf — Folinic Acid — https://www.ncbi.nlm.nih.gov/books/NBK545232/ — truy cập 2026-11-13",
       "severity": "nguyhip"
     },
     {
@@ -1656,7 +1697,7 @@
       ],
       "antidote": "Không có thuốc giải đặc hiệu — truyền dịch đủ và chống nôn trước khi dùng",
       "diagnosis": "",
-      "source": "DailyMed - Cisplatin Injection, Warnings and Overdosage; FDA Prescribing Information - Cisplatin Injection | StatPearls — Cisplatin, NCBI Bookshelf NBK547695 (truy cập 11/2026)",
+      "source": "StatPearls, NCBI Bookshelf — Cisplatin — https://www.ncbi.nlm.nih.gov/books/NBK547695/ — truy cập 2026-11-13DailyMed — CISPLATIN injection — https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=76aea034-6d58-4390-a164-36aa09c1f101 — truy cập 2026-11-13",
       "severity": "nguyhip"
     },
     {
@@ -1709,7 +1750,7 @@
       ],
       "antidote": "Không có thuốc giải đặc hiệu — dexrazoxane chỉ dùng prophylaxis/tràn thuốc ngoài mạch",
       "diagnosis": "",
-      "source": "DailyMed - Doxorubicin Hydrochloride Injection, Warnings and Overdosage; NCBI Bookshelf - Doxorubicin; ASCO/ONS Guideline on Management of Antineoplastic Extravasation | StatPearls — Doxorubicin, NCBI Bookshelf NBK459232 (truy cập 11/2026)",
+      "source": "StatPearls, NCBI Bookshelf — Doxorubicin — https://www.ncbi.nlm.nih.gov/books/NBK459232/ — truy cập 2026-11-13DailyMed — DOXORUBICIN HYDROCHLORIDE injection, suspension, liposomal — https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=55889588-c5f1-d9bc-e063-6294a90a5791 — truy cập 2026-11-13",
       "severity": "nguyhip"
     },
     {
@@ -1772,7 +1813,7 @@
       ],
       "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ, than hoạt",
       "diagnosis": "",
-      "source": "Royal Children's Hospital Melbourne - Clinical Practice Guideline: Phenytoin Poisoning; NCBI Bookshelf - Phenytoin Toxicity; DailyMed - Phenytoin Sodium, Overdosage | StatPearls — Phenytoin Toxicity, NCBI Bookshelf NBK482444 (truy cập 11/2026)",
+      "source": "StatPearls, NCBI Bookshelf — Phenytoin Toxicity — https://www.ncbi.nlm.nih.gov/books/NBK482444/ — truy cập 2026-11-13Royal Children's Hospital Melbourne — Phenytoin poisoning — Clinical Practice Guideline — https://www.rch.org.au/clinicalguide/guideline_index/Phenytoin_poisoning/ — truy cập 2026-11-13",
       "severity": "nguyhip"
     },
     {
@@ -1819,7 +1860,9 @@
         "Nhân viên y tế điều trị hỗ trợ và kiểm soát triệu chứng cai opioid theo tình trạng người bệnh",
         "Đánh giá và xử trí loạn nhịp hoặc biến chứng tim mạch nếu xuất hiện",
         "Đánh giá phù phổi khi khó thở hoặc giảm oxy máu kéo dài",
-        "Tiếp tục theo dõi vì có thể còn ngộ độc opioid hoặc triệu chứng tái xuất hiện sau khi tác dụng naloxone hết"
+        "Tiếp tục theo dõi vì có thể còn ngộ độc opioid hoặc triệu chứng tái xuất hiện sau khi tác dụng naloxone hết",
+        "Không tự gây nôn",
+        "không móc họng và không tự cho uống than hoạt hoặc chất trung hòa khi chưa có hướng dẫn của nhân viên y tế"
       ],
       "avoid": [
         "Tự ý sử dụng thêm naloxone khi không có chỉ định",
@@ -1827,11 +1870,12 @@
         "Tự điều trị hội chứng cai opioid tại nhà",
         "Bỏ qua triệu chứng khó thở đau ngực hoặc co giật",
         "Cho người rối loạn ý thức uống bất cứ thứ gì",
-        "Tự kết luận đã hết nguy cơ chỉ vì người bệnh tỉnh lại"
+        "Tự kết luận đã hết nguy cơ chỉ vì người bệnh tỉnh lại",
+        "Tự gây nôn hoặc móc họng"
       ],
       "antidote": "Không cần thuốc giải — tác dụng tự hồi phục, điều trị hỗ trợ",
       "diagnosis": "",
-      "source": "DailyMed — Naloxone Hydrochloride Prescribing Information, NCBI Bookshelf — Naloxone, CDC — Naloxone Frequently Asked Questions | StatPearls — Naloxone, NCBI Bookshelf NBK441910 (truy cập 11/2026)",
+      "source": "StatPearls, NCBI Bookshelf — Naloxone — https://www.ncbi.nlm.nih.gov/books/NBK441910/ — truy cập 2026-11-13CDC — Naloxone Frequently Asked Questions — https://www.cdc.gov/stop-overdose/naloxone-faq/ — truy cập 2026-11-13",
       "severity": "nang"
     }
   ]

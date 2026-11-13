@@ -10,7 +10,7 @@
         "O3",
         "ô nhiễm ozone"
       ],
-      "description": "Ozone ở tầng mặt đất là chất khí oxy hóa mạnh, có thể gây kích ứng và viêm đường hô hấp khi hít phải. Phơi nhiễm nồng độ cao có thể làm giảm chức năng phổi, gây co thắt phế quản và tổn thương phổi.",
+      "description": "Khí oxy hóa mạnh hình thành từ phản ứng quang hóa giữa oxit nitơ và hợp chất hữu cơ bay hơi. Tác động chính là kích ứng đường thở và giảm chức năng phổi khi hít phải. Đây là tác động môi trường và hô hấp, không phải ngộ độc toàn thân cấp tính.",
       "cause": "",
       "routes": [
         "hohap"
@@ -45,7 +45,7 @@
       ],
       "antidote": "Không có thuốc giải đặc hiệu — đưa ra khỏi nguồn phơi nhiễm và điều trị hỗ trợ",
       "diagnosis": "",
-      "source": "US EPA — Health Effects of Ozone in the General Population; tài liệu hướng dẫn y tế về phơi nhiễm ozone. | EPA — Health Effects of Ozone in the General Population; NOAA CAMEO Chemicals — Ozone (truy cập 11/2026)",
+      "source": "US EPA — Health Effects of Ozone in the General Population — https://www.epa.gov/ozone-pollution-and-your-patients-health/health-effects-ozone-general-population — truy cập 2026-11-13",
       "severity": "nang"
     },
     {
@@ -94,7 +94,7 @@
       ],
       "antidote": "Không có thuốc giải — ngắt phơi nhiễm và theo dõi y tế lâu dài",
       "diagnosis": "",
-      "source": "ATSDR — Asbestos Public Health Statement and Clinical Assessment; UK Health Security Agency — Asbestos Toxicological Overview. | StatPearls — Asbestosis, NCBI Bookshelf NBK555985 (truy cập 11/2026)",
+      "source": "StatPearls, NCBI Bookshelf — Asbestosis — https://www.ncbi.nlm.nih.gov/books/NBK555985/ — truy cập 2026-11-13",
       "severity": "nguyhip"
     },
     {
@@ -143,7 +143,7 @@
       ],
       "antidote": "Không có thuốc giải đặc hiệu — ngắt phơi nhiễm và theo dõi y tế",
       "diagnosis": "",
-      "source": "CDC/NIOSH — Silica: Symptoms and Medical Monitoring; ATSDR — Silica ToxFAQs. | StatPearls — Silicosis, NCBI Bookshelf NBK594245 (truy cập 11/2026)",
+      "source": "StatPearls, NCBI Bookshelf — Silicosis — https://www.ncbi.nlm.nih.gov/books/NBK594245/ — truy cập 2026-11-13",
       "severity": "nguyhip"
     },
     {
@@ -198,7 +198,7 @@
       ],
       "antidote": "Không có thuốc giải đặc hiệu — corticoid do bác sĩ chỉ định",
       "diagnosis": "",
-      "source": "OSHA — Beryllium FAQs and Health Effects; American Thoracic Society — Diagnosis and Management of Beryllium Sensitivity and Chronic Beryllium Disease. | PMC11617341 — Pathology and Mineralogy of the Pneumoconioses (truy cập 11/2026)",
+      "source": "ATSDR — Beryllium — ToxFAQs — https://wwwn.cdc.gov/tsp/ToxFAQs/ToxFAQsDetails.aspx?faqid=184&toxid=33 — truy cập 2026-11-13PMC — Pathology and Mineralogy of the Pneumoconioses — https://pmc.ncbi.nlm.nih.gov/articles/PMC11617341/ — truy cập 2026-11-13",
       "severity": "nguyhip"
     },
     {
@@ -243,7 +243,7 @@
       ],
       "antidote": "Không có thuốc giải — tránh phơi nhiễm lâu dài, cai thuốc lá",
       "diagnosis": "",
-      "source": "WHO — Radon and Health (2023); National Cancer Institute — Radon and Cancer; CDC — Radon and Your Health (2026). | WHO — Handbook on Indoor Radon (truy cập 11/2026)",
+      "source": "WHO — Radon — https://www.who.int/news-room/fact-sheets/detail/radon-and-health — truy cập 2026-11-13",
       "severity": "nguyhip"
     },
     {
@@ -290,7 +290,9 @@
         "Nhân viên y tế đánh giá đường thở hô hấp tuần hoàn và SpO2",
         "Hỗ trợ oxy và thông khí nếu có chỉ định",
         "Theo dõi tại cơ sở y tế khi phơi nhiễm đáng kể vì tổn thương phổi và phù phổi có thể xuất hiện muộn",
-        "Điều trị chủ yếu là hỗ trợ hô hấp và xử trí biến chứng theo chỉ định chuyên môn"
+        "Điều trị chủ yếu là hỗ trợ hô hấp và xử trí biến chứng theo chỉ định chuyên môn",
+        "Không tự gây nôn",
+        "không móc họng và không tự cho uống than hoạt hoặc chất trung hòa khi chưa có hướng dẫn của nhân viên y tế"
       ],
       "avoid": [
         "Không tiếp tục hít khói hoặc hơi hóa chất",
@@ -298,11 +300,12 @@
         "Không dùng khăn ướt hoặc khẩu trang thông thường để xem đó là biện pháp bảo vệ đầy đủ trong môi trường hóa chất",
         "Không tự ý dùng thuốc điều trị hô hấp của người khác",
         "Không trì hoãn khám khi có ho khó thở hoặc đau ngực sau phơi nhiễm",
-        "Không hô hấp nhân tạo trực tiếp miệng-miệng khi chưa loại trừ nguy cơ nhiễm bẩn"
+        "Không hô hấp nhân tạo trực tiếp miệng-miệng khi chưa loại trừ nguy cơ nhiễm bẩn",
+        "Tự gây nôn hoặc móc họng"
       ],
       "antidote": "Không có thuốc giải đặc hiệu — đưa ra khỏi nguồn phơi nhiễm và điều trị hỗ trợ",
       "diagnosis": "",
-      "source": "ATSDR — Acrolein ToxFAQs and ToxGuide; CDC/NIOSH — Pocket Guide to Chemical Hazards: Acrolein; NOAA — CAMEO Chemicals: Acrolein. | Air Alliance Houston — Air Pollutant Fact Sheet (EPA data) (truy cập 11/2026)",
+      "source": "ATSDR — Acrolein — ToxFAQs — https://wwwn.cdc.gov/tsp/ToxFAQs/ToxFAQsDetails.aspx?faqid=555&toxid=102 — truy cập 2026-11-13",
       "severity": "nang"
     },
     {
@@ -367,7 +370,7 @@
       ],
       "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ tích cực tại bệnh viện",
       "diagnosis": "",
-      "source": "CDC - Ricin Chemical Fact Sheet, CDC/NIOSH - Ricin Emergency Response Card | StatPearls — Ricin Toxicity, NCBI Bookshelf NBK441948; CDC — Ricin Chemical Emergencies (truy cập 11/2026)",
+      "source": "StatPearls, NCBI Bookshelf — Ricin Toxicity — https://www.ncbi.nlm.nih.gov/books/NBK441948/ — truy cập 2026-11-13",
       "severity": "nguyhip"
     },
     {
@@ -416,7 +419,9 @@
         "Chuyển đánh giá đến đơn vị có chuyên môn về y học phóng xạ và chống độc",
         "Xét nghiệm chuyên biệt có thể bao gồm định lượng polonium trong nước tiểu và theo dõi công thức máu",
         "Đánh giá tổn thương tủy xương gan thận và đường tiêu hóa",
-        "Điều trị nhiễm bẩn bên trong phải do chuyên gia y học phóng xạ và chống độc quyết định"
+        "Điều trị nhiễm bẩn bên trong phải do chuyên gia y học phóng xạ và chống độc quyết định",
+        "Không tự gây nôn",
+        "không móc họng và không tự cho uống than hoạt hoặc chất trung hòa khi chưa có hướng dẫn của nhân viên y tế"
       ],
       "avoid": [
         "Tự xử lý vật liệu phóng xạ",
@@ -424,11 +429,12 @@
         "Tự sử dụng thuốc giải độc hoặc thuốc tạo phức",
         "Tự ý sử dụng kali iodid để điều trị nhiễm polonium",
         "Cho rằng không có triệu chứng ban đầu nghĩa là không bị nhiễm",
-        "Đưa người không có bảo hộ vào khu vực nghi nhiễm"
+        "Đưa người không có bảo hộ vào khu vực nghi nhiễm",
+        "Tự gây nôn hoặc móc họng"
       ],
       "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ, ghép tủy trong ca nặng",
       "diagnosis": "",
-      "source": "CDC - Facts About Polonium-210, CDC - Polonium-210 Radiation Emergency Guidance | PMC3550089 — Polonium 210, exposed; MSD Manual — Radiation Exposure and Contamination (truy cập 11/2026)",
+      "source": "PMC — Polonium 210, exposed — https://pmc.ncbi.nlm.nih.gov/articles/PMC3550089/ — truy cập 2026-11-13",
       "severity": "nguyhip"
     },
     {
@@ -490,7 +496,7 @@
       ],
       "antidote": "Kháng độc tố botulinum (huyết thanh ngựa 7 giá với người trên 1 tuổi, immunoglobulin người với trẻ nhỏ) do bác sĩ chỉ định sớm",
       "diagnosis": "",
-      "source": "CDC - Clinical Overview of Botulism, CDC - Clinical Guidelines for Diagnosis and Treatment of Botulism | StatPearls — Botulism, NCBI Bookshelf NBK459273 (truy cập 11/2026)",
+      "source": "StatPearls, NCBI Bookshelf — Botulism — https://www.ncbi.nlm.nih.gov/books/NBK459273/ — truy cập 2026-11-13CDC — Clinical Overview of Botulism — https://www.cdc.gov/botulism/hcp/clinical-overview/ — truy cập 2026-11-13",
       "severity": "nguyhip"
     },
     {
@@ -550,7 +556,7 @@
       ],
       "antidote": "Không có thuốc giải đặc hiệu — hồi sức tim phổi, điều trị hỗ trợ",
       "diagnosis": "",
-      "source": "PubChem - Batrachotoxin, Encyclopedia of Toxicology - Batrachotoxin, ACMT Toxicology Visual Pearl - Poison Dart Frog | PubChem — Batrachotoxin, CID 6324647; Journal of Medical Toxicology — Avian Toxins and Poisoning Mechanisms (2022) (truy cập 11/2026)",
+      "source": "PubChem — Batrachotoxin — https://pubchem.ncbi.nlm.nih.gov/compound/Batrachotoxin — truy cập 2026-11-13",
       "severity": "nguyhip"
     }
   ]

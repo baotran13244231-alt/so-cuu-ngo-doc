@@ -51,7 +51,9 @@
         "Theo dõi ý thức và nhịp thở từ vị trí an toàn",
         "Nếu nạn nhân ngừng thở hoặc suy hô hấp thì cần nhân viên được huấn luyện hỗ trợ hô hấp bằng thiết bị bảo hộ phù hợp",
         "Thuốc giải độc như atropine và pralidoxime chỉ do nhân viên y tế hoặc lực lượng được huấn luyện sử dụng",
-        "Chuyển đến cơ sở cấp cứu có khả năng hồi sức và xử trí ngộ độc chất độc thần kinh"
+        "Chuyển đến cơ sở cấp cứu có khả năng hồi sức và xử trí ngộ độc chất độc thần kinh",
+        "Không tự gây nôn",
+        "không móc họng và không tự cho uống than hoạt hoặc chất trung hòa khi chưa có hướng dẫn của nhân viên y tế"
       ],
       "avoid": [
         "Không tự ý vào vùng nghi nhiễm độc để cứu người",
@@ -59,11 +61,12 @@
         "Không hô hấp nhân tạo trực tiếp miệng-miệng",
         "Không tự ý dùng atropine hoặc pralidoxime",
         "Không chờ xuất hiện triệu chứng nặng mới gọi cấp cứu",
-        "Không tự ý vận chuyển người còn nhiễm bẩn mà chưa được hướng dẫn khử nhiễm"
+        "Không tự ý vận chuyển người còn nhiễm bẩn mà chưa được hướng dẫn khử nhiễm",
+        "Tự gây nôn hoặc móc họng"
       ],
       "antidote": "Atropin và pralidoxime (2-PAM) do bác sĩ tại cơ sở y tế chỉ định",
       "diagnosis": "",
-      "source": "CDC — Sarin Chemical Emergencies; CDC/NIOSH — Sarin Emergency Response Safety and Health Database; ATSDR — Medical Management Guidelines for Nerve Agents. | StatPearls — Nerve Agents, NCBI Bookshelf NBK493158 (truy cập 11/2026)",
+      "source": "StatPearls, NCBI Bookshelf — Nerve Agents — https://www.ncbi.nlm.nih.gov/books/NBK493158/ — truy cập 2026-11-13",
       "severity": "nguyhip"
     },
     {
@@ -115,7 +118,9 @@
         "Theo dõi ý thức và hô hấp từ vị trí an toàn",
         "Nhân viên y tế đánh giá ABC và hỗ trợ hô hấp tuần hoàn khi cần",
         "Thuốc giải độc đặc hiệu như atropine và pralidoxime chỉ được sử dụng bởi nhân viên y tế hoặc lực lượng được huấn luyện",
-        "Chuyển nạn nhân đến bệnh viện có khả năng hồi sức và theo dõi biến chứng"
+        "Chuyển nạn nhân đến bệnh viện có khả năng hồi sức và theo dõi biến chứng",
+        "Không tự gây nôn",
+        "không móc họng và không tự cho uống than hoạt hoặc chất trung hòa khi chưa có hướng dẫn của nhân viên y tế"
       ],
       "avoid": [
         "Không tự ý vào vùng nghi nhiễm độc",
@@ -128,7 +133,7 @@
       ],
       "antidote": "Atropin và pralidoxime (2-PAM) do bác sĩ tại cơ sở y tế chỉ định",
       "diagnosis": "",
-      "source": "CDC — VX Chemical Emergencies; CDC/NIOSH — VX Nerve Agent Emergency Response Card; ATSDR — Medical Management Guidelines for Nerve Agents. | StatPearls — Nerve Agents, NCBI Bookshelf NBK493158 (truy cập 11/2026)",
+      "source": "StatPearls, NCBI Bookshelf — Nerve Agents — https://www.ncbi.nlm.nih.gov/books/NBK493158/ — truy cập 2026-11-13",
       "severity": "nguyhip"
     },
     {
@@ -181,7 +186,9 @@
         "Nhân viên y tế đánh giá ABC và hỗ trợ oxy thông khí tuần hoàn khi cần",
         "Thuốc giải độc như atropine và thuốc tái hoạt hóa cholinesterase chỉ được nhân viên y tế sử dụng theo phác đồ chuyên môn",
         "Thuốc chống co giật có thể được chỉ định khi xuất hiện co giật",
-        "Chuyển nạn nhân đến bệnh viện có khả năng hồi sức tích cực và theo dõi kéo dài"
+        "Chuyển nạn nhân đến bệnh viện có khả năng hồi sức tích cực và theo dõi kéo dài",
+        "Không tự gây nôn",
+        "không móc họng và không tự cho uống than hoạt hoặc chất trung hòa khi chưa có hướng dẫn của nhân viên y tế"
       ],
       "avoid": [
         "Không tự ý tiếp cận hoặc xử lý nguồn hóa chất",
@@ -194,7 +201,7 @@
       ],
       "antidote": "Atropin và thuốc tái hoạt hóa cholinesterase (pralidoxime hoặc obidoxime) do bác sĩ tại cơ sở y tế chỉ định",
       "diagnosis": "",
-      "source": "US HHS CHEMM — Fourth Generation Agents Medical Management Guidelines; US HHS CHEMM — Novichok Attack: Emergency Response and Medical Management; OPCW — Medical Aspects of Assistance and Protection against Chemical Weapons. | StatPearls — Nerve Agents, NCBI Bookshelf NBK493158; PMC10350351 — A clinical approach to an unidentified aerosolized bioterrorism agent (truy cập 11/2026)",
+      "source": "US HHS CHEMM — Fourth Generation Agents (FGA) — https://chemm.hhs.gov/nerveagents/FGA.htm — truy cập 2026-11-13",
       "severity": "nguyhip"
     },
     {
@@ -259,7 +266,7 @@
       ],
       "antidote": "Xanh methylen (methylene blue) truyền tĩnh mạch do bác sĩ chỉ định",
       "diagnosis": "",
-      "source": "ATSDR — Medical Management Guidelines for Aniline; ATSDR — Aniline ToxFAQs | ATSDR — Medical Management Guidelines for Aniline; NCBI Bookshelf NBK222410 — Aniline Acute Exposure Guideline Levels (truy cập 11/2026)",
+      "source": "NCBI Bookshelf (AEGL) — Aniline Acute Exposure Guideline Levels — https://www.ncbi.nlm.nih.gov/books/NBK222410/ — truy cập 2026-11-13",
       "severity": "nguyhip"
     },
     {
@@ -329,7 +336,7 @@
       ],
       "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ và hồi sức",
       "diagnosis": "",
-      "source": "CDC/NIOSH — Pocket Guide to Chemical Hazards: Picric Acid; UKHSA — Picric Acid: Incident Management; ATSDR/PubChem — Picric Acid Toxicity Information | UKHSA — Picric Acid: Incident Management (truy cập 11/2026)",
+      "source": "CDC — Picric acid — NIOSH Pocket Guide — https://www.cdc.gov/niosh/npg/npgd0515.html — truy cập 2026-11-13",
       "severity": "nguyhip"
     },
     {
@@ -389,7 +396,7 @@
       ],
       "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ, ngắt phơi nhiễm",
       "diagnosis": "",
-      "source": "ATSDR — Cadmium Toxicity: Clinical Assessment and Treatment; WHO — Cadmium; FDA — Cadmium in Food and Foodwares | StatPearls — Cadmium Toxicity, NCBI Bookshelf NBK536966 (truy cập 11/2026)",
+      "source": "StatPearls, NCBI Bookshelf — Cadmium Toxicity — https://www.ncbi.nlm.nih.gov/books/NBK536966/ — truy cập 2026-11-13",
       "severity": "nguyhip"
     },
     {
@@ -438,7 +445,9 @@
         "Chỉ nhân viên được huấn luyện và có phương tiện bảo hộ phù hợp mới thực hiện cứu hộ và khử nhiễm",
         "Đánh giá và hỗ trợ đường thở hô hấp tuần hoàn bởi nhân viên y tế",
         "Chuyển bệnh viện cấp cứu ngay cả khi triệu chứng ban đầu chưa rõ",
-        "Thuốc giải độc cyanide chỉ được sử dụng tại cơ sở y tế theo chỉ định của bác sĩ"
+        "Thuốc giải độc cyanide chỉ được sử dụng tại cơ sở y tế theo chỉ định của bác sĩ",
+        "Không tự gây nôn",
+        "không móc họng và không tự cho uống than hoạt hoặc chất trung hòa khi chưa có hướng dẫn của nhân viên y tế"
       ],
       "avoid": [
         "Tự tiếp cận khu vực có khí độc",
@@ -446,11 +455,12 @@
         "Chạm tay trần vào hóa chất hoặc chất nôn",
         "Hô hấp nhân tạo trực tiếp bằng miệng",
         "Tự dùng thuốc giải độc",
-        "Chờ xuất hiện triệu chứng nặng mới đi cấp cứu"
+        "Chờ xuất hiện triệu chứng nặng mới đi cấp cứu",
+        "Tự gây nôn hoặc móc họng"
       ],
       "antidote": "Hydroxocobalamin (Cyanokit) truyền tĩnh mạch do bác sĩ chỉ định",
       "diagnosis": "",
-      "source": "CDC — Cyanide Chemical Emergencies, ATSDR — Hydrogen Cyanide Medical Management Guidelines, NIOSH — Hydrogen Cyanide Emergency Response Card | StatPearls — Cyanide Toxicity, NCBI Bookshelf NBK507796 (truy cập 11/2026)",
+      "source": "StatPearls, NCBI Bookshelf — Cyanide Toxicity — https://www.ncbi.nlm.nih.gov/books/NBK507796/ — truy cập 2026-11-13",
       "severity": "nguyhip"
     },
     {
@@ -501,7 +511,9 @@
         "Khử nhiễm da và mắt do nhân viên được huấn luyện thực hiện bằng phương tiện bảo hộ phù hợp",
         "Đánh giá đường thở hô hấp tuần hoàn và hỗ trợ chức năng sống tại cơ sở y tế",
         "Chuyển bệnh viện cấp cứu ngay không chờ kết quả xét nghiệm",
-        "Thuốc giải độc cyanide chỉ được nhân viên y tế sử dụng theo chỉ định"
+        "Thuốc giải độc cyanide chỉ được nhân viên y tế sử dụng theo chỉ định",
+        "Không tự gây nôn",
+        "không móc họng và không tự cho uống than hoạt hoặc chất trung hòa khi chưa có hướng dẫn của nhân viên y tế"
       ],
       "avoid": [
         "Tự tiếp cận khu vực nhiễm độc",
@@ -515,7 +527,7 @@
       ],
       "antidote": "Hydroxocobalamin (Cyanokit) truyền tĩnh mạch do bác sĩ chỉ định",
       "diagnosis": "",
-      "source": "CDC — Sodium Cyanide Systemic Agent, NIOSH — Potassium Cyanide Systemic Agent, CDC — Cyanide Chemical Emergencies | StatPearls — Cyanide Toxicity, NCBI Bookshelf NBK507796 (truy cập 11/2026)",
+      "source": "StatPearls, NCBI Bookshelf — Cyanide Toxicity — https://www.ncbi.nlm.nih.gov/books/NBK507796/ — truy cập 2026-11-13",
       "severity": "nguyhip"
     },
     {
@@ -574,7 +586,7 @@
       ],
       "antidote": "Dimercaprol (BAL) tiêm bắp thịt rồi chuyển sang succimer (DMSA) uống — do bác sĩ chỉ định",
       "diagnosis": "",
-      "source": "Australian Clinical Guidelines for Acute Exposures to Chemical Agents of Health Concern — Mercuric Chloride, UK Health Security Agency — Elemental and Inorganic Mercury Toxicological Overview, MedlinePlus — Mercuric Chloride Poisoning | StatPearls — Mercury Toxicity, NCBI Bookshelf NBK499935 (truy cập 11/2026)",
+      "source": "StatPearls, NCBI Bookshelf — Mercury Toxicity — https://www.ncbi.nlm.nih.gov/books/NBK499935/ — truy cập 2026-11-13",
       "severity": "nguyhip"
     },
     {
@@ -632,7 +644,7 @@
       ],
       "antidote": "Không có thuốc giải đặc hiệu — theo dõi y tế 24-48 giờ và điều trị hỗ trợ",
       "diagnosis": "",
-      "source": "CDC NIOSH Pocket Guide — Dimethyl Sulfate, WHO/ILO International Chemical Safety Card 0148 — Dimethyl Sulfate, NOAA CAMEO Chemicals — Dimethyl Sulfate | NJ Department of Health — Dimethyl Sulfate Hazardous Substance Fact Sheet (truy cập 11/2026)",
+      "source": "CDC — Dimethyl sulfate — NIOSH Pocket Guide — https://www.cdc.gov/niosh/npg/npgd0229.html — truy cập 2026-11-13",
       "severity": "nguyhip"
     },
     {
@@ -682,18 +694,21 @@
         "Nhân viên y tế sử dụng nhũ tương lipid 20 phần trăm khi có chỉ định trong LAST nặng",
         "Hồi sức tim phổi và hỗ trợ tuần hoàn theo phác đồ LAST nếu có suy tuần hoàn hoặc ngừng tim",
         "Hội chẩn hồi sức tích cực và độc chất khi tình trạng không ổn định",
-        "Tiếp tục theo dõi sau khi triệu chứng cải thiện"
+        "Tiếp tục theo dõi sau khi triệu chứng cải thiện",
+        "Không tự gây nôn",
+        "không móc họng và không tự cho uống than hoạt hoặc chất trung hòa khi chưa có hướng dẫn của nhân viên y tế"
       ],
       "avoid": [
         "Tiếp tục tiêm hoặc truyền lidocaine khi có dấu hiệu nghi ngộ độc",
         "Tự dùng thuốc chống co giật hoặc thuốc tim mạch",
         "Tự truyền nhũ tương lipid",
         "Trì hoãn cấp cứu để chờ xét nghiệm",
-        "Tự ý sử dụng thêm thuốc gây tê khác"
+        "Tự ý sử dụng thêm thuốc gây tê khác",
+        "Tự gây nôn hoặc móc họng"
       ],
       "antidote": "Nhũ tương lipid 20% truyền tĩnh mạch — thuốc giải độc đường đầu tiên do bác sĩ chỉ định",
       "diagnosis": "",
-      "source": "NCBI Bookshelf — Local Anesthetic Toxicity, ASRA Pain Medicine — Local Anesthetic Systemic Toxicity Checklist, Anesthesia Patient Safety Foundation — A Checklist for Treating Local Anesthetic Systemic Toxicity | StatPearls — Lidocaine, NCBI Bookshelf NBK539881 (truy cập 11/2026)",
+      "source": "StatPearls, NCBI Bookshelf — Lidocaine — https://www.ncbi.nlm.nih.gov/books/NBK539881/ — truy cập 2026-11-13StatPearls, NCBI Bookshelf — Topical, Local, and Regional Anesthesia and Anesthetics — https://www.ncbi.nlm.nih.gov/books/NBK430894/ — truy cập 2026-11-13",
       "severity": "nguyhip"
     },
     {
@@ -744,7 +759,9 @@
         "Hồi sức tim phổi theo phác đồ LAST có điều chỉnh khi xuất hiện loạn nhịp hoặc ngừng tim",
         "Hội chẩn hồi sức tích cực tim mạch và độc chất nếu suy tuần hoàn kéo dài",
         "Cân nhắc hỗ trợ tuần hoàn nâng cao tại cơ sở chuyên sâu khi không đáp ứng điều trị",
-        "Tiếp tục theo dõi tim mạch và thần kinh sau ổn định"
+        "Tiếp tục theo dõi tim mạch và thần kinh sau ổn định",
+        "Không tự gây nôn",
+        "không móc họng và không tự cho uống than hoạt hoặc chất trung hòa khi chưa có hướng dẫn của nhân viên y tế"
       ],
       "avoid": [
         "Tiếp tục tiêm hoặc truyền bupivacaine khi có dấu hiệu nghi ngộ độc",
@@ -752,11 +769,12 @@
         "Tự truyền nhũ tương lipid",
         "Áp dụng máy móc phác đồ hồi sức ngừng tim thông thường mà không lưu ý đặc điểm LAST",
         "Trì hoãn cấp cứu để chờ xét nghiệm",
-        "Tự ý sử dụng thêm thuốc gây tê khác"
+        "Tự ý sử dụng thêm thuốc gây tê khác",
+        "Tự gây nôn hoặc móc họng"
       ],
       "antidote": "Nhũ tương lipid 20% truyền tĩnh mạch — thuốc giải độc đường đầu tiên do bác sĩ chỉ định",
       "diagnosis": "",
-      "source": "NCBI Bookshelf — Local Anesthetic Toxicity, ASRA Pain Medicine — Local Anesthetic Systemic Toxicity Checklist, Regional Anesthesia and Pain Medicine — ASRA LAST Checklist 2020 | StatPearls — Bupivacaine, NCBI Bookshelf NBK532883; StatPearls — Topical/Local/Regional Anesthesia, NBK430894 (truy cập 11/2026)",
+      "source": "StatPearls, NCBI Bookshelf — Bupivacaine — https://www.ncbi.nlm.nih.gov/books/NBK532883/ — truy cập 2026-11-13StatPearls, NCBI Bookshelf — Topical, Local, and Regional Anesthesia and Anesthetics — https://www.ncbi.nlm.nih.gov/books/NBK430894/ — truy cập 2026-11-13",
       "severity": "nguyhip"
     }
   ]

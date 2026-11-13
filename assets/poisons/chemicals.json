@@ -2,15 +2,15 @@
   "toxins": [
     {
       "id": "cloramin",
-      "name": "Cloramin B / nước tẩy clo",
+      "name": "Cloramin B (chloramin B)",
       "category": "Hóa chất gia dụng",
       "aliases": [
-        "chloramine",
-        "tẩy trắng",
-        "bleach"
+        "chloramin B",
+        "tosylchloramide",
+        "cloramin T"
       ],
-      "description": "Chất tẩy rửa phổ biến; gây bỏng ăn/da, hơi khí kích ứng hô hấp.",
-      "cause": "",
+      "description": "Chloramin B là hợp chất clo hữu cơ dạng bột, dùng khử khuẩn nước và bề mặt. Đây không phải nước tẩy gia dụng chứa sodium hypochlorite và không phải chloramine tạo ra khi trộn hypochlorite với ammonia. Nuốt phải gây kích ứng và bỏng ăn mòn miệng, thực quản, dạ dày; bột hoặc hơi gây kích ứng mắt và đường hô hấp.",
+      "cause": "Nuốt nhầm bột hoặc dung dịch khử khuẩn pha sai nồng độ; đựng hóa chất trong chai nước uống; hít bột khi pha; để trẻ em tiếp cận.",
       "routes": [
         "anuong",
         "da",
@@ -33,19 +33,25 @@
         "hôn mê"
       ],
       "firstAid": [
-        "Nếu dính da thì xả ngay nước sạch 15–20 phút",
-        "Nếu dính mắt thì rửa mắt nước sạch liên tục 15 phút rồi đến viện",
-        "Nếu uống thì KHÔNG gây nôn và cho uống một ít nước để loãng (nếu tỉnh)",
-        "Gọi 115 hoặc đưa ngay cơ sở y tế"
+        "Cởi bỏ quần áo nhiễm và rửa da bằng nhiều nước sạch",
+        "Rửa mắt liên tục bằng nước sạch ít nhất 15 phút rồi đi khám",
+        "Nếu hít phải thì đưa ra nơi thoáng khí",
+        "Gọi 115 hoặc trung tâm chống độc",
+        "Không gây nôn",
+        "Không tự cho uống nước sữa hoặc than hoạt khi chưa có hướng dẫn của nhân viên y tế",
+        "Không cho bất cứ thứ gì qua miệng nếu người bệnh lơ mơ co giật khó nuốt hoặc có nguy cơ sặc"
       ],
       "avoid": [
         "Gây nôn",
-        "Uống giấm/chanh trung hòa",
-        "Uống nước khi hôn mê"
+        "Tự cho uống nước hoặc sữa để pha loãng",
+        "Tự cho than hoạt",
+        "Uống giấm hoặc chanh để trung hòa",
+        "Trộn với acid hoặc ammonia hoặc chất tẩy khác",
+        "Cho uống khi đang lơ mơ hoặc nôn nhiều"
       ],
       "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
-      "diagnosis": "",
-      "source": "Giáo trình Độc chất học, ĐH Y Dược TP.HCM",
+      "diagnosis": "Khai thác tên sản phẩm nồng độ và lượng nuốt; khám miệng họng; nội soi khi đau khi nuốt hoặc chảy nước bọt nhiều; đánh giá đường thở nếu hít bột. Trộn hypochlorite với acid giải phóng khí chlorine, trộn với ammonia tạo chloramine; đây là hai tình huống khí độc riêng, không gộp chung với chloramin B.",
+      "source": "CDC — Medical Management Guidelines for Chlorine — https://wwwn.cdc.gov/TSP/MMG/MMGDetails.aspx?mmgid=202&toxid=35 — truy cập 2026-11-13 | Poison Control — Chlorine gas — https://www.poison.org/articles/chlorine-gas — truy cập 2026-11-13 | StatPearls, NCBI Bookshelf NBK557442 — Caustic Ingestions — https://www.ncbi.nlm.nih.gov/books/NBK557442/ — truy cập 2026-11-13",
       "severity": "nang"
     }
   ]

@@ -75,7 +75,7 @@ Mỗi file `.txt` = một danh mục. Tên file khớp `assets/poisons/index.jso
 | `description` | chữ | không | 1–2 câu |
 | `routes` | danh sách enum | không | `da`, `mat`, `hohap`, `anuong`, `tiem` |
 | `severity` | 1 từ | **có** | `nhe` / `nang` / `nguyhip` |
-| `source` | chữ | **có** | giáo trình / y văn, **không được để trống** |
+| `source` | chữ | **có** | tên tài liệu + URL + `truy cập YYYY-MM-DD`, cách nhau ` — ` |
 | `antidote` | chữ | không | để trống nếu không có |
 | `earlySymptoms` | danh sách | không | triệu chứng sớm |
 | `severeSymptoms` | danh sách | không | triệu chứng nặng / cấp cứu |
@@ -143,11 +143,14 @@ một danh mục không có chất nào, hoặc doc thiếu danh mục đang có
 
 ```bash
 python tools/sync_wiki.py
+python tools/check_wiki.py
 ```
 
 - Thành công: `[ok] chemicals.json: 1 chất` … và exit 0.
 - Có lỗi: in `LỖI (không ghi đè dữ liệu):` kèm `file:dòng: "tên chất" thiếu trường …`,
   exit 1, **JSON cũ không bị đè**. Sửa doc rồi quay lại bước 2.
+- `check_wiki.py` kiểm 147 chất: đủ khoá schema, `severity` hợp lệ, `source` có URL
+  và ngày truy cập, cảnh báo gây nôn khi có đường `anuong`. Exit 0 = sạch.
 
 ### Bước 4 — Kiểm tra gói trước khi phát hành
 
@@ -214,7 +217,8 @@ Mở app → **Cài đặt → Dữ liệu wiki → Kiểm tra → Tải**. Sau 
 ## 5. Checklist trước khi bấm deploy
 
 - [ ] `sync_wiki.py` exit 0, không có dòng `LỖI`.
-- [ ] Mọi chất đều có `source` thật (không phải "đang cập nhật").
+- [ ] `check_wiki.py` exit 0 (147 chất, 0 lỗi).
+- [ ] Mọi chất đều có `source` thật kèm URL và ngày truy cập.
 - [ ] `publish_wiki.py --check` báo hợp lệ.
 - [ ] `flutter test test/poison_repo_assets_test.dart` xanh.
 - [ ] Số chất không giảm bất thường (vd từ 44 xuống 30 → kiểm lại doc trước khi deploy).

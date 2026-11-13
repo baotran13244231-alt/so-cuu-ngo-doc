@@ -41,7 +41,9 @@
         "Rửa da bằng nước và xà phòng khi làm được an toàn",
         "Rửa mắt bằng nước sạch nếu bị bắn vào mắt",
         "Gọi 115 hoặc đưa ngay tới cơ sở y tế",
-        "Mang nhãn sản phẩm theo nếu lấy được an toàn"
+        "Mang nhãn sản phẩm theo nếu lấy được an toàn",
+        "Không tự gây nôn",
+        "không móc họng và không tự cho uống than hoạt hoặc chất trung hòa khi chưa có hướng dẫn của nhân viên y tế"
       ],
       "avoid": [
         "Dùng dầu sữa hoặc rượu để giải độc",
@@ -50,7 +52,7 @@
       ],
       "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
       "diagnosis": "",
-      "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
+      "source": "US EPA — Recognition and Management of Pesticide Poisonings, 6th ed., Chapter 7 Organochlorines — https://www.epa.gov/sites/default/files/documents/rmpp_6thed_ch7_organochlorines.pdf — truy cập 2026-11-13",
       "severity": "nang"
     },
     {
@@ -99,16 +101,19 @@
         "Cởi bỏ quần áo nhiễm bẩn và đóng gói riêng",
         "Rửa da bằng nước và xà phòng khi làm được an toàn",
         "Hút dịch tiết và hỗ trợ đường thở ngay khi có thể",
-        "Gọi 115 và nói rõ nghi ngộ độc phospho hữu cơ"
+        "Gọi 115 và nói rõ nghi ngộ độc phospho hữu cơ",
+        "Không tự gây nôn",
+        "không móc họng và không tự cho uống than hoạt hoặc chất trung hòa khi chưa có hướng dẫn của nhân viên y tế"
       ],
       "avoid": [
         "Tự tiêm atropin hoặc pralidoxime",
         "Để người cứu hộ tiếp xúc trực tiếp thuốc và chất nôn",
-        "Chờ hết tăng tiết mới đưa đi viện"
+        "Chờ hết tăng tiết mới đưa đi viện",
+        "Tự gây nôn hoặc móc họng"
       ],
       "antidote": "Atropin theo đáp ứng lâm sàng và oxime (ví dụ pralidoxime) do bác sĩ tại cơ sở y tế quyết định",
       "diagnosis": "",
-      "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
+      "source": "US EPA — Recognition and Management of Pesticide Poisonings, 6th ed., Chapter 5 Organophosphates — https://www.epa.gov/sites/default/files/documents/rmpp_6thed_ch5_organophosphates.pdf — truy cập 2026-11-13 | StatPearls, NCBI Bookshelf NBK470430 — Organophosphate Toxicity — https://www.ncbi.nlm.nih.gov/books/NBK470430/ — truy cập 2026-11-13",
       "severity": "nguyhip"
     },
     {
@@ -147,7 +152,9 @@
         "Khử nhiễm da bằng nước và xà phòng khi làm được an toàn",
         "Cởi bỏ quần áo nhiễm và để riêng trong bao kín",
         "Gọi 115 hoặc đưa ngay tới cơ sở y tế",
-        "Mang nhãn hoạt chất theo để bác sĩ xác định thuốc"
+        "Mang nhãn hoạt chất theo để bác sĩ xác định thuốc",
+        "Không tự gây nôn",
+        "không móc họng và không tự cho uống than hoạt hoặc chất trung hòa khi chưa có hướng dẫn của nhân viên y tế"
       ],
       "avoid": [
         "Tự xử trí tại nhà",
@@ -156,7 +163,7 @@
       ],
       "antidote": "Atropin khi có hội chứng muscarin rõ theo chỉ định bác sĩ; oxime cân nhắc tùy hoạt chất",
       "diagnosis": "",
-      "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
+      "source": "US EPA — Recognition and Management of Pesticide Poisonings, 6th ed., Chapter 6 Carbamates — https://www.epa.gov/sites/default/files/documents/rmpp_6thed_ch6_carbamates.pdf — truy cập 2026-11-13 | StatPearls, NCBI Bookshelf NBK482183 — Carbamate Toxicity — https://www.ncbi.nlm.nih.gov/books/NBK482183/ — truy cập 2026-11-13",
       "severity": "nang"
     },
     {
@@ -202,7 +209,9 @@
         "Rửa vùng da hoặc mắt bằng nhiều nước sạch khi làm được an toàn",
         "Cởi bỏ quần áo nhiễm và để riêng trong bao kín",
         "Gọi 115 hoặc trung tâm chống độc ngay",
-        "Mang nhãn hoặc ảnh bao bì theo"
+        "Mang nhãn hoặc ảnh bao bì theo",
+        "Không tự gây nôn",
+        "không móc họng và không tự cho uống than hoạt hoặc chất trung hòa khi chưa có hướng dẫn của nhân viên y tế"
       ],
       "avoid": [
         "Gây nôn",
@@ -211,7 +220,7 @@
       ],
       "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
       "diagnosis": "",
-      "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
+      "source": "PMC3271561 — Cartap poisoning: A rare case report — https://pmc.ncbi.nlm.nih.gov/articles/PMC3271561/ — truy cập 2026-11-13",
       "severity": "nang"
     },
     {
@@ -275,7 +284,7 @@
       ],
       "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
       "diagnosis": "",
-      "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
+      "source": "PMC3162709 — Managing aluminum phosphide poisonings — https://pmc.ncbi.nlm.nih.gov/articles/PMC3162709/ — truy cập 2026-11-13",
       "severity": "nguyhip"
     },
     {
@@ -326,11 +335,12 @@
       "avoid": [
         "Tự dùng chất được quảng cáo là giải độc",
         "Chờ triệu chứng nặng mới cấp cứu",
-        "Cho ăn uống khi đang co giật hoặc rối loạn ý thức"
+        "Cho ăn uống khi đang co giật hoặc rối loạn ý thức",
+        "Tự gây nôn hoặc móc họng"
       ],
       "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
       "diagnosis": "",
-      "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
+      "source": "PMC12767865 — Human fluoroacetate poisoning: a case series of 36 patients in Vietnam — https://pmc.ncbi.nlm.nih.gov/articles/PMC12767865/ — truy cập 2026-11-13 | PubMed 17288493 — Sodium fluoroacetate poisoning — https://pubmed.ncbi.nlm.nih.gov/17288493/ — truy cập 2026-11-13",
       "severity": "nguyhip"
     },
     {
@@ -385,7 +395,7 @@
       ],
       "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
       "diagnosis": "",
-      "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
+      "source": "StatPearls, NCBI Bookshelf NBK459306 — Strychnine Toxicity — https://www.ncbi.nlm.nih.gov/books/NBK459306/ — truy cập 2026-11-13",
       "severity": "nguyhip"
     },
     {
@@ -440,7 +450,7 @@
       ],
       "antidote": "Vitamin K và chế phẩm máu tùy mức độ chảy máu do bác sĩ tại bệnh viện quyết định",
       "diagnosis": "",
-      "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
+      "source": "StatPearls, NCBI Bookshelf NBK431112 — Warfarin Toxicity — https://www.ncbi.nlm.nih.gov/books/NBK431112/ — truy cập 2026-11-13 | StatPearls, NCBI Bookshelf NBK554428 — Rodenticide Toxicity — https://www.ncbi.nlm.nih.gov/books/NBK554428/ — truy cập 2026-11-13",
       "severity": "nang"
     },
     {
@@ -496,7 +506,7 @@
       ],
       "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
       "diagnosis": "",
-      "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
+      "source": "Austin Clinical Toxicology Service — Paraquat guideline, Oct 2023 — https://www.austin.org.au/Assets/Files/Paraquat%20guideline.Oct%202023%5B1%5D.pdf — truy cập 2026-11-13",
       "severity": "nguyhip"
     },
     {
@@ -546,7 +556,7 @@
       ],
       "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
       "diagnosis": "",
-      "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
+      "source": "National Pesticide Information Center — 2,4-D Technical Fact Sheet — http://npic.orst.edu/factsheets/24Dgen.pdf — truy cập 2026-11-13",
       "severity": "nang"
     },
     {
@@ -594,7 +604,7 @@
       ],
       "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
       "diagnosis": "",
-      "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
+      "source": "FAO/UNEP Rotterdam Convention — Decision Guidance Document DNOC — http://www.pic.int/portals/5/dgds/dgd_dnoc_en.pdf — truy cập 2026-11-13",
       "severity": "nang"
     }
   ]

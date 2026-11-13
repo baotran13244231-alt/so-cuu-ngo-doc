@@ -46,7 +46,9 @@
         "Không trì hoãn can thiệp sống còn để hoàn tất hỏi bệnh hoặc chờ xét nghiệm",
         "Giữ lại bao bì/nhãn/vỏ thuốc hoặc ảnh sản phẩm hoặc mẫu thức ăn/dịch nôn — không nếm hay ngửi mẫu",
         "Khi đã có triệu chứng nặng thì ưu tiên hồi sức chức năng sống và thuốc giải độc cần thiết trước các biện pháp chống độc khác",
-        "Chỉ dùng thuốc giải độc đặc hiệu khi có chỉ định của nhân viên y tế"
+        "Chỉ dùng thuốc giải độc đặc hiệu khi có chỉ định của nhân viên y tế",
+        "Không tự gây nôn",
+        "không móc họng và không tự cho uống than hoạt hoặc chất trung hòa khi chưa có hướng dẫn của nhân viên y tế"
       ],
       "avoid": [
         "Tự gây nôn",
@@ -63,7 +65,7 @@
       ],
       "antidote": "",
       "diagnosis": "",
-      "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
+      "source": "PMC6996652 — Initial Management of Poisoned Patient — https://pmc.ncbi.nlm.nih.gov/articles/PMC6996652/ — truy cập 2026-11-13 | Poison Control — First aid for poisonings — https://www.poison.org/first-aid-for-poisonings — truy cập 2026-11-13",
       "severity": "nang"
     },
     {
@@ -121,7 +123,7 @@
       ],
       "antidote": "",
       "diagnosis": "",
-      "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
+      "source": "PMC10564369 — Management of Poisonings and Intoxications — https://pmc.ncbi.nlm.nih.gov/articles/PMC10564369/ — truy cập 2026-11-13 | PMC7315350 — Emergency Management of Poisoning — https://pmc.ncbi.nlm.nih.gov/articles/PMC7315350/ — truy cập 2026-11-13",
       "severity": "nang"
     },
     {
@@ -154,17 +156,20 @@
         "Methemoglobin → methylene blue ở ca phù hợp (lưu ý G6PD)",
         "Rắn độc → huyết thanh kháng nọc đúng loại khi có chỉ định",
         "Thuốc giải độc không thay thế hồi sức hỗ trợ — theo dõi tái phát độc tính và biến chứng",
-        "Không tự dùng thuốc giải độc tại nhà — chỉ dùng theo chỉ định của nhân viên y tế"
+        "Không tự dùng thuốc giải độc tại nhà — chỉ dùng theo chỉ định của nhân viên y tế",
+        "Không tự gây nôn",
+        "không móc họng và không tự cho uống than hoạt hoặc chất trung hòa khi chưa có hướng dẫn của nhân viên y tế"
       ],
       "avoid": [
         "Tự mua hoặc tự dùng NAC thay cho cấp cứu",
         "Tự pha hoặc dùng bộ thuốc giải cyanid tại nhà",
         "Dùng ethanol để giải độc",
-        "Chờ xác nhận xét nghiệm mới xử trí khi nghi ngờ cyanide cao"
+        "Chờ xác nhận xét nghiệm mới xử trí khi nghi ngờ cyanide cao",
+        "Tự gây nôn hoặc móc họng"
       ],
       "antidote": "Thuốc giải độc không thay thế hồi sức hỗ trợ và chỉ dùng theo chỉ định của nhân viên y tế.",
       "diagnosis": "",
-      "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
+      "source": "PMC7315350 — Emergency Management of Poisoning — https://pmc.ncbi.nlm.nih.gov/articles/PMC7315350/ — truy cập 2026-11-13 | Poison Control — First aid for poisonings — https://www.poison.org/first-aid-for-poisonings — truy cập 2026-11-13",
       "severity": "nguyhip"
     }
   ]

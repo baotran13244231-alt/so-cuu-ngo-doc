@@ -63,7 +63,7 @@
       ],
       "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
       "diagnosis": "",
-      "source": "Hospital Authority Hong Kong - Atlas of Poisonous Plants: Solanum mammosum; NParks Singapore - Solanum mammosum; World Flora Online - Solanum mammosum | Hospital Authority Hong Kong — Solanum mammosum (truy cập 11/2026)",
+      "source": "Hospital Authority Hong Kong — Atlas of Poisonous Plants in Hong Kong — Solanum mammosum — https://www3.ha.org.hk/toxicplant/en/solanum_mammosum.html — truy cập 2026-11-13NParks Singapore — Solanum mammosum — https://www.nparks.gov.sg/florafaunaweb/flora/2/4/2458 — truy cập 2026-11-13",
       "severity": "nguyhip"
     },
     {
@@ -133,7 +133,7 @@
       ],
       "antidote": "Kháng thể kháng digoxin (Digoxin Fab) do bác sĩ chỉ định",
       "diagnosis": "",
-      "source": "WHO/IPCS - Nerium oleander (PIM 366); MedlinePlus - Oleander poisoning; PubMed - A review of the natural history, toxinology, diagnosis and clinical management of Nerium oleander poisoning; American Heart Association - Cardiac Glycoside Poisoning | StatPearls — Cardiac Glycoside and Digoxin Toxicity, NBK459165; StatPearls — Digoxin Immune Fab, NBK556101 (truy cập 11/2026)",
+      "source": "WHO/IPCS INCHEM — Nerium oleander L. (PIM 366) — https://www.inchem.org/documents/pims/plant/pim366.htm — truy cập 2026-11-13",
       "severity": "nguyhip"
     },
     {
@@ -189,7 +189,7 @@
       ],
       "antidote": "Không có thuốc giải độc đặc hiệu — điều trị hỗ trợ hô hấp và tuần hoàn tại bệnh viện",
       "diagnosis": "",
-      "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026)",
+      "source": "StatPearls, NCBI Bookshelf NBK507714 — Tetrodotoxin Toxicity — https://www.ncbi.nlm.nih.gov/books/NBK507714/ — truy cập 2026-11-13",
       "severity": "nguyhip"
     },
     {
@@ -257,7 +257,7 @@
       ],
       "antidote": "Kháng thể kháng digoxin (Digoxin Fab) do bác sĩ chỉ định — KHÔNG dùng canxi cho tăng kali máu",
       "diagnosis": "",
-      "source": "Cục An toàn thực phẩm và Trung tâm Chống độc — tài liệu phòng chống ngộ độc cóc, Toad Poisoning: Clinical Characteristics and Outcomes — PMC (2020), Life-threatening episode after ingestion of toad eggs — Emergency Medicine Journal (2007), Poison Control — Poisoning from frogs, newts, toads, and salamanders | Viện Khoa học Hình sự Bộ Y tế (NIFC) — Phòng ngừa ngộ độc cóc (truy cập 11/2026)",
+      "source": "PMC — Toad Poisoning: Clinical Characteristics and Outcomes — https://pmc.ncbi.nlm.nih.gov/articles/PMC7752649/ — truy cập 2026-11-13PMC — Life-threatening episode after ingestion of toad eggs — https://pmc.ncbi.nlm.nih.gov/articles/PMC2660035/ — truy cập 2026-11-13",
       "severity": "nguyhip"
     },
     {
@@ -312,7 +312,7 @@
       ],
       "antidote": "Kháng thể kháng digoxin (Digoxin Fab) do bác sĩ chỉ định — tuyệt đối không dùng canxi cho tăng kali máu",
       "diagnosis": "",
-      "source": "Hệ thống kiến thức ngộ độc — tài liệu nhóm (11/2026) | Viện Khoa học Hình sự Bộ Y tế (NIFC) — Phòng ngừa ngộ độc cóc (truy cập 11/2026)",
+      "source": "PMC1769273 — Toad venom poisoning: resemblance to digoxin toxicity and therapeutic implications — https://pmc.ncbi.nlm.nih.gov/articles/PMC1769273/ — truy cập 2026-11-13",
       "severity": "nguyhip"
     },
     {
@@ -377,7 +377,7 @@
       ],
       "antidote": "Huyết thanh kháng nọc rắn (antivenom) do bác sĩ chỉ định càng sớm càng tốt",
       "diagnosis": "",
-      "source": "WHO - Snakebite Envenoming: Treatment; WHO - Prehospital Emergency Care; CDC - Venomous Snakes and Snakebite First Aid | WHO — Guidelines for the Clinical Management of Snakebites; WHO — Snakebite envenoming: Treatment (truy cập 11/2026)",
+      "source": "WHO — Snakebite envenoming — treatment and rehabilitation — https://www.who.int/teams/control-of-neglected-tropical-diseases/snakebite-envenoming/treatment — truy cập 2026-11-13",
       "severity": "nguyhip"
     },
     {
@@ -441,7 +441,7 @@
       ],
       "antidote": "Không có thuốc giải đặc hiệu — bù dịch và điều trị hỗ trợ",
       "diagnosis": "",
-      "source": "Poison Control — Toxic Squash Syndrome: If It's Bitter, It's Not Dinner; PubMed — Bitter Bottle Gourd Toxicity (2014); Clinical Toxicology — Poisoning by Non-edible Squash: Retrospective Series of 353 Patients (2018) | Poison Control  — Toxic squash syndrome (truy cập 11/2026)",
+      "source": "Poison Control — Toxic squash syndrome: If it is bitter, it is not dinner — https://www.poison.org/articles/toxic-squash-syndrome-if-it-s-bitter-it-s-not-dinner — truy cập 2026-11-13",
       "severity": "nang"
     }
   ]
