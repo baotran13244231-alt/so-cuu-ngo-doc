@@ -360,7 +360,7 @@
 - routes: hohap, da, mat, anuong
 - severity: nguyhip
 - antidote: Không có thuốc giải đặc hiệu — điều trị hỗ trợ
-- source: ATSDR — Chromium — Toxicological Profile — https://wwwn.cdc.gov/TSP/ToxProfiles/ToxProfiles.aspx?id=62&tid=17 — truy cập 2026-11-13OSHA — Hexavalent Chromium — Overview — https://www.osha.gov/hexavalent-chromium — truy cập 2026-11-13
+- source: ATSDR — Chromium — Toxicological Profile — https://wwwn.cdc.gov/TSP/ToxProfiles/ToxProfiles.aspx?id=62&tid=17 — truy cập 2026-11-13 | OSHA — Hexavalent Chromium — Overview — https://www.osha.gov/hexavalent-chromium — truy cập 2026-11-13
 - earlySymptoms: kích ứng mũi họng, ho, khó thở, đau rát da, viêm loét da, đỏ mắt, đau mắt, buồn nôn hoặc đau bụng nếu nuốt phải
 - severeSymptoms: co thắt phế quản, phù phổi, bỏng hóa chất, loét vách ngăn mũi, tổn thương thận hoặc gan, sốc, rối loạn ý thức
 - firstAid: Bảo đảm an toàn người cứu và tránh tiếp xúc thứ cấp, Đưa người hít phải bụi/khói ra nơi thoáng khí, Cởi bỏ quần áo nhiễm bẩn và rửa da bằng nhiều nước, Rửa mắt liên tục bằng nước sạch hoặc NaCl 0.9% và chuyển khám mắt, Không gây nôn nếu nuốt phải, Gọi 115 hoặc chuyển viện khẩn nếu khó thở bỏng rộng hoặc triệu chứng toàn thân, Khai báo rõ phơi nhiễm Cr(VI) và mang nhãn hóa chất nếu an toàn
@@ -402,7 +402,7 @@
 - routes: anuong, hohap, da
 - severity: nguyhip
 - antidote: Phổ xanh Berlin (Prussian blue) uống 250 mg/kg/ngày chia 2 đến 4 lần — thuốc giải chọn lọc do bác sĩ chỉ định
-- source: ATSDR — Thallium — Toxicological Profile — https://wwwn.cdc.gov/TSP/ToxProfiles/ToxProfiles.aspx?id=309&tid=49 — truy cập 2026-11-13StatPearls, NCBI Bookshelf — Thallium Toxicity — https://www.ncbi.nlm.nih.gov/books/NBK513240/ — truy cập 2026-11-13
+- source: ATSDR — Thallium — Toxicological Profile — https://wwwn.cdc.gov/TSP/ToxProfiles/ToxProfiles.aspx?id=309&tid=49 — truy cập 2026-11-13 | StatPearls, NCBI Bookshelf — Thallium Toxicity — https://www.ncbi.nlm.nih.gov/books/NBK513240/ — truy cập 2026-11-13
 - earlySymptoms: đau bụng, buồn nôn, nôn, tiêu chảy hoặc táo bón, đau rát đầu chi, dị cảm, đau cơ, mệt mỏi
 - severeSymptoms: bệnh lý thần kinh ngoại biên đau dữ dội, yếu liệt, rối loạn ý thức, co giật, loạn nhịp, suy đa cơ quan, rụng tóc muộn
 - firstAid: Gọi 115 hoặc chuyển viện khẩn khi nghi phơi nhiễm, Ngừng tiếp xúc và bảo vệ người sơ cứu khỏi bụi hoặc chất nhiễm, Cởi bỏ quần áo nhiễm và rửa da bằng nước cùng xà phòng, Không gây nôn và không tự cho than hoạt, Giữ lại bao bì hoặc mẫu nghi nhiễm trong điều kiện an toàn, Báo rõ nghi thallium để cơ sở y tế liên hệ chuyên gia chống độc và xét nghiệm chuyên biệt
