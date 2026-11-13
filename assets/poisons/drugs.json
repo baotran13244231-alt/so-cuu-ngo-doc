@@ -4,7 +4,13 @@
       "id": "barbiturat",
       "name": "Barbiturat",
       "category": "Thuốc",
-      "aliases": [],
+      "aliases": [
+        "quá liều barbiturat",
+        "ngộ độc barbiturate",
+        "phenobarbital",
+        "secobarbital",
+        "thuốc an thần barbituric"
+      ],
       "description": "Thuốc an thần nhóm dẫn xuất acid barbituric; quá liều ức chế thần kinh trung ương gây hôn mê và suy hô hấp.",
       "cause": "",
       "routes": [
@@ -48,7 +54,14 @@
       "id": "benzodiazepin",
       "name": "Benzodiazepin",
       "category": "Thuốc",
-      "aliases": [],
+      "aliases": [
+        "quá liều benzodiazepin",
+        "ngộ độc benzodiazepine",
+        "diazepam",
+        "alprazolam",
+        "seduxen",
+        "thuốc an thần gây ngủ"
+      ],
       "description": "Nhóm thuốc an thần gây ngủ gà và giảm tri giác; nguy cơ suy hô hấp tăng khi dùng chung rượu hoặc opioid.",
       "cause": "",
       "routes": [
@@ -92,7 +105,12 @@
       "id": "rotundin",
       "name": "Rotundin",
       "category": "Thuốc",
-      "aliases": [],
+      "aliases": [
+        "quá liều rotundin",
+        "ngộ độc rotundin",
+        "thuốc an thần rotundin",
+        "rotundin viên nén"
+      ],
       "description": "Thuốc an thần; ngộ độc gây giảm tri giác và suy hô hấp, xử trí chủ yếu là hỗ trợ và theo dõi.",
       "cause": "",
       "routes": [
@@ -412,7 +430,14 @@
       "id": "paracetamol",
       "name": "Paracetamol",
       "category": "Thuốc",
-      "aliases": [],
+      "aliases": [
+        "acetaminophen",
+        "quá liều paracetamol",
+        "ngộ độc paracetamol",
+        "panadol",
+        "efferalgan",
+        "hạ sốt quá liều"
+      ],
       "description": "Thuốc giảm đau hạ sốt; quá liều gây tổn thương gan do chất chuyển hóa NAPQI. Không có triệu chứng sớm không có nghĩa là an toàn.",
       "cause": "",
       "routes": [
