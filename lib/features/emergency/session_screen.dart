@@ -225,8 +225,9 @@ class _FirstAidSessionScreenState extends State<FirstAidSessionScreen> {
           ),
         ),
         body: GlassSurface(
+          liquid: false,
           radius: 0,
-          tint: Color(0xF2FFFFFF),
+          tint: AppColors.surface,
           padding: EdgeInsets.zero,
           border: BorderSide.none,
           child: ListView(

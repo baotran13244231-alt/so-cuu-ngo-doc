@@ -19,7 +19,8 @@ class RescuePackScreen extends StatefulWidget {
   State<RescuePackScreen> createState() => _RescuePackScreenState();
 }
 
-class _RescuePackScreenState extends State<RescuePackScreen> with WidgetsBindingObserver {
+class _RescuePackScreenState extends State<RescuePackScreen>
+    with WidgetsBindingObserver {
   late final RescueKit _kit;
   final _manualCtrl = TextEditingController();
   bool _showManual = false;
@@ -51,15 +52,13 @@ class _RescuePackScreenState extends State<RescuePackScreen> with WidgetsBinding
   }
 
   String get _message => buildRescueMessage(
-        personName: _person,
-        toxin: widget.toxinName,
-        location: _kit.location,
-      );
+    personName: _person,
+    toxin: widget.toxinName,
+    location: _kit.location,
+  );
 
-  String get _script => buildSpokenScript(
-        toxin: widget.toxinName,
-        location: _kit.location,
-      );
+  String get _script =>
+      buildSpokenScript(toxin: widget.toxinName, location: _kit.location);
 
   Future<void> _sendSms() async {
     await HapticFeedback.mediumImpact();
@@ -117,14 +116,22 @@ class _RescuePackScreenState extends State<RescuePackScreen> with WidgetsBinding
           Text(
             'Cứu hộ không thay thế bác sĩ. Tin nhắn chỉ được soạn sẵn — '
             'app không tự gửi, bạn bấm Gửi trong ứng dụng tin nhắn.',
-            style: TextStyle(fontSize: 11.5, height: 1.45, color: AppColors.ink2),
+            style: TextStyle(
+              fontSize: 11.5,
+              height: 1.45,
+              color: AppColors.ink2,
+            ),
           ),
         ],
       ),
     );
   }
 
-  Widget _card({required String title, required IconData icon, required Widget child}) {
+  Widget _card({
+    required String title,
+    required IconData icon,
+    required Widget child,
+  }) {
     return Container(
       padding: const EdgeInsets.fromLTRB(16, 14, 16, 16),
       decoration: BoxDecoration(
@@ -153,9 +160,10 @@ class _RescuePackScreenState extends State<RescuePackScreen> with WidgetsBinding
     final loc = _kit.location;
     final status = switch (_kit.state) {
       RescueState.locating => 'Đang lấy vị trí…',
-      RescueState.ready => loc?.fromCache == true
-          ? 'Vị trí lưu lần trước (có thể đã đổi)'
-          : 'Đã có vị trí',
+      RescueState.ready =>
+        loc?.fromCache == true
+            ? 'Vị trí lưu lần trước (có thể đã đổi)'
+            : 'Đã có vị trí',
       RescueState.denied => 'Bạn chưa cho phép lấy vị trí',
       RescueState.failed => 'Không lấy được vị trí',
       RescueState.idle => 'Chưa lấy vị trí',
@@ -176,7 +184,9 @@ class _RescuePackScreenState extends State<RescuePackScreen> with WidgetsBinding
                   : '${loc.lat.toStringAsFixed(5)}, ${loc.lng.toStringAsFixed(5)}',
               style: TextStyle(fontSize: 15, height: 1.4, color: AppColors.ink),
             ),
-          if (_kit.state == RescueState.denied || _kit.state == RescueState.failed || _showManual) ...[
+          if (_kit.state == RescueState.denied ||
+              _kit.state == RescueState.failed ||
+              _showManual) ...[
             const SizedBox(height: 10),
             TextField(
               controller: _manualCtrl,
@@ -206,7 +216,8 @@ class _RescuePackScreenState extends State<RescuePackScreen> with WidgetsBinding
             spacing: 8,
             children: [
               TextButton.icon(
-                onPressed: () => _kit.locate().then((_) => mounted ? setState(() {}) : null),
+                onPressed: () =>
+                    _kit.locate().then((_) => mounted ? setState(() {}) : null),
                 icon: const Icon(Icons.refresh, size: 16),
                 label: const Text('Lấy lại vị trí'),
               ),
@@ -236,8 +247,14 @@ class _RescuePackScreenState extends State<RescuePackScreen> with WidgetsBinding
               color: AppColors.neutral,
               borderRadius: BorderRadius.circular(10),
             ),
-            child: Text(_message,
-                style: TextStyle(fontSize: 13.5, height: 1.5, color: AppColors.ink)),
+            child: Text(
+              _message,
+              style: TextStyle(
+                fontSize: 13.5,
+                height: 1.5,
+                color: AppColors.ink,
+              ),
+            ),
           ),
           const SizedBox(height: 12),
           Row(
@@ -283,15 +300,21 @@ class _RescuePackScreenState extends State<RescuePackScreen> with WidgetsBinding
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Text(_script,
-              style: TextStyle(fontSize: 13, height: 1.5, color: AppColors.ink2)),
+          Text(
+            _script,
+            style: TextStyle(fontSize: 13, height: 1.5, color: AppColors.ink2),
+          ),
           const SizedBox(height: 12),
           Row(
             children: [
               Expanded(
                 child: FilledButton.icon(
-                  style: FilledButton.styleFrom(backgroundColor: AppColors.info),
-                  onPressed: () => _kit.speak(_script).then((_) => mounted ? setState(() {}) : null),
+                  style: FilledButton.styleFrom(
+                    backgroundColor: AppColors.info,
+                  ),
+                  onPressed: () => _kit
+                      .speak(_script)
+                      .then((_) => mounted ? setState(() {}) : null),
                   icon: const Icon(Icons.play_arrow, size: 18),
                   label: const Text('Đọc'),
                 ),
@@ -299,7 +322,9 @@ class _RescuePackScreenState extends State<RescuePackScreen> with WidgetsBinding
               const SizedBox(width: 8),
               Expanded(
                 child: OutlinedButton.icon(
-                  onPressed: () => _kit.stopSpeaking().then((_) => mounted ? setState(() {}) : null),
+                  onPressed: () => _kit.stopSpeaking().then(
+                    (_) => mounted ? setState(() {}) : null,
+                  ),
                   icon: const Icon(Icons.stop, size: 16),
                   label: const Text('Dừng'),
                 ),
@@ -309,8 +334,10 @@ class _RescuePackScreenState extends State<RescuePackScreen> with WidgetsBinding
           if (_kit.error == 'tts-unsupported')
             Padding(
               padding: EdgeInsets.only(top: 8),
-              child: Text('Máy chưa có giọng đọc tiếng Việt. Vẫn dùng được SMS và 115.',
-                  style: TextStyle(fontSize: 11.5, color: AppColors.danger)),
+              child: Text(
+                'Máy chưa có giọng đọc tiếng Việt. Vẫn dùng được SMS và 115.',
+                style: TextStyle(fontSize: 11.5, color: AppColors.danger),
+              ),
             ),
         ],
       ),
@@ -323,7 +350,9 @@ class _RescuePackScreenState extends State<RescuePackScreen> with WidgetsBinding
       child: FilledButton(
         style: FilledButton.styleFrom(
           backgroundColor: AppColors.danger,
-          shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(AppRadius.hero)),
+          shape: RoundedRectangleBorder(
+            borderRadius: BorderRadius.circular(AppRadius.hero),
+          ),
         ),
         onPressed: _call115,
         child: Row(
@@ -335,10 +364,18 @@ class _RescuePackScreenState extends State<RescuePackScreen> with WidgetsBinding
               mainAxisAlignment: MainAxisAlignment.center,
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Text('GỌI 115',
-                    style: TextStyle(fontSize: 26, fontWeight: FontWeight.w800, color: Colors.white)),
-                Text('Đọc tên chất và thời điểm tiếp xúc',
-                    style: TextStyle(fontSize: 12, color: AppColors.textOnRed)),
+                Text(
+                  'GỌI 115',
+                  style: TextStyle(
+                    fontSize: 26,
+                    fontWeight: FontWeight.w800,
+                    color: Colors.white,
+                  ),
+                ),
+                Text(
+                  'Đọc tên chất và thời điểm tiếp xúc',
+                  style: TextStyle(fontSize: 12, color: AppColors.textOnRed),
+                ),
               ],
             ),
           ],

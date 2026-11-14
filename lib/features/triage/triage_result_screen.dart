@@ -52,7 +52,9 @@ class _TriageResultScreenState extends State<TriageResultScreen> {
   void _notifyCallFailed() {
     ScaffoldMessenger.of(context).showSnackBar(
       const SnackBar(
-        content: Text('Không mở được ứng dụng gọi điện. Bấm số 115 trên điện thoại.'),
+        content: Text(
+          'Không mở được ứng dụng gọi điện. Bấm số 115 trên điện thoại.',
+        ),
         duration: Duration(seconds: 4),
       ),
     );
@@ -81,14 +83,14 @@ class _TriageResultScreenState extends State<TriageResultScreen> {
       );
       if (!mounted) return;
       setState(() => _saved = true);
-      ScaffoldMessenger.of(context).showSnackBar(
-        const SnackBar(content: Text('Đã lưu ca vào lịch sử.')),
-      );
+      ScaffoldMessenger.of(
+        context,
+      ).showSnackBar(const SnackBar(content: Text('Đã lưu ca vào lịch sử.')));
     } catch (_) {
       if (!mounted) return;
-      ScaffoldMessenger.of(context).showSnackBar(
-        const SnackBar(content: Text('Không lưu được ca này.')),
-      );
+      ScaffoldMessenger.of(
+        context,
+      ).showSnackBar(const SnackBar(content: Text('Không lưu được ca này.')));
     } finally {
       if (mounted) setState(() => _saving = false);
     }
@@ -122,8 +124,10 @@ class _TriageResultScreenState extends State<TriageResultScreen> {
     final hasBanner = r.needsEmergency;
 
     return Scaffold(
-      appBar:
-          AppBar(title: const Text('Kết quả khai triệu chứng'), centerTitle: true),
+      appBar: AppBar(
+        title: const Text('Kết quả khai triệu chứng'),
+        centerTitle: true,
+      ),
       body: SafeArea(
         bottom: false,
         child: ListView(
@@ -133,7 +137,11 @@ class _TriageResultScreenState extends State<TriageResultScreen> {
             if (hasBanner)
               Padding(
                 padding: EdgeInsets.fromLTRB(
-                    AppSpace.screen, 16, AppSpace.screen, 0),
+                  AppSpace.screen,
+                  16,
+                  AppSpace.screen,
+                  0,
+                ),
                 child: PrimaryButton(
                   label: 'GỌI 115 NGAY',
                   color: AppColors.danger,
@@ -149,7 +157,11 @@ class _TriageResultScreenState extends State<TriageResultScreen> {
             if (r.candidates.isNotEmpty)
               Padding(
                 padding: const EdgeInsets.fromLTRB(
-                    AppSpace.screen, 0, AppSpace.screen, 10),
+                  AppSpace.screen,
+                  0,
+                  AppSpace.screen,
+                  10,
+                ),
                 child: Text(
                   'Xếp theo số dấu hiệu khớp với ${r.answeredCount} dấu hiệu bạn đã khai '
                   '— đây là mức khớp, không phải xác suất chẩn đoán.',
@@ -180,12 +192,16 @@ class _TriageResultScreenState extends State<TriageResultScreen> {
                     width: double.infinity,
                     child: OutlinedButton.icon(
                       onPressed: _saving ? null : _saveCase,
-                      icon: Icon(_saved ? Icons.check : Icons.save_outlined,
-                          size: 20),
+                      icon: Icon(
+                        _saved ? Icons.check : Icons.save_outlined,
+                        size: 20,
+                      ),
                       label: Text(
                         _saved ? 'Đã lưu ca' : 'Lưu ca',
                         style: const TextStyle(
-                            fontSize: 14.5, fontWeight: FontWeight.w500),
+                          fontSize: 14.5,
+                          fontWeight: FontWeight.w500,
+                        ),
                       ),
                     ),
                   ),
@@ -213,8 +229,11 @@ class _TriageResultScreenState extends State<TriageResultScreen> {
               color: Colors.white.withValues(alpha: 0.16),
               shape: BoxShape.circle,
             ),
-            child: const Icon(Icons.warning_amber_rounded,
-                color: Colors.white, size: 22),
+            child: const Icon(
+              Icons.warning_amber_rounded,
+              color: Colors.white,
+              size: 22,
+            ),
           ),
           const SizedBox(width: 14),
           const Expanded(
@@ -237,6 +256,9 @@ class _TriageResultScreenState extends State<TriageResultScreen> {
   Widget _emptyCard() {
     return GlassSurface(
       radius: AppRadius.card,
+      tint: AppColors.surface,
+      // Nền đặc: thẻ nằm trên nền trắng, không cần nhoè lớp sau.
+      liquid: false,
       padding: const EdgeInsets.all(16),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
@@ -251,8 +273,7 @@ class _TriageResultScreenState extends State<TriageResultScreen> {
                   color: AppColors.neutral,
                   borderRadius: BorderRadius.circular(AppRadius.button),
                 ),
-                child: Icon(Icons.search_off,
-                    size: 20, color: AppColors.ink2),
+                child: Icon(Icons.search_off, size: 20, color: AppColors.ink2),
               ),
               const SizedBox(width: 12),
               const Expanded(
@@ -286,6 +307,9 @@ class _TriageResultScreenState extends State<TriageResultScreen> {
 
     return GlassSurface(
       radius: AppRadius.card,
+      tint: AppColors.surface,
+      // Nền đặc: thẻ ứng viên nằm trên nền trắng, không nhoè lớp sau.
+      liquid: false,
       padding: const EdgeInsets.all(14),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,

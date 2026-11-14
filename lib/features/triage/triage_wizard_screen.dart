@@ -68,7 +68,9 @@ class _TriageWizardScreenState extends State<TriageWizardScreen> {
         if (mounted) {
           ScaffoldMessenger.of(context).showSnackBar(
             const SnackBar(
-              content: Text('Không tải được dữ liệu chất độc. Vẫn gọi 115 được.'),
+              content: Text(
+                'Không tải được dữ liệu chất độc. Vẫn gọi 115 được.',
+              ),
             ),
           );
         }
@@ -169,10 +171,8 @@ class _TriageWizardScreenState extends State<TriageWizardScreen> {
 
     Navigator.of(context).push(
       MaterialPageRoute(
-        builder: (_) => TriageResultScreen(
-          result: result,
-          answeredSymptoms: yesLabels,
-        ),
+        builder: (_) =>
+            TriageResultScreen(result: result, answeredSymptoms: yesLabels),
       ),
     );
   }
@@ -311,35 +311,37 @@ class _TriageWizardScreenState extends State<TriageWizardScreen> {
           for (final opt in q.options)
             Padding(
               padding: const EdgeInsets.only(bottom: 8),
-                child: PressableGlass(
-                  radius: AppRadius.button,
-                  tint: chosen == opt ? AppColors.teal : Colors.white,
-                  // Đáp án được chọn là nút teal PHẢI NÉT → nền đặc, chữ trắng.
-                  liquid: false,
-                  child: Material(
-                    color: Colors.transparent,
-                    child: RadioListTile<String>(
-                      value: opt,
-                      activeColor:
-                          chosen == opt ? Colors.white : AppColors.info,
-                      contentPadding:
-                          const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
-                      shape: RoundedRectangleBorder(
-                        borderRadius: BorderRadius.circular(AppRadius.button),
-                      ),
-                      title: Text(
-                        opt,
-                        style: AppText.body.copyWith(
-                          // Chữ trắng trên nút teal đặc, chữ mực trên nút sáng.
-                          color: chosen == opt ? Colors.white : AppColors.ink,
-                          fontWeight:
-                              chosen == opt ? FontWeight.w600 : FontWeight.w500,
-                        ),
+              child: PressableGlass(
+                radius: AppRadius.button,
+                tint: chosen == opt ? AppColors.teal : Colors.white,
+                // Đáp án được chọn là nút teal PHẢI NÉT → nền đặc, chữ trắng.
+                liquid: false,
+                child: Material(
+                  color: Colors.transparent,
+                  child: RadioListTile<String>(
+                    value: opt,
+                    activeColor: chosen == opt ? Colors.white : AppColors.info,
+                    contentPadding: const EdgeInsets.symmetric(
+                      horizontal: 8,
+                      vertical: 2,
+                    ),
+                    shape: RoundedRectangleBorder(
+                      borderRadius: BorderRadius.circular(AppRadius.button),
+                    ),
+                    title: Text(
+                      opt,
+                      style: AppText.body.copyWith(
+                        // Chữ trắng trên nút teal đặc, chữ mực trên nút sáng.
+                        color: chosen == opt ? Colors.white : AppColors.ink,
+                        fontWeight: chosen == opt
+                            ? FontWeight.w600
+                            : FontWeight.w500,
                       ),
                     ),
                   ),
                 ),
               ),
+            ),
         ],
       ),
     );
@@ -429,7 +431,9 @@ class _BigAnswerButton extends StatelessWidget {
           : OutlinedButton.icon(
               onPressed: onTap,
               style: OutlinedButton.styleFrom(
-                backgroundColor: selected ? AppColors.neutral : AppColors.surface,
+                backgroundColor: selected
+                    ? AppColors.neutral
+                    : AppColors.surface,
                 foregroundColor: AppColors.ink,
                 side: BorderSide(
                   color: selected ? AppColors.ink2 : AppColors.line,

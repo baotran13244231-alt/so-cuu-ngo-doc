@@ -37,7 +37,9 @@ class LibraryDetailScreen extends StatelessWidget {
       if (!ok && context.mounted) {
         ScaffoldMessenger.of(context).showSnackBar(
           const SnackBar(
-            content: Text('Không mở được ứng dụng gọi điện. Bấm số 115 trên điện thoại.'),
+            content: Text(
+              'Không mở được ứng dụng gọi điện. Bấm số 115 trên điện thoại.',
+            ),
           ),
         );
       }
@@ -45,7 +47,9 @@ class LibraryDetailScreen extends StatelessWidget {
       if (context.mounted) {
         ScaffoldMessenger.of(context).showSnackBar(
           const SnackBar(
-            content: Text('Không mở được ứng dụng gọi điện. Bấm số 115 trên điện thoại.'),
+            content: Text(
+              'Không mở được ứng dụng gọi điện. Bấm số 115 trên điện thoại.',
+            ),
           ),
         );
       }
@@ -121,7 +125,11 @@ class LibraryDetailScreen extends StatelessWidget {
           if (noVomitReason != null)
             Padding(
               padding: const EdgeInsets.fromLTRB(
-                  AppSpace.screen, 12, AppSpace.screen, 0),
+                AppSpace.screen,
+                12,
+                AppSpace.screen,
+                0,
+              ),
               child: NoVomitBanner(reason: noVomitReason),
             ),
           _Block(
@@ -172,8 +180,11 @@ class LibraryDetailScreen extends StatelessWidget {
                     color: AppColors.safeBg,
                     borderRadius: BorderRadius.circular(11),
                   ),
-                  child: const Icon(Icons.medication_outlined,
-                      size: 18, color: AppColors.safe),
+                  child: const Icon(
+                    Icons.medication_outlined,
+                    size: 18,
+                    color: AppColors.safe,
+                  ),
                 ),
                 const SizedBox(width: 12),
                 Expanded(
@@ -229,16 +240,16 @@ class _Header extends StatelessWidget {
   });
 
   Color get _severityColor => switch (toxin.severity) {
-        Severity.nhe => AppColors.safe,
-        Severity.nang => AppColors.warnInk,
-        Severity.nguyhip => AppColors.danger,
-      };
+    Severity.nhe => AppColors.safe,
+    Severity.nang => AppColors.warnInk,
+    Severity.nguyhip => AppColors.danger,
+  };
 
   Color get _severityBg => switch (toxin.severity) {
-        Severity.nhe => AppColors.safeBg,
-        Severity.nang => AppColors.warnBg,
-        Severity.nguyhip => AppColors.dangerBg,
-      };
+    Severity.nhe => AppColors.safeBg,
+    Severity.nang => AppColors.warnBg,
+    Severity.nguyhip => AppColors.dangerBg,
+  };
 
   @override
   Widget build(BuildContext context) {
@@ -299,20 +310,16 @@ class _Chip extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => Container(
-        padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 5),
-        decoration: BoxDecoration(
-          color: bg,
-          borderRadius: BorderRadius.circular(AppRadius.pill),
-        ),
-        child: Text(
-          text,
-          style: TextStyle(
-            fontSize: 12,
-            fontWeight: FontWeight.w600,
-            color: fg,
-          ),
-        ),
-      );
+    padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 5),
+    decoration: BoxDecoration(
+      color: bg,
+      borderRadius: BorderRadius.circular(AppRadius.pill),
+    ),
+    child: Text(
+      text,
+      style: TextStyle(fontSize: 12, fontWeight: FontWeight.w600, color: fg),
+    ),
+  );
 }
 
 /// Khoảng ngăn giữa các block: 20 px + đường kẻ mảnh.
@@ -321,9 +328,9 @@ class _BlockGap extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => const Padding(
-        padding: EdgeInsets.fromLTRB(AppSpace.screen, 20, AppSpace.screen, 0),
-        child: Divider(height: 1, thickness: 1, color: AppColors.sectionDivider),
-      );
+    padding: EdgeInsets.fromLTRB(AppSpace.screen, 20, AppSpace.screen, 0),
+    child: Divider(height: 1, thickness: 1, color: AppColors.sectionDivider),
+  );
 }
 
 /// Một block nội dung: tiêu đề 24 px + vùng nội dung padding 16.
@@ -332,16 +339,17 @@ class _Block extends StatelessWidget {
   final Widget child;
   final bool danger;
 
-  const _Block({
-    required this.title,
-    required this.child,
-    this.danger = false,
-  });
+  const _Block({required this.title, required this.child, this.danger = false});
 
   @override
   Widget build(BuildContext context) {
     return Padding(
-      padding: const EdgeInsets.fromLTRB(AppSpace.screen, 24, AppSpace.screen, 0),
+      padding: const EdgeInsets.fromLTRB(
+        AppSpace.screen,
+        24,
+        AppSpace.screen,
+        0,
+      ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
@@ -458,7 +466,12 @@ class _ListenBlock extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Padding(
-      padding: const EdgeInsets.fromLTRB(AppSpace.screen, 12, AppSpace.screen, 0),
+      padding: const EdgeInsets.fromLTRB(
+        AppSpace.screen,
+        12,
+        AppSpace.screen,
+        0,
+      ),
       child: SizedBox(height: 52, child: _ListenButton(toxin: toxin)),
     );
   }
@@ -518,14 +531,18 @@ class _CallBar extends StatelessWidget {
   Widget build(BuildContext context) {
     return Container(
       decoration: const BoxDecoration(
-        color: Colors.transparent,
+        color: AppColors.surface,
         border: Border(top: BorderSide(color: AppColors.sectionDivider)),
       ),
       child: SafeArea(
         top: false,
         child: Padding(
           padding: const EdgeInsets.fromLTRB(
-              AppSpace.screen, 10, AppSpace.screen, 10),
+            AppSpace.screen,
+            10,
+            AppSpace.screen,
+            10,
+          ),
           child: SizedBox(
             height: 56,
             child: FilledButton.icon(

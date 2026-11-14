@@ -22,14 +22,17 @@ class _KnowledgeScreenState extends State<KnowledgeScreen> {
   @override
   Widget build(BuildContext context) {
     final repo = context.watch<PoisonRepo>();
-    final withAntidote = repo.all
-        .where((t) => t.antidote.trim().isNotEmpty)
-        .where((t) =>
-            _query.isEmpty ||
-            t.name.toLowerCase().contains(_query.toLowerCase()) ||
-            t.antidote.toLowerCase().contains(_query.toLowerCase()))
-        .toList()
-      ..sort((a, b) => a.name.compareTo(b.name));
+    final withAntidote =
+        repo.all
+            .where((t) => t.antidote.trim().isNotEmpty)
+            .where(
+              (t) =>
+                  _query.isEmpty ||
+                  t.name.toLowerCase().contains(_query.toLowerCase()) ||
+                  t.antidote.toLowerCase().contains(_query.toLowerCase()),
+            )
+            .toList()
+          ..sort((a, b) => a.name.compareTo(b.name));
 
     return Scaffold(
       appBar: AppBar(title: const Text('Kiến thức nền')),
@@ -44,22 +47,40 @@ class _KnowledgeScreenState extends State<KnowledgeScreen> {
             style: AppText.bodyMuted,
           ),
           const SizedBox(height: 18),
-          _guide('Xử trí chung khi nghi ngộ độc',
-              'Thứ tự việc phải làm trong 3 phút đầu', 'xu-tri-chung', repo),
-          _guide('Khử nhiễm theo đường tiếp xúc',
-              'Da, mắt, hô hấp, tiêu hoá — làm gì và không làm gì', 'khu-nhiem', repo),
-          _guide('Thuốc giải độc thường gặp',
-              'Bảng đối chiếu độc chất với thuốc đặc hiệu', 'thuoc-giai-thuong-gap', repo),
+          _guide(
+            'Xử trí chung khi nghi ngộ độc',
+            'Thứ tự việc phải làm trong 3 phút đầu',
+            'xu-tri-chung',
+            repo,
+          ),
+          _guide(
+            'Khử nhiễm theo đường tiếp xúc',
+            'Da, mắt, hô hấp, tiêu hoá — làm gì và không làm gì',
+            'khu-nhiem',
+            repo,
+          ),
+          _guide(
+            'Thuốc giải độc thường gặp',
+            'Bảng đối chiếu độc chất với thuốc đặc hiệu',
+            'thuoc-giai-thuong-gap',
+            repo,
+          ),
           _tile(
             Icons.call_outlined,
             'Khi nào gọi 115?',
             'Khó thở, co giật, bất tỉnh, đau ngực — gọi ngay, đừng chờ',
-            () => Navigator.push(context,
-                MaterialPageRoute(builder: (_) => const EmergencyContactsScreen())),
+            () => Navigator.push(
+              context,
+              MaterialPageRoute(
+                builder: (_) => const EmergencyContactsScreen(),
+              ),
+            ),
           ),
           const SizedBox(height: 24),
-          const SectionLabel('Thuốc giải độc theo chất',
-              padding: EdgeInsets.zero),
+          const SectionLabel(
+            'Thuốc giải độc theo chất',
+            padding: EdgeInsets.zero,
+          ),
           const SizedBox(height: 6),
           TextField(
             decoration: const InputDecoration(
@@ -73,7 +94,10 @@ class _KnowledgeScreenState extends State<KnowledgeScreen> {
           if (withAntidote.isEmpty)
             Padding(
               padding: const EdgeInsets.symmetric(vertical: 20),
-              child: Text('Không có chất nào khớp "$_query".', style: AppText.bodyMuted),
+              child: Text(
+                'Không có chất nào khớp "$_query".',
+                style: AppText.bodyMuted,
+              ),
             )
           else
             for (final t in withAntidote) _antidoteRow(t, repo),
@@ -82,7 +106,12 @@ class _KnowledgeScreenState extends State<KnowledgeScreen> {
     );
   }
 
-  Widget _guide(String title, String subtitle, String toxinId, PoisonRepo repo) {
+  Widget _guide(
+    String title,
+    String subtitle,
+    String toxinId,
+    PoisonRepo repo,
+  ) {
     final t = repo.byId(toxinId);
     return _tile(
       Icons.menu_book_outlined,
@@ -90,12 +119,19 @@ class _KnowledgeScreenState extends State<KnowledgeScreen> {
       subtitle,
       t == null
           ? null
-          : () => Navigator.push(context,
-              MaterialPageRoute(builder: (_) => LibraryDetailScreen(toxin: t))),
+          : () => Navigator.push(
+              context,
+              MaterialPageRoute(builder: (_) => LibraryDetailScreen(toxin: t)),
+            ),
     );
   }
 
-  Widget _tile(IconData icon, String title, String subtitle, VoidCallback? onTap) {
+  Widget _tile(
+    IconData icon,
+    String title,
+    String subtitle,
+    VoidCallback? onTap,
+  ) {
     return Padding(
       padding: const EdgeInsets.only(bottom: 10),
       child: InkWell(
@@ -116,11 +152,14 @@ class _KnowledgeScreenState extends State<KnowledgeScreen> {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    Text(title,
-                        style: const TextStyle(
-                            fontSize: 15.5,
-                            fontWeight: FontWeight.w700,
-                            color: AppColors.ink)),
+                    Text(
+                      title,
+                      style: const TextStyle(
+                        fontSize: 15.5,
+                        fontWeight: FontWeight.w700,
+                        color: AppColors.ink,
+                      ),
+                    ),
                     const SizedBox(height: 3),
                     Text(subtitle, style: AppText.small),
                   ],
@@ -150,19 +189,27 @@ class _KnowledgeScreenState extends State<KnowledgeScreen> {
           children: [
             Expanded(
               flex: 4,
-              child: Text(t.name,
-                  style: const TextStyle(
-                      fontSize: 14.5,
-                      fontWeight: FontWeight.w600,
-                      height: 1.35,
-                      color: AppColors.ink)),
+              child: Text(
+                t.name,
+                style: const TextStyle(
+                  fontSize: 14.5,
+                  fontWeight: FontWeight.w600,
+                  height: 1.35,
+                  color: AppColors.ink,
+                ),
+              ),
             ),
             const SizedBox(width: 10),
             Expanded(
               flex: 5,
-              child: Text(t.antidote,
-                  style: TextStyle(
-                      fontSize: 13.5, height: 1.4, color: AppColors.ink2)),
+              child: Text(
+                t.antidote,
+                style: TextStyle(
+                  fontSize: 13.5,
+                  height: 1.4,
+                  color: AppColors.ink2,
+                ),
+              ),
             ),
           ],
         ),

@@ -158,8 +158,9 @@ class _EmergencyScreenState extends State<EmergencyScreen> {
       body: SafeArea(
         bottom: false,
         child: GlassSurface(
+          liquid: false,
           radius: 0,
-          tint: Color(0xF2FFFFFF),
+          tint: AppColors.surface,
           padding: EdgeInsets.zero,
           border: BorderSide.none,
           child: Column(
@@ -318,8 +319,9 @@ class _EmergencyScreenState extends State<EmergencyScreen> {
       body: SafeArea(
         bottom: false,
         child: GlassSurface(
+          liquid: false,
           radius: 0,
-          tint: Color(0xF2FFFFFF),
+          tint: AppColors.surface,
           padding: EdgeInsets.zero,
           border: BorderSide.none,
           child: ListView(

@@ -72,3 +72,6 @@ test/failures/
 .bak/
 android/build/
 build/
+
+# Bán giao/nghiên cứu nội bộ (prompt + báo cáo agent) — không đưa vào repo nộp bài
+.agent-runs/

@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import '../../theme.dart';
 import '../../widgets/glass.dart';
 import '../library/library_screen.dart';
 import 'chat_screen.dart';
@@ -63,7 +64,7 @@ class _RootShellState extends State<RootShell> {
     return GlassSurface(
       radius: 0,
       tint: Colors.white,
-      border: const BorderSide(color: Color(0x40FFFFFF), width: 1),
+      border: const BorderSide(color: AppColors.border, width: 1),
       child: SafeArea(
         top: false,
         child: NavigationBar(

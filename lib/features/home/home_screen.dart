@@ -64,12 +64,12 @@ class _HomeScreenState extends State<HomeScreen> {
               surfaceTintColor: Colors.transparent,
               elevation: 0,
               scrolledUnderElevation: 0,
-              title: Text(
+              title: const Text(
                 'Sơ cứu ngộ độc',
-                maxLines: 1,
-                overflow: TextOverflow.ellipsis,
-                style: const TextStyle(
-                  fontSize: 20,
+                maxLines: 2,
+                softWrap: true,
+                style: TextStyle(
+                  fontSize: 19,
                   fontWeight: FontWeight.w800,
                   color: AppColors.ink,
                 ),
@@ -490,10 +490,10 @@ class _HomeScreenState extends State<HomeScreen> {
             ),
             child: const Text(
               'Sơ cứu ngộ độc',
-              maxLines: 1,
-              overflow: TextOverflow.ellipsis,
+              maxLines: 2,
+              softWrap: true,
               style: TextStyle(
-                fontSize: 17,
+                fontSize: 15,
                 fontWeight: FontWeight.w800,
                 height: 1.2,
                 color: AppColors.ink,
@@ -545,10 +545,10 @@ class _HomeScreenState extends State<HomeScreen> {
                         Expanded(
                           child: Text(
                             'Sơ cứu ngộ độc',
-                            maxLines: 1,
-                            overflow: TextOverflow.ellipsis,
+                            maxLines: 2,
+                            softWrap: true,
                             style: TextStyle(
-                              fontSize: 19,
+                              fontSize: 18,
                               fontWeight: FontWeight.w800,
                               color: AppColors.ink,
                             ),
