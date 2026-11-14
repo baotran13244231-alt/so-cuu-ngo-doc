@@ -18,6 +18,30 @@ class KnowledgeScreen extends StatefulWidget {
 
 class _KnowledgeScreenState extends State<KnowledgeScreen> {
   String _query = '';
+  bool _loadError = false;
+  bool _loading = false;
+
+  Future<void> _retryLoad(PoisonRepo repo) async {
+    if (_loading) return;
+    setState(() {
+      _loading = true;
+      _loadError = false;
+    });
+    try {
+      await repo.load();
+    } catch (_) {
+      if (mounted) setState(() => _loadError = true);
+    } finally {
+      if (mounted) setState(() => _loading = false);
+    }
+  }
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    final repo = context.read<PoisonRepo>();
+    if (!repo.loaded && !_loading && !_loadError) _retryLoad(repo);
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -36,73 +60,104 @@ class _KnowledgeScreenState extends State<KnowledgeScreen> {
 
     return Scaffold(
       appBar: AppBar(title: const Text('Kiến thức nền')),
-      body: ListView(
-        padding: EdgeInsets.fromLTRB(AppSpace.screen, 8, AppSpace.screen, 28),
-        children: [
-          Text('Hiểu trước. Làm nhanh hơn.', style: AppText.title),
-          const SizedBox(height: 6),
-          Text(
-            'Bốn trang nền tảng dùng chung cho mọi ca ngộ độc, '
-            'cộng bảng tra thuốc giải độc theo chất.',
-            style: AppText.bodyMuted,
-          ),
-          const SizedBox(height: 18),
-          _guide(
-            'Xử trí chung khi nghi ngộ độc',
-            'Thứ tự việc phải làm trong 3 phút đầu',
-            'xu-tri-chung',
-            repo,
-          ),
-          _guide(
-            'Khử nhiễm theo đường tiếp xúc',
-            'Da, mắt, hô hấp, tiêu hoá — làm gì và không làm gì',
-            'khu-nhiem',
-            repo,
-          ),
-          _guide(
-            'Thuốc giải độc thường gặp',
-            'Bảng đối chiếu độc chất với thuốc đặc hiệu',
-            'thuoc-giai-thuong-gap',
-            repo,
-          ),
-          _tile(
-            Icons.call_outlined,
-            'Khi nào gọi 115?',
-            'Khó thở, co giật, bất tỉnh, đau ngực — gọi ngay, đừng chờ',
-            () => Navigator.push(
-              context,
-              MaterialPageRoute(
-                builder: (_) => const EmergencyContactsScreen(),
-              ),
-            ),
-          ),
-          const SizedBox(height: 24),
-          const SectionLabel(
-            'Thuốc giải độc theo chất',
-            padding: EdgeInsets.zero,
-          ),
-          const SizedBox(height: 6),
-          TextField(
-            decoration: const InputDecoration(
-              hintText: 'Tìm chất hoặc tên thuốc giải…',
-              prefixIcon: Icon(Icons.search, size: 20),
-              isDense: true,
-            ),
-            onChanged: (v) => setState(() => _query = v),
-          ),
-          const SizedBox(height: 12),
-          if (withAntidote.isEmpty)
-            Padding(
-              padding: const EdgeInsets.symmetric(vertical: 20),
-              child: Text(
-                'Không có chất nào khớp "$_query".',
-                style: AppText.bodyMuted,
-              ),
+      body: !repo.loaded
+          ? Center(
+              child: _loadError
+                  ? Column(
+                      mainAxisSize: MainAxisSize.min,
+                      children: [
+                        const Text('Không tải được dữ liệu kiến thức.'),
+                        const SizedBox(height: AppSpace.gap),
+                        OutlinedButton(
+                          onPressed: () => _retryLoad(repo),
+                          child: const Text('Thử lại'),
+                        ),
+                      ],
+                    )
+                  : const CircularProgressIndicator(),
             )
-          else
-            for (final t in withAntidote) _antidoteRow(t, repo),
-        ],
-      ),
+          : ListView(
+              padding: EdgeInsets.fromLTRB(
+                AppSpace.screen,
+                8,
+                AppSpace.screen,
+                28,
+              ),
+              children: [
+                Text('Hiểu trước. Làm nhanh hơn.', style: AppText.title),
+                const SizedBox(height: 6),
+                Text(
+                  'Bốn trang nền tảng dùng chung cho mọi ca ngộ độc, '
+                  'cộng bảng tra thuốc giải độc theo chất.',
+                  style: AppText.bodyMuted,
+                ),
+                const SizedBox(height: 18),
+                _guide(
+                  'Xử trí chung khi nghi ngộ độc',
+                  'Thứ tự việc phải làm trong 3 phút đầu',
+                  'xu-tri-chung',
+                  repo,
+                ),
+                _guide(
+                  'Khử nhiễm theo đường tiếp xúc',
+                  'Da, mắt, hô hấp, tiêu hoá — làm gì và không làm gì',
+                  'khu-nhiem',
+                  repo,
+                ),
+                _guide(
+                  'Thuốc giải độc thường gặp',
+                  'Bảng đối chiếu độc chất với thuốc đặc hiệu',
+                  'thuoc-giai-thuong-gap',
+                  repo,
+                ),
+                _tile(
+                  Icons.call_outlined,
+                  'Khi nào gọi 115?',
+                  'Khó thở, co giật, bất tỉnh, đau ngực — gọi ngay, đừng chờ',
+                  () => Navigator.push(
+                    context,
+                    MaterialPageRoute(
+                      builder: (_) => const EmergencyContactsScreen(),
+                    ),
+                  ),
+                ),
+                const SizedBox(height: 24),
+                const SectionLabel(
+                  'Thuốc giải độc theo chất',
+                  padding: EdgeInsets.zero,
+                ),
+                const SizedBox(height: 6),
+                TextField(
+                  decoration: const InputDecoration(
+                    hintText: 'Tìm chất hoặc tên thuốc giải…',
+                    prefixIcon: Icon(Icons.search, size: 20),
+                    isDense: true,
+                  ),
+                  onChanged: (v) => setState(() => _query = v),
+                ),
+                const SizedBox(height: 12),
+                if (withAntidote.isEmpty)
+                  Padding(
+                    padding: const EdgeInsets.symmetric(vertical: 20),
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Text(
+                          'Không có chất nào khớp "$_query".',
+                          style: AppText.bodyMuted,
+                        ),
+                        const SizedBox(height: AppSpace.gap),
+                        OutlinedButton(
+                          onPressed: () => setState(() => _query = ''),
+                          child: const Text('Xóa tìm kiếm'),
+                        ),
+                      ],
+                    ),
+                  )
+                else
+                  for (final t in withAntidote) _antidoteRow(t, repo),
+              ],
+            ),
     );
   }
 

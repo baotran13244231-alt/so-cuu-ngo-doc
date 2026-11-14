@@ -44,24 +44,23 @@ class WikiUpdateTile extends StatelessWidget {
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     const Text('Dữ liệu wiki', style: AppText.heading),
-                    const SizedBox(height: 4),
+                    const SizedBox(height: AppSpace.gap / 4),
                     Text(
                       'Đang dùng: ${u.currentVersion.isEmpty ? "bản đi kèm app" : u.currentVersion}',
                       style: AppText.small,
                     ),
-                    const SizedBox(height: 2),
                     Text(status, style: _statusStyle(u.state)),
                   ],
                 ),
               ),
-              const SizedBox(width: 12),
+              const SizedBox(width: AppSpace.gap / 2),
               _actionButton(context, u),
             ],
           ),
           if (u.state == WikiUpdateState.downloading) ...[
-            const SizedBox(height: 10),
+            const SizedBox(height: AppSpace.gap),
             ClipRRect(
-              borderRadius: BorderRadius.circular(99),
+              borderRadius: BorderRadius.circular(AppRadius.pill),
               child: LinearProgressIndicator(
                 value: u.progress == 0 ? null : u.progress,
                 minHeight: 6,
@@ -145,7 +144,7 @@ class WikiUpdateTile extends StatelessWidget {
       };
 
   Widget _shell({required Widget child}) => Padding(
-        padding: const EdgeInsets.fromLTRB(16, 14, 16, 14),
+        padding: const EdgeInsets.all(AppSpace.gap),
         child: child,
       );
 }
@@ -161,27 +160,29 @@ class WikiUpdateChip extends StatelessWidget {
       return const SizedBox.shrink();
     }
     return Padding(
-      padding: const EdgeInsets.only(bottom: 10),
+      padding: const EdgeInsets.only(bottom: AppSpace.gap),
       child: Material(
         color: AppColors.infoBg,
-        borderRadius: BorderRadius.circular(999),
+        borderRadius: BorderRadius.circular(AppRadius.pill),
         child: InkWell(
-          borderRadius: BorderRadius.circular(999),
+          borderRadius: BorderRadius.circular(AppRadius.pill),
           onTap: () => u.download(),
           child: Padding(
-            padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 7),
+            padding: const EdgeInsets.symmetric(
+                horizontal: AppSpace.gap, vertical: 7),
             child: Row(
               mainAxisSize: MainAxisSize.min,
               children: [
                 Icon(Icons.cloud_download_outlined,
                     size: 15, color: AppColors.info),
-                const SizedBox(width: 6),
-                Text(
-                  'Có dữ liệu mới (${u.remoteVersion}) — tải',
-                  style: TextStyle(
-                    fontSize: 12,
-                    fontWeight: FontWeight.w600,
-                    color: AppColors.info,
+                const SizedBox(width: AppSpace.gap / 2),
+                Flexible(
+                  child: Text(
+                    'Có dữ liệu mới (${u.remoteVersion}) — tải',
+                    style: AppText.small.copyWith(
+                      fontSize: 12,
+                      color: AppColors.info,
+                    ),
                   ),
                 ),
               ],

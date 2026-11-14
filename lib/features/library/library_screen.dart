@@ -20,6 +20,29 @@ class LibraryScreen extends StatefulWidget {
 class _LibraryScreenState extends State<LibraryScreen> {
   final _q = TextEditingController();
   String? _cat;
+  bool _loadError = false;
+  bool _started = false;
+
+  Future<void> _retryLoad(PoisonRepo repo) async {
+    if (_started) return;
+    _started = true;
+    setState(() => _loadError = false);
+    try {
+      await repo.load();
+    } catch (_) {
+      if (mounted) setState(() => _loadError = true);
+    } finally {
+      _started = false;
+    }
+  }
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    // Repo do main.dart nạp nền; nếu lỗi thì loaded mãi false → treo spinner.
+    final repo = context.read<PoisonRepo>();
+    if (!repo.loaded) _retryLoad(repo);
+  }
 
   @override
   void dispose() {
@@ -28,28 +51,25 @@ class _LibraryScreenState extends State<LibraryScreen> {
   }
 
   Widget _chip(String label, bool active, VoidCallback onTap) {
-    return Padding(
-      padding: const EdgeInsets.only(right: 8),
-      child: InkWell(
-        borderRadius: BorderRadius.circular(AppRadius.pill),
-        onTap: onTap,
-        child: GlassSurface(
-          radius: AppRadius.pill,
-          tint: active ? AppColors.teal : Colors.white,
-          // Nền đặc: chữ trắng trên teal và chữ mực trên trắng phải nét.
-          liquid: false,
-          padding: const EdgeInsets.symmetric(horizontal: 13, vertical: 8),
-          child: ConstrainedBox(
-            constraints: const BoxConstraints(maxWidth: 190),
-            child: Text(
-              label,
-              maxLines: 1,
-              overflow: TextOverflow.ellipsis,
-              style: TextStyle(
-                fontSize: 12.5,
-                fontWeight: FontWeight.w600,
-                color: active ? Colors.white : AppColors.ink2,
-              ),
+    return InkWell(
+      borderRadius: BorderRadius.circular(AppRadius.pill),
+      onTap: onTap,
+      child: GlassSurface(
+        radius: AppRadius.pill,
+        tint: active ? AppColors.teal : Colors.white,
+        // Nền đặc: chữ trắng trên teal và chữ mực trên trắng phải nét.
+        liquid: false,
+        padding: const EdgeInsets.symmetric(horizontal: 13, vertical: 8),
+        child: ConstrainedBox(
+          constraints: const BoxConstraints(maxWidth: 190),
+          child: Text(
+            label,
+            maxLines: 2,
+            overflow: TextOverflow.ellipsis,
+            style: TextStyle(
+              fontSize: 12.5,
+              fontWeight: FontWeight.w600,
+              color: active ? Colors.white : AppColors.ink2,
             ),
           ),
         ),
@@ -117,13 +137,16 @@ class _LibraryScreenState extends State<LibraryScreen> {
             ),
           ),
           if (chips.isNotEmpty)
-            SizedBox(
-              height: 42,
-              child: ListView(
-                scrollDirection: Axis.horizontal,
-                padding: const EdgeInsets.symmetric(
-                  horizontal: AppSpace.screen,
-                ),
+            Padding(
+              padding: const EdgeInsets.fromLTRB(
+                AppSpace.screen,
+                4,
+                AppSpace.screen,
+                8,
+              ),
+              child: Wrap(
+                spacing: 8,
+                runSpacing: 8,
                 children: [
                   _chip(
                     'Tất cả',
@@ -140,16 +163,43 @@ class _LibraryScreenState extends State<LibraryScreen> {
               ),
             ),
           Expanded(
-            child: !repo.loaded
+            child: _loadError
+                ? Center(
+                    child: Column(
+                      mainAxisSize: MainAxisSize.min,
+                      children: [
+                        const Text('Không tải được thư viện.'),
+                        const SizedBox(height: AppSpace.gap),
+                        OutlinedButton(
+                          onPressed: () => _retryLoad(repo),
+                          child: const Text('Thử lại'),
+                        ),
+                      ],
+                    ),
+                  )
+                : !repo.loaded
                 ? const Center(child: CircularProgressIndicator())
                 : list.isEmpty
                 ? Center(
                     child: Padding(
                       padding: EdgeInsets.all(AppSpace.section),
-                      child: Text(
-                        'Không tìm thấy chất độc nào khớp "${_q.text}".',
-                        textAlign: TextAlign.center,
-                        style: AppText.bodyMuted.copyWith(fontSize: 13.5),
+                      child: Column(
+                        mainAxisSize: MainAxisSize.min,
+                        children: [
+                          Text(
+                            'Không tìm thấy chất độc nào khớp "${_q.text}".',
+                            textAlign: TextAlign.center,
+                            style: AppText.bodyMuted.copyWith(fontSize: 13.5),
+                          ),
+                          const SizedBox(height: AppSpace.gap),
+                          OutlinedButton(
+                            onPressed: () => setState(() {
+                              _q.clear();
+                              _cat = null;
+                            }),
+                            child: const Text('Xóa bộ lọc'),
+                          ),
+                        ],
                       ),
                     ),
                   )
@@ -193,80 +243,73 @@ class _LibraryScreenState extends State<LibraryScreen> {
           context,
           MaterialPageRoute(builder: (_) => LibraryDetailScreen(toxin: t)),
         ),
-        child: SizedBox(
-          height: 62,
-          child: Padding(
-            padding: const EdgeInsets.symmetric(horizontal: 12),
-            child: Row(
-              children: [
-                Container(
-                  width: 36,
-                  height: 36,
-                  decoration: BoxDecoration(
-                    color: bg,
-                    borderRadius: BorderRadius.circular(11),
-                  ),
-                  child: Icon(Icons.warning_amber_rounded, size: 18, color: fg),
+        child: Padding(
+          padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 10),
+          child: Row(
+            children: [
+              Container(
+                width: 36,
+                height: 36,
+                decoration: BoxDecoration(
+                  color: bg,
+                  borderRadius: BorderRadius.circular(11),
                 ),
-                const SizedBox(width: 12),
-                Expanded(
-                  child: Column(
-                    mainAxisAlignment: MainAxisAlignment.center,
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      Text(
-                        t.name,
-                        maxLines: 1,
-                        overflow: TextOverflow.ellipsis,
-                        style: TextStyle(
-                          fontSize: 14,
-                          fontWeight: FontWeight.w600,
-                          color: AppColors.ink,
-                          height: 1.25,
-                        ),
+                child: Icon(Icons.warning_amber_rounded, size: 18, color: fg),
+              ),
+              const SizedBox(width: 12),
+              Expanded(
+                child: Column(
+                  mainAxisAlignment: MainAxisAlignment.center,
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(
+                      t.name,
+                      maxLines: 2,
+                      overflow: TextOverflow.ellipsis,
+                      style: TextStyle(
+                        fontSize: 14,
+                        fontWeight: FontWeight.w600,
+                        color: AppColors.ink,
+                        height: 1.25,
                       ),
-                      const SizedBox(height: 3),
-                      Text(
-                        'Nguồn: ${t.source}',
-                        maxLines: 1,
-                        overflow: TextOverflow.ellipsis,
-                        style: const TextStyle(
-                          fontSize: 11.5,
-                          color: AppColors.ink2,
-                          height: 1.2,
-                        ),
-                      ),
-                    ],
-                  ),
-                ),
-                const SizedBox(width: 8),
-                Container(
-                  height: 20,
-                  padding: const EdgeInsets.symmetric(horizontal: 8),
-                  alignment: Alignment.center,
-                  decoration: BoxDecoration(
-                    color: bg,
-                    borderRadius: BorderRadius.circular(AppRadius.pill),
-                  ),
-                  child: Text(
-                    _severityLabel(t.severity),
-                    maxLines: 1,
-                    style: TextStyle(
-                      fontSize: 10,
-                      fontWeight: FontWeight.w600,
-                      color: fg,
-                      height: 1.1,
                     ),
+                    const SizedBox(height: 3),
+                    Text(
+                      'Nguồn: ${t.source}',
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
+                      style: const TextStyle(
+                        fontSize: 11.5,
+                        color: AppColors.ink2,
+                        height: 1.2,
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+              const SizedBox(width: 8),
+              Container(
+                height: 20,
+                padding: const EdgeInsets.symmetric(horizontal: 8),
+                alignment: Alignment.center,
+                decoration: BoxDecoration(
+                  color: bg,
+                  borderRadius: BorderRadius.circular(AppRadius.pill),
+                ),
+                child: Text(
+                  _severityLabel(t.severity),
+                  maxLines: 1,
+                  style: TextStyle(
+                    fontSize: 10,
+                    fontWeight: FontWeight.w600,
+                    color: fg,
+                    height: 1.1,
                   ),
                 ),
-                const SizedBox(width: 4),
-                const Icon(
-                  Icons.chevron_right,
-                  size: 18,
-                  color: AppColors.ink2,
-                ),
-              ],
-            ),
+              ),
+              const SizedBox(width: 4),
+              const Icon(Icons.chevron_right, size: 18, color: AppColors.ink2),
+            ],
           ),
         ),
       ),

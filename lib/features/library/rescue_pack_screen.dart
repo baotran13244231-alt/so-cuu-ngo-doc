@@ -102,27 +102,39 @@ class _RescuePackScreenState extends State<RescuePackScreen>
       // Nền sáng đủ trắng: các card nội dung không nằm trực tiếp trên ảnh nền.
       backgroundColor: AppColors.canvas,
       appBar: AppBar(title: const Text('Cứu hộ khẩn cấp')),
-      body: ListView(
-        padding: EdgeInsets.fromLTRB(AppSpace.screen, 8, AppSpace.screen, 24),
-        children: [
-          _locationBlock(),
-          const SizedBox(height: 14),
-          _messageBlock(repo.all.length),
-          const SizedBox(height: 14),
-          _speakBlock(),
-          const SizedBox(height: 18),
-          _callBlock(),
-          const SizedBox(height: 12),
-          Text(
-            'Cứu hộ không thay thế bác sĩ. Tin nhắn chỉ được soạn sẵn — '
-            'app không tự gửi, bạn bấm Gửi trong ứng dụng tin nhắn.',
-            style: TextStyle(
-              fontSize: 11.5,
-              height: 1.45,
-              color: AppColors.ink2,
+      body: ListenableBuilder(
+        listenable: _kit,
+        builder: (context, _) => ListView(
+          padding: EdgeInsets.fromLTRB(AppSpace.screen, 8, AppSpace.screen, 24),
+          children: [
+            if (_kit.state == RescueState.idle ||
+                _kit.state == RescueState.locating) ...[
+              LinearProgressIndicator(
+                minHeight: 3,
+                color: AppColors.info,
+                backgroundColor: AppColors.neutral,
+              ),
+              const SizedBox(height: AppSpace.gap),
+            ],
+            _locationBlock(),
+            const SizedBox(height: AppSpace.gap),
+            _messageBlock(repo.all.length),
+            const SizedBox(height: AppSpace.gap),
+            _speakBlock(),
+            const SizedBox(height: AppSpace.section),
+            _callBlock(),
+            const SizedBox(height: AppSpace.gap),
+            Text(
+              'Cứu hộ không thay thế bác sĩ. Tin nhắn chỉ được soạn sẵn — '
+              'app không tự gửi, bạn bấm Gửi trong ứng dụng tin nhắn.',
+              style: TextStyle(
+                fontSize: 11.5,
+                height: 1.45,
+                color: AppColors.ink2,
+              ),
             ),
-          ),
-        ],
+          ],
+        ),
       ),
     );
   }
@@ -146,7 +158,7 @@ class _RescuePackScreenState extends State<RescuePackScreen>
             children: [
               Icon(icon, size: 18, color: AppColors.ink2),
               const SizedBox(width: 8),
-              Text(title, style: AppText.heading),
+              Expanded(child: Text(title, style: AppText.heading)),
             ],
           ),
           const SizedBox(height: 10),
@@ -242,10 +254,9 @@ class _RescuePackScreenState extends State<RescuePackScreen>
         children: [
           Container(
             width: double.infinity,
-            padding: const EdgeInsets.all(12),
-            decoration: BoxDecoration(
-              color: AppColors.neutral,
-              borderRadius: BorderRadius.circular(10),
+            padding: const EdgeInsets.only(left: 12),
+            decoration: const BoxDecoration(
+              border: Border(left: BorderSide(color: AppColors.line, width: 3)),
             ),
             child: Text(
               _message,
@@ -360,23 +371,25 @@ class _RescuePackScreenState extends State<RescuePackScreen>
           children: [
             const Icon(Icons.call, size: 26, color: Colors.white),
             const SizedBox(width: 12),
-            Column(
-              mainAxisAlignment: MainAxisAlignment.center,
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Text(
-                  'GỌI 115',
-                  style: TextStyle(
-                    fontSize: 26,
-                    fontWeight: FontWeight.w800,
-                    color: Colors.white,
+            Flexible(
+              child: Column(
+                mainAxisAlignment: MainAxisAlignment.center,
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(
+                    'GỌI 115',
+                    style: TextStyle(
+                      fontSize: 26,
+                      fontWeight: FontWeight.w800,
+                      color: Colors.white,
+                    ),
                   ),
-                ),
-                Text(
-                  'Đọc tên chất và thời điểm tiếp xúc',
-                  style: TextStyle(fontSize: 12, color: AppColors.textOnRed),
-                ),
-              ],
+                  Text(
+                    'Đọc tên chất và thời điểm tiếp xúc',
+                    style: TextStyle(fontSize: 12, color: AppColors.textOnRed),
+                  ),
+                ],
+              ),
             ),
           ],
         ),

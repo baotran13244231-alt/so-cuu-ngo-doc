@@ -35,6 +35,8 @@ class _FirstAidSessionScreenState extends State<FirstAidSessionScreen> {
   late final FirstAidSession _session = FirstAidSession(widget.toxin);
   final VoiceGuide _voice = VoiceGuide();
   bool _saved = false;
+  bool _finishing = false; // đang lưu ca rồi thoát
+  bool _sendingSms = false; // đang mở ứng dụng tin nhắn
 
   /// Tiêu đề khối — cùng nhịp với màn chi tiết chất.
   static const _blockTitle = TextStyle(
@@ -139,6 +141,8 @@ class _FirstAidSessionScreenState extends State<FirstAidSessionScreen> {
   }
 
   Future<void> _smsGuardian() async {
+    if (_sendingSms) return;
+    setState(() => _sendingSms = true);
     String? phone;
     try {
       final prefs = await SharedPreferences.getInstance();
@@ -149,6 +153,8 @@ class _FirstAidSessionScreenState extends State<FirstAidSessionScreen> {
         phone = j['phone'] as String?;
       }
     } catch (_) {}
+    if (!mounted) return;
+    setState(() => _sendingSms = false);
     if (!context.mounted) return;
     if (phone == null || phone.trim().isEmpty) {
       final go = await showDialog<bool>(
@@ -180,17 +186,25 @@ class _FirstAidSessionScreenState extends State<FirstAidSessionScreen> {
       }
       return;
     }
+    setState(() => _sendingSms = true);
     try {
-      await launchUrl(
+      final opened = await launchUrl(
         guardianSmsUri(phone, toxinName: widget.toxin.name),
         mode: LaunchMode.externalApplication,
       );
+      if (!opened && mounted) {
+        ScaffoldMessenger.of(context).showSnackBar(
+          const SnackBar(content: Text('Không mở được ứng dụng tin nhắn.')),
+        );
+      }
     } catch (_) {
       if (!context.mounted) return;
       // ignore: use_build_context_synchronously
       ScaffoldMessenger.of(context).showSnackBar(
         const SnackBar(content: Text('Không mở được ứng dụng tin nhắn.')),
       );
+    } finally {
+      if (mounted) setState(() => _sendingSms = false);
     }
   }
 
@@ -298,12 +312,15 @@ class _FirstAidSessionScreenState extends State<FirstAidSessionScreen> {
               Row(
                 children: [
                   Expanded(
-                    child: SizedBox(
-                      height: 52,
+                    child: ConstrainedBox(
+                      constraints: const BoxConstraints(minHeight: 52),
                       child: OutlinedButton.icon(
                         onPressed: _speakCurrent,
                         style: OutlinedButton.styleFrom(
-                          padding: const EdgeInsets.symmetric(horizontal: 10),
+                          padding: const EdgeInsets.symmetric(
+                            horizontal: 10,
+                            vertical: 10,
+                          ),
                           side: BorderSide(
                             color: AppColors.teal.withValues(alpha: 0.5),
                           ),
@@ -316,30 +333,41 @@ class _FirstAidSessionScreenState extends State<FirstAidSessionScreen> {
                         icon: const Icon(Icons.volume_up_outlined, size: 18),
                         label: const Text(
                           'Đọc bước',
-                          maxLines: 1,
-                          overflow: TextOverflow.ellipsis,
+                          maxLines: 2,
+                          textAlign: TextAlign.center,
                         ),
                       ),
                     ),
                   ),
                   const SizedBox(width: 10),
                   Expanded(
-                    child: SizedBox(
-                      height: 52,
+                    child: ConstrainedBox(
+                      constraints: const BoxConstraints(minHeight: 52),
                       child: OutlinedButton.icon(
-                        onPressed: _smsGuardian,
+                        onPressed: _sendingSms ? null : _smsGuardian,
                         style: OutlinedButton.styleFrom(
-                          padding: const EdgeInsets.symmetric(horizontal: 10),
+                          padding: const EdgeInsets.symmetric(
+                            horizontal: 10,
+                            vertical: 10,
+                          ),
                           textStyle: const TextStyle(
                             fontSize: 14.5,
                             fontWeight: FontWeight.w700,
                           ),
                         ),
-                        icon: const Icon(Icons.sms_outlined, size: 18),
-                        label: const Text(
-                          'SMS người thân',
-                          maxLines: 1,
-                          overflow: TextOverflow.ellipsis,
+                        icon: _sendingSms
+                            ? const SizedBox(
+                                width: 18,
+                                height: 18,
+                                child: CircularProgressIndicator(
+                                  strokeWidth: 2.4,
+                                ),
+                              )
+                            : const Icon(Icons.sms_outlined, size: 18),
+                        label: Text(
+                          _sendingSms ? 'Đang mở...' : 'SMS người thân',
+                          maxLines: 2,
+                          textAlign: TextAlign.center,
                         ),
                       ),
                     ),
@@ -352,15 +380,23 @@ class _FirstAidSessionScreenState extends State<FirstAidSessionScreen> {
                 height: 56,
                 child: FilledButton.icon(
                   icon: const Icon(Icons.check_circle_outline, size: 20),
-                  label: const Text(
-                    'Hoàn tất và lưu ca',
-                    style: TextStyle(fontSize: 16, fontWeight: FontWeight.w700),
+                  label: Text(
+                    _finishing ? 'Đang lưu ca...' : 'Hoàn tất và lưu ca',
+                    style: const TextStyle(
+                      fontSize: 16,
+                      fontWeight: FontWeight.w700,
+                    ),
+                    maxLines: 2,
+                    textAlign: TextAlign.center,
                   ),
-                  onPressed: () async {
-                    await _saveIfNeeded();
-                    // ignore: use_build_context_synchronously
-                    if (mounted) Navigator.of(context).pop();
-                  },
+                  onPressed: _finishing
+                      ? null
+                      : () async {
+                          setState(() => _finishing = true);
+                          await _saveIfNeeded();
+                          // ignore: use_build_context_synchronously
+                          if (mounted) Navigator.of(context).pop();
+                        },
                 ),
               ),
             ],
@@ -459,77 +495,92 @@ class _FirstAidSessionScreenState extends State<FirstAidSessionScreen> {
     final done = _session.doneIndexes.contains(index);
     return Padding(
       padding: const EdgeInsets.only(bottom: AppSpace.gap),
-      child: Container(
-        decoration: BoxDecoration(
-          color: done ? AppColors.safeBg : AppColors.surfaceCard,
-          borderRadius: BorderRadius.circular(AppRadius.card),
-          border: Border.all(
-            color: done
-                ? AppColors.safe.withValues(alpha: 0.4)
-                : AppColors.line,
+      // Material trong suốt để ripple/focus của InkWell vẽ TRÊN nền khối.
+      child: Material(
+        color: Colors.transparent,
+        child: Ink(
+          decoration: BoxDecoration(
+            color: done ? AppColors.safeBg : AppColors.surfaceCard,
+            borderRadius: BorderRadius.circular(AppRadius.card),
+            border: Border.all(
+              color: done
+                  ? AppColors.safe.withValues(alpha: 0.4)
+                  : AppColors.line,
+            ),
           ),
-        ),
-        child: Column(
-          children: [
-            InkWell(
-              borderRadius: BorderRadius.circular(AppRadius.card),
-              onTap: () {
-                final step = _session.steps[index];
-                setState(() => _session.toggle(index));
-                if (_session.doneIndexes.contains(index)) {
-                  context.read<HistoryService>().addEvent('Xong: ${step.text}');
-                  _onStepChanged(index);
-                }
-              },
-              child: Padding(
-                padding: const EdgeInsets.all(16),
-                child: Row(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Icon(
-                      done ? Icons.check_circle : Icons.radio_button_unchecked,
-                      size: 26,
-                      color: done ? AppColors.safe : AppColors.ink2,
-                    ),
-                    const SizedBox(width: 12),
-                    Expanded(
-                      child: Text(
-                        '${index + 1}. ${step.text}',
-                        style: _stepText.copyWith(
-                          color: done ? AppColors.ink2 : AppColors.ink,
-                          decoration: done ? TextDecoration.lineThrough : null,
-                          fontWeight: done ? FontWeight.w400 : FontWeight.w600,
+          child: Column(
+            children: [
+              InkWell(
+                borderRadius: BorderRadius.circular(AppRadius.card),
+                splashColor: AppColors.glassSplash,
+                highlightColor: AppColors.glassSplash,
+                focusColor: AppColors.glassSplash,
+                onTap: () {
+                  final step = _session.steps[index];
+                  setState(() => _session.toggle(index));
+                  if (_session.doneIndexes.contains(index)) {
+                    context.read<HistoryService>().addEvent(
+                      'Xong: ${step.text}',
+                    );
+                    _onStepChanged(index);
+                  }
+                },
+                child: Padding(
+                  padding: const EdgeInsets.all(16),
+                  child: Row(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Icon(
+                        done
+                            ? Icons.check_circle
+                            : Icons.radio_button_unchecked,
+                        size: 26,
+                        color: done ? AppColors.safe : AppColors.ink2,
+                      ),
+                      const SizedBox(width: 12),
+                      Expanded(
+                        child: Text(
+                          '${index + 1}. ${step.text}',
+                          style: _stepText.copyWith(
+                            color: done ? AppColors.ink2 : AppColors.ink,
+                            decoration: done
+                                ? TextDecoration.lineThrough
+                                : null,
+                            fontWeight: done
+                                ? FontWeight.w400
+                                : FontWeight.w600,
+                          ),
                         ),
                       ),
-                    ),
-                  ],
-                ),
-              ),
-            ),
-            if (step.needsTimer)
-              Padding(
-                padding: const EdgeInsets.fromLTRB(16, 0, 16, 16),
-                child: SizedBox(
-                  width: double.infinity,
-                  height: 52,
-                  child: OutlinedButton.icon(
-                    onPressed: () => _openTimer(step, index),
-                    style: OutlinedButton.styleFrom(
-                      foregroundColor: AppColors.tealDark,
-                      side: BorderSide(
-                        color: AppColors.teal.withValues(alpha: 0.5),
-                      ),
-                      textStyle: const TextStyle(
-                        fontSize: 15,
-                        fontWeight: FontWeight.w700,
-                      ),
-                    ),
-                    icon: const Icon(Icons.timer_outlined, size: 20),
-                    label: Text('Bấm giờ ${step.durationMin} phút'),
+                    ],
                   ),
                 ),
               ),
-          ],
+              if (step.needsTimer)
+                Padding(
+                  padding: const EdgeInsets.fromLTRB(16, 0, 16, 16),
+                  child: SizedBox(
+                    width: double.infinity,
+                    height: 52,
+                    child: OutlinedButton.icon(
+                      onPressed: () => _openTimer(step, index),
+                      style: OutlinedButton.styleFrom(
+                        foregroundColor: AppColors.tealDark,
+                        side: BorderSide(
+                          color: AppColors.teal.withValues(alpha: 0.5),
+                        ),
+                        textStyle: const TextStyle(
+                          fontSize: 15,
+                          fontWeight: FontWeight.w700,
+                        ),
+                      ),
+                      icon: const Icon(Icons.timer_outlined, size: 20),
+                      label: Text('Bấm giờ ${step.durationMin} phút'),
+                    ),
+                  ),
+                ),
+            ],
+          ),
         ),
       ),
     );

@@ -24,35 +24,25 @@ void main() {
     await tester.pump();
 
     expect(find.text('GỌI 115 NGAY'), findsOneWidget);
-    // Khối phơi nhiễm nằm dưới khối tra cứu — danh sách cuộn lazy nên phải cuộn tới.
-    await tester.scrollUntilVisible(
-        find.textContaining('KHAI TRIỆU CHỨNG'), 200,
-        scrollable: find.byType(Scrollable).first);
-    expect(find.textContaining('KHAI TRIỆU CHỨNG'), findsOneWidget);
+    // Ô tìm luôn hiện ngay (không phụ thuộc trạng thái tải wiki).
+    expect(find.textContaining('Tìm chất, sản phẩm'), findsOneWidget);
     expect(find.byIcon(Icons.call), findsWidgets);
 
-    // Danh sách cuộn lazy: các mục dưới chưa được dựng ở màn nhỏ.
-    await tester.scrollUntilVisible(find.textContaining('Tìm hiểu chất độc'), 200,
+    // Khối phơi nhiễm nằm dưới — danh sách cuộn lazy nên phải cuộn tới.
+    await tester.scrollUntilVisible(
+        find.textContaining('Khai triệu chứng'), 200,
         scrollable: find.byType(Scrollable).first);
-    expect(find.textContaining('Tìm hiểu chất độc'), findsOneWidget);
-    expect(find.textContaining('Tìm hiểu chất độc'), findsOneWidget);
-
-    await tester.scrollUntilVisible(find.text('Lịch sử'), 200,
-        scrollable: find.byType(Scrollable).first);
-    expect(find.text('Lịch sử'), findsOneWidget);
-    expect(find.text('Cài đặt'), findsOneWidget);
+    expect(find.textContaining('Khai triệu chứng'), findsOneWidget);
   });
 
-  testWidgets('Bấm Tìm hiểu chất độc mở LibraryScreen', (tester) async {
+  testWidgets('Bấm ô tìm trên Home mở LibraryScreen', (tester) async {
     await tester.pumpWidget(_wrap(const HomeScreen()));
     await tester.pump();
 
-    final lookup = find.textContaining('Tìm hiểu chất độc');
-    await tester.scrollUntilVisible(lookup, 200,
-        scrollable: find.byType(Scrollable).first);
-    await tester.ensureVisible(lookup);
-    await tester.pumpAndSettle();
-    await tester.tap(lookup);
+    final search = find.textContaining('Tìm chất, sản phẩm');
+    await tester.ensureVisible(search);
+    await tester.pump(const Duration(milliseconds: 300));
+    await tester.tap(search);
     await tester.pump();
     await tester.pump(const Duration(milliseconds: 400));
 

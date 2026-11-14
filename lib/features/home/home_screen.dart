@@ -33,13 +33,25 @@ class HomeScreen extends StatefulWidget {
 }
 
 class _HomeScreenState extends State<HomeScreen> {
+  /// true = nạp wiki lỗi → khối tra cứu hiện "thử lại" thay vì "đang tải" mãi.
+  bool _loadFailed = false;
+
   @override
   void initState() {
     super.initState();
     WidgetsBinding.instance.addPostFrameCallback((_) {
       final repo = context.read<PoisonRepo>();
-      if (!repo.loaded) repo.load();
+      if (!repo.loaded) _loadWiki();
     });
+  }
+
+  Future<void> _loadWiki() async {
+    if (_loadFailed) setState(() => _loadFailed = false);
+    try {
+      await context.read<PoisonRepo>().load();
+    } catch (_) {
+      if (mounted) setState(() => _loadFailed = true);
+    }
   }
 
   Future<void> _call115() async {
@@ -92,29 +104,30 @@ class _HomeScreenState extends State<HomeScreen> {
   Widget _mobileBody(BuildContext context) {
     final repo = context.watch<PoisonRepo>();
     return ListView(
-      padding: EdgeInsets.fromLTRB(
+      padding: const EdgeInsets.fromLTRB(
         AppSpace.screen,
-        10,
+        AppSpace.screen,
         AppSpace.screen,
         AppSpace.navClear,
       ),
       children: [
         _brandRow(),
-        const SizedBox(height: 22),
+        const SizedBox(height: AppSpace.section),
         Text('Bình tĩnh.\nLàm đúng.', style: AppText.display),
-        const SizedBox(height: 20),
+        const SizedBox(height: AppSpace.section),
         _call115Panel(),
         const SizedBox(height: AppSpace.gap),
         _rescuePanel(),
         const SizedBox(height: AppSpace.gap),
-        _lookupPanel(repo.all.length),
+        _lookupPanel(repo.loaded, _loadFailed, repo.all.length),
         const SizedBox(height: AppSpace.gap),
         _exposurePanel(),
         const SizedBox(height: AppSpace.gap),
         _utilityPanel(),
-        const SizedBox(height: 20),
+        const SizedBox(height: AppSpace.section),
+        const SizedBox(height: AppSpace.section),
         const WikiUpdateChip(),
-        const SizedBox(height: 8),
+        const SizedBox(height: AppSpace.gap),
         const Text(
           'Sơ cứu ban đầu — không thay thế bác sĩ. Không tự gây nôn.',
           style: AppText.small,
@@ -150,10 +163,10 @@ class _HomeScreenState extends State<HomeScreen> {
                 const SizedBox(height: 4),
                 Text(
                   'GỌI 115 NGAY',
-                  maxLines: 1,
-                  overflow: TextOverflow.ellipsis,
+                  maxLines: 2,
+                  softWrap: true,
                   style: const TextStyle(
-                    fontSize: 30,
+                    fontSize: 28,
                     fontWeight: FontWeight.w800,
                     color: AppColors.textOnRed,
                     letterSpacing: -0.5,
@@ -179,14 +192,14 @@ class _HomeScreenState extends State<HomeScreen> {
     );
   }
 
-  /// Khối Cứu hộ khẩn cấp — ĐỎ NHẠT (dangerBg nền + dangerInk chữ), đặc.
-  /// Cùng họ đỏ với 115 nhưng khác độ, không đụng nhau.
+  /// Khối Cứu hộ khẩn cấp — thẻ trắng viền 1px, chỉ icon đỏ. Không tô đậm
+  /// để khối 115 vẫn là nút chính duy nhất của vùng này.
   Widget _rescuePanel() {
     return PressableGlass(
       radius: AppRadius.card,
       liquid: false,
-      tint: AppColors.dangerBg,
-      border: const BorderSide(color: AppColors.dangerBorder, width: 1),
+      tint: AppColors.surface,
+      border: const BorderSide(color: AppColors.border, width: 1),
       onTap: () => _go(const RescuePackScreen()),
       padding: const EdgeInsets.fromLTRB(18, 15, 14, 15),
       child: ConstrainedBox(
@@ -197,14 +210,14 @@ class _HomeScreenState extends State<HomeScreen> {
               width: 50,
               height: 50,
               decoration: BoxDecoration(
-                color: Colors.white,
+                color: AppColors.surfaceAlt,
                 borderRadius: BorderRadius.circular(AppRadius.button),
-                border: Border.all(color: AppColors.dangerBorder, width: 1),
+                border: Border.all(color: AppColors.border, width: 1),
               ),
-              child: Icon(
+              child: const Icon(
                 Icons.health_and_safety_outlined,
                 size: 26,
-                color: AppColors.dangerInk,
+                color: AppColors.danger,
               ),
             ),
             const SizedBox(width: 14),
@@ -214,18 +227,12 @@ class _HomeScreenState extends State<HomeScreen> {
                 children: [
                   Text(
                     'Cứu hộ khẩn cấp',
-                    style: AppText.heading.copyWith(
-                      fontSize: 17,
-                      color: AppColors.dangerInk,
-                    ),
+                    style: AppText.heading.copyWith(fontSize: 17),
                   ),
                   const SizedBox(height: 2),
                   Text(
                     'Gửi vị trí cho người thân · đọc to hướng dẫn',
-                    style: AppText.small.copyWith(
-                      fontSize: 13.5,
-                      color: AppColors.dangerInk,
-                    ),
+                    style: AppText.small.copyWith(fontSize: 13.5),
                   ),
                 ],
               ),
@@ -233,7 +240,7 @@ class _HomeScreenState extends State<HomeScreen> {
             const Icon(
               Icons.chevron_right,
               size: 22,
-              color: AppColors.dangerInk,
+              color: AppColors.ink2,
             ),
           ],
         ),
@@ -243,7 +250,7 @@ class _HomeScreenState extends State<HomeScreen> {
 
   /// Khối GỘP "Tra cứu & Kiến thức" — một thẻ đặc chứa 3 khu vực:
   /// thanh tìm (mở Thư viện), thư viện chất độc, kiến thức nền.
-  Widget _lookupPanel(int count) {
+  Widget _lookupPanel(bool loaded, bool failed, int count) {
     return GlassSurface(
       radius: AppRadius.card,
       liquid: false,
@@ -280,8 +287,8 @@ class _HomeScreenState extends State<HomeScreen> {
                   Expanded(
                     child: Text(
                       'Tìm chất, sản phẩm hoặc triệu chứng',
-                      maxLines: 1,
-                      overflow: TextOverflow.ellipsis,
+                      maxLines: 2,
+                      softWrap: true,
                       style: const TextStyle(
                         fontSize: 14.5,
                         color: AppColors.ink,
@@ -293,17 +300,43 @@ class _HomeScreenState extends State<HomeScreen> {
             ),
           ),
           const SizedBox(height: 4),
-          _lookupRow(
-            Icons.menu_book_outlined,
-            'Tìm hiểu chất độc · $count chất có nguồn',
-            () => _go(const LibraryScreen()),
-          ),
+          if (failed)
+            _lookupRow(
+              Icons.refresh,
+              'Không tải được dữ liệu wiki · thử lại',
+              _loadWiki,
+            )
+          else if (loaded)
+            _lookupRow(
+              Icons.menu_book_outlined,
+              'Tìm hiểu chất độc · $count chất có nguồn',
+              () => _go(const LibraryScreen()),
+            )
+          else
+            _lookupLoadingRow(),
           Divider(height: 1, thickness: 1, color: AppColors.divider),
           _lookupRow(
             Icons.school_outlined,
             'Kiến thức nền — xử trí chung, khử nhiễm, thuốc giải',
             () => _go(const KnowledgeScreen()),
           ),
+        ],
+      ),
+    );
+  }
+
+  Widget _lookupLoadingRow() {
+    return const Padding(
+      padding: EdgeInsets.symmetric(horizontal: 6, vertical: 16),
+      child: Row(
+        children: [
+          SizedBox(
+            width: 18,
+            height: 18,
+            child: CircularProgressIndicator(strokeWidth: 2),
+          ),
+          SizedBox(width: 12),
+          Expanded(child: Text('Đang tải dữ liệu wiki…', style: AppText.small)),
         ],
       ),
     );
@@ -330,8 +363,8 @@ class _HomeScreenState extends State<HomeScreen> {
                     alignment: Alignment.centerLeft,
                     child: Text(
                       label,
-                      maxLines: 2,
-                      overflow: TextOverflow.ellipsis,
+                      maxLines: 3,
+                      softWrap: true,
                       style: const TextStyle(
                         fontSize: 14,
                         fontWeight: FontWeight.w600,
@@ -393,7 +426,7 @@ class _HomeScreenState extends State<HomeScreen> {
                 ),
                 SizedBox(height: 4),
                 Text(
-                  'KHAI TRIỆU CHỨNG · app gợi ý hướng xử trí',
+                  'Khai triệu chứng · app gợi ý hướng xử trí',
                   style: TextStyle(
                     fontSize: 12.5,
                     color: AppColors.ink2,
@@ -558,10 +591,12 @@ class _HomeScreenState extends State<HomeScreen> {
                     ),
                     const SizedBox(height: 8),
                     Text(
-                      '${repo.all.length} chất · dữ liệu offline',
+                      repo.loaded
+                          ? '${repo.all.length} chất · dữ liệu offline'
+                          : 'Đang tải dữ liệu wiki…',
                       style: AppText.bodyMuted,
                     ),
-                    const SizedBox(height: 24),
+                    const SizedBox(height: AppSpace.section),
                     PressableGlass(
                       tint: AppColors.danger,
                       liquid: false,
@@ -583,8 +618,8 @@ class _HomeScreenState extends State<HomeScreen> {
                           Expanded(
                             child: Text(
                               'GỌI 115 NGAY',
-                              maxLines: 1,
-                              overflow: TextOverflow.ellipsis,
+                              maxLines: 2,
+                              softWrap: true,
                               style: TextStyle(
                                 fontSize: 18,
                                 fontWeight: FontWeight.w800,
@@ -595,7 +630,7 @@ class _HomeScreenState extends State<HomeScreen> {
                         ],
                       ),
                     ),
-                    const SizedBox(height: 18),
+                    const SizedBox(height: AppSpace.section),
                     _railItem(
                       Icons.favorite_border,
                       'Khai triệu chứng',
@@ -638,29 +673,34 @@ class _HomeScreenState extends State<HomeScreen> {
             const SizedBox(width: 22),
             Expanded(
               child: ListView(
-                padding: const EdgeInsets.fromLTRB(12, 12, 12, 24),
+                padding: const EdgeInsets.fromLTRB(
+                  AppSpace.gap,
+                  AppSpace.gap,
+                  AppSpace.gap,
+                  AppSpace.section,
+                ),
                 children: [
                   const Text(
                     'Bình tĩnh. Làm đúng.',
                     style: AppText.displayWide,
                   ),
-                  const SizedBox(height: 12),
+                  const SizedBox(height: AppSpace.gap),
                   Text(
                     'Hướng dẫn an toàn khi tiếp xúc chất độc. Chọn việc cần làm ngay.',
                     style: AppText.bodyMutedWide,
                   ),
-                  const SizedBox(height: 26),
+                  const SizedBox(height: AppSpace.section),
                   ConstrainedBox(
                     constraints: const BoxConstraints(maxWidth: 620),
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.stretch,
                       children: [
                         _call115Panel(),
-                        const SizedBox(height: 14),
+                        const SizedBox(height: AppSpace.gap),
                         _rescuePanel(),
-                        const SizedBox(height: 14),
-                        _lookupPanel(repo.all.length),
-                        const SizedBox(height: 14),
+                        const SizedBox(height: AppSpace.gap),
+                        _lookupPanel(repo.loaded, _loadFailed, repo.all.length),
+                        const SizedBox(height: AppSpace.gap),
                         _exposurePanel(),
                       ],
                     ),
@@ -689,8 +729,8 @@ class _HomeScreenState extends State<HomeScreen> {
               Expanded(
                 child: Text(
                   label,
-                  maxLines: 1,
-                  overflow: TextOverflow.ellipsis,
+                  maxLines: 2,
+                  softWrap: true,
                   style: const TextStyle(
                     fontSize: 15.5,
                     fontWeight: FontWeight.w600,

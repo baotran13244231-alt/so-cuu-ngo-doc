@@ -40,6 +40,8 @@ class _EmergencyScreenState extends State<EmergencyScreen> {
   final List<String> _draftImages =
       []; // đường dẫn tạm, lưu thật khi bấm Lưu ca
   final _picker = ImagePicker();
+  bool _calling = false; // đang mở ứng dụng gọi điện
+  bool _saving = false; // đang lưu ca
 
   @override
   void dispose() {
@@ -48,6 +50,8 @@ class _EmergencyScreenState extends State<EmergencyScreen> {
   }
 
   Future<void> _call115() async {
+    if (_calling) return;
+    setState(() => _calling = true);
     var ok = false;
     try {
       ok = await launchUrl(
@@ -57,6 +61,7 @@ class _EmergencyScreenState extends State<EmergencyScreen> {
     } catch (_) {
       ok = false;
     }
+    if (mounted) setState(() => _calling = false);
     if (!ok && mounted) {
       ScaffoldMessenger.of(context).showSnackBar(
         const SnackBar(
@@ -104,7 +109,8 @@ class _EmergencyScreenState extends State<EmergencyScreen> {
 
   Future<void> _saveCase() async {
     final t = _toxin;
-    if (t == null) return;
+    if (t == null || _saving) return;
+    setState(() => _saving = true);
     final timeText = _exposureTime == null ? 'chưa rõ' : _fmt(_exposureTime!);
     final id = DateTime.now().microsecondsSinceEpoch.toString();
     final saved = <String>[];
@@ -129,14 +135,19 @@ class _EmergencyScreenState extends State<EmergencyScreen> {
         ),
       );
       if (!mounted) return;
+      setState(() => _saving = false);
       ScaffoldMessenger.of(
         context,
       ).showSnackBar(const SnackBar(content: Text('Đã lưu ca vào lịch sử.')));
     } catch (_) {
       if (!mounted) return;
-      ScaffoldMessenger.of(
-        context,
-      ).showSnackBar(const SnackBar(content: Text('Không lưu được ca này.')));
+      setState(() => _saving = false);
+      ScaffoldMessenger.of(context).showSnackBar(
+        SnackBar(
+          content: const Text('Không lưu được ca này.'),
+          action: SnackBarAction(label: 'Thử lại', onPressed: _saveCase),
+        ),
+      );
     }
   }
 
@@ -207,18 +218,44 @@ class _EmergencyScreenState extends State<EmergencyScreen> {
                       )
                     : list.isEmpty
                     ? Center(
-                        child: GlassSurface(
-                          liquid: false,
-                          radius: AppRadius.card,
-                          tint: AppColors.surface,
-                          padding: const EdgeInsets.symmetric(
-                            horizontal: 20,
-                            vertical: 16,
-                          ),
-                          child: const Text(
-                            'Không tìm thấy chất độc này. Bạn vẫn gọi 115 được ở trang chính.',
-                            textAlign: TextAlign.center,
-                            style: AppText.bodyMuted,
+                        child: Padding(
+                          padding: const EdgeInsets.symmetric(horizontal: 20),
+                          child: Column(
+                            mainAxisSize: MainAxisSize.min,
+                            children: [
+                              GlassSurface(
+                                liquid: false,
+                                radius: AppRadius.card,
+                                tint: AppColors.surface,
+                                padding: const EdgeInsets.symmetric(
+                                  horizontal: 20,
+                                  vertical: 16,
+                                ),
+                                child: const Text(
+                                  'Không tìm thấy chất độc này. Bạn vẫn gọi 115 được ở nút bên dưới.',
+                                  textAlign: TextAlign.center,
+                                  style: AppText.bodyMuted,
+                                ),
+                              ),
+                              const SizedBox(height: AppSpace.gap),
+                              if (_q.text.trim().isNotEmpty)
+                                SizedBox(
+                                  height: 52,
+                                  child: OutlinedButton.icon(
+                                    onPressed: () {
+                                      _q.clear();
+                                      setState(() {});
+                                    },
+                                    icon: const Icon(
+                                      Icons.search_off,
+                                      size: 18,
+                                    ),
+                                    label: const Text(
+                                      'Xoá từ khoá, xem tất cả',
+                                    ),
+                                  ),
+                                ),
+                            ],
                           ),
                         ),
                       )
@@ -245,6 +282,7 @@ class _EmergencyScreenState extends State<EmergencyScreen> {
                   label: 'GỌI 115 NGAY',
                   color: AppColors.danger,
                   icon: Icons.emergency,
+                  busy: _calling,
                   onTap: _call115,
                 ),
               ),
@@ -260,7 +298,7 @@ class _EmergencyScreenState extends State<EmergencyScreen> {
       onTap: () => setState(() => _toxin = x),
       padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 10),
       child: ConstrainedBox(
-        constraints: const BoxConstraints(minHeight: 44),
+        constraints: const BoxConstraints(minHeight: 56),
         child: Row(
           children: [
             Container(
@@ -336,6 +374,7 @@ class _EmergencyScreenState extends State<EmergencyScreen> {
                 label: 'GỌI 115 NGAY',
                 color: AppColors.danger,
                 icon: Icons.emergency,
+                busy: _calling,
                 onTap: _call115,
               ),
               SizedBox(height: AppSpace.gap),
@@ -402,11 +441,19 @@ class _EmergencyScreenState extends State<EmergencyScreen> {
                 height: 56,
                 width: double.infinity,
                 child: OutlinedButton.icon(
-                  onPressed: _saveCase,
-                  icon: const Icon(Icons.save_outlined, size: 20),
-                  label: const Text(
-                    'Lưu ca này vào lịch sử',
-                    style: TextStyle(
+                  onPressed: _saving ? null : _saveCase,
+                  icon: _saving
+                      ? const SizedBox(
+                          width: 20,
+                          height: 20,
+                          child: CircularProgressIndicator(strokeWidth: 2.4),
+                        )
+                      : const Icon(Icons.save_outlined, size: 20),
+                  label: Text(
+                    _saving ? 'Đang lưu ca...' : 'Lưu ca này vào lịch sử',
+                    textAlign: TextAlign.center,
+                    maxLines: 2,
+                    style: const TextStyle(
                       fontSize: 14.5,
                       fontWeight: FontWeight.w600,
                     ),
@@ -495,18 +542,24 @@ class _EmergencyScreenState extends State<EmergencyScreen> {
                     Positioned(
                       top: 0,
                       right: 0,
-                      child: GestureDetector(
+                      child: InkResponse(
                         onTap: () => setState(() => _draftImages.removeAt(i)),
+                        radius: 24,
                         child: Container(
-                          padding: const EdgeInsets.all(2),
-                          decoration: const BoxDecoration(
-                            color: AppColors.ink2,
-                            shape: BoxShape.circle,
-                          ),
-                          child: const Icon(
-                            Icons.close,
-                            size: 13,
-                            color: Colors.white,
+                          width: 48,
+                          height: 48,
+                          alignment: Alignment.topRight,
+                          child: Container(
+                            padding: const EdgeInsets.all(4),
+                            decoration: const BoxDecoration(
+                              color: AppColors.ink2,
+                              shape: BoxShape.circle,
+                            ),
+                            child: const Icon(
+                              Icons.close,
+                              size: 13,
+                              color: Colors.white,
+                            ),
                           ),
                         ),
                       ),
@@ -567,8 +620,7 @@ class _EmergencyScreenState extends State<EmergencyScreen> {
                       ? 'Chưa ghi giờ'
                       : 'Tiếp xúc: ${_fmt(_exposureTime!)}',
                   style: AppText.body,
-                  maxLines: 1,
-                  overflow: TextOverflow.ellipsis,
+                  maxLines: 2,
                 ),
               ],
             ),
@@ -576,7 +628,7 @@ class _EmergencyScreenState extends State<EmergencyScreen> {
           OutlinedButton(
             onPressed: _pickTime,
             style: OutlinedButton.styleFrom(
-              minimumSize: const Size(0, 44),
+              minimumSize: const Size(0, 48),
               padding: const EdgeInsets.symmetric(horizontal: 14),
               textStyle: const TextStyle(
                 fontSize: 15,
@@ -682,44 +734,66 @@ class _EmergencyAction extends StatelessWidget {
   final IconData icon;
   final VoidCallback onTap;
 
+  /// true = đang mở ứng dụng gọi điện: hiện vòng xoay, chặn bấm lặp.
+  final bool busy;
+
   const _EmergencyAction({
     required this.label,
     required this.color,
     required this.icon,
     required this.onTap,
+    this.busy = false,
   });
 
   @override
   Widget build(BuildContext context) {
-    return SizedBox(
-      width: double.infinity,
-      child: GlassSurface(
-        radius: AppRadius.button,
-        tint: color,
-        liquid: false,
-        onTap: onTap,
-        padding: const EdgeInsets.symmetric(horizontal: 16),
-        child: SizedBox(
-          height: 56,
-          child: Row(
-            mainAxisAlignment: MainAxisAlignment.center,
-            children: [
-              Icon(icon, size: 20, color: Colors.white),
-              const SizedBox(width: 8),
-              Flexible(
-                child: Text(
-                  label,
-                  maxLines: 1,
-                  overflow: TextOverflow.ellipsis,
-                  textAlign: TextAlign.center,
-                  style: const TextStyle(
-                    fontSize: 16,
-                    fontWeight: FontWeight.w700,
-                    color: Colors.white,
+    return Semantics(
+      button: true,
+      label: label,
+      child: SizedBox(
+        width: double.infinity,
+        child: GlassSurface(
+          radius: AppRadius.button,
+          tint: color,
+          liquid: false,
+          border: BorderSide.none,
+          onTap: busy ? null : onTap,
+          padding: const EdgeInsets.symmetric(horizontal: 16),
+          child: ConstrainedBox(
+            constraints: const BoxConstraints(minHeight: 56),
+            child: Padding(
+              padding: const EdgeInsets.symmetric(vertical: 8),
+              child: Row(
+                mainAxisAlignment: MainAxisAlignment.center,
+                children: [
+                  if (busy)
+                    const SizedBox(
+                      width: 20,
+                      height: 20,
+                      child: CircularProgressIndicator(
+                        strokeWidth: 2.4,
+                        color: Colors.white,
+                      ),
+                    )
+                  else
+                    Icon(icon, size: 20, color: Colors.white),
+                  const SizedBox(width: 8),
+                  Flexible(
+                    child: Text(
+                      busy ? 'Đang mở ứng dụng gọi...' : label,
+                      maxLines: 2,
+                      textAlign: TextAlign.center,
+                      style: const TextStyle(
+                        fontSize: 16,
+                        fontWeight: FontWeight.w700,
+                        color: Colors.white,
+                        height: 1.25,
+                      ),
+                    ),
                   ),
-                ),
+                ],
               ),
-            ],
+            ),
           ),
         ),
       ),

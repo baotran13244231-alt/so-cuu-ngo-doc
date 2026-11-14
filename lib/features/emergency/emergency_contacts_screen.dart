@@ -24,6 +24,7 @@ class _EmergencyContactsScreenState extends State<EmergencyContactsScreen> {
   List<EmergencyContact> _official = const [];
   List<EmergencyContact> _personal = const [];
   bool _loading = true;
+  String? _callingId; // id danh bạ đang mở ứng dụng gọi điện
 
   @override
   void initState() {
@@ -32,6 +33,7 @@ class _EmergencyContactsScreenState extends State<EmergencyContactsScreen> {
   }
 
   Future<void> _load() async {
+    setState(() => _loading = true);
     final official = await loadEmergencyContacts();
     final personal = await _readPersonal();
     if (!mounted) return;
@@ -70,7 +72,9 @@ class _EmergencyContactsScreenState extends State<EmergencyContactsScreen> {
     }
   }
 
-  Future<void> _call(String phone) async {
+  Future<void> _call(String phone, String id) async {
+    if (_callingId != null) return;
+    setState(() => _callingId = id);
     final uri = Uri.parse('tel:${dialablePhone(phone)}');
     try {
       final ok = await launchUrl(uri, mode: LaunchMode.externalApplication);
@@ -78,6 +82,7 @@ class _EmergencyContactsScreenState extends State<EmergencyContactsScreen> {
     } catch (_) {
       if (mounted) _snack('Không mở được ứng dụng gọi điện.');
     }
+    if (mounted) setState(() => _callingId = null);
   }
 
   void _snack(String msg) {
@@ -176,6 +181,29 @@ class _EmergencyContactsScreenState extends State<EmergencyContactsScreen> {
                     'Cấp cứu & chống độc',
                     padding: EdgeInsets.fromLTRB(0, 18, 0, 8),
                   ),
+                  if (_official.isEmpty)
+                    ContentCard(
+                      padding: const EdgeInsets.all(14),
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.stretch,
+                        children: [
+                          const Text(
+                            'Không tải được danh bạ có sẵn. Bấm thử lại, '
+                            'hoặc gọi thẳng số 115.',
+                            style: AppText.bodyMuted,
+                          ),
+                          const SizedBox(height: 12),
+                          SizedBox(
+                            height: 52,
+                            child: OutlinedButton.icon(
+                              onPressed: _load,
+                              icon: const Icon(Icons.refresh, size: 18),
+                              label: const Text('Thử lại'),
+                            ),
+                          ),
+                        ],
+                      ),
+                    ),
                   for (final c in _official) _contactCard(c),
                   const SectionLabel(
                     'Người thân',
@@ -187,17 +215,24 @@ class _EmergencyContactsScreenState extends State<EmergencyContactsScreen> {
                       child: ContentCard(
                         padding: const EdgeInsets.all(14),
                         child: Text(
-                          'Chưa có ai. Thêm số người thân để gọi nhanh khi cần.',
+                          'Chưa có ai. Bấm "Thêm người thân" bên dưới để gọi nhanh khi cần.',
                           style: AppText.small,
                         ),
                       ),
                     ),
                   for (final c in _personal)
                     _contactCard(c, onDelete: () => _removePersonal(c)),
-                  OutlinedButton.icon(
-                    onPressed: _addPersonal,
-                    icon: const Icon(Icons.person_add_alt, size: 18),
-                    label: const Text('Thêm người thân'),
+                  SizedBox(
+                    height: 52,
+                    child: OutlinedButton.icon(
+                      onPressed: _addPersonal,
+                      icon: const Icon(Icons.person_add_alt, size: 18),
+                      label: const Text(
+                        'Thêm người thân',
+                        maxLines: 2,
+                        textAlign: TextAlign.center,
+                      ),
+                    ),
                   ),
                   const SizedBox(height: 18),
                   Container(
@@ -220,6 +255,7 @@ class _EmergencyContactsScreenState extends State<EmergencyContactsScreen> {
 
   Widget _contactCard(EmergencyContact c, {VoidCallback? onDelete}) {
     final isEmergency = c.kind == 'capcuu';
+    final calling = _callingId == c.id;
     return Padding(
       padding: const EdgeInsets.only(bottom: 10),
       child: Card(
@@ -250,21 +286,53 @@ class _EmergencyContactsScreenState extends State<EmergencyContactsScreen> {
               ),
               if (onDelete != null)
                 IconButton(
-                  onPressed: onDelete,
+                  onPressed: calling ? null : onDelete,
                   icon: const Icon(Icons.delete_outline, size: 20),
                   tooltip: 'Xoá',
+                  constraints: const BoxConstraints(
+                    minWidth: 48,
+                    minHeight: 48,
+                  ),
                 ),
-              FilledButton(
-                onPressed: () => _call(c.phone),
-                style: FilledButton.styleFrom(
-                  minimumSize: const Size(0, 44),
-                  backgroundColor: isEmergency
-                      ? AppColors.danger
-                      : AppColors.safe,
-                  padding: const EdgeInsets.symmetric(horizontal: 16),
+              // Chỉ số 115 là nút CHÍNH; số khác để viền.
+              if (isEmergency)
+                FilledButton(
+                  onPressed: _callingId == null
+                      ? () => _call(c.phone, c.id)
+                      : null,
+                  style: FilledButton.styleFrom(
+                    minimumSize: const Size(0, 48),
+                    backgroundColor: AppColors.danger,
+                    padding: const EdgeInsets.symmetric(horizontal: 16),
+                  ),
+                  child: calling
+                      ? const SizedBox(
+                          width: 18,
+                          height: 18,
+                          child: CircularProgressIndicator(
+                            strokeWidth: 2.4,
+                            color: Colors.white,
+                          ),
+                        )
+                      : const Text('Gọi'),
+                )
+              else
+                OutlinedButton(
+                  onPressed: _callingId == null
+                      ? () => _call(c.phone, c.id)
+                      : null,
+                  style: OutlinedButton.styleFrom(
+                    minimumSize: const Size(0, 48),
+                    padding: const EdgeInsets.symmetric(horizontal: 16),
+                  ),
+                  child: calling
+                      ? const SizedBox(
+                          width: 18,
+                          height: 18,
+                          child: CircularProgressIndicator(strokeWidth: 2.4),
+                        )
+                      : const Text('Gọi'),
                 ),
-                child: const Text('Gọi'),
-              ),
             ],
           ),
         ),

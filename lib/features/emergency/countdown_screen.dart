@@ -176,7 +176,7 @@ class _CountdownScreenState extends State<CountdownScreen> {
                           Text(_label, style: _digits),
                           const SizedBox(height: 10),
                           Text(
-                            done ? 'XONG' : 'còn lại',
+                            done ? 'XONG' : (_running ? 'còn lại' : 'tạm dừng'),
                             style: TextStyle(
                               fontSize: 16,
                               fontWeight: FontWeight.w700,

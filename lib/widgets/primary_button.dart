@@ -1,10 +1,9 @@
 import 'package:flutter/material.dart';
 
 import '../theme.dart';
-import 'glass.dart';
 
-/// Nút hành động chính theo design system: cao 56, bo 14, chữ 15.5 semibold.
-/// Vẫn đủ lớn cho người đang hoảng (vùng chạm ≥ 44dp).
+/// Nút hành động CHÍNH của một khu vực: tô đặc [color], không bóng, không kính.
+/// Hành động phụ dùng [OutlinedButton]/[TextButton] — không dùng widget này.
 class PrimaryButton extends StatelessWidget {
   final String label;
   final VoidCallback onTap;
@@ -12,8 +11,7 @@ class PrimaryButton extends StatelessWidget {
   final IconData? icon;
   final double height;
 
-  /// true = kính mờ; false (mặc định) = nút ĐẶC, nét — dành cho hành động
-  /// chính/cấp cứu (115) để lúc khẩn cấp không lẫn với nút thường.
+  /// Giữ cho code cũ. Bề mặt luôn đặc (bộ luật A1).
   final bool liquid;
 
   const PrimaryButton({
@@ -28,39 +26,40 @@ class PrimaryButton extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    // Nút đặc: tint theo màu hành động + viền sáng; không kính mờ.
     return SizedBox(
       width: double.infinity,
-      child: GlassSurface(
-        radius: AppRadius.button,
-        tint: color,
-        liquid: liquid,
-        border: const BorderSide(color: Colors.white, width: 1.2),
-        onTap: onTap,
-        padding: const EdgeInsets.symmetric(horizontal: 16),
-        child: SizedBox(
-          height: height,
-          child: Row(
-            mainAxisAlignment: MainAxisAlignment.center,
-            children: [
-              Icon(icon ?? Icons.medical_services_outlined,
-                  size: 20, color: Colors.white),
-              const SizedBox(width: 8),
-              Flexible(
-                child: Text(
-                  label,
-                  maxLines: 1,
-                  overflow: TextOverflow.ellipsis,
-                  textAlign: TextAlign.center,
-                  style: const TextStyle(
-                    fontSize: 16,
-                    fontWeight: FontWeight.w700,
-                    color: Colors.white,
-                  ),
+      child: FilledButton(
+        onPressed: onTap,
+        style: FilledButton.styleFrom(
+          backgroundColor: color,
+          foregroundColor: Colors.white,
+          minimumSize: Size(0, height),
+          padding: const EdgeInsets.symmetric(horizontal: AppSpace.section),
+          shape: RoundedRectangleBorder(
+            borderRadius: BorderRadius.circular(AppRadius.button),
+          ),
+        ),
+        child: Row(
+          mainAxisAlignment: MainAxisAlignment.center,
+          children: [
+            Icon(icon ?? Icons.medical_services_outlined,
+                size: 20, color: Colors.white),
+            const SizedBox(width: AppSpace.gap / 2),
+            Flexible(
+              child: Text(
+                label,
+                maxLines: 2,
+                textAlign: TextAlign.center,
+                overflow: TextOverflow.ellipsis,
+                style: const TextStyle(
+                  fontFamily: 'BeVietnamPro',
+                  fontSize: 16,
+                  fontWeight: FontWeight.w700,
+                  color: Colors.white,
                 ),
               ),
-            ],
-          ),
+            ),
+          ],
         ),
       ),
     );

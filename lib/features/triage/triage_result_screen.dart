@@ -294,6 +294,16 @@ class _TriageResultScreenState extends State<TriageResultScreen> {
             'khó thở, co giật hoặc hôn mê.',
             style: AppText.body,
           ),
+          const SizedBox(height: AppSpace.gap),
+          SizedBox(
+            width: double.infinity,
+            height: 48,
+            child: OutlinedButton.icon(
+              onPressed: _call115,
+              icon: const Icon(Icons.call, size: 18),
+              label: const Text('Gọi 115'),
+            ),
+          ),
         ],
       ),
     );

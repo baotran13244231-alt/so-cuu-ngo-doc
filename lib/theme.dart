@@ -267,7 +267,7 @@ ThemeData buildAppTheme({
       margin: EdgeInsets.zero,
       shape: RoundedRectangleBorder(
         borderRadius: BorderRadius.circular(AppRadius.card),
-        side: BorderSide(color: AppColors.border),
+        side: BorderSide(color: AppColors.border, width: 1),
       ),
     ),
     navigationBarTheme: NavigationBarThemeData(

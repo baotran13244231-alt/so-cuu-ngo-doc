@@ -64,12 +64,14 @@ class _RootShellState extends State<RootShell> {
     return GlassSurface(
       radius: 0,
       tint: Colors.white,
+      liquid: false,
       border: const BorderSide(color: AppColors.border, width: 1),
       child: SafeArea(
         top: false,
         child: NavigationBar(
           selectedIndex: _index,
           onDestinationSelected: (i) => setState(() => _index = i),
+          labelBehavior: NavigationDestinationLabelBehavior.alwaysShow,
           destinations: [
             for (final t in _tabs)
               NavigationDestination(

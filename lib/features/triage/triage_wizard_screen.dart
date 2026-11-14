@@ -205,11 +205,41 @@ class _TriageWizardScreenState extends State<TriageWizardScreen> {
     );
   }
 
+  Widget _buildEmpty() {
+    return Padding(
+      padding: EdgeInsets.all(AppSpace.section),
+      child: Column(
+        mainAxisAlignment: MainAxisAlignment.center,
+        children: [
+          const Text(
+            'Chưa có câu hỏi nào. Dữ liệu triệu chứng chưa tải được.',
+            textAlign: TextAlign.center,
+          ),
+          const SizedBox(height: AppSpace.gap),
+          OutlinedButton(
+            onPressed: () {
+              setState(() => _loading = true);
+              _boot();
+            },
+            child: const Text('Thử lại'),
+          ),
+          const SizedBox(height: AppSpace.gap),
+          OutlinedButton(
+            onPressed: () => Navigator.of(context).maybePop(),
+            child: const Text('Quay lại'),
+          ),
+        ],
+      ),
+    );
+  }
+
   Widget _buildStep() {
+    if (_active.isEmpty) return _buildEmpty();
     final q = _current;
     final chosen = _choices[q.id];
     final step = _index + 1;
     final total = _active.length;
+    final label = _stage2 ? 'Dấu hiệu đặc thù' : '$total câu';
 
     return Padding(
       padding: EdgeInsets.fromLTRB(AppSpace.screen, 8, AppSpace.screen, 12),
@@ -218,14 +248,19 @@ class _TriageWizardScreenState extends State<TriageWizardScreen> {
         children: [
           Row(
             children: [
-              Text(
-                _stage2 ? 'Phân biệt $step/$total' : 'Bước $step/$total',
-                style: AppText.label.copyWith(letterSpacing: 0.4),
+              Expanded(
+                child: Text(
+                  _stage2 ? 'Phân biệt $step/$total' : 'Bước $step/$total',
+                  style: AppText.label.copyWith(letterSpacing: 0.4),
+                ),
               ),
-              const Spacer(),
-              Text(
-                _stage2 ? 'Dấu hiệu đặc thù' : '$total câu',
-                style: AppText.label.copyWith(letterSpacing: 0.4),
+              const SizedBox(width: AppSpace.gap),
+              Flexible(
+                child: Text(
+                  label,
+                  textAlign: TextAlign.end,
+                  style: AppText.label.copyWith(letterSpacing: 0.4),
+                ),
               ),
             ],
           ),
