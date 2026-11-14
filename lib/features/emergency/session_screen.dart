@@ -12,6 +12,7 @@ import '../../logic/guardian_sms.dart';
 import '../../logic/voice_guide.dart';
 import 'emergency_contacts_screen.dart';
 import '../../theme.dart';
+import '../../widgets/glass.dart';
 import 'countdown_screen.dart';
 
 /// Checklist "Đang sơ cứu": tick từng bước, bấm giờ cho bước cần thời gian,
@@ -24,7 +25,7 @@ import 'countdown_screen.dart';
 class FirstAidSessionScreen extends StatefulWidget {
   final Toxin toxin;
 
-  const FirstAidSessionScreen({super.key, required this.toxin});
+  FirstAidSessionScreen({super.key, required this.toxin});
 
   @override
   State<FirstAidSessionScreen> createState() => _FirstAidSessionScreenState();
@@ -57,7 +58,8 @@ class _FirstAidSessionScreenState extends State<FirstAidSessionScreen> {
     super.initState();
     _voice.init().then((_) {
       // Ngộ độc cấp: tự đọc bước đầu để người run tay/ngất vẫn nghe được.
-      if (mounted && _voice.autoOn) _voice.speak(buildVoiceScript(widget.toxin, step: 0));
+      if (mounted && _voice.autoOn)
+        _voice.speak(buildVoiceScript(widget.toxin, step: 0));
     });
   }
 
@@ -78,8 +80,8 @@ class _FirstAidSessionScreenState extends State<FirstAidSessionScreen> {
     _saved = true;
     try {
       await context.read<HistoryService>().add(
-            _session.toCase(DateTime.now().microsecondsSinceEpoch.toString()),
-          );
+        _session.toCase(DateTime.now().microsecondsSinceEpoch.toString()),
+      );
     } catch (_) {
       // Không lưu được thì thôi, không chặn người dùng thoát.
     }
@@ -129,8 +131,10 @@ class _FirstAidSessionScreenState extends State<FirstAidSessionScreen> {
     if (_session.steps.isEmpty) return;
     final i = _session.doneIndexes.isEmpty
         ? 0
-        : (_session.doneIndexes.reduce((a, b) => a > b ? a : b) + 1)
-            .clamp(0, _session.steps.length - 1);
+        : (_session.doneIndexes.reduce((a, b) => a > b ? a : b) + 1).clamp(
+            0,
+            _session.steps.length - 1,
+          );
     _voice.speak(buildVoiceScript(widget.toxin, step: i));
   }
 
@@ -153,14 +157,17 @@ class _FirstAidSessionScreenState extends State<FirstAidSessionScreen> {
         builder: (ctx) => AlertDialog(
           title: const Text('Chưa có số người thân'),
           content: const Text(
-              'Thêm số người thân trong Danh bạ khẩn cấp để gửi tin một chạm.'),
+            'Thêm số người thân trong Danh bạ khẩn cấp để gửi tin một chạm.',
+          ),
           actions: [
             TextButton(
-                onPressed: () => Navigator.pop(ctx, false),
-                child: const Text('Để sau')),
+              onPressed: () => Navigator.pop(ctx, false),
+              child: const Text('Để sau'),
+            ),
             FilledButton(
-                onPressed: () => Navigator.pop(ctx, true),
-                child: const Text('Mở danh bạ')),
+              onPressed: () => Navigator.pop(ctx, true),
+              child: const Text('Mở danh bạ'),
+            ),
           ],
         ),
       );
@@ -201,9 +208,8 @@ class _FirstAidSessionScreenState extends State<FirstAidSessionScreen> {
         }
       },
       child: Scaffold(
-        backgroundColor: Colors.transparent,
         appBar: AppBar(
-          backgroundColor: Colors.transparent,
+          backgroundColor: AppColors.surface,
           title: const Text('Đang sơ cứu'),
           automaticallyImplyLeading: false,
           leading: IconButton(
@@ -218,40 +224,50 @@ class _FirstAidSessionScreenState extends State<FirstAidSessionScreen> {
             },
           ),
         ),
-        body: ListView(
-          padding: const EdgeInsets.fromLTRB(
-              AppSpace.screen, 4, AppSpace.screen, 24),
-          children: [
-            // --- Đầu trang: tên chất + tiến độ ---------------------------
-            Text(widget.toxin.name, style: _blockTitle),
-            const SizedBox(height: 6),
-            Text(
-              'Đã làm ${_session.doneIndexes.length}/${steps.length} bước',
-              style: AppText.bodyMuted.copyWith(fontSize: 15),
+        body: GlassSurface(
+          radius: 0,
+          tint: Color(0xF2FFFFFF),
+          padding: EdgeInsets.zero,
+          border: BorderSide.none,
+          child: ListView(
+            padding: const EdgeInsets.fromLTRB(
+              AppSpace.screen,
+              4,
+              AppSpace.screen,
+              24,
             ),
-            const SizedBox(height: 10),
-            ClipRRect(
-              borderRadius: BorderRadius.circular(AppRadius.pill),
-              child: LinearProgressIndicator(
-                value: _session.progress,
-                minHeight: 10,
-                backgroundColor: AppColors.neutral,
-                color: AppColors.safe,
+            children: [
+              // --- Đầu trang: tên chất + tiến độ ---------------------------
+              Text(widget.toxin.name, style: _blockTitle),
+              const SizedBox(height: 6),
+              Text(
+                'Đã làm ${_session.doneIndexes.length}/${steps.length} bước',
+                style: AppText.bodyMuted.copyWith(fontSize: 15),
               ),
-            ),
-            const SizedBox(height: 8),
-            Text(
-              'Chạm vào một bước khi bạn đã làm xong bước đó.',
-              style: AppText.small.copyWith(fontSize: 13.5),
-            ),
-            const SizedBox(height: 18),
+              const SizedBox(height: 10),
+              ClipRRect(
+                borderRadius: BorderRadius.circular(AppRadius.pill),
+                child: LinearProgressIndicator(
+                  value: _session.progress,
+                  minHeight: 10,
+                  backgroundColor: AppColors.neutral,
+                  color: AppColors.safe,
+                ),
+              ),
+              const SizedBox(height: 8),
+              Text(
+                'Chạm vào một bước khi bạn đã làm xong bước đó.',
+                style: AppText.small.copyWith(fontSize: 13.5),
+              ),
+              const SizedBox(height: 18),
 
-            // --- Các bước sơ cứu -----------------------------------------
-            for (var i = 0; i < steps.length; i++) _stepBlock(steps[i], i),
+              // --- Các bước sơ cứu -----------------------------------------
+              for (var i = 0; i < steps.length; i++) _stepBlock(steps[i], i),
 
-            const SizedBox(height: 10),
-            _voiceBlock(),
-          ],
+              const SizedBox(height: 10),
+              _voiceBlock(),
+            ],
+          ),
         ),
         bottomNavigationBar: _actionBar(),
       ),
@@ -263,14 +279,18 @@ class _FirstAidSessionScreenState extends State<FirstAidSessionScreen> {
   Widget _actionBar() {
     return Container(
       decoration: const BoxDecoration(
-        color: Colors.transparent,
+        color: AppColors.canvas,
         border: Border(top: BorderSide(color: AppColors.sectionDivider)),
       ),
       child: SafeArea(
         top: false,
         child: Padding(
           padding: const EdgeInsets.fromLTRB(
-              AppSpace.screen, 10, AppSpace.screen, 12),
+            AppSpace.screen,
+            10,
+            AppSpace.screen,
+            12,
+          ),
           child: Column(
             mainAxisSize: MainAxisSize.min,
             children: [
@@ -284,14 +304,20 @@ class _FirstAidSessionScreenState extends State<FirstAidSessionScreen> {
                         style: OutlinedButton.styleFrom(
                           padding: const EdgeInsets.symmetric(horizontal: 10),
                           side: BorderSide(
-                              color: AppColors.teal.withValues(alpha: 0.5)),
+                            color: AppColors.teal.withValues(alpha: 0.5),
+                          ),
                           foregroundColor: AppColors.tealDark,
                           textStyle: const TextStyle(
-                              fontSize: 14.5, fontWeight: FontWeight.w700),
+                            fontSize: 14.5,
+                            fontWeight: FontWeight.w700,
+                          ),
                         ),
                         icon: const Icon(Icons.volume_up_outlined, size: 18),
-                        label: const Text('Đọc bước',
-                            maxLines: 1, overflow: TextOverflow.ellipsis),
+                        label: const Text(
+                          'Đọc bước',
+                          maxLines: 1,
+                          overflow: TextOverflow.ellipsis,
+                        ),
                       ),
                     ),
                   ),
@@ -304,11 +330,16 @@ class _FirstAidSessionScreenState extends State<FirstAidSessionScreen> {
                         style: OutlinedButton.styleFrom(
                           padding: const EdgeInsets.symmetric(horizontal: 10),
                           textStyle: const TextStyle(
-                              fontSize: 14.5, fontWeight: FontWeight.w700),
+                            fontSize: 14.5,
+                            fontWeight: FontWeight.w700,
+                          ),
                         ),
                         icon: const Icon(Icons.sms_outlined, size: 18),
-                        label: const Text('SMS người thân',
-                            maxLines: 1, overflow: TextOverflow.ellipsis),
+                        label: const Text(
+                          'SMS người thân',
+                          maxLines: 1,
+                          overflow: TextOverflow.ellipsis,
+                        ),
                       ),
                     ),
                   ),
@@ -356,16 +387,20 @@ class _FirstAidSessionScreenState extends State<FirstAidSessionScreen> {
             children: [
               Row(
                 children: [
-                  Icon(speaking ? Icons.graphic_eq : Icons.volume_up_outlined,
-                      size: 20, color: AppColors.tealDark),
+                  Icon(
+                    speaking ? Icons.graphic_eq : Icons.volume_up_outlined,
+                    size: 20,
+                    color: AppColors.tealDark,
+                  ),
                   const SizedBox(width: 10),
                   Expanded(
                     child: Text(
                       speaking ? 'Đang đọc to hướng dẫn' : 'Đọc to hướng dẫn',
                       style: const TextStyle(
-                          fontSize: 17,
-                          fontWeight: FontWeight.w700,
-                          color: AppColors.ink),
+                        fontSize: 17,
+                        fontWeight: FontWeight.w700,
+                        color: AppColors.ink,
+                      ),
                     ),
                   ),
                   Switch(
@@ -401,10 +436,11 @@ class _FirstAidSessionScreenState extends State<FirstAidSessionScreen> {
                       onPressed: () =>
                           _voice.setRate(_voice.rate < 0.4 ? 0.45 : 0.3),
                       icon: Icon(
-                          _voice.rate < 0.4
-                              ? Icons.speed
-                              : Icons.slow_motion_video,
-                          size: 18),
+                        _voice.rate < 0.4
+                            ? Icons.speed
+                            : Icons.slow_motion_video,
+                        size: 18,
+                      ),
                       label: Text(_voice.rate < 0.4 ? 'Chậm' : 'Thường'),
                     ),
                   ),
@@ -440,9 +476,7 @@ class _FirstAidSessionScreenState extends State<FirstAidSessionScreen> {
                 final step = _session.steps[index];
                 setState(() => _session.toggle(index));
                 if (_session.doneIndexes.contains(index)) {
-                  context.read<HistoryService>().addEvent(
-                        'Xong: ${step.text}',
-                      );
+                  context.read<HistoryService>().addEvent('Xong: ${step.text}');
                   _onStepChanged(index);
                 }
               },
@@ -452,11 +486,9 @@ class _FirstAidSessionScreenState extends State<FirstAidSessionScreen> {
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     Icon(
-                      done
-                          ? Icons.check_circle
-                          : Icons.radio_button_unchecked,
+                      done ? Icons.check_circle : Icons.radio_button_unchecked,
                       size: 26,
-                      color: done ? AppColors.safe : AppColors.chevron,
+                      color: done ? AppColors.safe : AppColors.ink2,
                     ),
                     const SizedBox(width: 12),
                     Expanded(
@@ -484,9 +516,12 @@ class _FirstAidSessionScreenState extends State<FirstAidSessionScreen> {
                     style: OutlinedButton.styleFrom(
                       foregroundColor: AppColors.tealDark,
                       side: BorderSide(
-                          color: AppColors.teal.withValues(alpha: 0.5)),
+                        color: AppColors.teal.withValues(alpha: 0.5),
+                      ),
                       textStyle: const TextStyle(
-                          fontSize: 15, fontWeight: FontWeight.w700),
+                        fontSize: 15,
+                        fontWeight: FontWeight.w700,
+                      ),
                     ),
                     icon: const Icon(Icons.timer_outlined, size: 20),
                     label: Text('Bấm giờ ${step.durationMin} phút'),

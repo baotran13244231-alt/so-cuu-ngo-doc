@@ -6,6 +6,7 @@ import 'package:uuid/uuid.dart';
 import '../../data/history_service.dart';
 import '../../data/models.dart';
 import '../../widgets/disclaimer_banner.dart';
+import '../../widgets/glass.dart';
 import '../../widgets/primary_button.dart';
 import '../library/library_detail_screen.dart';
 import '../../theme.dart';
@@ -131,7 +132,7 @@ class _TriageResultScreenState extends State<TriageResultScreen> {
             if (hasBanner) _emergencyBanner(),
             if (hasBanner)
               Padding(
-                padding: const EdgeInsets.fromLTRB(
+                padding: EdgeInsets.fromLTRB(
                     AppSpace.screen, 16, AppSpace.screen, 0),
                 child: PrimaryButton(
                   label: 'GỌI 115 NGAY',
@@ -169,7 +170,7 @@ class _TriageResultScreenState extends State<TriageResultScreen> {
                         i < r.hits.length ? r.hits[i] : 0,
                         r.scores.isEmpty ? 1 : r.scores.first,
                       ),
-                      const SizedBox(height: AppSpace.gap),
+                      SizedBox(height: AppSpace.gap),
                     ],
                   const SizedBox(height: 4),
                   _disclaimerCard(),
@@ -234,14 +235,9 @@ class _TriageResultScreenState extends State<TriageResultScreen> {
   }
 
   Widget _emptyCard() {
-    return Container(
-      width: double.infinity,
+    return GlassSurface(
+      radius: AppRadius.card,
       padding: const EdgeInsets.all(16),
-      decoration: BoxDecoration(
-        color: AppColors.surface,
-        borderRadius: BorderRadius.circular(AppRadius.card),
-        border: Border.all(color: AppColors.line),
-      ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
@@ -255,7 +251,7 @@ class _TriageResultScreenState extends State<TriageResultScreen> {
                   color: AppColors.neutral,
                   borderRadius: BorderRadius.circular(AppRadius.button),
                 ),
-                child: const Icon(Icons.search_off,
+                child: Icon(Icons.search_off,
                     size: 20, color: AppColors.ink2),
               ),
               const SizedBox(width: 12),
@@ -288,13 +284,9 @@ class _TriageResultScreenState extends State<TriageResultScreen> {
     final ratio = topScore <= 0 ? 0.0 : (score / topScore).clamp(0.0, 1.0);
     final tone = _severityColor(t.severity);
 
-    return Container(
+    return GlassSurface(
+      radius: AppRadius.card,
       padding: const EdgeInsets.all(14),
-      decoration: BoxDecoration(
-        color: AppColors.surface,
-        borderRadius: BorderRadius.circular(AppRadius.card),
-        border: Border.all(color: AppColors.line),
-      ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
@@ -410,12 +402,12 @@ class _TriageResultScreenState extends State<TriageResultScreen> {
           child: Row(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              const Icon(Icons.info_outline, size: 18, color: AppColors.warnInk),
+              Icon(Icons.info_outline, size: 18, color: AppColors.warnInk),
               const SizedBox(width: 8),
               Expanded(
                 child: Text(
                   kTriageDisclaimer,
-                  style: const TextStyle(
+                  style: TextStyle(
                     fontSize: 12.5,
                     height: 1.4,
                     color: AppColors.warnInk,

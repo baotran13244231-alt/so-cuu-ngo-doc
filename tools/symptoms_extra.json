@@ -1,0 +1,3391 @@
+{
+ "24-d": {
+  "earlySymptoms": [
+   "kích ứng da",
+   "nôn",
+   "đau bụng",
+   "tiêu chảy",
+   "mệt",
+   "buồn ngủ"
+  ],
+  "severeSymptoms": [
+   "rối loạn cơ",
+   "rối loạn tim mạch",
+   "tổn thương gan thận",
+   "suy hô hấp"
+  ],
+  "symptoms": []
+ },
+ "acid-vo-co": {
+  "earlySymptoms": [
+   "đau rát miệng và họng",
+   "đau rát ngực và bụng",
+   "khó nuốt",
+   "nôn"
+  ],
+  "severeSymptoms": [
+   "nôn ra máu",
+   "thủng đường tiêu hóa",
+   "sốc",
+   "suy hô hấp",
+   "phù phổi",
+   "bỏng và loét da",
+   "tổn thương giác mạc",
+   "giảm thị lực",
+   "hạ calci và rối loạn nhịp khi ngộ độc HF"
+  ],
+  "symptoms": []
+ },
+ "aconitin": {
+  "earlySymptoms": [
+   "tê ran ở miệng",
+   "tê lưỡi",
+   "tê đầu chi",
+   "dị cảm",
+   "chóng mặt",
+   "buồn nôn",
+   "nôn"
+  ],
+  "severeSymptoms": [
+   "hạ thân nhiệt",
+   "tụt huyết áp",
+   "rối loạn nhịp tim nguy hiểm",
+   "suy hô hấp",
+   "ngừng tuần hoàn"
+  ],
+  "symptoms": []
+ },
+ "acrolein": {
+  "earlySymptoms": [
+   "chảy nước mắt và bỏng rát mắt",
+   "ho",
+   "ngạt mũi",
+   "rát họng",
+   "thở chậm lại"
+  ],
+  "severeSymptoms": [
+   "co thắt phế quản",
+   "phù phổi",
+   "xuất huyết phổi",
+   "khó thở dữ dội",
+   "ngừng thở"
+  ],
+  "symptoms": []
+ },
+ "amiang-asbestos": {
+  "earlySymptoms": [
+   "khó thở khi gắng sức",
+   "ho khan",
+   "tức ngực — xuất hiện muộn 10 đến 20 năm sau phơi nhiễm"
+  ],
+  "severeSymptoms": [
+   "suy hô hấp tiến triển",
+   "tăng áp phổi và suy tim phải",
+   "ung thư phổi hoặc ung thư màng phổi (mesothelioma)"
+  ],
+  "symptoms": []
+ },
+ "aniline": {
+  "earlySymptoms": [
+   "nhức đầu",
+   "mệt mỏi",
+   "chóng mặt",
+   "tim đập nhanh",
+   "thở nhanh",
+   "xanh tím môi và móng"
+  ],
+  "severeSymptoms": [
+   "lú lẫn",
+   "buồn ngủ",
+   "nhịp tim chậm",
+   "suy hô hấp",
+   "rối loạn nhịp tim",
+   "co giật",
+   "hôn mê",
+   "ngừng tim"
+  ],
+  "symptoms": []
+ },
+ "antimon-sb": {
+  "earlySymptoms": [
+   "kích ứng mắt mũi họng",
+   "ho",
+   "đau đầu",
+   "buồn nôn",
+   "nôn",
+   "đau bụng",
+   "tiêu chảy"
+  ],
+  "severeSymptoms": [
+   "khó thở",
+   "viêm phổi",
+   "rối loạn nhịp tim",
+   "tụt huyết áp",
+   "tổn thương gan thận",
+   "rối loạn ý thức"
+  ],
+  "symptoms": []
+ },
+ "arsen": {
+  "earlySymptoms": [
+   "đau bụng",
+   "nôn",
+   "tiêu chảy nhiều",
+   "mất nước",
+   "mệt"
+  ],
+  "severeSymptoms": [
+   "tụt huyết áp",
+   "rối loạn nhịp",
+   "tổn thương gan",
+   "tổn thương thận",
+   "tổn thương thần kinh",
+   "thay đổi sắc tố da",
+   "dày sừng lòng bàn tay và bàn chân",
+   "thiếu máu"
+  ],
+  "symptoms": []
+ },
+ "atropin": {
+  "earlySymptoms": [
+   "khô miệng",
+   "khát",
+   "da nóng và khô",
+   "đỏ bừng",
+   "đồng tử giãn",
+   "nhìn mờ",
+   "tim nhanh"
+  ],
+  "severeSymptoms": [
+   "bí tiểu",
+   "giảm nhu động ruột",
+   "kích động",
+   "lú lẫn",
+   "mê sảng",
+   "ảo giác",
+   "co giật",
+   "hôn mê",
+   "rối loạn thân nhiệt"
+  ],
+  "symptoms": []
+ },
+ "axit-oxalic": {
+  "earlySymptoms": [
+   "sưng và bỏng miệng",
+   "chảy nhiều nước bọt",
+   "nôn",
+   "tiêu chảy",
+   "tê và co rút cơ do hạ canxi máu"
+  ],
+  "severeSymptoms": [
+   "co giật",
+   "kéo dài QT",
+   "rối loạn nhịp tim",
+   "suy thận cấp",
+   "ngừng tim"
+  ],
+  "symptoms": []
+ },
+ "axit-picric": {
+  "earlySymptoms": [
+   "bỏng rát da và mắt",
+   "ho",
+   "đau họng",
+   "buồn nôn",
+   "nôn",
+   "đau bụng",
+   "da và nước tiểu chuyển màu vàng"
+  ],
+  "severeSymptoms": [
+   "kích động",
+   "sốt cao",
+   "khó thở",
+   "vã mồ hôi",
+   "tụt huyết áp",
+   "sốc",
+   "co giật",
+   "hôn mê",
+   "ngừng tim"
+  ],
+  "symptoms": []
+ },
+ "barbiturat": {
+  "earlySymptoms": [
+   "buồn ngủ tăng dần",
+   "giảm phản xạ",
+   "thở chậm và nông",
+   "hạ thân nhiệt",
+   "đồng tử giãn nhưng còn phản xạ ánh sáng"
+  ],
+  "severeSymptoms": [
+   "mất phản xạ gân xương và giác mạc",
+   "giảm thông khí",
+   "hạ huyết áp",
+   "trụy tuần hoàn",
+   "hôn mê",
+   "suy thận cấp"
+  ],
+  "symptoms": []
+ },
+ "benzen": {
+  "earlySymptoms": [
+   "chóng mặt",
+   "đau đầu",
+   "buồn ngủ",
+   "buồn nôn"
+  ],
+  "severeSymptoms": [
+   "rối loạn nhịp tim",
+   "co giật",
+   "mất ý thức",
+   "ức chế thần kinh trung ương"
+  ],
+  "symptoms": []
+ },
+ "benzodiazepin": {
+  "earlySymptoms": [
+   "buồn ngủ",
+   "ngủ gà",
+   "giảm tỉnh táo",
+   "lú lẫn",
+   "nói khó",
+   "nói líu",
+   "đi loạng choạng",
+   "mất phối hợp vận động"
+  ],
+  "severeSymptoms": [
+   "hôn mê",
+   "suy giảm hô hấp",
+   "tụt huyết áp"
+  ],
+  "symptoms": []
+ },
+ "beryllium-berili": {
+  "earlySymptoms": [
+   "ho",
+   "khó thở",
+   "mệt mỏi",
+   "sụt cân",
+   "đau khớp",
+   "đổ mồ hôi đêm"
+  ],
+  "severeSymptoms": [
+   "suy hô hấp tiến triển",
+   "xơ phổi",
+   "tăng áp phổi",
+   "suy tim phải"
+  ],
+  "symptoms": []
+ },
+ "bo-cap-dot": {
+  "earlySymptoms": [
+   "đau buốt hoặc bỏng rát tại chỗ",
+   "tê ran",
+   "dị cảm",
+   "sưng nhẹ",
+   "vã mồ hôi hoặc bồn chồn"
+  ],
+  "severeSymptoms": [
+   "co giật cơ hoặc giật nhãn cầu",
+   "tăng tiết nước bọt",
+   "nôn",
+   "tim nhanh hoặc loạn nhịp",
+   "tăng hoặc tụt huyết áp",
+   "khó thở",
+   "phù phổi",
+   "rối loạn ý thức"
+  ],
+  "symptoms": []
+ },
+ "brodifacoum": {
+  "earlySymptoms": [
+   "không có triệu chứng vài ngày đầu",
+   "sau đó chảy máu lợi",
+   "chảy máu cam",
+   "tiểu ra máu",
+   "bầm tím",
+   "kinh nguyệt ra nhiều"
+  ],
+  "severeSymptoms": [
+   "xuất huyết tiêu hóa",
+   "xuất huyết não",
+   "tụt huyết áp",
+   "sốc",
+   "giảm thể tích máu tuần hoàn"
+  ],
+  "symptoms": []
+ },
+ "bui-min": {
+  "earlySymptoms": [
+   "ho",
+   "khó thở",
+   "khò khè",
+   "tức ngực"
+  ],
+  "severeSymptoms": [
+   "khó thở tăng dần",
+   "đau ngực",
+   "tím tái",
+   "lú lẫn",
+   "ngất"
+  ],
+  "symptoms": []
+ },
+ "ca-noc-tetrodotoxin": {
+  "earlySymptoms": [
+   "tê quanh môi",
+   "tê lưỡi",
+   "tê đầu chi",
+   "cảm giác kiến bò",
+   "buồn nôn",
+   "nôn",
+   "đau bụng",
+   "chóng mặt"
+  ],
+  "severeSymptoms": [
+   "yếu cơ",
+   "đi đứng khó",
+   "nói khó",
+   "nuốt khó",
+   "liệt cơ hô hấp",
+   "suy hô hấp",
+   "tụt huyết áp",
+   "rối loạn nhịp tim"
+  ],
+  "symptoms": []
+ },
+ "cadmium": {
+  "earlySymptoms": [
+   "ho",
+   "sốt",
+   "ớn lạnh",
+   "khó thở (khi hít khói cadmium)",
+   "buồn nôn",
+   "nôn",
+   "đau bụng"
+  ],
+  "severeSymptoms": [
+   "phù phổi cấp và suy hô hấp",
+   "xuất huyết tiêu hóa",
+   "suy thận",
+   "đau nhức xương và gãy xương (thể mạn tính)"
+  ],
+  "symptoms": []
+ },
+ "can-nuoc-chua-xac-dinh": {
+  "earlySymptoms": [
+   "buồn nôn",
+   "nôn",
+   "đau thượng vị",
+   "vã mồ hôi",
+   "đỏ bừng",
+   "chóng mặt — xuất hiện sau 15 phút"
+  ],
+  "severeSymptoms": [
+   "co giật toàn thân dữ dội kéo dài",
+   "giãn đồng tử",
+   "tím tái",
+   "tiêu cơ vân và suy thận cấp",
+   "suy hô hấp",
+   "rối loạn nhịp tim",
+   "ngừng thở"
+  ],
+  "symptoms": []
+ },
+ "carbamat": {
+  "earlySymptoms": [
+   "tăng tiết dịch",
+   "co đồng tử",
+   "co thắt phế quản",
+   "nôn",
+   "tiêu chảy",
+   "nhịp tim bất thường"
+  ],
+  "severeSymptoms": [
+   "giật bó cơ",
+   "yếu cơ",
+   "rối loạn tri giác",
+   "suy hô hấp"
+  ],
+  "symptoms": []
+ },
+ "chi": {
+  "earlySymptoms": [
+   "đau bụng",
+   "nôn",
+   "mệt",
+   "thiếu máu",
+   "giảm khả năng tập trung"
+  ],
+  "severeSymptoms": [
+   "đau bụng quặn",
+   "táo bón",
+   "thiếu máu",
+   "bệnh lý thần kinh ngoại biên",
+   "tổn thương thận",
+   "biểu hiện thần kinh nặng",
+   "ảnh hưởng phát triển thần kinh và học tập ở trẻ"
+  ],
+  "symptoms": []
+ },
+ "chloramphenicol": {
+  "earlySymptoms": [
+   "Buồn nôn",
+   "nôn",
+   "tiêu chảy",
+   "đau bụng",
+   "mệt mỏi",
+   "xanh xao",
+   "thiếu máu",
+   "giảm bạch cầu",
+   "giảm tiểu cầu",
+   "dễ bầm tím",
+   "chảy máu bất thường",
+   "sốt hoặc nhiễm trùng do giảm bạch cầu",
+   "ức chế tủy xương",
+   "thiếu máu bất sản",
+   "ở trẻ sơ sinh có thể xuất hiện bú kém",
+   "bỏ bú",
+   "chướng bụng",
+   "nôn",
+   "da xám hoặc tím tái",
+   "hạ thân nhiệt",
+   "thở không đều"
+  ],
+  "severeSymptoms": [
+   "tụt huyết áp và trụy tuần hoàn"
+  ],
+  "symptoms": []
+ },
+ "chuoi-ngoc-bi": {
+  "earlySymptoms": [
+   "đau bụng",
+   "buồn nôn",
+   "nôn",
+   "tiêu chảy",
+   "buồn ngủ bất thường"
+  ],
+  "severeSymptoms": [
+   "lú lẫn",
+   "bất tỉnh",
+   "co giật",
+   "nôn nhiều",
+   "tiêu chảy nặng"
+  ],
+  "symptoms": []
+ },
+ "clo-huu-co": {
+  "earlySymptoms": [
+   "buồn nôn",
+   "nôn",
+   "tiêu chảy",
+   "đau đầu",
+   "kích động",
+   "run"
+  ],
+  "severeSymptoms": [
+   "co giật",
+   "liệt thần kinh",
+   "suy hô hấp",
+   "trụy tuần hoàn",
+   "tổn thương gan thận",
+   "rối loạn huyết học"
+  ],
+  "symptoms": []
+ },
+ "cloramin": {
+  "earlySymptoms": [
+   "bỏng rát miệng",
+   "nôn",
+   "sặc",
+   "ho",
+   "chảy nước mắt"
+  ],
+  "severeSymptoms": [
+   "khó thở",
+   "mất tiếng",
+   "ho ra máu",
+   "đau bụng dữ dội",
+   "hôn mê"
+  ],
+  "symptoms": []
+ },
+ "co": {
+  "earlySymptoms": [
+   "đau đầu",
+   "chóng mặt",
+   "hoa mắt",
+   "buồn nôn",
+   "nôn",
+   "mệt",
+   "thở nhanh"
+  ],
+  "severeSymptoms": [
+   "lú lẫn",
+   "kích động",
+   "mất định hướng",
+   "ngất",
+   "co giật",
+   "hôn mê",
+   "nhịp tim nhanh hoặc loạn nhịp",
+   "tụt huyết áp",
+   "suy hô hấp",
+   "di chứng trí nhớ và vận động"
+  ],
+  "symptoms": []
+ },
+ "cocain-amphetamin": {
+  "earlySymptoms": [
+   "kích động",
+   "bồn chồn",
+   "mất ngủ",
+   "giãn đồng tử",
+   "vã mồ hôi",
+   "tim đập nhanh",
+   "tăng huyết áp"
+  ],
+  "severeSymptoms": [
+   "tăng thân nhiệt",
+   "đau ngực",
+   "loạn nhịp",
+   "co giật",
+   "hoang tưởng",
+   "rối loạn tâm thần",
+   "đột quỵ",
+   "tiêu cơ vân"
+  ],
+  "symptoms": []
+ },
+ "colchicine": {
+  "earlySymptoms": [
+   "buồn nôn",
+   "nôn",
+   "tiêu chảy",
+   "đau bụng — xuất hiện trong vòng 24 giờ",
+   "mất nước"
+  ],
+  "severeSymptoms": [
+   "suy đa tạng và sốc sau 24 đến 72 giờ",
+   "giảm toàn thể huyết cầu",
+   "suy hô hấp",
+   "ngừng tim"
+  ],
+  "symptoms": []
+ },
+ "corticosteroid": {
+  "earlySymptoms": [
+   "tăng thèm ăn",
+   "mất ngủ",
+   "bồn chồn",
+   "khó tiêu",
+   "tăng đường huyết",
+   "phù hoặc tăng huyết áp"
+  ],
+  "severeSymptoms": [
+   "nhiễm trùng nặng",
+   "xuất huyết tiêu hóa",
+   "rối loạn tâm thần",
+   "tăng đường huyết nặng",
+   "hạ kali máu",
+   "yếu cơ",
+   "suy thượng thận khi ngừng đột ngột sau điều trị kéo dài"
+  ],
+  "symptoms": []
+ },
+ "crom-hexavalent": {
+  "earlySymptoms": [
+   "kích ứng mũi họng",
+   "ho",
+   "khó thở",
+   "đau rát da",
+   "viêm loét da",
+   "đỏ mắt",
+   "đau mắt",
+   "buồn nôn hoặc đau bụng nếu nuốt phải"
+  ],
+  "severeSymptoms": [
+   "co thắt phế quản",
+   "phù phổi",
+   "bỏng hóa chất",
+   "loét vách ngăn mũi",
+   "tổn thương thận hoặc gan",
+   "sốc",
+   "rối loạn ý thức"
+  ],
+  "symptoms": []
+ },
+ "cyanid": {
+  "earlySymptoms": [
+   "đau đầu",
+   "chóng mặt",
+   "lo lắng",
+   "buồn nôn",
+   "nôn",
+   "thở nhanh"
+  ],
+  "severeSymptoms": [
+   "rối loạn tri giác",
+   "co giật",
+   "tụt huyết áp",
+   "loạn nhịp",
+   "suy hô hấp",
+   "hôn mê",
+   "ngừng tuần hoàn",
+   "toan lactic nặng"
+  ],
+  "symptoms": []
+ },
+ "dau-hoa": {
+  "earlySymptoms": [
+   "Buồn nôn",
+   "nôn",
+   "đau bụng",
+   "ho",
+   "sặc",
+   "nghẹn sau khi nuốt",
+   "đau rát họng",
+   "kích ứng mũi họng",
+   "đau đầu",
+   "chóng mặt",
+   "buồn ngủ",
+   "kích ứng da và mắt",
+   "ho kéo dài",
+   "thở nhanh",
+   "khó thở",
+   "khò khè",
+   "đau tức ngực",
+   "tím tái",
+   "giảm oxy máu",
+   "viêm phổi hóa học"
+  ],
+  "severeSymptoms": [
+   "phù phổi",
+   "suy hô hấp",
+   "rối loạn ý thức",
+   "co giật",
+   "hôn mê trong trường hợp nặng"
+  ],
+  "symptoms": []
+ },
+ "di-ung-dua": {
+  "earlySymptoms": [
+   "rát lưỡi",
+   "xót miệng",
+   "khó chịu tại môi sau ăn",
+   "ngứa miệng",
+   "nổi mề đay",
+   "ngứa da",
+   "đỏ da"
+  ],
+  "severeSymptoms": [
+   "sưng môi",
+   "sưng lưỡi",
+   "sưng họng",
+   "khàn tiếng",
+   "khó thở",
+   "khò khè",
+   "đau bụng",
+   "nôn",
+   "chóng mặt",
+   "tụt huyết áp",
+   "ngất"
+  ],
+  "symptoms": []
+ },
+ "di-ung-hat-dieu": {
+  "earlySymptoms": [
+   "Ngứa miệng",
+   "ngứa môi",
+   "nổi mề đay",
+   "phát ban",
+   "đau bụng",
+   "buồn nôn",
+   "nôn",
+   "tiêu chảy",
+   "chóng mặt",
+   "ngất"
+  ],
+  "severeSymptoms": [
+   "sưng môi",
+   "sưng mặt",
+   "khàn tiếng",
+   "cảm giác nghẹn họng",
+   "khó thở",
+   "khò khè",
+   "tụt huyết áp",
+   "phản vệ"
+  ],
+  "symptoms": []
+ },
+ "dioxin": {
+  "earlySymptoms": [],
+  "severeSymptoms": [
+   "đột biến",
+   "ung thư"
+  ],
+  "symptoms": []
+ },
+ "dnoc": {
+  "earlySymptoms": [
+   "vã mồ hôi",
+   "khát",
+   "mệt",
+   "tim yếu",
+   "tụt huyết áp"
+  ],
+  "severeSymptoms": [
+   "sốt cao",
+   "khó thở",
+   "loạn nhịp",
+   "rối loạn tri giác"
+  ],
+  "symptoms": []
+ },
+ "dong-cu": {
+  "earlySymptoms": [
+   "vị kim loại trong miệng",
+   "buồn nôn",
+   "nôn",
+   "đau bụng",
+   "tiêu chảy",
+   "đau đầu"
+  ],
+  "severeSymptoms": [
+   "nôn dịch xanh hoặc xanh lam",
+   "tan máu",
+   "vàng da",
+   "thiếu máu",
+   "tiểu sẫm màu",
+   "suy thận cấp",
+   "tổn thương gan",
+   "tụt huyết áp",
+   "rối loạn ý thức"
+  ],
+  "symptoms": []
+ },
+ "epinephrine": {
+  "earlySymptoms": [
+   "Hồi hộp",
+   "lo lắng",
+   "run tay chân",
+   "đau đầu",
+   "chóng mặt",
+   "vã mồ hôi",
+   "da tái nhợt",
+   "lạnh đầu chi",
+   "buồn nôn",
+   "tăng huyết áp",
+   "nhịp tim nhanh",
+   "đánh trống ngực",
+   "đau ngực",
+   "thiếu máu cơ tim",
+   "nhồi máu cơ tim",
+   "khó thở",
+   "nhiễm toan lactic"
+  ],
+  "severeSymptoms": [
+   "rối loạn nhịp tim",
+   "phù phổi",
+   "suy thận cấp",
+   "co giật hoặc xuất huyết não trong trường hợp rất nặng"
+  ],
+  "symptoms": []
+ },
+ "ethanol": {
+  "earlySymptoms": [
+   "nói nhiều",
+   "mất ức chế",
+   "giảm phối hợp vận động",
+   "đi loạng choạng",
+   "rung giật nhãn cầu",
+   "buồn nôn",
+   "nôn"
+  ],
+  "severeSymptoms": [
+   "ngủ gà",
+   "hôn mê",
+   "mất phản xạ bảo vệ đường thở",
+   "thở chậm",
+   "hạ thân nhiệt",
+   "hạ đường huyết",
+   "tụt huyết áp",
+   "suy hô hấp"
+  ],
+  "symptoms": []
+ },
+ "hat-cherry": {
+  "earlySymptoms": [
+   "buồn nôn",
+   "nôn",
+   "đau bụng",
+   "tiêu chảy",
+   "chóng mặt",
+   "vã mồ hôi",
+   "yếu người",
+   "lú lẫn"
+  ],
+  "severeSymptoms": [
+   "khó thở",
+   "co giật",
+   "bất tỉnh",
+   "tụt huyết áp"
+  ],
+  "symptoms": []
+ },
+ "hat-dieu-tho": {
+  "earlySymptoms": [
+   "đau rát miệng họng",
+   "nôn ói",
+   "đau bụng",
+   "phồng rộp da",
+   "tổn thương mắt"
+  ],
+  "severeSymptoms": [
+   "sưng môi",
+   "khàn tiếng",
+   "khó thở",
+   "choáng (phản vệ)"
+  ],
+  "symptoms": []
+ },
+ "hoa-tien-ong": {
+  "earlySymptoms": [
+   "buồn nôn",
+   "nôn",
+   "đau bụng",
+   "tiêu chảy",
+   "phát ban",
+   "sốt",
+   "chảy máu mũi"
+  ],
+  "severeSymptoms": [
+   "nôn có máu",
+   "phân đen",
+   "lơ mơ",
+   "khó thở"
+  ],
+  "symptoms": []
+ },
+ "kem-zn": {
+  "earlySymptoms": [
+   "buồn nôn",
+   "nôn",
+   "đau bụng",
+   "tiêu chảy",
+   "vị kim loại",
+   "ho",
+   "sốt",
+   "rét run",
+   "đau cơ sau phơi nhiễm khói"
+  ],
+  "severeSymptoms": [
+   "nôn tiêu chảy dữ dội",
+   "mất nước",
+   "tụt huyết áp",
+   "khó thở",
+   "tổn thương phổi",
+   "rối loạn ý thức",
+   "tổn thương tụy hoặc thận trong trường hợp nặng"
+  ],
+  "symptoms": []
+ },
+ "khang-vitamin-k": {
+  "earlySymptoms": [
+   "dễ bầm tím",
+   "mảng xuất huyết dưới da",
+   "chảy máu cam",
+   "chảy máu chân răng",
+   "chảy máu kéo dài"
+  ],
+  "severeSymptoms": [
+   "tiểu ra máu",
+   "phân đen hoặc có máu",
+   "rong kinh",
+   "đau đầu dữ dội",
+   "chóng mặt",
+   "yếu liệt",
+   "rối loạn ý thức",
+   "xuất huyết tiêu hóa",
+   "xuất huyết nội tạng",
+   "tụt huyết áp",
+   "sốc mất máu"
+  ],
+  "symptoms": []
+ },
+ "khoai-tay-moc-mam": {
+  "earlySymptoms": [
+   "buồn nôn",
+   "nôn",
+   "đau bụng",
+   "tiêu chảy",
+   "đau đầu",
+   "chóng mặt",
+   "mệt mỏi"
+  ],
+  "severeSymptoms": [
+   "lú lẫn",
+   "yếu cơ",
+   "rối loạn thần kinh",
+   "rối loạn nhịp tim",
+   "suy giảm ý thức"
+  ],
+  "symptoms": []
+ },
+ "khu-nhiem": {
+  "earlySymptoms": [
+   "kích ứng đỏ rát da hoặc mắt",
+   "ho",
+   "hắt hơi",
+   "chảy nước mắt sau khi tiếp xúc hóa chất"
+  ],
+  "severeSymptoms": [
+   "phù phổi cấp",
+   "khó thở dữ dội",
+   "bỏng hóa học rộng",
+   "ngừng thở"
+  ],
+  "symptoms": []
+ },
+ "kiem-an-mon": {
+  "earlySymptoms": [
+   "đau rát miệng và họng",
+   "đau rát ngực và bụng",
+   "chảy nước bọt",
+   "khó nuốt",
+   "khàn tiếng"
+  ],
+  "severeSymptoms": [
+   "nôn",
+   "xuất huyết tiêu hóa",
+   "ho",
+   "thở rít",
+   "khó thở",
+   "bỏng da",
+   "phồng rộp",
+   "loét",
+   "tổn thương giác mạc"
+  ],
+  "symptoms": []
+ },
+ "kien-ba-khoang": {
+  "earlySymptoms": [
+   "nóng rát",
+   "đỏ da",
+   "dát hoặc mảng đỏ thành vệt",
+   "mụn nước hoặc mụn mủ nhỏ",
+   "tổn thương có thể thành hai dải đối xứng ở vùng da tiếp xúc"
+  ],
+  "severeSymptoms": [
+   "phỏng rộp rộng",
+   "đau nhiều",
+   "tổn thương vùng mặt hoặc sinh dục",
+   "sưng đau mắt",
+   "đỏ mắt",
+   "chảy nước mắt",
+   "nhìn mờ hoặc tổn thương giác mạc"
+  ],
+  "symptoms": []
+ },
+ "kien-lua-dot": {
+  "earlySymptoms": [
+   "đau rát đột ngột",
+   "đỏ da",
+   "sưng",
+   "ngứa",
+   "nổi sẩn hoặc mụn nước/mụn mủ nhỏ tại vị trí đốt"
+  ],
+  "severeSymptoms": [
+   "mề đay lan rộng",
+   "phù môi hoặc lưỡi",
+   "khàn tiếng",
+   "khó thở",
+   "khò khè",
+   "nôn đau bụng",
+   "chóng mặt",
+   "tụt huyết áp",
+   "ngất"
+  ],
+  "symptoms": []
+ },
+ "la-ngon": {
+  "earlySymptoms": [
+   "buồn nôn",
+   "nôn",
+   "đau bụng",
+   "chóng mặt",
+   "đau đầu",
+   "yếu cơ",
+   "mệt lả",
+   "rối loạn phối hợp vận động"
+  ],
+  "severeSymptoms": [
+   "co giật",
+   "rối loạn ý thức",
+   "khó thở",
+   "liệt cơ hô hấp",
+   "tụt huyết áp",
+   "rối loạn nhịp tim",
+   "suy hô hấp"
+  ],
+  "symptoms": []
+ },
+ "manchineel": {
+  "earlySymptoms": [
+   "đỏ da",
+   "ngứa",
+   "phát ban",
+   "phồng rộp",
+   "viêm kết mạc",
+   "đau mắt",
+   "đau bụng",
+   "buồn nôn",
+   "nôn"
+  ],
+  "severeSymptoms": [
+   "khó thở",
+   "khàn tiếng",
+   "sưng họng",
+   "choáng",
+   "bất tỉnh",
+   "mất nước",
+   "rối loạn điện giải"
+  ],
+  "symptoms": []
+ },
+ "mat-ca-tram-ca-troi": {
+  "earlySymptoms": [
+   "buồn nôn",
+   "nôn",
+   "đau bụng",
+   "tiêu chảy",
+   "mệt lả",
+   "chóng mặt",
+   "đau vùng hông lưng",
+   "tiểu ít"
+  ],
+  "severeSymptoms": [
+   "vàng da",
+   "nước tiểu sẫm màu",
+   "suy thận cấp",
+   "rối loạn điện giải",
+   "toan chuyển hóa",
+   "suy đa cơ quan"
+  ],
+  "symptoms": []
+ },
+ "metformin": {
+  "earlySymptoms": [
+   "Buồn nôn",
+   "nôn",
+   "đau bụng",
+   "tiêu chảy",
+   "mệt mỏi",
+   "chán ăn",
+   "đau cơ",
+   "chóng mặt",
+   "thở nhanh hoặc thở sâu",
+   "khó thở",
+   "hạ thân nhiệt",
+   "nhịp tim nhanh",
+   "nhiễm toan lactic"
+  ],
+  "severeSymptoms": [
+   "tụt huyết áp",
+   "rối loạn ý thức",
+   "sốc",
+   "suy thận cấp",
+   "rối loạn nhịp tim",
+   "hôn mê trong trường hợp nặng"
+  ],
+  "symptoms": []
+ },
+ "methanol": {
+  "earlySymptoms": [
+   "đau đầu",
+   "chóng mặt",
+   "buồn nôn",
+   "nôn",
+   "đau bụng",
+   "buồn ngủ"
+  ],
+  "severeSymptoms": [
+   "nhìn mờ",
+   "nhìn như có màn sương",
+   "giảm thị lực đến mù",
+   "thở nhanh sâu",
+   "rối loạn tri giác",
+   "co giật",
+   "hôn mê"
+  ],
+  "symptoms": []
+ },
+ "methemoglobin": {
+  "earlySymptoms": [
+   "da môi và đầu chi tím tái",
+   "đau đầu",
+   "chóng mặt",
+   "mệt mỏi",
+   "buồn nôn",
+   "khó thở",
+   "tim đập nhanh"
+  ],
+  "severeSymptoms": [
+   "lú lẫn",
+   "rối loạn ý thức",
+   "co giật",
+   "hôn mê",
+   "thiếu oxy mô nghiêm trọng"
+  ],
+  "symptoms": []
+ },
+ "methylisothiazolinone": {
+  "earlySymptoms": [
+   "đỏ da",
+   "ngứa",
+   "phát ban",
+   "sưng mí mắt"
+  ],
+  "severeSymptoms": [
+   "khó thở",
+   "sưng môi/lưỡi",
+   "choáng",
+   "ngất"
+  ],
+  "symptoms": []
+ },
+ "nam-doc": {
+  "earlySymptoms": [
+   "buồn nôn",
+   "nôn",
+   "đau bụng",
+   "tiêu chảy",
+   "mất nước",
+   "chóng mặt"
+  ],
+  "severeSymptoms": [
+   "lú lẫn",
+   "kích động",
+   "ảo giác",
+   "co giật",
+   "rối loạn ý thức",
+   "men gan tăng",
+   "vàng da",
+   "rối loạn đông máu",
+   "suy gan",
+   "tiểu ít",
+   "suy thận"
+  ],
+  "symptoms": []
+ },
+ "nam-moc": {
+  "earlySymptoms": [
+   "nghẹt mũi",
+   "hắt hơi",
+   "ho",
+   "khò khè",
+   "kích ứng mắt",
+   "phát ban"
+  ],
+  "severeSymptoms": [
+   "khó thở nặng",
+   "tím tái",
+   "đau ngực",
+   "rối loạn ý thức",
+   "bệnh nhiễm nấm ở người suy giảm miễn dịch"
+  ],
+  "symptoms": []
+ },
+ "natri-fluoroacetate": {
+  "earlySymptoms": [
+   "buồn nôn",
+   "nôn",
+   "đau bụng",
+   "bồn chồn",
+   "lú lẫn",
+   "kích động",
+   "hồi hộp"
+  ],
+  "severeSymptoms": [
+   "co giật",
+   "hôn mê",
+   "nhịp tim bất thường",
+   "tụt huyết áp",
+   "suy tuần hoàn",
+   "khó thở",
+   "suy hô hấp",
+   "hạ đường huyết",
+   "rối loạn điện giải"
+  ],
+  "symptoms": []
+ },
+ "nereistoxin": {
+  "earlySymptoms": [
+   "buồn nôn",
+   "nôn",
+   "đau bụng",
+   "tiêu chảy",
+   "đau đầu",
+   "chóng mặt",
+   "mệt",
+   "tê bì",
+   "yếu cơ",
+   "đi đứng không vững",
+   "kích ứng da mắt hoặc đường hô hấp"
+  ],
+  "severeSymptoms": [
+   "co giật",
+   "rối loạn ý thức",
+   "suy hô hấp",
+   "rối loạn tuần hoàn"
+  ],
+  "symptoms": []
+ },
+ "ngo-doc-ammonia": {
+  "earlySymptoms": [
+   "Cay xót mắt",
+   "chảy nước mắt",
+   "kích ứng mũi họng",
+   "ho",
+   "khàn tiếng",
+   "đau tức ngực",
+   "khó thở",
+   "khò khè",
+   "buồn nôn",
+   "nôn",
+   "đau đầu",
+   "bỏng hóa chất ở mắt hoặc da",
+   "co thắt phế quản"
+  ],
+  "severeSymptoms": [
+   "phù nề đường thở",
+   "phù phổi",
+   "suy hô hấp trong trường hợp nặng"
+  ],
+  "symptoms": []
+ },
+ "ngo-doc-batrachotoxin": {
+  "earlySymptoms": [
+   "tê và bỏng rát môi miệng",
+   "đắng miệng",
+   "buồn nôn",
+   "chóng mặt",
+   "yếu cơ",
+   "vã mồ hôi",
+   "chảy nhiều nước bọt"
+  ],
+  "severeSymptoms": [
+   "co giật cơ",
+   "rung thất và loạn nhịp tim",
+   "ngừng tim",
+   "ngừng thở"
+  ],
+  "symptoms": []
+ },
+ "ngo-doc-botulinum": {
+  "earlySymptoms": [
+   "nhìn đôi",
+   "sụp mi",
+   "khó nuốt",
+   "nói khó",
+   "khô miệng",
+   "liệt dây thần kinh sọ đối xứng"
+  ],
+  "severeSymptoms": [
+   "yếu cơ đối xứng lan từ trên xuống",
+   "liệt mềm toàn thân",
+   "suy hô hấp",
+   "ngừng thở"
+  ],
+  "symptoms": []
+ },
+ "ngo-doc-bupivacaine": {
+  "earlySymptoms": [
+   "tê quanh miệng",
+   "lưỡi tê rần",
+   "vị kim loại",
+   "ù tai",
+   "nhìn mờ",
+   "bồn chồn",
+   "lo âu",
+   "nói nhếu",
+   "run và giật cơ"
+  ],
+  "severeSymptoms": [
+   "co giật",
+   "hôn mê",
+   "suy hô hấp",
+   "tụt huyết áp",
+   "rối loạn nhịp tim nặng",
+   "ngừng tim (độc tính tim cao hơn lidocain)"
+  ],
+  "symptoms": []
+ },
+ "ngo-doc-ca-bien": {
+  "earlySymptoms": [
+   "buồn nôn",
+   "nôn",
+   "tiêu chảy",
+   "đau quặn bụng",
+   "tê và châm chích quanh miệng",
+   "đắng hoặc kim loại trong miệng",
+   "nổi mề đay",
+   "nóng bừng đầu mặt",
+   "nhức đầu",
+   "tim đập nhanh"
+  ],
+  "severeSymptoms": [
+   "đảo ngược cảm giác nóng-lạnh",
+   "đau cơ và khớp",
+   "chóng mặt",
+   "nhịp tim chậm",
+   "tụt huyết áp",
+   "lú lẫn",
+   "liệt cơ hô hấp",
+   "ngừng thở"
+  ],
+  "symptoms": []
+ },
+ "ngo-doc-ca-chua-xanh": {
+  "earlySymptoms": [
+   "đắng miệng",
+   "buồn nôn",
+   "nôn",
+   "đau bụng",
+   "tiêu chảy",
+   "nhức đầu"
+  ],
+  "severeSymptoms": [
+   "lú lẫn",
+   "uể oải",
+   "yếu cơ",
+   "nhìn mờ",
+   "rối loạn nhịp tim",
+   "khó thở — chỉ khi ăn lượng rất lớn"
+  ],
+  "symptoms": []
+ },
+ "ngo-doc-ca-phe": {
+  "earlySymptoms": [
+   "Bồn chồn",
+   "lo lắng",
+   "kích động",
+   "run tay chân",
+   "mất ngủ",
+   "đau đầu",
+   "chóng mặt",
+   "buồn nôn",
+   "nôn ói",
+   "đau bụng",
+   "tim đập nhanh",
+   "hồi hộp",
+   "tăng huyết áp",
+   "tiểu nhiều",
+   "lú lẫn"
+  ],
+  "severeSymptoms": [
+   "rối loạn nhịp tim",
+   "co giật trong trường hợp nặng"
+  ],
+  "symptoms": []
+ },
+ "ngo-doc-cay-cu-chi": {
+  "earlySymptoms": [
+   "kích động",
+   "căng cứng cơ",
+   "tăng phản xạ",
+   "nôn",
+   "bồn chồn — 15 đến 60 phút sau khi ăn"
+  ],
+  "severeSymptoms": [
+   "co giật toàn thân dữ dội kiểu opisthotonus",
+   "co cứng cơ mặt",
+   "khó thở",
+   "suy hô hấp",
+   "ngừng thở"
+  ],
+  "symptoms": []
+ },
+ "ngo-doc-cay-kim-tien": {
+  "earlySymptoms": [
+   "bỏng rát và sưng môi miệng",
+   "chảy nhiều nước bọt",
+   "khó nuốt",
+   "buồn nôn"
+  ],
+  "severeSymptoms": [
+   "sưng lưỡi và họng gây khó thở — hiếm khi",
+   "nôn",
+   "tiêu chảy"
+  ],
+  "symptoms": []
+ },
+ "ngo-doc-cay-luu-ly": {
+  "earlySymptoms": [
+   "thường chỉ gây kích ứng tiêu hóa nhẹ nếu ăn",
+   "đau quặn bụng",
+   "nôn",
+   "tiêu chảy — khi ăn lượng lớn"
+  ],
+  "severeSymptoms": [
+   "khi dùng lâu ngày thuốc chứa alkaloid pyrrolizid: đau bụng quặn",
+   "gan to và xơ tĩnh mạch gan",
+   "cổ trướng",
+   "vàng da"
+  ],
+  "symptoms": []
+ },
+ "ngo-doc-cay-phu-tu": {
+  "earlySymptoms": [
+   "bỏng rát và tê môi lưỡi miệng ngay sau khi ăn",
+   "tê tay chân",
+   "buồn nôn",
+   "nôn",
+   "đau bụng",
+   "vã mồ hôi"
+  ],
+  "severeSymptoms": [
+   "hồi hộp",
+   "nhịp tim quá chậm hoặc quá nhanh",
+   "tụt huyết áp",
+   "ngoại tâm thu thất",
+   "rung thất",
+   "ngừng tim"
+  ],
+  "symptoms": []
+ },
+ "ngo-doc-cay-sui": {
+  "earlySymptoms": [
+   "buồn nôn",
+   "nôn",
+   "đau bụng",
+   "tiêu chảy",
+   "chóng mặt",
+   "nhìn mờ"
+  ],
+  "severeSymptoms": [
+   "nhịp tim chậm",
+   "rối loạn nhịp thất",
+   "tụt huyết áp",
+   "sốc",
+   "ngừng tim"
+  ],
+  "symptoms": []
+ },
+ "ngo-doc-cay-xuong-rong": {
+  "earlySymptoms": [
+   "đâm thủng da",
+   "đau và rát tại vết gai",
+   "sưng đỏ",
+   "ngứa"
+  ],
+  "severeSymptoms": [
+   "viêm da kích ứng lan rộng",
+   "nhiễm trùng thứ phát tại vết gai — hiếm khi ngộ độc hệ thống"
+  ],
+  "symptoms": []
+ },
+ "ngo-doc-cisplatin": {
+  "earlySymptoms": [
+   "buồn nôn và nôn dữ dội",
+   "tê kim ở tay chân",
+   "ù tai",
+   "giảm thính lực"
+  ],
+  "severeSymptoms": [
+   "suy thận cấp",
+   "giảm cầu máu và nhiễm trùng",
+   "điếc",
+   "rối loạn điện giải"
+  ],
+  "symptoms": []
+ },
+ "ngo-doc-cu-cai-trang": {
+  "earlySymptoms": [
+   "Buồn nôn",
+   "nôn",
+   "đau bụng",
+   "co thắt bụng",
+   "tiêu chảy",
+   "sốt",
+   "mệt mỏi",
+   "chán ăn",
+   "khô miệng",
+   "khát nước",
+   "tiểu ít",
+   "chóng mặt"
+  ],
+  "severeSymptoms": [
+   "mất nước",
+   "tiêu chảy ra máu hoặc rối loạn ý thức trong trường hợp nặng"
+  ],
+  "symptoms": []
+ },
+ "ngo-doc-cucurbitacin": {
+  "earlySymptoms": [
+   "vị đắng dữ dội",
+   "chảy nhiều nước bọt",
+   "buồn nôn",
+   "nôn",
+   "tiêu chảy",
+   "đau quặn bụng — vài phút đến 2 giờ"
+  ],
+  "severeSymptoms": [
+   "mất nước",
+   "tụt huyết áp",
+   "tim đập nhanh",
+   "nhức đầu",
+   "chóng mặt",
+   "ngất",
+   "rụng tóc tạm thời vài ngày sau đó"
+  ],
+  "symptoms": []
+ },
+ "ngo-doc-dau-vo-hat-dieu": {
+  "earlySymptoms": [
+   "Da đỏ",
+   "nóng rát",
+   "đau",
+   "ngứa",
+   "viêm da tiếp xúc",
+   "đau mắt",
+   "đỏ mắt",
+   "chảy nước mắt",
+   "nhìn mờ khi dầu bắn vào mắt",
+   "buồn nôn",
+   "nôn",
+   "đau bụng khi nuốt phải"
+  ],
+  "severeSymptoms": [
+   "phồng rộp hoặc tổn thương da",
+   "ho hoặc khó thở nếu có kích ứng đường hô hấp"
+  ],
+  "symptoms": []
+ },
+ "ngo-doc-dimethyl-sulfate": {
+  "earlySymptoms": [
+   "ho",
+   "đau rát họng",
+   "chảy nước mắt",
+   "bỏng rát mắt",
+   "khó thở",
+   "nhức đầu",
+   "chóng mặt",
+   "buồn nôn"
+  ],
+  "severeSymptoms": [
+   "phù phổi cấp với khó thở dữ dội và tím tái — có thể xuất hiện chậm 12 đến 48 giờ",
+   "hôn mê"
+  ],
+  "symptoms": []
+ },
+ "ngo-doc-doxorubicin": {
+  "earlySymptoms": [
+   "buồn nôn",
+   "nôn",
+   "tiểu có màu đỏ",
+   "rụng tóc",
+   "đau tại chỗ truyền"
+  ],
+  "severeSymptoms": [
+   "suy tim sung huyết do độc tính cơ tim",
+   "giảm cầu máu và nhiễm trùng",
+   "loét miệng",
+   "hoại tử nếu thuốc tràn ra ngoài mạch"
+  ],
+  "symptoms": []
+ },
+ "ngo-doc-hai-san-bien": {
+  "earlySymptoms": [
+   "tê và châm chích môi",
+   "mặt",
+   "tay chân",
+   "buồn nôn",
+   "nôn",
+   "tiêu chảy",
+   "nhức đầu — 30 đến 60 phút sau khi ăn"
+  ],
+  "severeSymptoms": [
+   "mất điều hòa",
+   "nói khó",
+   "nuốt khó",
+   "liệt mềm",
+   "suy hô hấp",
+   "ngừng thở"
+  ],
+  "symptoms": []
+ },
+ "ngo-doc-hcn": {
+  "earlySymptoms": [
+   "nhức đầu",
+   "chóng mặt",
+   "lú lẫn",
+   "khó thở",
+   "thở nhanh",
+   "buồn nôn",
+   "nôn",
+   "đau quặn bụng"
+  ],
+  "severeSymptoms": [
+   "co giật",
+   "tụt ý thức",
+   "tụt huyết áp",
+   "rối loạn nhịp thất",
+   "ngừng thở",
+   "ngừng tim"
+  ],
+  "symptoms": []
+ },
+ "ngo-doc-heparin": {
+  "earlySymptoms": [
+   "chảy máu cam",
+   "chảy máu lợi",
+   "bầm tím",
+   "tiểu ra máu",
+   "tiêu hóa ra máu"
+  ],
+  "severeSymptoms": [
+   "xuất huyết nội",
+   "tụt huyết áp",
+   "xuất huyết não",
+   "sốc",
+   "ngừng tim"
+  ],
+  "symptoms": []
+ },
+ "ngo-doc-hgcl2": {
+  "earlySymptoms": [
+   "vị kim loại trong miệng",
+   "chảy nhiều nước bọt",
+   "bỏng rát miệng và họng",
+   "đau bụng dữ dội",
+   "nôn ra máu",
+   "tiêu chảy"
+  ],
+  "severeSymptoms": [
+   "xuất huyết tiêu hóa",
+   "họai tử ống thận cấp",
+   "vô niệu",
+   "sốc",
+   "hôn mê"
+  ],
+  "symptoms": []
+ },
+ "ngo-doc-hoa-loa-ken": {
+  "earlySymptoms": [
+   "kích ứng và bỏng nhẹ ở miệng",
+   "buồn nôn",
+   "nôn nhẹ ở người",
+   "ở mèo: nôn",
+   "chán ăn",
+   "uể oải"
+  ],
+  "severeSymptoms": [
+   "ở mèo: suy thận cấp vô niệu 12-72 giờ sau khi ăn",
+   "co giật do ure máu cao",
+   "người hiếm khi nặng"
+  ],
+  "symptoms": []
+ },
+ "ngo-doc-hydrogen-sulfide": {
+  "earlySymptoms": [
+   "Cay mắt",
+   "kích ứng mũi họng",
+   "ho",
+   "khó thở",
+   "đau đầu",
+   "chóng mặt",
+   "buồn nôn",
+   "yếu cơ",
+   "mất phối hợp vận động",
+   "lú lẫn"
+  ],
+  "severeSymptoms": [
+   "rối loạn tri giác",
+   "co giật",
+   "hôn mê",
+   "suy hô hấp",
+   "rối loạn nhịp tim",
+   "ngừng tuần hoàn trong trường hợp nặng"
+  ],
+  "symptoms": []
+ },
+ "ngo-doc-insulin": {
+  "earlySymptoms": [
+   "tim đập nhanh",
+   "vã mồ hôi",
+   "run tay",
+   "đói cồn cào",
+   "chóng mặt",
+   "nhức đầu",
+   "mờ mắt",
+   "bồn chồn"
+  ],
+  "severeSymptoms": [
+   "lú lẫn",
+   "nói nhếu",
+   "co giật",
+   "hôn mê do hạ đường huyết nặng",
+   "ngừng tim"
+  ],
+  "symptoms": []
+ },
+ "ngo-doc-isoniazid": {
+  "earlySymptoms": [
+   "Buồn nôn",
+   "nôn",
+   "chóng mặt",
+   "đau đầu",
+   "nói khó",
+   "đi loạng choạng",
+   "kích thích",
+   "lú lẫn",
+   "run cơ",
+   "thở nhanh",
+   "tăng thân nhiệt"
+  ],
+  "severeSymptoms": [
+   "co giật",
+   "co giật kéo dài hoặc khó kiểm soát",
+   "giảm tri giác",
+   "hôn mê",
+   "toan chuyển hóa lactic",
+   "tiêu cơ vân",
+   "suy hô hấp",
+   "viêm gan",
+   "vàng da khi có tổn thương gan"
+  ],
+  "symptoms": []
+ },
+ "ngo-doc-khang-sinh": {
+  "earlySymptoms": [
+   "Buồn nôn",
+   "nôn",
+   "đau bụng",
+   "tiêu chảy",
+   "chán ăn",
+   "phát ban",
+   "ngứa",
+   "nổi mề đay",
+   "khó thở",
+   "chóng mặt",
+   "đau đầu",
+   "lú lẫn",
+   "buồn ngủ",
+   "run cơ",
+   "giảm lượng nước tiểu",
+   "hồi hộp",
+   "ngất"
+  ],
+  "severeSymptoms": [
+   "phù môi hoặc mặt",
+   "co giật",
+   "tổn thương thận",
+   "rối loạn điện giải",
+   "rối loạn nhịp tim",
+   "kéo dài khoảng QT",
+   "phản vệ"
+  ],
+  "symptoms": []
+ },
+ "ngo-doc-la-do-quyen": {
+  "earlySymptoms": [
+   "buồn nôn",
+   "nôn",
+   "tiêu chảy",
+   "tê và bỏng rát miệng",
+   "chóng mặt",
+   "yếu cơ",
+   "vã mồ hôi"
+  ],
+  "severeSymptoms": [
+   "nhịp tim chậm và block nhĩ thất",
+   "tụt huyết áp",
+   "lừ đừ",
+   "co giật",
+   "ngừng tim"
+  ],
+  "symptoms": []
+ },
+ "ngo-doc-la-ngo-dong-canh": {
+  "earlySymptoms": [
+   "bỏng rát họng",
+   "đau bụng dữ dội",
+   "buồn nôn",
+   "nôn",
+   "tiêu chảy nhiều — bắt đầu 15 đến 30 phút sau khi ăn hạt"
+  ],
+  "severeSymptoms": [
+   "nôn và tiêu chảy ra máu",
+   "mất nước nặng",
+   "tụt huyết áp",
+   "lú lẫn",
+   "ức chế hô hấp",
+   "sốc"
+  ],
+  "symptoms": []
+ },
+ "ngo-doc-la-truc-dao": {
+  "earlySymptoms": [
+   "buồn nôn",
+   "nôn",
+   "tiêu chảy",
+   "đau quặn bụng",
+   "chóng mặt",
+   "nhìn mờ",
+   "mệt mỏi"
+  ],
+  "severeSymptoms": [
+   "nhịp tim chậm",
+   "block nhĩ thất",
+   "ngoại tâm thu thất",
+   "rung thất",
+   "tăng kali máu",
+   "ngừng tim"
+  ],
+  "symptoms": []
+ },
+ "ngo-doc-la-xoan": {
+  "earlySymptoms": [
+   "chảy nhiều nước bọt",
+   "buồn nôn",
+   "nôn",
+   "tiêu chảy — thường trong vòng 1 giờ sau khi ăn quả"
+  ],
+  "severeSymptoms": [
+   "buồn ngủ",
+   "yếu cơ",
+   "giật cơ và co giật",
+   "vàng da",
+   "suy hô hấp",
+   "hôn mê"
+  ],
+  "symptoms": []
+ },
+ "ngo-doc-lan-chuong": {
+  "earlySymptoms": [
+   "buồn nôn",
+   "nôn",
+   "tiêu chảy",
+   "đau quặn bụng",
+   "chóng mặt",
+   "nhìn mờ"
+  ],
+  "severeSymptoms": [
+   "nhịp tim chậm",
+   "block nhĩ thất",
+   "ngoại tâm thu thất",
+   "rung thất",
+   "tăng kali máu",
+   "ngừng tim"
+  ],
+  "symptoms": []
+ },
+ "ngo-doc-lidocaine": {
+  "earlySymptoms": [
+   "tê quanh miệng",
+   "vị kim loại",
+   "ù tai",
+   "nói nhếu",
+   "chóng mặt",
+   "run tay",
+   "nhìn mờ"
+  ],
+  "severeSymptoms": [
+   "co giật",
+   "lú lẫn",
+   "buồn ngủ",
+   "tụt ý thức",
+   "ngừng thở",
+   "tụt huyết áp",
+   "rối loạn nhịp tim",
+   "ngừng tim"
+  ],
+  "symptoms": []
+ },
+ "ngo-doc-luc-binh": {
+  "earlySymptoms": [
+   "kích ứng và ngứa da khi tiếp xúc nhựa cây",
+   "ho và hắt hơi khi tiếp xúc bụiphấn",
+   "buồn nôn nhẹ nếu ăn phải"
+  ],
+  "severeSymptoms": [
+   "hiếm khi nặng — phần lớn chỉ kích ứng da và đường tiêu hóa nhẹ"
+  ],
+  "symptoms": []
+ },
+ "ngo-doc-luu-huynh-dioxit": {
+  "earlySymptoms": [
+   "Cay mắt",
+   "chảy nước mắt",
+   "kích ứng mũi họng",
+   "chảy nước mũi",
+   "ho",
+   "khàn tiếng",
+   "đau họng",
+   "tức ngực",
+   "khó thở",
+   "khò khè",
+   "co thắt phế quản",
+   "buồn nôn",
+   "đau đầu"
+  ],
+  "severeSymptoms": [
+   "phù phổi",
+   "suy hô hấp trong trường hợp nặng"
+  ],
+  "symptoms": []
+ },
+ "ngo-doc-mam": {
+  "earlySymptoms": [
+   "Buồn nôn",
+   "nôn ói",
+   "đau bụng",
+   "tiêu chảy",
+   "đỏ bừng mặt",
+   "nổi mẩn đỏ",
+   "ngứa da",
+   "đau đầu",
+   "hồi hộp",
+   "tim đập nhanh trong ngộ độc histamine",
+   "Nhìn mờ hoặc nhìn đôi",
+   "sụp mi mắt",
+   "khô miệng",
+   "Khó thở"
+  ],
+  "severeSymptoms": [
+   "khó nói",
+   "khó nuốt",
+   "yếu cơ tiến triển trong ngộ độc Botulinum",
+   "suy hô hấp trong trường hợp nặng"
+  ],
+  "symptoms": []
+ },
+ "ngo-doc-mang": {
+  "earlySymptoms": [
+   "Buồn nôn",
+   "nôn",
+   "đau bụng",
+   "chóng mặt",
+   "đau đầu",
+   "mệt mỏi",
+   "lo lắng",
+   "thở nhanh",
+   "hồi hộp",
+   "lú lẫn"
+  ],
+  "severeSymptoms": [
+   "rối loạn ý thức",
+   "tụt huyết áp",
+   "co giật",
+   "hôn mê",
+   "rối loạn nhịp tim",
+   "suy hô hấp",
+   "ngừng tuần hoàn"
+  ],
+  "symptoms": []
+ },
+ "ngo-doc-methotrexate": {
+  "earlySymptoms": [
+   "loét miệng",
+   "buồn nôn",
+   "nôn",
+   "chán ăn",
+   "mệt mỏi"
+  ],
+  "severeSymptoms": [
+   "giảm toàn thể huyết cầu và nhiễm trùng",
+   "xuất huyết",
+   "suy thận",
+   "tổn thương gan",
+   "độc tính thần kinh"
+  ],
+  "symptoms": []
+ },
+ "ngo-doc-nacn-kcn": {
+  "earlySymptoms": [
+   "nhức đầu",
+   "chóng mặt",
+   "lú lẫn",
+   "khó thở",
+   "thở nhanh",
+   "buồn nôn",
+   "nôn",
+   "đau quặn bụng"
+  ],
+  "severeSymptoms": [
+   "co giật",
+   "tụt ý thức",
+   "sốc",
+   "rối loạn nhịp thất",
+   "ngừng thở",
+   "ngừng tim"
+  ],
+  "symptoms": []
+ },
+ "ngo-doc-naloxone": {
+  "earlySymptoms": [
+   "kích động",
+   "bồn chồn",
+   "lo âu",
+   "buồn nôn",
+   "nôn",
+   "tiêu chảy",
+   "đau bụng",
+   "chảy nước mũi (hội chứng cai nghiện thuốc giảm đau)"
+  ],
+  "severeSymptoms": [
+   "phù phổi cấp không do tim với ho đờm bọt hồng",
+   "tím tái",
+   "co giật",
+   "rối loạn nhịp tim (hiếm)"
+  ],
+  "symptoms": []
+ },
+ "ngo-doc-noi-tang-coc": {
+  "earlySymptoms": [
+   "buồn nôn",
+   "nôn",
+   "đau bụng",
+   "tiêu chảy",
+   "tê và đắng miệng",
+   "chóng mặt — 30 phút đến vài giờ sau khi ăn"
+  ],
+  "severeSymptoms": [
+   "nhịp tim chậm",
+   "block và loạn nhịp thất",
+   "tăng kali máu",
+   "tụt huyết áp",
+   "sốc",
+   "ngừng tim"
+  ],
+  "symptoms": []
+ },
+ "ngo-doc-nsaids": {
+  "earlySymptoms": [
+   "Buồn nôn",
+   "nôn",
+   "đau bụng",
+   "đau vùng thượng vị",
+   "khó chịu đường tiêu hóa",
+   "tiêu chảy",
+   "chóng mặt",
+   "đau đầu",
+   "buồn ngủ",
+   "lơ mơ",
+   "ù tai",
+   "tiểu ít"
+  ],
+  "severeSymptoms": [
+   "xuất huyết tiêu hóa",
+   "nôn ra máu",
+   "đi ngoài phân đen",
+   "suy thận cấp",
+   "rối loạn điện giải",
+   "toan chuyển hóa",
+   "co giật",
+   "tụt huyết áp",
+   "hôn mê",
+   "suy tuần hoàn"
+  ],
+  "symptoms": []
+ },
+ "ngo-doc-oresol": {
+  "earlySymptoms": [
+   "Khát nhiều",
+   "khô miệng",
+   "buồn nôn",
+   "nôn",
+   "đau bụng",
+   "mệt mỏi",
+   "yếu cơ",
+   "kích thích",
+   "bứt rứt",
+   "đau đầu",
+   "chóng mặt",
+   "tiểu ít",
+   "dấu hiệu mất nước",
+   "phù hoặc tăng cân nhanh khi thừa dịch"
+  ],
+  "severeSymptoms": [
+   "rối loạn tri giác",
+   "co giật trong trường hợp rối loạn natri máu nghiêm trọng"
+  ],
+  "symptoms": []
+ },
+ "ngo-doc-phenytoin": {
+  "earlySymptoms": [
+   "run giật nhãn cầu",
+   "đi đứng lúng túng",
+   "nói nhếu",
+   "run tay",
+   "buồn nôn",
+   "nôn"
+  ],
+  "severeSymptoms": [
+   "buồn ngủ",
+   "lú lẫn",
+   "co giật",
+   "hôn mê",
+   "ngừng thở"
+  ],
+  "symptoms": []
+ },
+ "ngo-doc-polonium": {
+  "earlySymptoms": [
+   "buồn nôn",
+   "nôn",
+   "tiêu chảy",
+   "chán ăn",
+   "sốt",
+   "mệt mỏi — xuất hiện trong vài giờ đến vài ngày"
+  ],
+  "severeSymptoms": [
+   "suy tủy xương: nhiễm trùng nặng",
+   "xuất huyết dưới da và niêm mạc",
+   "mất nước và rối loạn điện giải",
+   "sốc",
+   "tử vong"
+  ],
+  "symptoms": []
+ },
+ "ngo-doc-ricin": {
+  "earlySymptoms": [
+   "nuốt: nôn",
+   "tiêu chảy có thể ra máu",
+   "đau quặn bụng",
+   "mất nước nặng",
+   "hít: ho",
+   "sốt",
+   "tức ngực",
+   "khó thở"
+  ],
+  "severeSymptoms": [
+   "tụt huyết áp và sốc",
+   "co giật",
+   "tiểu ra máu",
+   "suy thận",
+   "suy gan",
+   "phù phổi",
+   "ngừng thở"
+  ],
+  "symptoms": []
+ },
+ "ngo-doc-rocuronium": {
+  "earlySymptoms": [
+   "yếu cơ",
+   "không cử động được",
+   "khó thở — tri giác vẫn hoàn toàn nguyên"
+  ],
+  "severeSymptoms": [
+   "liệt cơ hô hấp",
+   "ngừng thở",
+   "ngừng tim nếu không thông khí kịp thời"
+  ],
+  "symptoms": []
+ },
+ "ngo-doc-so-bien": {
+  "earlySymptoms": [
+   "tê môi và lưỡi",
+   "buồn nôn",
+   "nôn",
+   "chóng mặt",
+   "yếu cơ — 20 phút đến 3 giờ sau khi ăn"
+  ],
+  "severeSymptoms": [
+   "liệt cơ tiến triển",
+   "khó nói và khó nuốt",
+   "tụt huyết áp",
+   "ngừng thở",
+   "hôn mê"
+  ],
+  "symptoms": []
+ },
+ "ngo-doc-succinylcholine": {
+  "earlySymptoms": [
+   "giật bó cơ",
+   "co cứng cơ hàm",
+   "nhịp tim chậm",
+   "tăng kali máu",
+   "đau cơ"
+  ],
+  "severeSymptoms": [
+   "liệt cơ hô hấp kéo dài và ngừng thở",
+   "sốt ác tính với co cứng cơ toàn thân",
+   "rối loạn nhịp thất",
+   "ngừng tim"
+  ],
+  "symptoms": []
+ },
+ "ngo-doc-thom-oi": {
+  "earlySymptoms": [
+   "buồn nôn",
+   "nôn",
+   "tiêu chảy",
+   "đau bụng",
+   "chán ăn",
+   "sụt cân",
+   "vàng da",
+   "ngứa và bong tróc da khi ra nắng"
+  ],
+  "severeSymptoms": [
+   "suy gan với vàng da và viêm da ánh sáng",
+   "suy thận",
+   "uể oải",
+   "li bì"
+  ],
+  "symptoms": []
+ },
+ "ngo-doc-thuc-an-len-men": {
+  "earlySymptoms": [
+   "Buồn nôn",
+   "nôn ói",
+   "đau bụng",
+   "tiêu chảy",
+   "sốt",
+   "mệt mỏi",
+   "đau bụng và rối loạn tiêu hóa tùy theo tác nhân",
+   "nhìn mờ hoặc nhìn đôi",
+   "sụp mi mắt",
+   "khô miệng",
+   "yếu cơ",
+   "khó thở"
+  ],
+  "severeSymptoms": [
+   "khó nuốt",
+   "khó nói",
+   "yếu cơ tiến triển",
+   "suy hô hấp trong trường hợp ngộ độc Botulinum"
+  ],
+  "symptoms": []
+ },
+ "ngo-doc-thuc-an-song": {
+  "earlySymptoms": [
+   "Buồn nôn",
+   "nôn ói",
+   "đau bụng",
+   "đau quặn bụng",
+   "tiêu chảy",
+   "tiêu chảy phân lỏng hoặc phân có máu",
+   "sốt",
+   "ớn lạnh",
+   "đau đầu",
+   "mệt mỏi",
+   "khô miệng",
+   "khát nước",
+   "tiểu ít",
+   "chóng mặt"
+  ],
+  "severeSymptoms": [
+   "mất nước",
+   "Trường hợp nặng có thể xuất hiện rối loạn ý thức",
+   "suy thận hoặc nhiễm khuẩn huyết"
+  ],
+  "symptoms": []
+ },
+ "ngo-doc-thuoc-chen-beta": {
+  "earlySymptoms": [
+   "Mệt mỏi",
+   "yếu cơ",
+   "chóng mặt",
+   "buồn nôn",
+   "nôn",
+   "nhịp tim chậm",
+   "ngất",
+   "lú lẫn",
+   "buồn ngủ",
+   "co thắt phế quản",
+   "khó thở",
+   "rối loạn dẫn truyền tim"
+  ],
+  "severeSymptoms": [
+   "tụt huyết áp",
+   "hạ đường huyết",
+   "kéo dài QRS ở một số thuốc",
+   "rối loạn nhịp thất",
+   "co giật",
+   "hôn mê",
+   "sốc tim mạch",
+   "ngừng tuần hoàn"
+  ],
+  "symptoms": []
+ },
+ "ngo-doc-thuoc-chen-kenh-canxi": {
+  "earlySymptoms": [
+   "Chóng mặt",
+   "đau đầu",
+   "buồn nôn",
+   "nôn",
+   "mệt mỏi",
+   "yếu cơ",
+   "đỏ bừng mặt",
+   "nhịp tim nhanh hoặc chậm",
+   "hồi hộp",
+   "ngất",
+   "lú lẫn",
+   "tăng đường huyết",
+   "rối loạn dẫn truyền nhĩ thất"
+  ],
+  "severeSymptoms": [
+   "tụt huyết áp",
+   "phù phổi",
+   "sốc tim mạch",
+   "hôn mê",
+   "ngừng tuần hoàn"
+  ],
+  "symptoms": []
+ },
+ "ngo-doc-thuoc-chong-tram-cam-ba-vong": {
+  "earlySymptoms": [
+   "Khô miệng",
+   "da khô nóng",
+   "đỏ da",
+   "giãn đồng tử",
+   "nhìn mờ",
+   "bí tiểu",
+   "giảm nhu động ruột",
+   "tim đập nhanh",
+   "kích động",
+   "lú lẫn",
+   "ảo giác",
+   "buồn ngủ",
+   "rối loạn dẫn truyền tim"
+  ],
+  "severeSymptoms": [
+   "giảm tri giác",
+   "co giật",
+   "tụt huyết áp",
+   "QRS giãn rộng trên điện tâm đồ",
+   "rối loạn nhịp thất",
+   "hôn mê",
+   "suy hô hấp"
+  ],
+  "symptoms": []
+ },
+ "ngo-doc-thuoc-da-day": {
+  "earlySymptoms": [
+   "Buồn nôn",
+   "nôn",
+   "đau bụng",
+   "tiêu chảy",
+   "táo bón",
+   "khô miệng",
+   "khát nước",
+   "yếu cơ",
+   "mệt mỏi",
+   "chóng mặt",
+   "lú lẫn",
+   "buồn ngủ",
+   "giảm phản xạ"
+  ],
+  "severeSymptoms": [
+   "rối loạn điện giải",
+   "kiềm chuyển hóa",
+   "tụt huyết áp",
+   "rối loạn nhịp tim",
+   "giảm tri giác"
+  ],
+  "symptoms": []
+ },
+ "ngo-doc-thuoc-ha-lipid-mau": {
+  "earlySymptoms": [
+   "Buồn nôn",
+   "nôn",
+   "đau bụng",
+   "tiêu chảy",
+   "mệt mỏi",
+   "đau cơ",
+   "yếu cơ",
+   "chuột rút",
+   "đau cơ lan tỏa",
+   "yếu cơ tiến triển",
+   "tiểu ít",
+   "ngứa"
+  ],
+  "severeSymptoms": [
+   "nước tiểu sẫm màu",
+   "vàng da",
+   "tăng men gan",
+   "tiêu cơ vân",
+   "tổn thương thận cấp",
+   "rối loạn điện giải",
+   "rối loạn nhịp tim trong trường hợp biến chứng nặng"
+  ],
+  "symptoms": []
+ },
+ "ngo-doc-thuoc-khang-virus": {
+  "earlySymptoms": [
+   "Buồn nôn",
+   "nôn",
+   "đau bụng",
+   "tiêu chảy",
+   "đau đầu",
+   "chóng mặt",
+   "mệt mỏi",
+   "kích động",
+   "lú lẫn",
+   "buồn ngủ",
+   "run",
+   "rối loạn phối hợp vận động",
+   "tiểu ít",
+   "phù"
+  ],
+  "severeSymptoms": [
+   "co giật",
+   "giảm tri giác",
+   "tăng creatinine",
+   "tổn thương thận cấp",
+   "phản ứng dị ứng hoặc khó thở"
+  ],
+  "symptoms": []
+ },
+ "ngo-doc-thuoc-nhuan-trang": {
+  "earlySymptoms": [
+   "Đau quặn bụng",
+   "buồn nôn",
+   "nôn",
+   "tiêu chảy nhiều lần",
+   "mót rặn",
+   "chướng bụng",
+   "khát nước",
+   "khô miệng",
+   "chóng mặt",
+   "mệt mỏi",
+   "yếu cơ",
+   "chuột rút",
+   "tiểu ít",
+   "rối loạn natri — kali — magnesi — phosphat"
+  ],
+  "severeSymptoms": [
+   "tụt huyết áp",
+   "rối loạn nhịp tim",
+   "giảm tri giác"
+  ],
+  "symptoms": []
+ },
+ "ngo-doc-thuoc-tri-giun": {
+  "earlySymptoms": [
+   "Buồn nôn",
+   "nôn",
+   "đau bụng",
+   "tiêu chảy",
+   "chán ăn",
+   "chóng mặt",
+   "đau đầu",
+   "mệt mỏi",
+   "phát ban",
+   "ngứa",
+   "nổi mề đay",
+   "rối loạn phối hợp vận động",
+   "yếu cơ",
+   "lú lẫn",
+   "khó thở"
+  ],
+  "severeSymptoms": [
+   "phù mặt",
+   "co giật",
+   "giảm tri giác",
+   "vàng da hoặc biểu hiện tổn thương gan trong một số trường hợp"
+  ],
+  "symptoms": []
+ },
+ "ngo-doc-thuoc-tri-tieu-chay": {
+  "earlySymptoms": [
+   "Buồn nôn",
+   "nôn",
+   "đau bụng",
+   "táo bón",
+   "chướng bụng",
+   "bí tiểu",
+   "khô miệng",
+   "đỏ da",
+   "đồng tử thay đổi kích thước",
+   "chóng mặt",
+   "buồn ngủ",
+   "lú lẫn",
+   "kích động",
+   "ảo giác",
+   "nhịp tim bất thường",
+   "ngất"
+  ],
+  "severeSymptoms": [
+   "co giật",
+   "thở chậm hoặc nông",
+   "suy hô hấp",
+   "liệt ruột"
+  ],
+  "symptoms": []
+ },
+ "ngo-doc-thuy-tien": {
+  "earlySymptoms": [
+   "buồn nôn",
+   "nôn",
+   "đau quặn bụng",
+   "tiêu chảy — nặng nhất khi ăn củ nhầm với củ hành"
+  ],
+  "severeSymptoms": [
+   "run",
+   "co giật",
+   "hạ huyết áp",
+   "rối loạn nhịp tim khi ăn lượng lớn"
+  ],
+  "symptoms": []
+ },
+ "ngo-doc-tra": {
+  "earlySymptoms": [
+   "Bồn chồn",
+   "lo lắng",
+   "run tay chân",
+   "mất ngủ",
+   "đau đầu",
+   "chóng mặt",
+   "buồn nôn",
+   "nôn ói",
+   "đau bụng",
+   "tim đập nhanh",
+   "hồi hộp",
+   "tăng huyết áp",
+   "tiểu nhiều",
+   "lú lẫn",
+   "tiêu chảy và đau bụng nếu trà bị nhiễm vi sinh vật"
+  ],
+  "severeSymptoms": [
+   "rối loạn nhịp tim",
+   "co giật trong trường hợp nặng"
+  ],
+  "symptoms": []
+ },
+ "ngo-doc-trai-du": {
+  "earlySymptoms": [
+   "đắng miệng",
+   "buồn nôn",
+   "nôn",
+   "đau quặn bụng",
+   "tiêu chảy",
+   "chóng mặt"
+  ],
+  "severeSymptoms": [
+   "lú lẫn",
+   "nói nhếu",
+   "mất điều hòa",
+   "run",
+   "rối loạn nhịp tim",
+   "suy hô hấp — khi ăn nhiều quả"
+  ],
+  "symptoms": []
+ },
+ "ngo-doc-trau-ba": {
+  "earlySymptoms": [
+   "bỏng rát và sưng miệng",
+   "chảy nhiều nước bọt",
+   "khó nuốt",
+   "buồn nôn",
+   "khàn tiếng"
+  ],
+  "severeSymptoms": [
+   "sưng lưỡi và họng gây nghẹt thở — hiếm khi",
+   "tiêu chảy ra máu — rất hiếm"
+  ],
+  "symptoms": []
+ },
+ "ngo-doc-tulip": {
+  "earlySymptoms": [
+   "đau dạ dày",
+   "chảy nhiều nước bọt",
+   "buồn nôn",
+   "nôn",
+   "tiêu chảy",
+   "viêm da đỏ rát khi cầm củ"
+  ],
+  "severeSymptoms": [
+   "hiếm khi nặng — phần lớn chỉ rối loạn tiêu hóa và viêm da tiếp xúc"
+  ],
+  "symptoms": []
+ },
+ "ngo-doc-xuong-rong-bat-tien": {
+  "earlySymptoms": [
+   "bỏng rát và sưng môi miệng",
+   "chảy nhiều nước bọt",
+   "đỏ da",
+   "phỏng nước nơi dính nhựa mủ"
+  ],
+  "severeSymptoms": [
+   "sưng lưỡi và họng gây nghẹt thở — hiếm khi",
+   "nôn ra máu",
+   "tổn thương giác mạc nếu dính mắt"
+  ],
+  "symptoms": []
+ },
+ "ngo-doc-xyanua-tu-san": {
+  "earlySymptoms": [
+   "Cảm giác khó chịu hoặc nóng rát miệng và họng",
+   "buồn nôn",
+   "nôn",
+   "đau bụng",
+   "chóng mặt",
+   "đau đầu",
+   "mệt mỏi",
+   "thở nhanh hoặc thở sâu",
+   "hồi hộp",
+   "tim đập nhanh",
+   "lú lẫn"
+  ],
+  "severeSymptoms": [
+   "tụt huyết áp",
+   "rối loạn ý thức",
+   "co giật",
+   "hôn mê",
+   "suy hô hấp",
+   "ngừng tuần hoàn"
+  ],
+  "symptoms": []
+ },
+ "nhen-can": {
+  "earlySymptoms": [
+   "đau hoặc châm chích tại chỗ",
+   "đỏ",
+   "sưng",
+   "ngứa",
+   "đôi khi có hai dấu chấm nhỏ"
+  ],
+  "severeSymptoms": [
+   "đau cơ lan tỏa hoặc co thắt cơ",
+   "vã mồ hôi",
+   "đau bụng",
+   "buồn nôn nôn",
+   "tăng huyết áp",
+   "đau ngực",
+   "khó thở",
+   "sốt",
+   "vùng da phồng rộp hoặc hoại tử tiến triển",
+   "rối loạn ý thức"
+  ],
+  "symptoms": []
+ },
+ "nhom-al": {
+  "earlySymptoms": [
+   "buồn nôn",
+   "nôn",
+   "đau bụng",
+   "táo bón hoặc tiêu chảy tùy hợp chất",
+   "mệt mỏi"
+  ],
+  "severeSymptoms": [
+   "lú lẫn",
+   "co giật",
+   "bệnh lý thần kinh",
+   "thiếu máu",
+   "đau xương hoặc bệnh xương do tích lũy kéo dài",
+   "suy thận hoặc rối loạn đa cơ quan"
+  ],
+  "symptoms": []
+ },
+ "nhua-xoai": {
+  "earlySymptoms": [
+   "ngứa",
+   "đỏ",
+   "sưng",
+   "nổi ban",
+   "phồng rộp vùng tiếp xúc"
+  ],
+  "severeSymptoms": [
+   "sưng môi/lưỡi",
+   "khó thở",
+   "choáng",
+   "ngất (phản vệ toàn thân)"
+  ],
+  "symptoms": []
+ },
+ "noc-coc": {
+  "earlySymptoms": [
+   "buồn nôn",
+   "nôn",
+   "đau bụng",
+   "chóng mặt",
+   "mệt",
+   "rối loạn ý thức",
+   "hồi hộp",
+   "choáng"
+  ],
+  "severeSymptoms": [
+   "rối loạn nhịp tim",
+   "tụt huyết áp",
+   "co giật",
+   "ngất",
+   "rối loạn dẫn truyền tim",
+   "ngừng tuần hoàn"
+  ],
+  "symptoms": []
+ },
+ "novichok": {
+  "earlySymptoms": [
+   "chảy nhiều nước bọt",
+   "chảy nước mắt",
+   "vã mồ hôi",
+   "co đồng tử",
+   "nôn",
+   "tiêu chảy",
+   "giật bó cơ",
+   "nhịp tim nhanh hoặc chậm",
+   "tăng huyết áp"
+  ],
+  "severeSymptoms": [
+   "yếu cơ",
+   "liệt cơ hô hấp",
+   "co giật",
+   "lú lẫn",
+   "hôn mê",
+   "ngừng thở"
+  ],
+  "symptoms": []
+ },
+ "nox": {
+  "earlySymptoms": [
+   "ho",
+   "khó thở",
+   "đau ngực",
+   "khàn tiếng",
+   "nhức đầu",
+   "buồn nôn",
+   "mệt"
+  ],
+  "severeSymptoms": [
+   "viêm phổi",
+   "co thắt phế quản",
+   "giảm oxy máu",
+   "phù phổi",
+   "tím tái",
+   "suy hô hấp",
+   "rối loạn tri giác",
+   "trụy tuần hoàn"
+  ],
+  "symptoms": []
+ },
+ "o-dau-aconitum": {
+  "earlySymptoms": [
+   "Cảm giác nóng rát hoặc tê quanh miệng",
+   "tê lưỡi và môi",
+   "tê bì tay chân",
+   "buồn nôn",
+   "nôn",
+   "đau bụng",
+   "tiêu chảy",
+   "tăng tiết nước bọt",
+   "chóng mặt",
+   "yếu cơ",
+   "nhìn mờ",
+   "hồi hộp",
+   "nhịp tim chậm hoặc nhanh bất thường",
+   "ngất",
+   "khó thở",
+   "liệt hô hấp"
+  ],
+  "severeSymptoms": [
+   "tụt huyết áp",
+   "rối loạn nhịp thất",
+   "ngừng tuần hoàn trong trường hợp nặng"
+  ],
+  "symptoms": []
+ },
+ "ong-dot": {
+  "earlySymptoms": [
+   "đau rát",
+   "đỏ",
+   "sưng",
+   "ngứa tại vị trí đốt",
+   "nổi mề đay lan rộng",
+   "ngứa nhiều",
+   "phù môi",
+   "phù lưỡi",
+   "phù mặt"
+  ],
+  "severeSymptoms": [
+   "khó thở",
+   "khò khè",
+   "khàn tiếng",
+   "cảm giác nghẹn họng",
+   "choáng",
+   "ngất",
+   "tụt huyết áp",
+   "nôn",
+   "đau bụng",
+   "đau cơ",
+   "tiểu ít",
+   "nước tiểu sẫm màu",
+   "tổn thương thận"
+  ],
+  "symptoms": []
+ },
+ "opioid": {
+  "earlySymptoms": [
+   "buồn ngủ",
+   "giảm ý thức",
+   "thở chậm",
+   "đồng tử co nhỏ"
+  ],
+  "severeSymptoms": [
+   "hôn mê",
+   "suy hô hấp",
+   "ngừng thở",
+   "tụt huyết áp",
+   "hạ thân nhiệt",
+   "tím tái",
+   "phù phổi"
+  ],
+  "symptoms": []
+ },
+ "ozone-mat-dat": {
+  "earlySymptoms": [
+   "ho",
+   "đau rát họng",
+   "tức ngực",
+   "khó thở",
+   "khò khè"
+  ],
+  "severeSymptoms": [
+   "khó thở nhiều",
+   "tím tái",
+   "đau ngực",
+   "lú lẫn",
+   "giảm ý thức"
+  ],
+  "symptoms": []
+ },
+ "ozone-o3": {
+  "earlySymptoms": [
+   "ho",
+   "rát họng",
+   "tức ngực",
+   "đau rát ngực khi hít sâu",
+   "khò khè",
+   "khó thở"
+  ],
+  "severeSymptoms": [
+   "tổn thương phổi và suy hô hấp — có thể xuất hiện chậm 12 đến 24 giờ",
+   "tím tái"
+  ],
+  "symptoms": []
+ },
+ "paracetamol": {
+  "earlySymptoms": [
+   "có thể không có triệu chứng",
+   "buồn nôn",
+   "nôn",
+   "chán ăn",
+   "khó chịu vùng bụng"
+  ],
+  "severeSymptoms": [
+   "đau vùng bụng trên bên phải",
+   "dấu hiệu tổn thương gan",
+   "suy gan cấp",
+   "rối loạn đông máu",
+   "hạ đường huyết",
+   "tổn thương thận",
+   "rối loạn ý thức"
+  ],
+  "symptoms": []
+ },
+ "paraquat": {
+  "earlySymptoms": [
+   "đau rát miệng họng",
+   "loét niêm mạc",
+   "buồn nôn",
+   "nôn",
+   "đau bụng",
+   "tiêu chảy",
+   "ho"
+  ],
+  "severeSymptoms": [
+   "khó thở",
+   "giảm oxy máu",
+   "xơ hóa phổi",
+   "tiểu ít",
+   "suy thận",
+   "rối loạn chức năng gan",
+   "mệt lả",
+   "tụt huyết áp",
+   "suy đa cơ quan"
+  ],
+  "symptoms": []
+ },
+ "phan-hoa": {
+  "earlySymptoms": [
+   "ngứa mũi",
+   "hắt hơi",
+   "chảy nước mũi",
+   "khó thở",
+   "khò khè",
+   "khởi phát cơn hen"
+  ],
+  "severeSymptoms": [
+   "sưng lưỡi",
+   "sưng họng",
+   "khàn tiếng",
+   "khó nuốt",
+   "choáng",
+   "ngất",
+   "tím tái",
+   "khó thở nặng"
+  ],
+  "symptoms": []
+ },
+ "phenobarbital": {
+  "earlySymptoms": [
+   "Buồn ngủ",
+   "mệt mỏi",
+   "chóng mặt",
+   "nói khó",
+   "nói líu",
+   "mất phối hợp vận động",
+   "đi loạng choạng",
+   "rung giật nhãn cầu",
+   "nhìn mờ hoặc nhìn đôi",
+   "giảm phản xạ",
+   "lú lẫn",
+   "giảm ý thức",
+   "hạ thân nhiệt"
+  ],
+  "severeSymptoms": [
+   "thở chậm hoặc suy hô hấp",
+   "tụt huyết áp",
+   "sốc",
+   "hôn mê",
+   "phù phổi và ngừng tuần hoàn trong trường hợp rất nặng"
+  ],
+  "symptoms": []
+ },
+ "phospho-huu-co": {
+  "earlySymptoms": [
+   "tăng tiết nước bọt",
+   "chảy nước mắt",
+   "vã mồ hôi",
+   "tăng tiết dịch phế quản",
+   "co đồng tử (đồng tử co nhỏ)",
+   "co thắt phế quản",
+   "nhịp tim chậm",
+   "nôn",
+   "tiêu chảy",
+   "giật bó cơ"
+  ],
+  "severeSymptoms": [
+   "yếu cơ",
+   "liệt cơ hô hấp",
+   "tăng tiết phế quản nặng",
+   "lo âu",
+   "lú lẫn",
+   "co giật",
+   "hôn mê"
+  ],
+  "symptoms": []
+ },
+ "phosphua-nhom-kem": {
+  "earlySymptoms": [
+   "buồn nôn",
+   "nôn",
+   "đau bụng",
+   "tiêu chảy",
+   "ho",
+   "tức ngực",
+   "đau đầu",
+   "chóng mặt"
+  ],
+  "severeSymptoms": [
+   "tụt huyết áp",
+   "nhịp tim bất thường",
+   "viêm cơ tim",
+   "suy tim",
+   "khó thở",
+   "phù phổi",
+   "suy hô hấp",
+   "lú lẫn",
+   "co giật",
+   "hôn mê",
+   "toan chuyển hóa",
+   "rối loạn điện giải",
+   "sốc",
+   "suy đa cơ quan"
+  ],
+  "symptoms": []
+ },
+ "podophyllin": {
+  "earlySymptoms": [
+   "buồn nôn",
+   "nôn",
+   "tiêu chảy",
+   "đau bụng",
+   "nhức đầu — vài giờ sau khi nuốt"
+  ],
+  "severeSymptoms": [
+   "lú lẫn",
+   "ảo giác",
+   "co giật",
+   "hôn mê",
+   "giảm tiểu cầu và bạch cầu",
+   "suy thận",
+   "suy gan",
+   "viêm đa dây thần kinh ngoại biên kéo dài"
+  ],
+  "symptoms": []
+ },
+ "qua-lieu-khang-histamine": {
+  "earlySymptoms": [
+   "buồn ngủ hoặc kích động",
+   "khô miệng",
+   "đỏ da",
+   "giãn đồng tử",
+   "nhìn mờ",
+   "tim nhanh",
+   "bí tiểu"
+  ],
+  "severeSymptoms": [
+   "mê sảng",
+   "ảo giác",
+   "co giật",
+   "tăng thân nhiệt",
+   "hôn mê",
+   "kéo dài QRS/QT hoặc loạn nhịp",
+   "tụt huyết áp",
+   "suy hô hấp"
+  ],
+  "symptoms": []
+ },
+ "qua-lieu-thuoc-ho-uc-che-ho": {
+  "earlySymptoms": [
+   "buồn nôn",
+   "nôn",
+   "chóng mặt",
+   "buồn ngủ",
+   "kích động",
+   "nhìn mờ",
+   "đi loạng choạng",
+   "tim nhanh"
+  ],
+  "severeSymptoms": [
+   "ảo giác",
+   "lú lẫn",
+   "tăng phản xạ",
+   "rung giật cơ",
+   "co giật",
+   "tăng thân nhiệt",
+   "tăng huyết áp",
+   "loạn nhịp",
+   "hôn mê",
+   "suy hô hấp",
+   "hội chứng serotonin khi phối hợp thuốc nguy cơ"
+  ],
+  "symptoms": []
+ },
+ "radon": {
+  "earlySymptoms": [
+   "không có triệu chứng cấp tính sau phơi nhiễm"
+  ],
+  "severeSymptoms": [
+   "ung thư phổi sau nhiều năm phơi nhiễm — ho kéo dài",
+   "ho ra máu",
+   "khó thở",
+   "sụt cân"
+  ],
+  "symptoms": []
+ },
+ "ran-doc-can": {
+  "earlySymptoms": [
+   "đau tại vết cắn",
+   "sưng",
+   "bầm tím",
+   "chảy máu hoặc phồng rộp quanh vết cắn",
+   "buồn nôn",
+   "nôn",
+   "chóng mặt",
+   "vã mồ hôi",
+   "yếu cơ"
+  ],
+  "severeSymptoms": [
+   "sụp mi",
+   "nhìn đôi",
+   "nói khó",
+   "nuốt khó",
+   "yếu liệt",
+   "khó thở",
+   "chảy máu chân răng",
+   "chảy máu vết thương",
+   "bầm tím bất thường",
+   "xuất huyết nội"
+  ],
+  "symptoms": []
+ },
+ "rotundin": {
+  "earlySymptoms": [
+   "buồn ngủ",
+   "chóng mặt",
+   "lơ mơ",
+   "giảm tỉnh táo"
+  ],
+  "severeSymptoms": [
+   "giảm tri giác sâu",
+   "hôn mê",
+   "suy giảm hô hấp",
+   "bất thường điện tâm đồ - kéo dài khoảng QTc"
+  ],
+  "symptoms": []
+ },
+ "sarin": {
+  "earlySymptoms": [
+   "chảy nhiều nước bọt",
+   "chảy nước mắt",
+   "vã mồ hôi",
+   "co đồng tử",
+   "ho",
+   "khó thở",
+   "nhịp tim chậm",
+   "nôn",
+   "tiêu chảy",
+   "giật bó cơ"
+  ],
+  "severeSymptoms": [
+   "yếu cơ",
+   "liệt cơ hô hấp",
+   "tăng tiết phế quản nặng",
+   "co giật toàn thân",
+   "lú lẫn",
+   "hôn mê",
+   "ngừng thở"
+  ],
+  "symptoms": []
+ },
+ "silic-silica": {
+  "earlySymptoms": [
+   "ho khan",
+   "khó thở khi gắng sức — có thể không có triệu chứng nhiều năm"
+  ],
+  "severeSymptoms": [
+   "khó thở nặng và suy hô hấp",
+   "tăng áp phổi",
+   "suy tim phải",
+   "dễ mắc lao phổi"
+  ],
+  "symptoms": []
+ },
+ "strychnin": {
+  "earlySymptoms": [
+   "cứng hàm",
+   "co cứng cơ lưng và các chi",
+   "cơ thể ưỡn cong",
+   "vã mồ hôi",
+   "mạch nhanh",
+   "huyết áp tăng",
+   "dễ bị kích thích"
+  ],
+  "severeSymptoms": [
+   "co giật từng cơn tái diễn",
+   "thở nông",
+   "tím tái",
+   "tăng thân nhiệt",
+   "tiêu cơ vân",
+   "suy thận cấp",
+   "suy hô hấp",
+   "hôn mê"
+  ],
+  "symptoms": []
+ },
+ "sua-bien": {
+  "earlySymptoms": [
+   "dạt đỏ da thành đường kẻ",
+   "ngứa và bỏng rát tại chỗ",
+   "sưng",
+   "đau dữ dội",
+   "chuột rút cơ"
+  ],
+  "severeSymptoms": [
+   "buồn nôn",
+   "nôn",
+   "tiêu chảy",
+   "tụt huyết áp",
+   "co thắt phế quản",
+   "phù phổi",
+   "sốc phản vệ"
+  ],
+  "symptoms": []
+ },
+ "thallium-tl": {
+  "earlySymptoms": [
+   "đau bụng",
+   "buồn nôn",
+   "nôn",
+   "tiêu chảy hoặc táo bón",
+   "đau rát đầu chi",
+   "dị cảm",
+   "đau cơ",
+   "mệt mỏi"
+  ],
+  "severeSymptoms": [
+   "bệnh lý thần kinh ngoại biên đau dữ dội",
+   "yếu liệt",
+   "rối loạn ý thức",
+   "co giật",
+   "loạn nhịp",
+   "suy đa cơ quan",
+   "rụng tóc muộn"
+  ],
+  "symptoms": []
+ },
+ "thiec-sn": {
+  "earlySymptoms": [
+   "buồn nôn",
+   "nôn",
+   "đau bụng",
+   "tiêu chảy",
+   "kích ứng da hoặc mắt"
+  ],
+  "severeSymptoms": [
+   "đau đầu",
+   "chóng mặt",
+   "lú lẫn",
+   "co giật",
+   "yếu cơ",
+   "tổn thương gan",
+   "rối loạn ý thức hoặc suy hô hấp trong phơi nhiễm nặng"
+  ],
+  "symptoms": []
+ },
+ "thuy-ngan": {
+  "earlySymptoms": [
+   "ho",
+   "khó thở",
+   "đau rát miệng",
+   "nôn",
+   "tiêu chảy",
+   "run tay",
+   "đau đầu",
+   "mất ngủ",
+   "dễ kích thích"
+  ],
+  "severeSymptoms": [
+   "viêm phổi",
+   "xuất huyết tiêu hóa",
+   "sốc",
+   "suy thận cấp",
+   "viêm lợi",
+   "tăng tiết nước bọt",
+   "giảm trí nhớ",
+   "rối loạn phối hợp vận động và nói nghe",
+   "tổn thương phát triển thần kinh thai nhi"
+  ],
+  "symptoms": []
+ },
+ "van-nien-thanh": {
+  "earlySymptoms": [
+   "đau rát miệng",
+   "sưng môi/lưỡi",
+   "tăng tiết nước bọt",
+   "khàn tiếng",
+   "khó nuốt"
+  ],
+  "severeSymptoms": [
+   "sưng lưỡi/họng",
+   "khó thở",
+   "không nuốt được nước bọt",
+   "tím tái",
+   "phù đường thở"
+  ],
+  "symptoms": []
+ },
+ "van-tue": {
+  "earlySymptoms": [
+   "đau bụng",
+   "buồn nôn",
+   "nôn",
+   "tiêu chảy",
+   "chóng mặt",
+   "yếu người"
+  ],
+  "severeSymptoms": [
+   "vàng da",
+   "rối loạn ý thức",
+   "co giật",
+   "tổn thương gan"
+  ],
+  "symptoms": []
+ },
+ "vet-can-ran-chua-xac-dinh": {
+  "earlySymptoms": [
+   "đau và sưng nóng đỏ tại vết cắn",
+   "bầm tím",
+   "chảy máu tại chỗ",
+   "buồn nôn",
+   "lo lắng"
+  ],
+  "severeSymptoms": [
+   "sưng lan nhanh quá khớp",
+   "xuất huyết tự nhiên: tiểu ra máu",
+   "chảy máu lợi",
+   "bầm trợn không rõ nguyên nhân",
+   "máu không đông",
+   "mí mắt sụp",
+   "liệt cơ hô hấp",
+   "ngừng thở",
+   "suy thận cấp",
+   "hoại tử chi"
+  ],
+  "symptoms": []
+ },
+ "vx": {
+  "earlySymptoms": [
+   "chảy nhiều nước bọt",
+   "chảy nước mắt",
+   "vã mồ hôi",
+   "co đồng tử",
+   "ho",
+   "khó thở",
+   "nhịp tim chậm",
+   "nôn",
+   "tiêu chảy",
+   "giật bó cơ"
+  ],
+  "severeSymptoms": [
+   "yếu cơ",
+   "liệt cơ hô hấp",
+   "co giật toàn thân",
+   "hôn mê",
+   "suy hô hấp",
+   "ngừng thở"
+  ],
+  "symptoms": []
+ },
+ "white-snakeroot": {
+  "earlySymptoms": [
+   "mệt mỏi",
+   "chán ăn",
+   "yếu cơ",
+   "đau bụng",
+   "buồn nôn",
+   "nôn",
+   "táo bón"
+  ],
+  "severeSymptoms": [
+   "yếu cơ tiến triển",
+   "run nhiều",
+   "lú lẫn",
+   "ngất",
+   "rối loạn ý thức"
+  ],
+  "symptoms": []
+ },
+ "xu-tri-chung": {
+  "earlySymptoms": [
+   "nôn nhiều lần hoặc tiêu chảy nhiều",
+   "lừ đừ",
+   "lú lẫn",
+   "đau dữ dội",
+   "khó thở",
+   "tiểu ít"
+  ],
+  "severeSymptoms": [
+   "mất ý thức",
+   "co giật",
+   "tím tái",
+   "ngừng thở",
+   "ngừng tim",
+   "sốc — cần cấp cứu 115 ngay"
+  ],
+  "symptoms": []
+ }
+}

@@ -34,7 +34,7 @@ class _KnowledgeScreenState extends State<KnowledgeScreen> {
     return Scaffold(
       appBar: AppBar(title: const Text('Kiến thức nền')),
       body: ListView(
-        padding: const EdgeInsets.fromLTRB(AppSpace.screen, 8, AppSpace.screen, 28),
+        padding: EdgeInsets.fromLTRB(AppSpace.screen, 8, AppSpace.screen, 28),
         children: [
           Text('Hiểu trước. Làm nhanh hơn.', style: AppText.title),
           const SizedBox(height: 6),
@@ -118,13 +118,15 @@ class _KnowledgeScreenState extends State<KnowledgeScreen> {
                   children: [
                     Text(title,
                         style: const TextStyle(
-                            fontSize: 15.5, fontWeight: FontWeight.w700)),
+                            fontSize: 15.5,
+                            fontWeight: FontWeight.w700,
+                            color: AppColors.ink)),
                     const SizedBox(height: 3),
                     Text(subtitle, style: AppText.small),
                   ],
                 ),
               ),
-              const Icon(Icons.north_east, size: 16, color: AppColors.ink),
+              Icon(Icons.north_east, size: 16, color: AppColors.ink),
             ],
           ),
         ),
@@ -140,7 +142,7 @@ class _KnowledgeScreenState extends State<KnowledgeScreen> {
       ),
       child: Container(
         padding: const EdgeInsets.symmetric(vertical: 11),
-        decoration: const BoxDecoration(
+        decoration: BoxDecoration(
           border: Border(bottom: BorderSide(color: AppColors.line)),
         ),
         child: Row(
@@ -150,13 +152,16 @@ class _KnowledgeScreenState extends State<KnowledgeScreen> {
               flex: 4,
               child: Text(t.name,
                   style: const TextStyle(
-                      fontSize: 14.5, fontWeight: FontWeight.w600, height: 1.35)),
+                      fontSize: 14.5,
+                      fontWeight: FontWeight.w600,
+                      height: 1.35,
+                      color: AppColors.ink)),
             ),
             const SizedBox(width: 10),
             Expanded(
               flex: 5,
               child: Text(t.antidote,
-                  style: const TextStyle(
+                  style: TextStyle(
                       fontSize: 13.5, height: 1.4, color: AppColors.ink2)),
             ),
           ],

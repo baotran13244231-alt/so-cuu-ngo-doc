@@ -32,6 +32,8 @@ FIELD_ORDER = ['id', 'name', 'category', 'aliases', 'description', 'cause',
                'firstAid', 'avoid', 'antidote', 'diagnosis', 'source', 'severity']
 
 KV_RE = re.compile(r'^[-*\u2022]\s*([A-Za-z]+)\s*:\s*(.*)$')
+# Doc mới đôi khi ghi "causes" thay cho "cause" — coi là cùng một trường.
+KEY_ALIAS = {'causes': 'cause'}
 
 
 def slugify(s: str) -> str:
@@ -94,6 +96,7 @@ def parse_txt(path: Path, default_category: str):
         m = KV_RE.match(line)
         if m:
             key, val = m.group(1), m.group(2).strip()
+            key = KEY_ALIAS.get(key, key)
             if (key not in TEXT_FIELDS and key not in LIST_FIELDS
                     and key not in ('severity', 'id')):
                 warnings.append(f'{path.name}:{lineno}: key lạ "{key}" (bỏ qua)')

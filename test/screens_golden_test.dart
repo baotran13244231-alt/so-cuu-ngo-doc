@@ -31,6 +31,32 @@ Future<void> _loadFonts() async {
         ..addFont(Future.value(ByteData.view(notoBold.buffer))))
       .load();
 
+  // Font chính của app — test không tự nạp font khai báo trong pubspec.
+  Future<void> loadFamily(
+    String family,
+    Map<int, String> weights,
+  ) async {
+    final loader = FontLoader(family);
+    for (final e in weights.entries) {
+      final bytes = File(e.value).readAsBytesSync();
+      loader.addFont(Future.value(ByteData.view(bytes.buffer)));
+    }
+    await loader.load();
+  }
+
+  await loadFamily('BeVietnamPro', {
+    400: 'assets/fonts/viet/BeVietnamPro-Regular.ttf',
+    500: 'assets/fonts/viet/BeVietnamPro-Medium.ttf',
+    600: 'assets/fonts/viet/BeVietnamPro-SemiBold.ttf',
+    700: 'assets/fonts/viet/BeVietnamPro-Bold.ttf',
+    800: 'assets/fonts/viet/BeVietnamPro-ExtraBold.ttf',
+  });
+  final playfair = File('assets/fonts/viet/PlayfairDisplay-VF.ttf')
+      .readAsBytesSync();
+  await (FontLoader('Playfair')
+        ..addFont(Future.value(ByteData.view(playfair.buffer))))
+      .load();
+
   // Icons.
   final iconPath = '${Platform.environment['FLUTTER_ROOT']}/bin/cache/artifacts/material_fonts/MaterialIcons-Regular.otf';
   final iconFile = File(iconPath);
@@ -95,8 +121,9 @@ void main() {
     await tester.pumpWidget(_app(screen, repo));
     // Nạp async khác (danh bạ, shared_preferences) rồi mới chụp.
     await tester.runAsync(
-      () => Future<void>.delayed(const Duration(milliseconds: 250)),
+      () => Future<void>.delayed(const Duration(milliseconds: 800)),
     );
+    await tester.pumpAndSettle();
     for (var i = 0; i < 6; i++) {
       await tester.pump(const Duration(milliseconds: 120));
     }

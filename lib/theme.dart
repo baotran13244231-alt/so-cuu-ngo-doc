@@ -1,161 +1,257 @@
 import 'package:flutter/material.dart';
 
-/// Token thiết kế — lấy từ bộ Figma mobile/desktop
-/// `docchat/design/giao dien dien thoai app doc caht` (bản 07/11/2026).
-///
-/// Mực #1A1A1A · kem #FEF9E2 · xanh ngọc #58AEBE · đỏ cấp cứu #C52222.
-/// Đỏ CHỈ dùng cho 115 và tình trạng nguy hiểm.
+/// Hệ token sáng cho app y tế cấp cứu — flat, WCAG AAA, vùng chạm ≥ 56dp.
 abstract final class AppColors {
-  static const ink = Color(0xFF1A1A1A);
-  static const ink2 = Color(0xFF3A3A3A);
-  static const muted = Color(0xFF8A8A86);
-  static const line = Color(0xFFEDEAE0);
-  static const canvas = Color(0xFFFFFFFF);
-  // Kính: trắng 88% — thẻ vẫn đọc rõ, nền màu vẫn xuyên qua.
-  static const surface = Color(0xE0FFFFFF);
+  // --- Nền ---------------------------------------------------------------
+  static const canvas = Color(0xFFFFFFFF); // nền trang
+  static const surface = Color(0xFFFFFFFF); // thẻ
+  static const surfaceAlt = Color(0xFFF4F5F7); // nền phụ / ô nhập
+  static const border = Color(0xFFE2E4E7); // viền
+  static const divider = Color(0xFFECEEF1);
 
-  /// Kem — card hành động, ghi chú.
-  static const cream = Color(0xFFFEF9E2);
-  static const creamLine = Color(0xFFF2EBCF);
+  // --- Chữ (đậm, tương phản cao trên nền sáng) ---------------------------
+  static const ink = Color(0xFF0F1114); // chữ chính — 18.6:1
+  static const ink2 = Color(0xFF1F242B); // chữ phụ — 15.6:1
+  static const ink3 = Color(0xFF3D444D); // chữ mô tả — 10.4:1
 
-  static const danger = Color(0xFFC52222);
-  static const dangerBg = Color(0xFFFBECEC);
-  static const dangerInk = Color(0xFF8E1717);
+  // --- Hành động chính (ngọc đậm) ----------------------------------------
+  static const teal = Color(0xFF0B5E74); // 7.2:1 trên trắng
+  static const tealDark = Color(0xFF084A5C);
+  static const tealBg = Color(0xFFD6EAF0);
+  static const tealBorder = Color(0xFFA8D2DD);
 
-  /// Bộ màu cấp cứu (GĐ1 — gom token, không rải mã màu trong widget).
-  /// Đỏ CHỈ dùng cho 115 và tình trạng nguy hiểm.
-  static const emergencyRed = danger;
-  static const emergencyBg = Color(0xFFFBEDEB);
-  static const emergencyInk = Color(0xFF7B1D17);
+  // --- Cấp cứu (đỏ) — CHỈ cho 115 / nguy hiểm ----------------------------
+  static const danger = Color(0xFF9B1C1C); // 8.2:1 trên trắng
+  static const dangerBg = Color(0xFFF8E0E0);
+  static const dangerInk = Color(0xFF6B1212);
+  static const dangerBorder = Color(0xFFE8B4B4);
+  static const textOnRed = Color(0xFFFFFFFF);
 
-  /// Chữ phụ nằm trên nền đỏ — đủ tương phản, không chói.
-  static const textOnRed = Color(0xFFFFDCDC);
+  // --- Nhấn brand (kem) ---------------------------------------------------
+  static const cream = Color(0xFFFCF0CB);
+  static const creamLine = Color(0xFFE6D3A6);
 
-  /// Nền trắng của trang (thay nền xám cũ #F6F7F9) & đường phân mục.
-  static const pageBackground = Color(0xFFFFFFFF);
-  static const sectionDivider = Color(0xFFEDEAE0);
+  // --- Trạng thái ---------------------------------------------------------
+  static const success = Color(0xFF126932);
+  static const successBg = Color(0xFFDCEDE2);
+  static const warning = Color(0xFF9A4506);
+  static const warningBg = Color(0xFFF8E8D2);
+  static const warnInk = Color(0xFF6E3105);
 
-  /// Card nội dung và nút hành động chính (đen mực).
-  static const surfaceCard = Color(0xD9FFFFFF);
-  static const buttonPrimary = ink;
+  // --- Tương thích tên cũ -------------------------------------------------
+  static const muted = ink3;
+  static const line = border;
+  static const sectionDivider = divider;
+  static const surfaceCard = surface;
+  static const pageBackground = canvas;
+  static const buttonPrimary = teal;
+  static const neutral = surfaceAlt;
+  static const surfaceGrouped = surfaceAlt;
+  static const chevron = Color(0xFF9CA3AF);
+  static const dashed = Color(0xFFD1D5DB);
+  static const charcoal = ink;
+  static const whiteFaint = Color(0x14000000);
 
-  /// Trắng mờ dùng cho vạch/chấm trang trí trên nền đậm (20% trắng).
-  static const whiteFaint = Color(0x33FFFFFF);
-
-  static const teal = Color(0xFF58AEBE);
-  static const tealDark = Color(0xFF2F7F8C);
-  static const tealBg = Color(0xFFE8F3F5);
-
-  // Tên cũ giữ nguyên để các file đang dùng không phải sửa.
-  static const info = tealDark;
+  // --- Không còn kính (giữ tên cho code cũ) ------------------------------
+  static const canvasWarm = canvas;
+  static const glowTeal = tealBg;
+  static const glowTealSoft = tealBg;
+  static const glowCream = cream;
+  static const glowRed = dangerBg;
+  static const glassEdge = border;
+  static const glassEdgeDark = border;
+  static const glassShadow = Color(0x00000000);
+  static const glassSplash = Color(0x0F000000);
+  static const glassCard = surface;
+  static const info = teal;
   static const infoBg = tealBg;
-  static const safe = tealDark;
-  static const safeBg = tealBg;
-
-  static const warnInk = Color(0xFF8A5B00);
-  static const warn = Color(0xFFC77700);
-  static const warnBg = Color(0xFFFFF6E2);
-
-  static const neutral = Color(0xFFF4F3EE);
-  static const chevron = Color(0xFFB9B7AE);
-  static const dashed = Color(0xFFDDD9CC);
-
-  // --- Kính mờ (giữ nguyên bộ kem/ngọc/đỏ ở trên) --------------------------
-  /// Nền canvas ấm hơn để kính có thứ để nhoè.
-  static const canvasWarm = Color(0xFFF7F4EC);
-
-  /// Ba vệt sáng của nền không gian.
-  static const glowTeal = Color(0xA658AEBE);
-  static const glowTealSoft = Color(0x7358AEBE);
-  static const glowCream = Color(0xCCFEF0C0);
-  static const glowRed = Color(0x66C52222);
-
-  /// Viền kính: trắng đục ở trên, xám ấm ở dưới — tạo cảm giác mặt kính dày.
-  static const glassEdge = Color(0x8CFFFFFF);
-  static const glassEdgeDark = Color(0x1A3A3A3A);
-  static const glassShadow = Color(0x141A1A1A);
-  static const glassSplash = Color(0x1F1A1A1A);
-
-  /// Nền thẻ kính — trắng đục vừa đủ đọc chữ, vẫn thấy nền màu xuyên qua.
-  static const glassCard = Color(0x47FFFFFF);
-
-  /// Nền tối phía sau kính ở màn cấp cứu.
-  static const charcoal = Color(0xFF16181C);
+  static const safe = success;
+  static const safeBg = successBg;
+  static const warn = warning;
+  static const warnBg = warningBg;
+  static const emergencyRed = danger;
+  static const emergencyBg = dangerBg;
+  static const emergencyInk = dangerInk;
 }
 
 abstract final class AppRadius {
-  static const card = 18.0;
-  static const button = 14.0;
+  static const card = 12.0;
+  static const button = 8.0;
   static const pill = 999.0;
-  static const hero = 24.0;
+  static const hero = 16.0;
+
+  // Thang hình dạng kiểu YTXTube.
+  static const xs = 4.0;
+  static const sm = 8.0;
+  static const md = 12.0;
+  static const lg = 20.0;
+  static const xl = 28.0;
+  static const xxl = 32.0;
+}
+
+/// 9 accent kiểu YTXTube — dùng để sinh toàn bộ Material 3 scheme.
+abstract final class AppAccents {
+  static const teal = Color(0xFF0B5E74); // mặc định (brand PoisonHelp)
+  static const youtube = Color(0xFFC81E3A);
+  static const creamRose = Color(0xFF833761);
+  static const erica = Color(0xFF6C2BD9);
+  static const lilacAir = Color(0xFF7454CE);
+  static const jai = Color(0xFFC40052);
+  static const pumpkin = Color(0xFFA06240);
+  static const moonstone = Color(0xFF6E7378);
+  static const iris = Color(0xFF6750A4);
+  static const harbor = Color(0xFF3B5BDB);
+
+  static const all = <String, Color>{
+    'teal': teal,
+    'youtube': youtube,
+    'creamRose': creamRose,
+    'erica': erica,
+    'lilacAir': lilacAir,
+    'jai': jai,
+    'pumpkin': pumpkin,
+    'moonstone': moonstone,
+    'iris': iris,
+    'harbor': harbor,
+  };
+
+  static const labels = <String, String>{
+    'teal': 'Ngọc (mặc định)',
+    'youtube': 'YouTube',
+    'creamRose': 'Cream Rose',
+    'erica': 'Erica',
+    'lilacAir': 'Lilac Air',
+    'jai': 'Jai',
+    'pumpkin': 'Pumpkin',
+    'moonstone': 'Moonstone',
+    'iris': 'Iris',
+    'harbor': 'Harbor',
+  };
+
+  static Color resolve(String code) => all[code] ?? teal;
+}
+
+/// Palette tối (AMOLED) — token riêng, không dùng [AppColors] (bản sáng).
+abstract final class AppDarkColors {
+  static const background = Color(0xFF141414);
+  static const surfaceLowest = Color(0xFF050505);
+  static const surface = Color(0xFF0C0C0C);
+  static const surfaceHigh = Color(0xFF141414);
+  static const surfaceHighest = Color(0xFF1E1E1E);
+  static const onSurface = Color(0xFFF5F5F5);
+  static const onSurfaceVariant = Color(0xFFB8BDC4);
+  static const outline = Color(0xFF2C2C2E);
+  static const outlineVariant = Color(0xFF232325);
 }
 
 abstract final class AppSpace {
   static const screen = 20.0;
   static const gap = 12.0;
   static const section = 24.0;
+
+  /// Chừa chỗ cho thanh điều hướng kính ở đáy để dòng cuối không bị che.
+  static const navClear = 28.0;
 }
 
-/// Thang chữ theo Figma: 40 / 22 / 17 / 15 / 14 / 12.5 / 11.
+/// Thang chữ: Playfair (serif sang) cho tiêu đề lớn · Be Vietnam Pro cho UI.
 abstract final class AppText {
   static const display = TextStyle(
-      fontSize: 40,
+      fontFamily: 'Playfair',
+      fontFamilyFallback: ['BeVietnamPro'],
+      fontSize: 36,
       fontWeight: FontWeight.w700,
       color: AppColors.ink,
-      height: 1.08,
-      letterSpacing: -0.8);
+      height: 1.1,
+      letterSpacing: -0.5);
   static const title = TextStyle(
-      fontSize: 22, fontWeight: FontWeight.w700, color: AppColors.ink, height: 1.25);
-  static const heading = TextStyle(
-      fontSize: 17, fontWeight: FontWeight.w700, color: AppColors.ink, height: 1.35);
-  static const body = TextStyle(
-      fontSize: 15, fontWeight: FontWeight.w400, color: AppColors.ink, height: 1.5);
-  static const bodyMuted = TextStyle(
-      fontSize: 14, fontWeight: FontWeight.w400, color: AppColors.muted, height: 1.5);
-  static const small = TextStyle(
-      fontSize: 12.5, fontWeight: FontWeight.w400, color: AppColors.muted, height: 1.4);
-  static const label = TextStyle(
-      fontSize: 11,
+      fontFamily: 'Playfair',
+      fontFamilyFallback: ['BeVietnamPro'],
+      fontSize: 32,
       fontWeight: FontWeight.w700,
-      color: AppColors.muted,
-      letterSpacing: 1.3);
+      color: AppColors.ink,
+      height: 1.15);
+  static const heading = TextStyle(
+      fontFamily: 'BeVietnamPro',
+      fontSize: 20,
+      fontWeight: FontWeight.w700,
+      color: AppColors.ink,
+      height: 1.3);
+
+  static const body = TextStyle(
+      fontFamily: 'BeVietnamPro',
+      fontSize: 17,
+      fontWeight: FontWeight.w500,
+      color: AppColors.ink,
+      height: 1.5);
+  static const bodyMuted = TextStyle(
+      fontFamily: 'BeVietnamPro',
+      fontSize: 15,
+      fontWeight: FontWeight.w500,
+      color: AppColors.ink2,
+      height: 1.5);
+  static const small = TextStyle(
+      fontFamily: 'BeVietnamPro',
+      fontSize: 13,
+      fontWeight: FontWeight.w600,
+      color: AppColors.ink2,
+      height: 1.4);
+  static const label = TextStyle(
+      fontFamily: 'BeVietnamPro',
+      fontSize: 13,
+      fontWeight: FontWeight.w700,
+      color: AppColors.ink2,
+      letterSpacing: 0.2);
   static const button = TextStyle(
-      fontSize: 16, fontWeight: FontWeight.w700, color: Colors.white);
+      fontFamily: 'BeVietnamPro',
+      fontSize: 17,
+      fontWeight: FontWeight.w700,
+      color: Colors.white);
 
   // --- Bố cục rộng (>= 900px) ---------------------------------------------
   static const displayWide = TextStyle(
+      fontFamily: 'Playfair',
+      fontFamilyFallback: ['BeVietnamPro'],
       fontSize: 44,
       fontWeight: FontWeight.w700,
       color: AppColors.ink,
-      height: 1.06,
+      height: 1.05,
       letterSpacing: -1);
   static const bodyMutedWide = TextStyle(
-      fontSize: 16, fontWeight: FontWeight.w400, color: AppColors.muted, height: 1.55);
+      fontFamily: 'BeVietnamPro',
+      fontSize: 16,
+      fontWeight: FontWeight.w500,
+      color: AppColors.ink2,
+      height: 1.55);
   static const eyebrow = TextStyle(
-      fontSize: 11,
+      fontFamily: 'BeVietnamPro',
+      fontSize: 12,
       fontWeight: FontWeight.w700,
-      color: AppColors.muted,
-      letterSpacing: 1.6);
+      color: AppColors.ink2,
+      letterSpacing: 0.2);
 }
 
-ThemeData buildAppTheme() {
+ThemeData buildAppTheme({
+  String accentCode = 'teal',
+  Brightness brightness = Brightness.light,
+}) {
+  final accent = AppAccents.resolve(accentCode);
   final base = ThemeData(
     useMaterial3: true,
+    fontFamily: 'BeVietnamPro',
     colorScheme: ColorScheme.fromSeed(
-      seedColor: AppColors.teal,
-      primary: AppColors.tealDark,
+      seedColor: accent,
+      brightness: brightness,
+      primary: accent,
       surface: AppColors.surface,
       error: AppColors.danger,
     ),
-    // Trong suốt để nền không gian (GlassBackdrop, đặt sau Navigator) hiện ra
-    // dưới mọi màn. Màn nào muốn nền đặc thì tự tô.
-    scaffoldBackgroundColor: Colors.transparent,
+    scaffoldBackgroundColor: AppColors.canvas,
     splashFactory: InkRipple.splashFactory,
   );
 
   return base.copyWith(
     appBarTheme: const AppBarTheme(
-      backgroundColor: Colors.transparent,
+      backgroundColor: AppColors.canvas,
       surfaceTintColor: Colors.transparent,
       elevation: 0,
       scrolledUnderElevation: 0,
@@ -165,21 +261,41 @@ ThemeData buildAppTheme() {
           fontSize: 20, fontWeight: FontWeight.w700, color: AppColors.ink, height: 1.3),
     ),
     cardTheme: CardThemeData(
-      // Kính: trắng đục một phần + viền sáng. Không BackdropFilter ở đây vì
-      // Card nằm trong danh sách dài — nhoè thật sẽ tụt khung hình.
-      color: AppColors.glassCard,
+      color: AppColors.surface,
       surfaceTintColor: Colors.transparent,
       elevation: 0,
       margin: EdgeInsets.zero,
       shape: RoundedRectangleBorder(
         borderRadius: BorderRadius.circular(AppRadius.card),
-        side: const BorderSide(color: AppColors.glassEdge),
+        side: BorderSide(color: AppColors.border),
       ),
     ),
-    dividerTheme: const DividerThemeData(color: AppColors.line, thickness: 1),
+    navigationBarTheme: NavigationBarThemeData(
+      backgroundColor: Colors.transparent,
+      surfaceTintColor: Colors.transparent,
+      indicatorColor: accent.withValues(alpha: 0.16),
+      elevation: 0,
+      height: 68,
+      iconTheme: WidgetStateProperty.resolveWith((states) {
+        final on = states.contains(WidgetState.selected);
+        return IconThemeData(
+          color: on ? accent : AppColors.ink2,
+          size: on ? 25 : 22,
+        );
+      }),
+      labelTextStyle: WidgetStateProperty.resolveWith((states) {
+        final on = states.contains(WidgetState.selected);
+        return TextStyle(
+          fontSize: 12,
+          fontWeight: on ? FontWeight.w700 : FontWeight.w500,
+          color: on ? accent : AppColors.ink2,
+        );
+      }),
+    ),
+    dividerTheme: DividerThemeData(color: AppColors.line, thickness: 1),
     filledButtonTheme: FilledButtonThemeData(
       style: FilledButton.styleFrom(
-        backgroundColor: AppColors.ink,
+        backgroundColor: AppColors.teal,
         foregroundColor: Colors.white,
         minimumSize: const Size(0, 56),
         textStyle: AppText.button,
@@ -190,11 +306,11 @@ ThemeData buildAppTheme() {
     outlinedButtonTheme: OutlinedButtonThemeData(
       style: OutlinedButton.styleFrom(
         minimumSize: const Size(0, 52),
-        foregroundColor: AppColors.ink,
-        side: const BorderSide(color: AppColors.line),
+        foregroundColor: AppColors.teal,
+        side: BorderSide(color: AppColors.tealBorder),
         shape: RoundedRectangleBorder(
             borderRadius: BorderRadius.circular(AppRadius.button)),
-        textStyle: const TextStyle(fontSize: 15, fontWeight: FontWeight.w600),
+        textStyle: const TextStyle(fontSize: 16, fontWeight: FontWeight.w700),
       ),
     ),
     textButtonTheme: TextButtonThemeData(
@@ -211,29 +327,29 @@ ThemeData buildAppTheme() {
       ),
       enabledBorder: OutlineInputBorder(
         borderRadius: BorderRadius.circular(kRadiusInput),
-        borderSide: BorderSide.none,
+        borderSide: BorderSide(color: AppColors.border),
       ),
       focusedBorder: OutlineInputBorder(
         borderRadius: BorderRadius.circular(kRadiusInput),
-        borderSide: const BorderSide(color: AppColors.teal, width: 1.6),
+        borderSide: BorderSide(color: AppColors.teal, width: 2),
       ),
     ),
     snackBarTheme: const SnackBarThemeData(
       behavior: SnackBarBehavior.floating,
       backgroundColor: AppColors.ink,
-      contentTextStyle: TextStyle(fontSize: 13.5, color: Colors.white),
+      contentTextStyle: TextStyle(fontSize: 15, color: Colors.white),
     ),
     chipTheme: base.chipTheme.copyWith(
       backgroundColor: AppColors.surface,
-      side: const BorderSide(color: AppColors.line),
+      side: BorderSide(color: AppColors.line),
       labelStyle: const TextStyle(
           fontSize: 12.5, fontWeight: FontWeight.w600, color: AppColors.ink2),
       shape: const StadiumBorder(),
     ),
     listTileTheme: const ListTileThemeData(
-      iconColor: AppColors.ink2,
+      iconColor: AppColors.teal,
       textColor: AppColors.ink,
-      contentPadding: EdgeInsets.symmetric(horizontal: 16, vertical: 6),
+      contentPadding: EdgeInsets.symmetric(horizontal: 16, vertical: 10),
     ),
   );
 }
@@ -255,6 +371,6 @@ class SectionLabel extends StatelessWidget {
   @override
   Widget build(BuildContext context) => Padding(
         padding: padding,
-        child: Text(text.toUpperCase(), style: AppText.label),
+        child: Text(text, style: AppText.label),
       );
 }

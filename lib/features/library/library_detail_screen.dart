@@ -18,7 +18,7 @@ import '../../widgets/golden_window_block.dart';
 class LibraryDetailScreen extends StatelessWidget {
   final Toxin toxin;
 
-  const LibraryDetailScreen({super.key, required this.toxin});
+  LibraryDetailScreen({super.key, required this.toxin});
 
   static const _blockTitle = TextStyle(
     fontSize: 24,
@@ -85,7 +85,8 @@ class LibraryDetailScreen extends StatelessWidget {
     final noVomitReason = noInduceVomitingReason(toxin);
 
     return Scaffold(
-      backgroundColor: Colors.transparent,
+      // Nền sáng đủ trắng: chữ tiêu đề/mô tả không nằm trực tiếp trên ảnh nền.
+      backgroundColor: AppColors.canvas,
       appBar: AppBar(),
       body: ListView(
         padding: const EdgeInsets.only(bottom: 28),

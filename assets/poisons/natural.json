@@ -1,448 +1,1163 @@
 {
-  "toxins": [
-    {
-      "id": "ngo-doc-trai-du",
-      "name": "Trái dư (Solanum mammosum)",
-      "category": "Ngộ độc thực vật và độc tố tự nhiên",
-      "aliases": [
-        "ngộ độc trái dư",
-        "ngộ độc cà vú",
-        "ngộ độc cà đầu bò",
-        "ngộ độc Solanum mammosum",
-        "nipple fruit poisoning"
-      ],
-      "description": "Trái dư là quả của cây Solanum mammosum thuộc họ Cà (Solanaceae), thường được trồng làm cây cảnh và dùng trang trí. Quả có chứa các alkaloid steroid như solasonine, solamargine và solanine. Khi ăn phải, các chất này có thể gây kích ứng đường tiêu hóa và ảnh hưởng hệ thần kinh. Trường hợp nặng có thể gây rối loạn ý thức, yếu cơ và suy hô hấp.",
-      "cause": "",
-      "routes": [
-        "anuong",
-        "da"
-      ],
-      "symptoms": [],
-      "earlySymptoms": [
-        "đắng miệng",
-        "buồn nôn",
-        "nôn",
-        "đau quặn bụng",
-        "tiêu chảy",
-        "chóng mặt"
-      ],
-      "severeSymptoms": [
-        "lú lẫn",
-        "nói nhếu",
-        "mất điều hòa",
-        "run",
-        "rối loạn nhịp tim",
-        "suy hô hấp — khi ăn nhiều quả"
-      ],
-      "firstAid": [
-        "Ngừng ăn ngay và loại bỏ phần quả còn trong miệng nếu có thể thực hiện an toàn",
-        "Gọi 115 hoặc liên hệ cơ sở y tế ngay khi xác định đã ăn phải trái dư — không chờ xuất hiện triệu chứng",
-        "Súc miệng bằng nước sạch rồi nhổ bỏ nước súc miệng",
-        "Không tự gây nôn và không tự rửa dạ dày",
-        "Không tự cho uống than hoạt hoặc thuốc điều trị",
-        "Không cho người lơ mơ hoặc khó nuốt ăn uống bất cứ thứ gì",
-        "Theo dõi tri giác và nhịp thở trong khi chờ hỗ trợ y tế",
-        "Nếu người bệnh bất tỉnh nhưng còn thở đặt nằm nghiêng an toàn nếu không nghi ngờ chấn thương",
-        "Nếu ngừng thở hoặc không thở bình thường gọi cấp cứu và thực hiện hồi sức tim phổi nếu đã được huấn luyện",
-        "Giữ lại ảnh cây hoặc quả để hỗ trợ nhận diện — không tiếp tục cầm nắm hoặc nếm thử",
-        "Nếu nhựa quả dính vào da rửa bằng nước sạch và xà phòng",
-        "Tại bệnh viện đánh giá ABC",
-        "theo dõi tri giác và hô hấp",
-        "đánh giá tim mạch và điện giải khi cần",
-        "điều trị hỗ trợ và xử trí biến chứng theo biểu hiện lâm sàng"
-      ],
-      "avoid": [
-        "Ăn thử trái dư",
-        "Dùng trái dư để chế biến thức ăn hoặc nước uống",
-        "Cho rằng nấu chín sẽ loại bỏ hoàn toàn độc tố",
-        "Dùng quả làm thuốc uống theo kinh nghiệm dân gian",
-        "Tự gây nôn",
-        "Tự rửa dạ dày",
-        "Tự dùng than hoạt hoặc thuốc giải độc",
-        "Chờ xuất hiện triệu chứng nặng mới đi khám"
-      ],
-      "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
-      "diagnosis": "",
-      "source": "Hospital Authority Hong Kong — Atlas of Poisonous Plants in Hong Kong — Solanum mammosum — https://www3.ha.org.hk/toxicplant/en/solanum_mammosum.html — truy cập 2026-11-13 | NParks Singapore — Solanum mammosum — https://www.nparks.gov.sg/florafaunaweb/flora/2/4/2458 — truy cập 2026-11-13",
-      "severity": "nguyhip"
-    },
-    {
-      "id": "ngo-doc-la-truc-dao",
-      "name": "Lá trúc đào (Nerium oleander)",
-      "category": "Ngộ độc thực vật và độc tố tự nhiên",
-      "aliases": [
-        "ngộ độc trúc đào",
-        "ngộ độc lá trúc đào",
-        "Nerium oleander poisoning",
-        "oleandrin poisoning",
-        "ngộ độc oleandrin"
-      ],
-      "description": "Trúc đào là cây cảnh có độc ở tất cả các bộ phận, bao gồm lá, hoa, thân, nhựa và cành. Độc chất chính là các glycosid tim, đặc biệt oleandrin, có tác động tương tự digoxin, gây rối loạn hoạt động điện học của tim, rối loạn nhịp và có thể dẫn đến tụt huyết áp hoặc ngừng tuần hoàn. Nuốt phải cây là đường phơi nhiễm đáng lo ngại nhất; nhựa cây có thể gây kích ứng da và mắt.",
-      "cause": "",
-      "routes": [
-        "anuong",
-        "da",
-        "mat",
-        "hohap"
-      ],
-      "symptoms": [],
-      "earlySymptoms": [
-        "buồn nôn",
-        "nôn",
-        "tiêu chảy",
-        "đau quặn bụng",
-        "chóng mặt",
-        "nhìn mờ",
-        "mệt mỏi"
-      ],
-      "severeSymptoms": [
-        "nhịp tim chậm",
-        "block nhĩ thất",
-        "ngoại tâm thu thất",
-        "rung thất",
-        "tăng kali máu",
-        "ngừng tim"
-      ],
-      "firstAid": [
-        "Nghi ngờ nuốt phải bất kỳ bộ phận nào của cây trúc đào cần được đánh giá y tế khẩn cấp — gọi 115 hoặc đưa đến khoa cấp cứu ngay cả khi chưa có triệu chứng",
-        "Báo cho nhân viên y tế thời điểm tiếp xúc và bộ phận cây có thể đã nuốt phải",
-        "Không tự gây nôn và không tự cho uống than hoạt hoặc thuốc giải độc",
-        "Nếu còn mảnh lá trong miệng thì nhổ bỏ phần nhìn thấy được một cách an toàn và súc miệng bằng nước rồi nhổ ra",
-        "Không cho người lơ mơ hoặc bất tỉnh ăn uống bất cứ thứ gì",
-        "Nếu nhựa cây dính da thì tránh tiếp xúc trực tiếp và rửa vùng da bằng nhiều nước sạch cùng xà phòng",
-        "Nếu dính mắt thì rửa nhẹ nhàng bằng nước sạch liên tục và đi khám khẩn cấp",
-        "Nếu hít phải khói do đốt cây thì rời khỏi khu vực đến nơi thoáng khí nếu có thể làm an toàn và gọi cấp cứu khi khó thở hoặc có triệu chứng",
-        "Giữ lại ảnh cây hoặc mẫu cây được đặt trong vật chứa an toàn để hỗ trợ nhận diện — không tiếp tục cầm nắm hoặc ngửi cây",
-        "Tại bệnh viện ưu tiên đánh giá ABC",
-        "theo dõi điện tim liên tục",
-        "kiểm tra điện giải đặc biệt kali",
-        "chức năng thận và đường huyết",
-        "Điều trị chuyên sâu có thể gồm hồi sức hỗ trợ",
-        "xử trí rối loạn nhịp và dùng kháng thể đặc hiệu digoxin (digoxin immune Fab) khi có chỉ định của bác sĩ"
-      ],
-      "avoid": [
-        "Ăn hoặc nhai lá và các bộ phận của cây",
-        "Dùng lá trúc đào để pha trà hoặc chế biến thức uống",
-        "Đốt cành lá trúc đào để tạo khói",
-        "Tự gây nôn",
-        "Tự rửa dạ dày",
-        "Tự dùng than hoạt hoặc thuốc điều trị tim",
-        "Chờ xuất hiện triệu chứng mới đi khám",
-        "Chạm tay trần vào nhựa cây hoặc phần cây nghi nhiễm độc",
-        "Tự lái xe khi đang chóng mặt hoặc mệt lả"
-      ],
-      "antidote": "Kháng thể kháng digoxin (Digoxin Fab) do bác sĩ chỉ định",
-      "diagnosis": "",
-      "source": "WHO/IPCS INCHEM — Nerium oleander L. (PIM 366) — https://www.inchem.org/documents/pims/plant/pim366.htm — truy cập 2026-11-13",
-      "severity": "nguyhip"
-    },
-    {
-      "id": "ca-noc-tetrodotoxin",
-      "name": "Ngộ độc cá nóc (tetrodotoxin)",
-      "category": "Ngộ độc thực vật và độc tố tự nhiên",
-      "aliases": [
-        "cá nóc",
-        "tetrodotoxin",
-        "ngộ độc cá nóc",
-        "cá nóc mít"
-      ],
-      "description": "Ăn cá nóc hoặc sản phẩm chế biến từ cá nóc có chứa tetrodotoxin. Độc tố chẹn kênh Na+ phụ thuộc điện thế gây dị cảm, yếu/liệt cơ và suy hô hấp; chế biến thông thường không phá hủy được độc tố.",
-      "cause": "",
-      "routes": [
-        "anuong"
-      ],
-      "symptoms": [],
-      "earlySymptoms": [
-        "tê quanh môi",
-        "tê lưỡi",
-        "tê đầu chi",
-        "cảm giác kiến bò",
-        "buồn nôn",
-        "nôn",
-        "đau bụng",
-        "chóng mặt"
-      ],
-      "severeSymptoms": [
-        "yếu cơ",
-        "đi đứng khó",
-        "nói khó",
-        "nuốt khó",
-        "liệt cơ hô hấp",
-        "suy hô hấp",
-        "tụt huyết áp",
-        "rối loạn nhịp tim"
-      ],
-      "firstAid": [
-        "Gọi 115 và đưa đến bệnh viện ngay khi nghi ngờ ăn cá nóc",
-        "Không để người bệnh tự đi lại",
-        "Theo dõi sát ý thức và hô hấp trong khi chờ trợ giúp",
-        "Không cho ăn uống nếu người bệnh tê lưỡi hoặc nuốt khó hoặc nôn hoặc lơ mơ",
-        "Không tự gây nôn",
-        "Gọi 115 ngay nếu người bệnh yếu cơ tăng nhanh hoặc thở yếu"
-      ],
-      "avoid": [
-        "Để người bệnh tự đi lại",
-        "Cho ăn uống khi tê lưỡi hoặc nuốt khó",
-        "Tự gây nôn",
-        "Chờ hết tê mới đi viện",
-        "Tin rằng chế biến kỹ là loại bỏ được độc tố"
-      ],
-      "antidote": "Không có thuốc giải độc đặc hiệu — điều trị hỗ trợ hô hấp và tuần hoàn tại bệnh viện",
-      "diagnosis": "",
-      "source": "StatPearls, NCBI Bookshelf NBK507714 — Tetrodotoxin Toxicity — https://www.ncbi.nlm.nih.gov/books/NBK507714/ — truy cập 2026-11-13",
-      "severity": "nguyhip"
-    },
-    {
-      "id": "ngo-doc-noi-tang-coc",
-      "name": "Nội tạng cóc",
-      "category": "Ngộ độc thực vật và độc tố tự nhiên",
-      "aliases": [
-        "ngộ độc nội tạng cóc",
-        "ngộ độc gan cóc",
-        "ngộ độc trứng cóc",
-        "ngộ độc độc tố cóc",
-        "bufotoxin poisoning",
-        "bufadienolide poisoning"
-      ],
-      "description": "Nội tạng và trứng cóc có thể chứa các độc tố tự nhiên, đặc biệt là bufadienolide và các hợp chất liên quan. Các độc tố này có tác động tương tự glycoside trợ tim, gây rối loạn hoạt động điện học của tim, rối loạn nhịp và tăng kali máu. Ngộ độc thường biểu hiện bằng buồn nôn, nôn, đau bụng, chóng mặt, rối loạn tri giác, nhịp tim chậm, block nhĩ thất, tụt huyết áp và có thể tiến triển đến ngừng tim. Độc tố có thể không bị phá hủy hoàn toàn khi nấu chín. Đây là tình trạng ngộ độc nguy hiểm cần được đánh giá và theo dõi cấp cứu tại bệnh viện.",
-      "cause": "",
-      "routes": [
-        "anuong"
-      ],
-      "symptoms": [],
-      "earlySymptoms": [
-        "buồn nôn",
-        "nôn",
-        "đau bụng",
-        "tiêu chảy",
-        "tê và đắng miệng",
-        "chóng mặt — 30 phút đến vài giờ sau khi ăn"
-      ],
-      "severeSymptoms": [
-        "nhịp tim chậm",
-        "block và loạn nhịp thất",
-        "tăng kali máu",
-        "tụt huyết áp",
-        "sốc",
-        "ngừng tim"
-      ],
-      "firstAid": [
-        "Ngừng ăn ngay thực phẩm nghi có chứa nội tạng hoặc trứng cóc",
-        "Gọi 115 hoặc đưa người bệnh đến khoa cấp cứu ngay cả khi chưa xuất hiện triệu chứng",
-        "Thông báo rõ thời điểm ăn và bộ phận cóc đã ăn",
-        "Nếu người bệnh tỉnh táo cho súc miệng bằng nước sạch rồi nhổ bỏ",
-        "Không cố cho người bệnh uống nhiều nước hoặc bất kỳ chất nào để giải độc",
-        "Theo dõi tri giác hô hấp và tuần hoàn trong khi chờ cấp cứu",
-        "Nếu bất tỉnh nhưng còn thở đặt người bệnh nằm nghiêng an toàn và không cho ăn uống",
-        "Nếu không thở bình thường gọi cấp cứu và thực hiện hồi sức tim phổi theo hướng dẫn cấp cứu",
-        "Giữ lại hình ảnh hoặc thông tin về thức ăn để cung cấp cho nhân viên y tế",
-        "Không tự gây nôn hoặc tự rửa dạ dày",
-        "Không tự cho than hoạt hoặc thuốc điều trị",
-        "Tại bệnh viện đánh giá ABC và theo dõi ECG liên tục",
-        "Kiểm tra kali máu điện giải chức năng thận và các chỉ số liên quan",
-        "Điều trị tăng kali máu và rối loạn nhịp theo chỉ định của bác sĩ",
-        "Bác sĩ cân nhắc sử dụng kháng thể kháng digoxin trong trường hợp ngộ độc nặng phù hợp",
-        "Theo dõi tại bệnh viện vì rối loạn nhịp và điện giải có thể xuất hiện muộn hoặc tái diễn"
-      ],
-      "avoid": [
-        "Ăn nội tạng hoặc trứng cóc",
-        "Cho rằng nấu chín có thể phá hủy hoàn toàn độc tố",
-        "Tiếp tục ăn khi phát hiện thức ăn có nguồn gốc từ cóc",
-        "Tự gây nôn",
-        "Tự rửa dạ dày",
-        "Tự sử dụng than hoạt hoặc thuốc giải độc",
-        "Cho người lơ mơ hoặc bất tỉnh ăn uống",
-        "Chờ xuất hiện rối loạn nhịp tim mới đi cấp cứu",
-        "Tự điều trị rối loạn nhịp hoặc tăng kali máu tại nhà"
-      ],
-      "antidote": "Kháng thể kháng digoxin (Digoxin Fab) do bác sĩ chỉ định — KHÔNG dùng canxi cho tăng kali máu",
-      "diagnosis": "",
-      "source": "PMC — Toad Poisoning: Clinical Characteristics and Outcomes — https://pmc.ncbi.nlm.nih.gov/articles/PMC7752649/ — truy cập 2026-11-13 | PMC — Life-threatening episode after ingestion of toad eggs — https://pmc.ncbi.nlm.nih.gov/articles/PMC2660035/ — truy cập 2026-11-13",
-      "severity": "nguyhip"
-    },
-    {
-      "id": "noc-coc",
-      "name": "Ngộ độc nọc cóc",
-      "category": "Ngộ độc thực vật và độc tố tự nhiên",
-      "aliases": [
-        "nọc cóc",
-        "ăn thịt cóc",
-        "tuyến cóc",
-        "ngộ độc cóc"
-      ],
-      "description": "Ăn thịt cóc hoặc bộ phận lẫn tuyến độc, hoặc tiếp xúc/nuốt phải chất tiết từ tuyến da và tuyến mang tai của cóc. Độc tố ảnh hưởng đến tim và hệ tiêu hóa; nguy cơ tăng khi chế biến không đúng cách.",
-      "cause": "",
-      "routes": [
-        "anuong",
-        "da"
-      ],
-      "symptoms": [],
-      "earlySymptoms": [
-        "buồn nôn",
-        "nôn",
-        "đau bụng",
-        "chóng mặt",
-        "mệt",
-        "rối loạn ý thức",
-        "hồi hộp",
-        "choáng"
-      ],
-      "severeSymptoms": [
-        "rối loạn nhịp tim",
-        "tụt huyết áp",
-        "co giật",
-        "ngất",
-        "rối loạn dẫn truyền tim",
-        "ngừng tuần hoàn"
-      ],
-      "firstAid": [
-        "Gọi 115 hoặc đến bệnh viện ngay khi nghi ngờ ăn phải độc tố cóc",
-        "Ngừng ăn và giữ lại thông tin về món ăn cùng phần còn lại nếu có",
-        "Không tự gây nôn và không dùng mẹo dân gian",
-        "Không tự dùng thuốc điều trị rối loạn nhịp",
-        "Nếu người bệnh ngất hoặc không thở bình thường thì gọi 115 và làm theo hướng dẫn của tổng đài",
-        "Người đã được huấn luyện có thể thực hiện hồi sức tim phổi"
-      ],
-      "avoid": [
-        "Tự gây nôn",
-        "Dùng mẹo dân gian",
-        "Tự dùng thuốc chống loạn nhịp",
-        "Chế biến cóc làm thực phẩm khi không bảo đảm loại bỏ tuyến độc",
-        "Chờ triệu chứng nặng mới đi viện"
-      ],
-      "antidote": "Kháng thể kháng digoxin (Digoxin Fab) do bác sĩ chỉ định — tuyệt đối không dùng canxi cho tăng kali máu",
-      "diagnosis": "",
-      "source": "PMC1769273 — Toad venom poisoning: resemblance to digoxin toxicity and therapeutic implications — https://pmc.ncbi.nlm.nih.gov/articles/PMC1769273/ — truy cập 2026-11-13",
-      "severity": "nguyhip"
-    },
-    {
-      "id": "vet-can-ran-chua-xac-dinh",
-      "name": "Vết cắn do rắn chưa xác định loài",
-      "category": "Ngộ độc do động vật có nọc độc",
-      "aliases": [
-        "nghi bị rắn độc cắn",
-        "rắn cắn chưa rõ loài",
-        "vết cắn do rắn",
-        "rắn tràu hoàng xà nghi ngờ",
-        "snakebite"
-      ],
-      "description": "Tình trạng tổn thương do rắn cắn khi chưa xác định được loài. Một số loài rắn có nọc độc gây tổn thương tại chỗ, rối loạn đông máu, tổn thương thần kinh cơ, suy hô hấp hoặc tổn thương cơ quan. Không thể xác định rắn độc hay không độc chỉ dựa vào tên gọi dân gian hoặc hình dáng được mô tả không rõ ràng.",
-      "cause": "",
-      "routes": [
-        "da"
-      ],
-      "symptoms": [],
-      "earlySymptoms": [
-        "đau và sưng nóng đỏ tại vết cắn",
-        "bầm tím",
-        "chảy máu tại chỗ",
-        "buồn nôn",
-        "lo lắng"
-      ],
-      "severeSymptoms": [
-        "sưng lan nhanh quá khớp",
-        "xuất huyết tự nhiên: tiểu ra máu",
-        "chảy máu lợi",
-        "bầm trợn không rõ nguyên nhân",
-        "máu không đông",
-        "mí mắt sụp",
-        "liệt cơ hô hấp",
-        "ngừng thở",
-        "suy thận cấp",
-        "hoại tử chi"
-      ],
-      "firstAid": [
-        "Đưa người bị cắn ra xa khu vực có rắn",
-        "Gọi 115 hoặc đưa người bệnh đến cơ sở y tế ngay khi nghi bị rắn độc cắn",
-        "Giữ người bệnh nằm yên và hạn chế tối đa vận động",
-        "Cố định nhẹ nhàng chi bị cắn bằng nẹp nếu có thể thực hiện an toàn",
-        "Tháo nhẫn vòng tay đồng hồ và vật dụng bó chặt trước khi chi sưng",
-        "Ghi nhớ thời điểm bị cắn và diễn biến triệu chứng",
-        "Có thể chụp ảnh con vật từ khoảng cách an toàn nếu không làm chậm việc cấp cứu",
-        "Theo dõi ý thức hô hấp và tuần hoàn",
-        "Nếu người bệnh nôn hoặc giảm ý thức nhưng còn thở bình thường đặt nằm nghiêng an toàn",
-        "Nếu khó thở hoặc ngừng thở cần ưu tiên cấp cứu hô hấp tuần hoàn",
-        "Tại bệnh viện đánh giá mức độ nhiễm nọc và chỉ định huyết thanh kháng nọc phù hợp với loài rắn và biểu hiện lâm sàng khi cần"
-      ],
-      "avoid": [
-        "Tự bắt hoặc giết rắn để nhận dạng",
-        "Chạm vào rắn kể cả rắn đã chết",
-        "Buộc garô hoặc thắt chặt chi bị cắn",
-        "Rạch vết thương",
-        "Hút nọc bằng miệng hoặc dụng cụ",
-        "Chườm đá hoặc đốt vết thương",
-        "Đắp lá hoặc thuốc dân gian",
-        "Tự tiêm huyết thanh kháng nọc",
-        "Chờ xuất hiện triệu chứng mới đến bệnh viện"
-      ],
-      "antidote": "Huyết thanh kháng nọc rắn (antivenom) do bác sĩ chỉ định càng sớm càng tốt",
-      "diagnosis": "",
-      "source": "WHO — Snakebite envenoming — treatment and rehabilitation — https://www.who.int/teams/control-of-neglected-tropical-diseases/snakebite-envenoming/treatment — truy cập 2026-11-13",
-      "severity": "nguyhip"
-    },
-    {
-      "id": "ngo-doc-cucurbitacin",
-      "name": "Cucurbitacin",
-      "category": "Ngộ độc thực phẩm có nguồn gốc thực vật",
-      "aliases": [
-        "cucurbitacin",
-        "ngộ độc cucurbitacin",
-        "hội chứng ngộ độc bí đắng",
-        "toxic squash syndrome",
-        "ngộ độc bầu bí có vị đắng"
-      ],
-      "description": "Cucurbitacin là nhóm hợp chất tự nhiên có vị đắng mạnh, có thể tích lũy ở hàm lượng cao trong một số quả thuộc họ Bầu bí (Cucurbitaceae), như bí đỏ, bí ngòi, bầu, mướp và dưa leo. Ngộ độc thường xảy ra khi ăn phải quả có vị đắng bất thường. Triệu chứng chủ yếu là buồn nôn, nôn, đau bụng và tiêu chảy; trường hợp nặng có thể gây xuất huyết tiêu hóa, mất nước, tụt huyết áp và sốc. Độc tố không bị phá hủy đáng tin cậy bằng cách nấu chín và hiện chưa có thuốc giải độc đặc hiệu.",
-      "cause": "",
-      "routes": [
-        "anuong"
-      ],
-      "symptoms": [],
-      "earlySymptoms": [
-        "vị đắng dữ dội",
-        "chảy nhiều nước bọt",
-        "buồn nôn",
-        "nôn",
-        "tiêu chảy",
-        "đau quặn bụng — vài phút đến 2 giờ"
-      ],
-      "severeSymptoms": [
-        "mất nước",
-        "tụt huyết áp",
-        "tim đập nhanh",
-        "nhức đầu",
-        "chóng mặt",
-        "ngất",
-        "rụng tóc tạm thời vài ngày sau đó"
-      ],
-      "firstAid": [
-        "Ngừng ăn ngay thực phẩm nghi chứa cucurbitacin",
-        "Nhổ bỏ phần thức ăn còn trong miệng và súc miệng bằng nước sạch",
-        "Báo cho người lớn và liên hệ cơ sở y tế để được hướng dẫn",
-        "Gọi 115 nếu nôn ói hoặc tiêu chảy nhiều đau bụng dữ dội xuất huyết tiêu hóa chóng mặt ngất hoặc rối loạn ý thức",
-        "Không tự gây nôn hoặc tự rửa dạ dày",
-        "Không tự sử dụng than hoạt hoặc thuốc điều trị tiêu chảy",
-        "Giữ lại thông tin và hình ảnh loại quả đã ăn để cung cấp cho nhân viên y tế",
-        "Đánh giá đường thở hô hấp tuần hoàn và tình trạng mất nước tại cơ sở y tế",
-        "Bù dịch đường uống hoặc truyền tĩnh mạch tùy tình trạng người bệnh và chỉ định y tế",
-        "Theo dõi huyết áp nhịp tim điện giải chức năng thận và dấu hiệu xuất huyết tiêu hóa",
-        "Điều trị triệu chứng và tổn thương tiêu hóa theo chỉ định của bác sĩ",
-        "Hồi sức tích cực nếu xuất hiện tụt huyết áp kéo dài hoặc sốc",
-        "Chưa có thuốc giải độc đặc hiệu nên điều trị chủ yếu là hỗ trợ và hồi sức"
-      ],
-      "avoid": [
-        "Tiếp tục ăn quả có vị đắng bất thường",
-        "Cho rằng nấu chín có thể loại bỏ hoàn toàn cucurbitacin",
-        "Tự gây nôn",
-        "Tự rửa dạ dày",
-        "Tự sử dụng than hoạt",
-        "Tự dùng thuốc điều trị tiêu chảy hoặc thuốc giải độc",
-        "Cho người lơ mơ hoặc bất tỉnh uống nước hay thức ăn",
-        "Chờ triệu chứng tự hết khi có dấu hiệu mất nước hoặc xuất huyết tiêu hóa"
-      ],
-      "antidote": "Không có thuốc giải đặc hiệu — bù dịch và điều trị hỗ trợ",
-      "diagnosis": "",
-      "source": "Poison Control — Toxic squash syndrome: If it is bitter, it is not dinner — https://www.poison.org/articles/toxic-squash-syndrome-if-it-s-bitter-it-s-not-dinner — truy cập 2026-11-13",
-      "severity": "nang"
-    }
-  ]
+ "toxins": [
+  {
+   "id": "o-dau-aconitum",
+   "name": "Ô đầu (Aconitum spp.)",
+   "category": "Độc chất thực vật",
+   "aliases": [
+    "ô đầu",
+    "phụ tử",
+    "aconite",
+    "Aconitum",
+    "aconitine",
+    "aconitin",
+    "củ ô đầu",
+    "ngộ độc aconit"
+   ],
+   "description": "Ô đầu là cây thuộc chi Aconitum, chứa các alkaloid độc, đặc biệt là aconitine. Ngộ độc thường xảy ra khi ăn nhầm cây hoặc sử dụng dược liệu chế biến không đúng cách. Độc chất tác động lên kênh natri phụ thuộc điện thế, gây rối loạn dẫn truyền thần kinh và đặc biệt nguy hiểm đối với tim mạch. Ngộ độc nặng có thể gây rối loạn nhịp tim đe dọa tính mạng.",
+   "cause": "Ăn nhầm rễ hoặc các bộ phận của cây ô đầu, sử dụng dược liệu ô đầu hoặc phụ tử chưa được chế biến đúng quy trình, sử dụng thuốc hoặc chế phẩm chứa aconit không rõ nguồn gốc, tiếp xúc với dịch cây gây kích ứng và tê tại vùng da hoặc niêm mạc",
+   "routes": [
+    "anuong",
+    "da"
+   ],
+   "symptoms": [],
+   "earlySymptoms": [
+    "Cảm giác nóng rát hoặc tê quanh miệng",
+    "tê lưỡi và môi",
+    "tê bì tay chân",
+    "buồn nôn",
+    "nôn",
+    "đau bụng",
+    "tiêu chảy",
+    "tăng tiết nước bọt",
+    "chóng mặt",
+    "yếu cơ",
+    "nhìn mờ",
+    "hồi hộp",
+    "nhịp tim chậm hoặc nhanh bất thường",
+    "ngất",
+    "khó thở",
+    "liệt hô hấp"
+   ],
+   "severeSymptoms": [
+    "tụt huyết áp",
+    "rối loạn nhịp thất",
+    "ngừng tuần hoàn trong trường hợp nặng"
+   ],
+   "firstAid": [
+    "Gọi 115 và đưa nạn nhân đến cơ sở cấp cứu ngay khi nghi ngộ độc",
+    "Ngừng sử dụng sản phẩm hoặc dược liệu nghi chứa ô đầu",
+    "Loại bỏ phần thực vật còn trong miệng nếu có thể thực hiện an toàn",
+    "Nếu dính da: cởi bỏ quần áo nhiễm bẩn và rửa bằng nhiều nước sạch và xà phòng 15 phút khi làm được an toàn",
+    "Không tự gây nôn và không tự rửa dạ dày",
+    "Không tự cho uống thuốc hoặc chất giải độc",
+    "Theo dõi tri giác và hô hấp trong khi chờ cấp cứu",
+    "Nếu nạn nhân bất tỉnh nhưng còn thở thì đặt nằm nghiêng an toàn",
+    "Nếu ngừng thở hoặc ngừng tuần hoàn thì thực hiện hồi sức tim phổi theo hướng dẫn cấp cứu",
+    "Giữ lại bao bì hoặc hình ảnh cây và dược liệu để cung cấp cho nhân viên y tế",
+    "Tại bệnh viện ưu tiên theo dõi điện tim liên tục và hỗ trợ hô hấp tuần hoàn",
+    "Điều chỉnh rối loạn điện giải và điều trị rối loạn nhịp theo chỉ định của bác sĩ chuyên khoa"
+   ],
+   "avoid": [
+    "Không tự sử dụng ô đầu hoặc phụ tử làm thuốc",
+    "Không dùng dược liệu không rõ nguồn gốc",
+    "Không tự chế biến hoặc ngâm rượu ô đầu",
+    "Không tự gây nôn",
+    "Không tự rửa dạ dày",
+    "Không tự cho than hoạt hoặc thuốc điều trị rối loạn nhịp",
+    "Không trì hoãn cấp cứu khi xuất hiện tê quanh miệng hoặc hồi hộp sau khi sử dụng dược liệu"
+   ],
+   "antidote": "",
+   "diagnosis": "Khai thác tiền sử ăn cây hoặc sử dụng dược liệu nghi chứa ô đầu, xác định thời điểm tiếp xúc và sản phẩm đã sử dụng, đánh giá ABCDE và dấu hiệu sinh tồn, thực hiện điện tâm đồ 12 chuyển đạo và theo dõi điện tim liên tục để phát hiện rối loạn nhịp, xét nghiệm điện giải đồ và chức năng thận, đánh giá đường huyết và khí máu khi có biểu hiện nặng, xét nghiệm aconitine trong máu hoặc nước tiểu nếu có điều kiện nhưng không trì hoãn cấp cứu để chờ kết quả",
+   "source": "StatPearls, NCBI Bookshelf — Aconite Poisoning — https://www.ncbi.nlm.nih.gov/books/NBK430866/ — truy cập 2026-11-13",
+   "severity": "nguyhip"
+  },
+  {
+   "id": "ngo-doc-trai-du",
+   "name": "Trái dư (Solanum mammosum)",
+   "category": "Ngộ độc thực vật và độc tố tự nhiên",
+   "aliases": [
+    "ngộ độc trái dư",
+    "ngộ độc cà vú",
+    "ngộ độc cà đầu bò",
+    "ngộ độc Solanum mammosum",
+    "nipple fruit poisoning"
+   ],
+   "description": "Trái dư là quả của cây Solanum mammosum thuộc họ Cà (Solanaceae), thường được trồng làm cây cảnh và dùng trang trí. Quả có chứa các alkaloid steroid như solasonine, solamargine và solanine. Khi ăn phải, các chất này có thể gây kích ứng đường tiêu hóa và ảnh hưởng hệ thần kinh. Trường hợp nặng có thể gây rối loạn ý thức, yếu cơ và suy hô hấp.",
+   "cause": "",
+   "routes": [
+    "anuong",
+    "da"
+   ],
+   "symptoms": [],
+   "earlySymptoms": [
+    "đắng miệng",
+    "buồn nôn",
+    "nôn",
+    "đau quặn bụng",
+    "tiêu chảy",
+    "chóng mặt"
+   ],
+   "severeSymptoms": [
+    "lú lẫn",
+    "nói nhếu",
+    "mất điều hòa",
+    "run",
+    "rối loạn nhịp tim",
+    "suy hô hấp — khi ăn nhiều quả"
+   ],
+   "firstAid": [
+    "Ngừng ăn ngay và loại bỏ phần quả còn trong miệng nếu có thể thực hiện an toàn",
+    "Gọi 115 hoặc liên hệ cơ sở y tế ngay khi xác định đã ăn phải trái dư — không chờ xuất hiện triệu chứng",
+    "Súc miệng bằng nước sạch rồi nhổ bỏ nước súc miệng",
+    "Không tự gây nôn và không tự rửa dạ dày",
+    "Không tự cho uống than hoạt hoặc thuốc điều trị",
+    "Không cho người lơ mơ hoặc khó nuốt ăn uống bất cứ thứ gì",
+    "Theo dõi tri giác và nhịp thở trong khi chờ hỗ trợ y tế",
+    "Nếu người bệnh bất tỉnh nhưng còn thở đặt nằm nghiêng an toàn nếu không nghi ngờ chấn thương",
+    "Nếu ngừng thở hoặc không thở bình thường gọi cấp cứu và thực hiện hồi sức tim phổi nếu đã được huấn luyện",
+    "Giữ lại ảnh cây hoặc quả để hỗ trợ nhận diện — không tiếp tục cầm nắm hoặc nếm thử",
+    "Nếu nhựa quả dính vào da, rửa bằng nước sạch và xà phòng 15 phút",
+    "Tại bệnh viện đánh giá ABC",
+    "theo dõi tri giác và hô hấp",
+    "đánh giá tim mạch và điện giải khi cần",
+    "điều trị hỗ trợ và xử trí biến chứng theo biểu hiện lâm sàng"
+   ],
+   "avoid": [
+    "Ăn thử trái dư",
+    "Dùng trái dư để chế biến thức ăn hoặc nước uống",
+    "Cho rằng nấu chín sẽ loại bỏ hoàn toàn độc tố",
+    "Dùng quả làm thuốc uống theo kinh nghiệm dân gian",
+    "Tự gây nôn",
+    "Tự rửa dạ dày",
+    "Tự dùng than hoạt hoặc thuốc giải độc",
+    "Chờ xuất hiện triệu chứng nặng mới đi khám"
+   ],
+   "antidote": "",
+   "diagnosis": "",
+   "source": "Hospital Authority Hong Kong — Atlas of Poisonous Plants in Hong Kong — Solanum mammosum — https://www3.ha.org.hk/toxicplant/en/solanum_mammosum.html — truy cập 2026-11-13 | NParks Singapore — Solanum mammosum — https://www.nparks.gov.sg/florafaunaweb/flora/2/4/2458 — truy cập 2026-11-13",
+   "severity": "nguyhip"
+  },
+  {
+   "id": "ngo-doc-la-truc-dao",
+   "name": "Lá trúc đào (Nerium oleander)",
+   "category": "Ngộ độc thực vật và độc tố tự nhiên",
+   "aliases": [
+    "ngộ độc trúc đào",
+    "ngộ độc lá trúc đào",
+    "Nerium oleander poisoning",
+    "oleandrin poisoning",
+    "ngộ độc oleandrin"
+   ],
+   "description": "Trúc đào là cây cảnh có độc ở tất cả các bộ phận, bao gồm lá, hoa, thân, nhựa và cành. Độc chất chính là các glycosid tim, đặc biệt oleandrin, có tác động tương tự digoxin, gây rối loạn hoạt động điện học của tim, rối loạn nhịp và có thể dẫn đến tụt huyết áp hoặc ngừng tuần hoàn. Nuốt phải cây là đường phơi nhiễm đáng lo ngại nhất; nhựa cây có thể gây kích ứng da và mắt.",
+   "cause": "",
+   "routes": [
+    "anuong",
+    "da",
+    "mat",
+    "hohap"
+   ],
+   "symptoms": [],
+   "earlySymptoms": [
+    "buồn nôn",
+    "nôn",
+    "tiêu chảy",
+    "đau quặn bụng",
+    "chóng mặt",
+    "nhìn mờ",
+    "mệt mỏi"
+   ],
+   "severeSymptoms": [
+    "nhịp tim chậm",
+    "block nhĩ thất",
+    "ngoại tâm thu thất",
+    "rung thất",
+    "tăng kali máu",
+    "ngừng tim"
+   ],
+   "firstAid": [
+    "Nghi ngờ nuốt phải bất kỳ bộ phận nào của cây trúc đào cần được đánh giá y tế khẩn cấp — gọi 115 hoặc đưa đến khoa cấp cứu ngay cả khi chưa có triệu chứng",
+    "Báo cho nhân viên y tế thời điểm tiếp xúc và bộ phận cây có thể đã nuốt phải",
+    "Không tự gây nôn và không tự cho uống than hoạt hoặc thuốc giải độc",
+    "Nếu còn mảnh lá trong miệng thì nhổ bỏ phần nhìn thấy được một cách an toàn và súc miệng bằng nước rồi nhổ ra",
+    "Không cho người lơ mơ hoặc bất tỉnh ăn uống bất cứ thứ gì",
+    "Nếu nhựa cây dính da thì tránh tiếp xúc trực tiếp và rửa vùng da bằng nhiều nước sạch cùng xà phòng 15 phút",
+    "Nếu dính mắt thì rửa nhẹ nhàng bằng nước sạch liên tục 15–20 phút, mở mí, tháo kính áp tròng và đi khám khẩn cấp",
+    "Nếu hít phải khói do đốt cây thì rời khỏi khu vực đến nơi thoáng khí nếu có thể làm an toàn và gọi cấp cứu khi khó thở hoặc có triệu chứng",
+    "Giữ lại ảnh cây hoặc mẫu cây được đặt trong vật chứa an toàn để hỗ trợ nhận diện — không tiếp tục cầm nắm hoặc ngửi cây",
+    "Tại bệnh viện ưu tiên đánh giá ABC",
+    "Theo dõi điện tim liên tục",
+    "Kiểm tra điện giải đặc biệt kali",
+    "Chức năng thận và đường huyết",
+    "Điều trị chuyên sâu có thể gồm hồi sức hỗ trợ",
+    "Xử trí rối loạn nhịp và dùng kháng thể đặc hiệu digoxin (digoxin immune Fab) khi có chỉ định của bác sĩ"
+   ],
+   "avoid": [
+    "Ăn hoặc nhai lá và các bộ phận của cây",
+    "Dùng lá trúc đào để pha trà hoặc chế biến thức uống",
+    "Đốt cành lá trúc đào để tạo khói",
+    "Tự gây nôn",
+    "Tự rửa dạ dày",
+    "Tự dùng than hoạt hoặc thuốc điều trị tim",
+    "Chờ xuất hiện triệu chứng mới đi khám",
+    "Chạm tay trần vào nhựa cây hoặc phần cây nghi nhiễm độc",
+    "Tự lái xe khi đang chóng mặt hoặc mệt lả"
+   ],
+   "antidote": "Kháng thể digoxin (digoxin-specific antibody Fab) do bác sĩ tại bệnh viện cân nhắc theo mức độ nguy hiểm",
+   "diagnosis": "",
+   "source": "WHO/IPCS INCHEM — Nerium oleander L. (PIM 366) — https://www.inchem.org/documents/pims/plant/pim366.htm — truy cập 2026-11-13 | StatPearls, NCBI Bookshelf — Digoxin Immune Fab — https://www.ncbi.nlm.nih.gov/books/NBK556101/ — truy cập 2026-11-14",
+   "severity": "nguyhip"
+  },
+  {
+   "id": "ca-noc-tetrodotoxin",
+   "name": "Ngộ độc cá nóc (tetrodotoxin)",
+   "category": "Ngộ độc thực vật và độc tố tự nhiên",
+   "aliases": [
+    "cá nóc",
+    "tetrodotoxin",
+    "ngộ độc cá nóc",
+    "cá nóc mít"
+   ],
+   "description": "Ăn cá nóc hoặc sản phẩm chế biến từ cá nóc có chứa tetrodotoxin. Độc tố chẹn kênh Na+ phụ thuộc điện thế gây dị cảm, yếu/liệt cơ và suy hô hấp; chế biến thông thường không phá hủy được độc tố.",
+   "cause": "",
+   "routes": [
+    "anuong"
+   ],
+   "symptoms": [],
+   "earlySymptoms": [
+    "tê quanh môi",
+    "tê lưỡi",
+    "tê đầu chi",
+    "cảm giác kiến bò",
+    "buồn nôn",
+    "nôn",
+    "đau bụng",
+    "chóng mặt"
+   ],
+   "severeSymptoms": [
+    "yếu cơ",
+    "đi đứng khó",
+    "nói khó",
+    "nuốt khó",
+    "liệt cơ hô hấp",
+    "suy hô hấp",
+    "tụt huyết áp",
+    "rối loạn nhịp tim"
+   ],
+   "firstAid": [
+    "Gọi 115 và đưa đến bệnh viện ngay khi nghi ngờ ăn cá nóc",
+    "Không để người bệnh tự đi lại",
+    "Theo dõi sát ý thức và hô hấp trong khi chờ trợ giúp",
+    "Không cho ăn uống nếu người bệnh tê lưỡi hoặc nuốt khó hoặc nôn hoặc lơ mơ",
+    "Không tự gây nôn",
+    "Gọi 115 ngay nếu người bệnh yếu cơ tăng nhanh hoặc thở yếu"
+   ],
+   "avoid": [
+    "Để người bệnh tự đi lại",
+    "Cho ăn uống khi tê lưỡi hoặc nuốt khó",
+    "Tự gây nôn",
+    "Chờ hết tê mới đi viện",
+    "Tin rằng chế biến kỹ là loại bỏ được độc tố"
+   ],
+   "antidote": "Không có thuốc giải độc đặc hiệu — điều trị hỗ trợ hô hấp và tuần hoàn tại bệnh viện",
+   "diagnosis": "",
+   "source": "StatPearls, NCBI Bookshelf NBK507714 — Tetrodotoxin Toxicity — https://www.ncbi.nlm.nih.gov/books/NBK507714/ — truy cập 2026-11-13",
+   "severity": "nguyhip"
+  },
+  {
+   "id": "ngo-doc-noi-tang-coc",
+   "name": "Nội tạng cóc",
+   "category": "Ngộ độc thực vật và độc tố tự nhiên",
+   "aliases": [
+    "ngộ độc nội tạng cóc",
+    "ngộ độc gan cóc",
+    "ngộ độc trứng cóc",
+    "ngộ độc độc tố cóc",
+    "bufotoxin poisoning",
+    "bufadienolide poisoning"
+   ],
+   "description": "Nội tạng và trứng cóc có thể chứa các độc tố tự nhiên, đặc biệt là bufadienolide và các hợp chất liên quan. Các độc tố này có tác động tương tự glycoside trợ tim, gây rối loạn hoạt động điện học của tim, rối loạn nhịp và tăng kali máu. Ngộ độc thường biểu hiện bằng buồn nôn, nôn, đau bụng, chóng mặt, rối loạn tri giác, nhịp tim chậm, block nhĩ thất, tụt huyết áp và có thể tiến triển đến ngừng tim. Độc tố có thể không bị phá hủy hoàn toàn khi nấu chín. Đây là tình trạng ngộ độc nguy hiểm cần được đánh giá và theo dõi cấp cứu tại bệnh viện.",
+   "cause": "",
+   "routes": [
+    "anuong"
+   ],
+   "symptoms": [],
+   "earlySymptoms": [
+    "buồn nôn",
+    "nôn",
+    "đau bụng",
+    "tiêu chảy",
+    "tê và đắng miệng",
+    "chóng mặt — 30 phút đến vài giờ sau khi ăn"
+   ],
+   "severeSymptoms": [
+    "nhịp tim chậm",
+    "block và loạn nhịp thất",
+    "tăng kali máu",
+    "tụt huyết áp",
+    "sốc",
+    "ngừng tim"
+   ],
+   "firstAid": [
+    "Ngừng ăn ngay thực phẩm nghi có chứa nội tạng hoặc trứng cóc",
+    "Gọi 115 hoặc đưa người bệnh đến khoa cấp cứu ngay cả khi chưa xuất hiện triệu chứng",
+    "Thông báo rõ thời điểm ăn và bộ phận cóc đã ăn",
+    "Nếu người bệnh tỉnh táo cho súc miệng bằng nước sạch rồi nhổ bỏ",
+    "Không cố cho người bệnh uống nhiều nước hoặc bất kỳ chất nào để giải độc",
+    "Theo dõi tri giác hô hấp và tuần hoàn trong khi chờ cấp cứu",
+    "Nếu bất tỉnh nhưng còn thở đặt người bệnh nằm nghiêng an toàn và không cho ăn uống",
+    "Nếu không thở bình thường gọi cấp cứu và thực hiện hồi sức tim phổi theo hướng dẫn cấp cứu",
+    "Giữ lại hình ảnh hoặc thông tin về thức ăn để cung cấp cho nhân viên y tế",
+    "Không tự gây nôn hoặc tự rửa dạ dày",
+    "Không tự cho than hoạt hoặc thuốc điều trị",
+    "Tại bệnh viện đánh giá ABC và theo dõi ECG liên tục",
+    "Kiểm tra kali máu điện giải chức năng thận và các chỉ số liên quan",
+    "Điều trị tăng kali máu và rối loạn nhịp theo chỉ định của bác sĩ",
+    "Bác sĩ cân nhắc sử dụng kháng thể kháng digoxin trong trường hợp ngộ độc nặng phù hợp",
+    "Theo dõi tại bệnh viện vì rối loạn nhịp và điện giải có thể xuất hiện muộn hoặc tái diễn"
+   ],
+   "avoid": [
+    "Ăn nội tạng hoặc trứng cóc",
+    "Cho rằng nấu chín có thể phá hủy hoàn toàn độc tố",
+    "Tiếp tục ăn khi phát hiện thức ăn có nguồn gốc từ cóc",
+    "Tự gây nôn",
+    "Tự rửa dạ dày",
+    "Tự sử dụng than hoạt hoặc thuốc giải độc",
+    "Cho người lơ mơ hoặc bất tỉnh ăn uống",
+    "Chờ xuất hiện rối loạn nhịp tim mới đi cấp cứu",
+    "Tự điều trị rối loạn nhịp hoặc tăng kali máu tại nhà"
+   ],
+   "antidote": "",
+   "diagnosis": "",
+   "source": "PMC — Toad Poisoning: Clinical Characteristics and Outcomes — https://pmc.ncbi.nlm.nih.gov/articles/PMC7752649/ — truy cập 2026-11-13 | PMC — Life-threatening episode after ingestion of toad eggs — https://pmc.ncbi.nlm.nih.gov/articles/PMC2660035/ — truy cập 2026-11-13",
+   "severity": "nguyhip"
+  },
+  {
+   "id": "noc-coc",
+   "name": "Ngộ độc nọc cóc",
+   "category": "Ngộ độc thực vật và độc tố tự nhiên",
+   "aliases": [
+    "nọc cóc",
+    "ăn thịt cóc",
+    "tuyến cóc",
+    "ngộ độc cóc"
+   ],
+   "description": "Ăn thịt cóc hoặc bộ phận lẫn tuyến độc, hoặc tiếp xúc/nuốt phải chất tiết từ tuyến da và tuyến mang tai của cóc. Độc tố ảnh hưởng đến tim và hệ tiêu hóa; nguy cơ tăng khi chế biến không đúng cách.",
+   "cause": "",
+   "routes": [
+    "anuong",
+    "da"
+   ],
+   "symptoms": [],
+   "earlySymptoms": [
+    "buồn nôn",
+    "nôn",
+    "đau bụng",
+    "chóng mặt",
+    "mệt",
+    "rối loạn ý thức",
+    "hồi hộp",
+    "choáng"
+   ],
+   "severeSymptoms": [
+    "rối loạn nhịp tim",
+    "tụt huyết áp",
+    "co giật",
+    "ngất",
+    "rối loạn dẫn truyền tim",
+    "ngừng tuần hoàn"
+   ],
+   "firstAid": [
+    "Gọi 115 hoặc đến bệnh viện ngay khi nghi ngờ ăn phải độc tố cóc",
+    "Ngừng ăn và giữ lại thông tin về món ăn cùng phần còn lại nếu có",
+    "Nếu dính da: cởi bỏ quần áo nhiễm bẩn và rửa bằng nhiều nước sạch và xà phòng 15 phút khi làm được an toàn",
+    "Không tự gây nôn và không dùng mẹo dân gian",
+    "Không tự dùng thuốc điều trị rối loạn nhịp",
+    "Nếu người bệnh ngất hoặc không thở bình thường thì gọi 115 và làm theo hướng dẫn của tổng đài",
+    "Người đã được huấn luyện có thể thực hiện hồi sức tim phổi"
+   ],
+   "avoid": [
+    "Tự gây nôn",
+    "Dùng mẹo dân gian",
+    "Tự dùng thuốc chống loạn nhịp",
+    "Chế biến cóc làm thực phẩm khi không bảo đảm loại bỏ tuyến độc",
+    "Chờ triệu chứng nặng mới đi viện"
+   ],
+   "antidote": "",
+   "diagnosis": "",
+   "source": "PMC1769273 — Toad venom poisoning: resemblance to digoxin toxicity and therapeutic implications — https://pmc.ncbi.nlm.nih.gov/articles/PMC1769273/ — truy cập 2026-11-13",
+   "severity": "nguyhip"
+  },
+  {
+   "id": "van-nien-thanh",
+   "name": "Vạn niên thanh (Aglaonema spp. / Dieffenbachia spp.)",
+   "category": "Hóa chất bảo quản và thực vật có độc tính",
+   "aliases": [
+    "cây vạn niên thanh",
+    "Aglaonema",
+    "Chinese evergreen",
+    "Dieffenbachia",
+    "dumb cane",
+    "cây môn trường sinh",
+    "ngộ độc tinh thể calcium oxalate"
+   ],
+   "description": "Vạn niên thanh là tên gọi thông dụng có thể chỉ nhiều loài cây cảnh khác nhau. Một số loài thuộc chi Aglaonema hoặc Dieffenbachia chứa tinh thể calcium oxalate không hòa tan dạng kim (raphides) trong lá, thân và dịch cây. Khi nhai hoặc nghiền nát cây, tinh thể được giải phóng và gây tổn thương cơ học, kích ứng niêm mạc miệng, lưỡi và họng. Tiếp xúc dịch cây có thể gây kích ứng da và mắt. Nuốt phải thường gây đau rát miệng, tăng tiết nước bọt và khó nuốt; phù vùng họng hoặc thanh quản có thể gây khó thở trong trường hợp nặng.",
+   "cause": "",
+   "routes": [
+    "anuong",
+    "da",
+    "mat"
+   ],
+   "symptoms": [],
+   "earlySymptoms": [
+    "đau rát miệng",
+    "sưng môi/lưỡi",
+    "tăng tiết nước bọt",
+    "khàn tiếng",
+    "khó nuốt"
+   ],
+   "severeSymptoms": [
+    "sưng lưỡi/họng",
+    "khó thở",
+    "không nuốt được nước bọt",
+    "tím tái",
+    "phù đường thở"
+   ],
+   "firstAid": [
+    "Ngừng tiếp xúc với cây và loại bỏ phần cây còn trong miệng nếu có thể lấy ra dễ dàng",
+    "Nếu dính dịch cây lên da, rửa kỹ bằng nước sạch và xà phòng 15 phút",
+    "Nếu dính mắt — rửa mắt liên tục bằng nước sạch ít nhất 15 phút và đi khám",
+    "Nếu nhai hoặc nuốt phải cây — súc miệng nhẹ nhàng bằng nước rồi nhổ bỏ",
+    "không cố nuốt phần cây còn sót lại",
+    "Không gây nôn và không tự cho than hoạt",
+    "Theo dõi đau rát miệng",
+    "sưng môi",
+    "lưỡi",
+    "tăng tiết nước bọt",
+    "khàn tiếng và khó nuốt",
+    "Nếu có sưng lưỡi hoặc họng",
+    "khó thở",
+    "không nuốt được nước bọt hoặc tím tái — gọi 115 ngay",
+    "Tại cơ sở y tế — đánh giá đường thở và mức độ phù nề vùng miệng họng",
+    "khám tổn thương niêm mạc và mắt nếu có tiếp xúc",
+    "Điều trị chủ yếu là hỗ trợ giảm đau và kiểm soát phù nề theo chỉ định",
+    "trường hợp phù đường thở cần được xử trí cấp cứu"
+   ],
+   "avoid": [
+    "Nhai hoặc ăn lá và thân cây",
+    "Dùng tay dụi mắt sau khi chạm vào dịch cây",
+    "Tự gây nôn",
+    "Tự chọc hoặc làm vỡ vùng phồng rộp trong miệng",
+    "Cho người khó nuốt uống hoặc ăn khi có nguy cơ sặc",
+    "Chờ đợi tại nhà khi xuất hiện sưng lưỡi hoặc khó thở"
+   ],
+   "antidote": "",
+   "diagnosis": "",
+   "source": "MedlinePlus — Dieffenbachia Poisoning — https://medlineplus.gov/ency/article/002866.htm — truy cập 2026-11-13 | ASPCA Animal Poison Control — Aglaonema — https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/aglaonema — truy cập 2026-11-13",
+   "severity": "nang"
+  },
+  {
+   "id": "hoa-tien-ong",
+   "name": "Hoa tiên ông (Hyacinthus orientalis)",
+   "category": "Hóa chất bảo quản và thực vật có độc tính",
+   "aliases": [
+    "tiên ông",
+    "dạ lan hương",
+    "hoa hyacinth",
+    "Hyacinthus orientalis",
+    "củ tiên ông",
+    "ngộ độc củ hoa tiên ông"
+   ],
+   "description": "Hoa tiên ông (Hyacinthus orientalis) là cây cảnh trồng từ củ. Các tài liệu độc chất thực vật ghi nhận củ là bộ phận cần chú ý khi tiếp xúc hoặc ăn nhầm; củ chứa các hợp chất có khả năng gây kích ứng và các alkaloid được mô tả tương tự nhóm alkaloid trong cây Narcissus. Tiếp xúc có thể gây viêm da hoặc phản ứng dị ứng ở người nhạy cảm. Ăn nhầm bộ phận cây, đặc biệt là củ, có thể gây kích ứng đường tiêu hóa với buồn nôn, nôn và tiêu chảy. Dữ liệu độc tính trên người còn hạn chế; một số mô tả triệu chứng nặng chủ yếu xuất phát từ tài liệu thú y.",
+   "cause": "",
+   "routes": [
+    "anuong",
+    "da",
+    "mat"
+   ],
+   "symptoms": [],
+   "earlySymptoms": [
+    "buồn nôn",
+    "nôn",
+    "đau bụng",
+    "tiêu chảy",
+    "phát ban",
+    "sốt",
+    "chảy máu mũi"
+   ],
+   "severeSymptoms": [
+    "nôn có máu",
+    "phân đen",
+    "lơ mơ",
+    "khó thở"
+   ],
+   "firstAid": [
+    "Ngừng tiếp xúc với cây và thu gom phần cây còn trong miệng nếu có thể thực hiện an toàn",
+    "Nếu dính nhựa hoặc dịch củ lên da, rửa bằng nước sạch và xà phòng 15 phút",
+    "Nếu dính mắt — rửa liên tục bằng nước sạch ít nhất 15 phút",
+    "Nếu nuốt phải củ",
+    "lá hoặc hoa — súc miệng và liên hệ cơ sở y tế hoặc trung tâm chống độc để được đánh giá",
+    "Không tự gây nôn và không tự dùng than hoạt",
+    "Theo dõi buồn nôn",
+    "nôn",
+    "đau bụng",
+    "tiêu chảy",
+    "phát ban và kích ứng da",
+    "Nếu nôn nhiều",
+    "đau bụng dữ dội",
+    "có máu trong chất nôn hoặc phân",
+    "lơ mơ hoặc khó thở — đưa đến cơ sở y tế khẩn cấp hoặc gọi 115 tùy mức độ",
+    "Tại bệnh viện — đánh giá đường thở",
+    "tuần hoàn",
+    "tình trạng mất nước và triệu chứng tiêu hóa",
+    "Điều trị chủ yếu là hỗ trợ và bù dịch khi cần",
+    "không có thuốc giải độc đặc hiệu được xác lập"
+   ],
+   "avoid": [
+    "Ăn thử củ hoặc các bộ phận của cây",
+    "Dùng củ hoa tiên ông làm thực phẩm hoặc dược liệu khi chưa được xác định an toàn",
+    "Tự gây nôn",
+    "Tự dùng thuốc chống nôn hoặc thuốc cầm tiêu chảy",
+    "Chà xát vùng da tiếp xúc với dịch củ",
+    "Chủ quan khi có triệu chứng tiêu hóa nặng"
+   ],
+   "antidote": "",
+   "diagnosis": "",
+   "source": "ASPCA Animal Poison Control — Hyacinth (Hyacinthus orientalis) — https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/hyacinth — truy cập 2026-11-13 | NC State Extension Plant Toolbox — Hyacinthus orientalis — https://plants.ces.ncsu.edu/plants/hyacinthus-orientalis/ — truy cập 2026-11-13",
+   "severity": "nang"
+  },
+  {
+   "id": "chuoi-ngoc-bi",
+   "name": "Chuỗi ngọc bi (Duranta erecta)",
+   "category": "Hóa chất bảo quản và thực vật có độc tính",
+   "aliases": [
+    "chuỗi ngọc",
+    "chuỗi ngọc bi",
+    "chuỗi ngọc vàng",
+    "cây kim đồng",
+    "Duranta erecta",
+    "Duranta repens",
+    "golden dewdrop",
+    "sky flower"
+   ],
+   "description": "Chuỗi ngọc (Duranta erecta) là cây cảnh có quả mọng màu vàng hoặc cam. Quả và lá được ghi nhận có khả năng gây độc khi ăn phải; các tài liệu độc chất thực vật đề cập đến saponin và các thành phần gây kích ứng đường tiêu hóa. Ăn quả hoặc lá có thể gây buồn nôn, nôn, đau bụng và tiêu chảy. Tài liệu về độc tính ở người còn hạn chế và chưa xác định đầy đủ thành phần gây độc ở người; các biểu hiện thần kinh nặng được ghi nhận chủ yếu trong một số báo cáo độc tính trên động vật. Dịch cây cũng có thể gây kích ứng da hoặc mắt.",
+   "cause": "",
+   "routes": [
+    "anuong",
+    "da",
+    "mat"
+   ],
+   "symptoms": [],
+   "earlySymptoms": [
+    "đau bụng",
+    "buồn nôn",
+    "nôn",
+    "tiêu chảy",
+    "buồn ngủ bất thường"
+   ],
+   "severeSymptoms": [
+    "lú lẫn",
+    "bất tỉnh",
+    "co giật",
+    "nôn nhiều",
+    "tiêu chảy nặng"
+   ],
+   "firstAid": [
+    "Ngừng ăn và loại bỏ phần quả hoặc lá còn trong miệng",
+    "Súc miệng nhẹ nhàng bằng nước sạch",
+    "Nếu dính dịch cây lên da, rửa bằng nước và xà phòng 15 phút",
+    "Nếu dính mắt — rửa liên tục bằng nước sạch ít nhất 15 phút",
+    "Nếu đã nuốt quả hoặc lá — liên hệ cơ sở y tế hoặc trung tâm chống độc để được đánh giá",
+    "đặc biệt khi trẻ nhỏ ăn phải",
+    "Không tự gây nôn và không tự cho than hoạt",
+    "Theo dõi đau bụng",
+    "buồn nôn",
+    "nôn",
+    "tiêu chảy",
+    "buồn ngủ bất thường hoặc rối loạn ý thức",
+    "Nếu nôn nhiều",
+    "tiêu chảy nặng",
+    "co giật",
+    "lú lẫn hoặc bất tỉnh — gọi 115 ngay",
+    "Tại bệnh viện — đánh giá tri giác",
+    "dấu hiệu sinh tồn",
+    "tình trạng mất nước và điện giải",
+    "xét nghiệm bổ sung theo biểu hiện lâm sàng",
+    "Điều trị chủ yếu là hỗ trợ và kiểm soát triệu chứng",
+    "không có thuốc giải độc đặc hiệu"
+   ],
+   "avoid": [
+    "Ăn quả hoặc lá cây chuỗi ngọc",
+    "Cho trẻ chơi hoặc ngậm quả cây",
+    "Tự gây nôn",
+    "Tự dùng thuốc cầm tiêu chảy",
+    "Chủ quan khi có biểu hiện buồn ngủ bất thường hoặc rối loạn ý thức",
+    "Tự kết luận cây an toàn chỉ vì quả có màu sắc giống quả ăn được"
+   ],
+   "antidote": "",
+   "diagnosis": "",
+   "source": "NC State Extension Plant Toolbox — Duranta erecta — https://plants.ces.ncsu.edu/plants/duranta-erecta/ — truy cập 2026-11-13",
+   "severity": "nang"
+  },
+  {
+   "id": "van-tue",
+   "name": "Vạn tuế (Cycas revoluta)",
+   "category": "Hóa chất bảo quản và thực vật có độc tính",
+   "aliases": [
+    "cây vạn tuế",
+    "thiên tuế",
+    "Cycas revoluta",
+    "sago cycad",
+    "Japanese sago palm",
+    "cycasin",
+    "BMAA",
+    "ngộ độc hạt vạn tuế"
+   ],
+   "description": "Vạn tuế (Cycas revoluta) là cây cảnh thuộc họ Cycadaceae, không phải cây cọ thật. Các bộ phận của cây có thể chứa các chất độc, đáng chú ý là cycasin và beta-methylamino-L-alanine (BMAA). Hạt là bộ phận cần đặc biệt cảnh giác do hàm lượng độc chất có thể cao. Nuốt phải hạt hoặc bộ phận cây có thể gây kích ứng đường tiêu hóa, đau bụng, buồn nôn, nôn và tiêu chảy; trường hợp nặng có thể gây tổn thương gan và biểu hiện thần kinh. Dữ liệu trên người còn hạn chế nhưng đã có báo cáo ngộ độc sau khi ăn hạt. Mọi trường hợp nghi nuốt phải bộ phận cây cần được đánh giá y tế khẩn cấp.",
+   "cause": "",
+   "routes": [
+    "anuong",
+    "da"
+   ],
+   "symptoms": [],
+   "earlySymptoms": [
+    "đau bụng",
+    "buồn nôn",
+    "nôn",
+    "tiêu chảy",
+    "chóng mặt",
+    "yếu người"
+   ],
+   "severeSymptoms": [
+    "vàng da",
+    "rối loạn ý thức",
+    "co giật",
+    "tổn thương gan"
+   ],
+   "firstAid": [
+    "Ngừng tiếp xúc với cây và loại bỏ phần cây còn trong miệng nếu có thể lấy ra an toàn",
+    "Nếu dính dịch cây lên da, rửa kỹ bằng nước sạch và xà phòng 15 phút",
+    "Nếu nuốt phải hạt",
+    "lá hoặc bộ phận khác của cây — liên hệ cấp cứu hoặc đến cơ sở y tế ngay",
+    "không chờ xuất hiện triệu chứng",
+    "Không gây nôn và không tự cho than hoạt hoặc thuốc điều trị",
+    "Ghi nhận bộ phận cây đã ăn phải",
+    "thời điểm tiếp xúc và ước lượng số lượng nếu biết",
+    "Có thể chụp ảnh cây để hỗ trợ nhận dạng nhưng không tiếp tục cầm nắm mẫu cây bằng tay trần",
+    "Theo dõi đau bụng",
+    "buồn nôn",
+    "nôn",
+    "tiêu chảy",
+    "chóng mặt",
+    "yếu người",
+    "vàng da",
+    "rối loạn ý thức hoặc co giật",
+    "Tại bệnh viện — đánh giá tri giác",
+    "dấu hiệu sinh tồn",
+    "chức năng gan",
+    "đông máu",
+    "đường huyết",
+    "điện giải và chức năng thận theo chỉ định",
+    "Theo dõi chức năng gan vì tổn thương có thể xuất hiện hoặc tiến triển sau giai đoạn đầu",
+    "Điều trị chủ yếu là hỗ trợ",
+    "kiểm soát biến chứng tiêu hóa",
+    "thần kinh và tổn thương gan",
+    "không có thuốc giải độc đặc hiệu được xác lập"
+   ],
+   "avoid": [
+    "Ăn hạt",
+    "lá hoặc bất kỳ bộ phận nào của cây vạn tuế",
+    "Dùng hạt hoặc lá cây làm thực phẩm hay thuốc dân gian",
+    "Chờ có triệu chứng mới đi khám sau khi đã nuốt phải cây",
+    "Tự gây nôn",
+    "Tự dùng than hoạt hoặc thuốc giải độc",
+    "Chủ quan khi triệu chứng tiêu hóa đã giảm vì tổn thương gan có thể diễn biến muộn"
+   ],
+   "antidote": "",
+   "diagnosis": "",
+   "source": "NC State Extension Plant Toolbox — Cycas revoluta — https://plants.ces.ncsu.edu/plants/cycas-revoluta/ — truy cập 2026-11-13",
+   "severity": "nguyhip"
+  },
+  {
+   "id": "manchineel",
+   "name": "Cây Manchineel (Hippomane mancinella)",
+   "category": "Cây độc và độc chất thực vật",
+   "aliases": [
+    "manchineel tree",
+    "manzanillo",
+    "mancenillier",
+    "cây táo tử thần",
+    "cây độc vùng biển Caribbean",
+    "Hippomane mancinella",
+    "ngộ độc nhựa manchineel"
+   ],
+   "description": "Manchineel là cây thuộc họ Euphorbiaceae, thường mọc ở vùng ven biển nhiệt đới. Các bộ phận của cây, đặc biệt là nhựa màu trắng sữa, quả, lá và vỏ cây, chứa các hợp chất gây kích ứng mạnh, trong đó có các diterpene ester. Nhựa có thể gây viêm da tiếp xúc kích ứng, phồng rộp và tổn thương niêm mạc. Tiếp xúc mắt có thể gây viêm kết mạc và tổn thương giác mạc; khói từ gỗ cây bị đốt có thể gây kích ứng mắt và đường hô hấp. Ăn quả hoặc bộ phận cây có thể gây tổn thương miệng, họng và đường tiêu hóa, đôi khi gây phù thanh quản hoặc rối loạn tuần hoàn.",
+   "cause": "",
+   "routes": [
+    "da",
+    "mat",
+    "hohap",
+    "anuong"
+   ],
+   "symptoms": [],
+   "earlySymptoms": [
+    "đỏ da",
+    "ngứa",
+    "phát ban",
+    "phồng rộp",
+    "viêm kết mạc",
+    "đau mắt",
+    "đau bụng",
+    "buồn nôn",
+    "nôn"
+   ],
+   "severeSymptoms": [
+    "khó thở",
+    "khàn tiếng",
+    "sưng họng",
+    "choáng",
+    "bất tỉnh",
+    "mất nước",
+    "rối loạn điện giải"
+   ],
+   "firstAid": [
+    "Ngừng tiếp xúc với cây và bảo đảm người sơ cứu không tiếp xúc với nhựa",
+    "Nếu dính nhựa lên da — cởi bỏ quần áo và vật dụng nhiễm bẩn",
+    "rửa vùng tiếp xúc ngay bằng nhiều nước sạch và xà phòng",
+    "không chà xát mạnh",
+    "Nếu dính mắt — rửa liên tục bằng nước sạch ít nhất 15–20 phút",
+    "tháo kính áp tròng nếu dễ thực hiện và đến cơ sở y tế chuyên khoa mắt khẩn cấp",
+    "Nếu hít phải khói từ cây bị đốt — đưa nạn nhân ra nơi có không khí sạch và theo dõi triệu chứng hô hấp",
+    "Nếu nuốt phải quả hoặc bộ phận cây — súc miệng nhẹ nhàng rồi nhổ bỏ",
+    "không tự gây nôn và cần được đánh giá y tế khẩn cấp",
+    "Gọi 115 ngay nếu xuất hiện khó thở",
+    "khàn tiếng",
+    "sưng họng",
+    "đau mắt dữ dội",
+    "nhìn mờ",
+    "choáng hoặc bất tỉnh",
+    "Tại bệnh viện — đánh giá đường thở",
+    "hô hấp",
+    "tuần hoàn",
+    "tổn thương da",
+    "niêm mạc miệng và mắt",
+    "Khám mắt chuyên khoa và đánh giá tổn thương giác mạc khi có tiếp xúc mắt",
+    "Khi nuốt phải — đánh giá tổn thương miệng họng",
+    "triệu chứng tiêu hóa và nguy cơ phù đường thở",
+    "Điều trị chủ yếu là hỗ trợ",
+    "làm sạch vùng tiếp xúc và điều trị tổn thương da",
+    "mắt hoặc tiêu hóa theo chỉ định",
+    "không có thuốc giải độc đặc hiệu"
+   ],
+   "avoid": [
+    "Chạm tay trần vào nhựa",
+    "lá",
+    "quả hoặc vỏ cây",
+    "Đứng trú mưa dưới tán cây khi nghi ngờ đó là Manchineel",
+    "Ăn thử quả có hình dạng giống quả táo",
+    "Đốt gỗ hoặc lá cây",
+    "Tự gây nôn khi nuốt phải",
+    "Dụi mắt sau khi tiếp xúc với cây",
+    "Tự bôi dầu hoặc hóa chất lên vùng da tổn thương",
+    "Trì hoãn khám mắt khi nhựa hoặc khói tiếp xúc với mắt"
+   ],
+   "antidote": "",
+   "diagnosis": "",
+   "source": "PubMed — Severity of manchineel fruit poisoning: retrospective case series of 97 patients — https://pubmed.ncbi.nlm.nih.gov/30826471/ — truy cập 2026-11-13 | PubMed — Beware the Manchineel: A Case of Irritant Contact Dermatitis — https://pubmed.ncbi.nlm.nih.gov/39621560/ — truy cập 2026-11-13",
+   "severity": "nguyhip"
+  },
+  {
+   "id": "white-snakeroot",
+   "name": "Cây White Snakeroot (Ageratina altissima)",
+   "category": "Cây độc và độc chất thực vật",
+   "aliases": [
+    "white snakeroot",
+    "Ageratina altissima",
+    "Eupatorium rugosum",
+    "cây rắn trắng",
+    "cây gây bệnh sữa",
+    "milk sickness",
+    "tremetol poisoning",
+    "trembles"
+   ],
+   "description": "White Snakeroot là cây thân thảo thuộc họ Asteraceae, chứa độc tố dạng hỗn hợp được gọi là tremetol, gồm các hợp chất benzofuran ketone như tremetone và các chất liên quan. Độc tố có thể gây bệnh ở động vật ăn phải cây và truyền vào sữa. Người uống sữa hoặc sử dụng sản phẩm sữa từ động vật đã ăn phải White Snakeroot có thể mắc bệnh milk sickness. Triệu chứng ở người gồm mệt mỏi, chán ăn, yếu cơ, đau bụng, buồn nôn, nôn, táo bón và run cơ; trường hợp nặng có thể gây rối loạn ý thức, hôn mê và tử vong. Ngộ độc ở người chủ yếu được ghi nhận qua chuỗi thức ăn, đặc biệt là sữa bị nhiễm độc tố, không nên mặc định rằng mọi tiếp xúc ngoài da với cây đều gây ngộ độc toàn thân.",
+   "cause": "",
+   "routes": [
+    "anuong"
+   ],
+   "symptoms": [],
+   "earlySymptoms": [
+    "mệt mỏi",
+    "chán ăn",
+    "yếu cơ",
+    "đau bụng",
+    "buồn nôn",
+    "nôn",
+    "táo bón"
+   ],
+   "severeSymptoms": [
+    "yếu cơ tiến triển",
+    "run nhiều",
+    "lú lẫn",
+    "ngất",
+    "rối loạn ý thức"
+   ],
+   "firstAid": [
+    "Ngừng sử dụng ngay sữa và sản phẩm sữa nghi có nguồn gốc từ động vật ăn phải White Snakeroot",
+    "Không tiếp tục cho người hoặc động vật sử dụng nguồn thực phẩm nghi nhiễm độc",
+    "Nếu nghi đã uống sữa hoặc ăn sản phẩm từ động vật phơi nhiễm — liên hệ cơ sở y tế hoặc trung tâm chống độc để được đánh giá ngay",
+    "Ghi nhận loại thực phẩm",
+    "nguồn sữa",
+    "thời điểm sử dụng và các triệu chứng xuất hiện",
+    "Không tự gây nôn và không tự sử dụng thuốc giải độc",
+    "Theo dõi mệt mỏi",
+    "chán ăn",
+    "yếu cơ",
+    "run cơ",
+    "đau bụng",
+    "buồn nôn",
+    "nôn và táo bón",
+    "Nếu có yếu cơ tiến triển",
+    "run nhiều",
+    "lú lẫn",
+    "ngất hoặc rối loạn ý thức — gọi 115 ngay",
+    "Tại bệnh viện — đánh giá đường thở",
+    "hô hấp",
+    "tuần hoàn",
+    "tri giác",
+    "tình trạng mất nước và các dấu hiệu tổn thương cơ quan",
+    "Thực hiện xét nghiệm công thức máu",
+    "điện giải",
+    "chức năng gan",
+    "thận và các xét nghiệm khác theo biểu hiện lâm sàng",
+    "Khai thác tiền sử sử dụng sữa và sản phẩm sữa từ vật nuôi có khả năng ăn phải cây độc",
+    "Điều trị chủ yếu là hỗ trợ",
+    "bù dịch và kiểm soát các biến chứng theo chỉ định",
+    "không có thuốc giải độc đặc hiệu được xác lập"
+   ],
+   "avoid": [
+    "Sử dụng sữa từ động vật nghi đã ăn phải White Snakeroot",
+    "Sử dụng cây làm rau ăn hoặc dược liệu",
+    "Tự gây nôn",
+    "Tự dùng thuốc chống nôn hoặc thuốc giải độc",
+    "Tiếp tục sử dụng thực phẩm nghi nhiễm độc",
+    "Chủ quan khi xuất hiện yếu cơ",
+    "run cơ hoặc rối loạn ý thức"
+   ],
+   "antidote": "",
+   "diagnosis": "",
+   "source": "USDA Agricultural Research Service — Tremetone and structurally related compounds in white snakeroot — https://www.ars.usda.gov/research/publications/publication/?seqNo115=239741 — truy cập 2026-11-13",
+   "severity": "nguyhip"
+  },
+  {
+   "id": "vet-can-ran-chua-xac-dinh",
+   "name": "Vết cắn do rắn chưa xác định loài",
+   "category": "Ngộ độc do động vật có nọc độc",
+   "aliases": [
+    "nghi bị rắn độc cắn",
+    "rắn cắn chưa rõ loài",
+    "vết cắn do rắn",
+    "rắn tràu hoàng xà nghi ngờ",
+    "snakebite"
+   ],
+   "description": "Tình trạng tổn thương do rắn cắn khi chưa xác định được loài. Một số loài rắn có nọc độc gây tổn thương tại chỗ, rối loạn đông máu, tổn thương thần kinh cơ, suy hô hấp hoặc tổn thương cơ quan. Không thể xác định rắn độc hay không độc chỉ dựa vào tên gọi dân gian hoặc hình dáng được mô tả không rõ ràng.",
+   "cause": "",
+   "routes": [
+    "da"
+   ],
+   "symptoms": [],
+   "earlySymptoms": [
+    "đau và sưng nóng đỏ tại vết cắn",
+    "bầm tím",
+    "chảy máu tại chỗ",
+    "buồn nôn",
+    "lo lắng"
+   ],
+   "severeSymptoms": [
+    "sưng lan nhanh quá khớp",
+    "xuất huyết tự nhiên: tiểu ra máu",
+    "chảy máu lợi",
+    "bầm trợn không rõ nguyên nhân",
+    "máu không đông",
+    "mí mắt sụp",
+    "liệt cơ hô hấp",
+    "ngừng thở",
+    "suy thận cấp",
+    "hoại tử chi"
+   ],
+   "firstAid": [
+    "Đưa người bị cắn ra xa khu vực có rắn",
+    "Gọi 115 hoặc đưa người bệnh đến cơ sở y tế ngay khi nghi bị rắn độc cắn",
+    "Giữ người bệnh nằm yên và hạn chế tối đa vận động",
+    "Cố định nhẹ nhàng chi bị cắn bằng nẹp nếu có thể thực hiện an toàn",
+    "Tháo nhẫn vòng tay đồng hồ và vật dụng bó chặt trước khi chi sưng",
+    "Ghi nhớ thời điểm bị cắn và diễn biến triệu chứng",
+    "Có thể chụp ảnh con vật từ khoảng cách an toàn nếu không làm chậm việc cấp cứu",
+    "Theo dõi ý thức hô hấp và tuần hoàn",
+    "Nếu người bệnh nôn hoặc giảm ý thức nhưng còn thở bình thường đặt nằm nghiêng an toàn",
+    "Nếu khó thở hoặc ngừng thở cần ưu tiên cấp cứu hô hấp tuần hoàn",
+    "Tại bệnh viện đánh giá mức độ nhiễm nọc và chỉ định huyết thanh kháng nọc phù hợp với loài rắn và biểu hiện lâm sàng khi cần"
+   ],
+   "avoid": [
+    "Tự bắt hoặc giết rắn để nhận dạng",
+    "Chạm vào rắn kể cả rắn đã chết",
+    "Buộc garô hoặc thắt chặt chi bị cắn",
+    "Rạch vết thương",
+    "Hút nọc bằng miệng hoặc dụng cụ",
+    "Chườm đá hoặc đốt vết thương",
+    "Đắp lá hoặc thuốc dân gian",
+    "Tự tiêm huyết thanh kháng nọc",
+    "Chờ xuất hiện triệu chứng mới đến bệnh viện"
+   ],
+   "antidote": "",
+   "diagnosis": "",
+   "source": "WHO — Snakebite envenoming — treatment and rehabilitation — https://www.who.int/teams/control-of-neglected-tropical-diseases/snakebite-envenoming/treatment — truy cập 2026-11-13",
+   "severity": "nguyhip"
+  },
+  {
+   "id": "ngo-doc-cucurbitacin",
+   "name": "Cucurbitacin",
+   "category": "Ngộ độc thực phẩm có nguồn gốc thực vật",
+   "aliases": [
+    "cucurbitacin",
+    "ngộ độc cucurbitacin",
+    "hội chứng ngộ độc bí đắng",
+    "toxic squash syndrome",
+    "ngộ độc bầu bí có vị đắng"
+   ],
+   "description": "Cucurbitacin là nhóm hợp chất tự nhiên có vị đắng mạnh, có thể tích lũy ở hàm lượng cao trong một số quả thuộc họ Bầu bí (Cucurbitaceae), như bí đỏ, bí ngòi, bầu, mướp và dưa leo. Ngộ độc thường xảy ra khi ăn phải quả có vị đắng bất thường. Triệu chứng chủ yếu là buồn nôn, nôn, đau bụng và tiêu chảy; trường hợp nặng có thể gây xuất huyết tiêu hóa, mất nước, tụt huyết áp và sốc. Độc tố không bị phá hủy đáng tin cậy bằng cách nấu chín và hiện chưa có thuốc giải độc đặc hiệu.",
+   "cause": "",
+   "routes": [
+    "anuong"
+   ],
+   "symptoms": [],
+   "earlySymptoms": [
+    "vị đắng dữ dội",
+    "chảy nhiều nước bọt",
+    "buồn nôn",
+    "nôn",
+    "tiêu chảy",
+    "đau quặn bụng — vài phút đến 2 giờ"
+   ],
+   "severeSymptoms": [
+    "mất nước",
+    "tụt huyết áp",
+    "tim đập nhanh",
+    "nhức đầu",
+    "chóng mặt",
+    "ngất",
+    "rụng tóc tạm thời vài ngày sau đó"
+   ],
+   "firstAid": [
+    "Ngừng ăn ngay thực phẩm nghi chứa cucurbitacin",
+    "Nhổ bỏ phần thức ăn còn trong miệng và súc miệng bằng nước sạch",
+    "Báo cho người lớn và liên hệ cơ sở y tế để được hướng dẫn",
+    "Gọi 115 nếu nôn ói hoặc tiêu chảy nhiều đau bụng dữ dội xuất huyết tiêu hóa chóng mặt ngất hoặc rối loạn ý thức",
+    "Không tự gây nôn hoặc tự rửa dạ dày",
+    "Không tự sử dụng than hoạt hoặc thuốc điều trị tiêu chảy",
+    "Giữ lại thông tin và hình ảnh loại quả đã ăn để cung cấp cho nhân viên y tế",
+    "Đánh giá đường thở hô hấp tuần hoàn và tình trạng mất nước tại cơ sở y tế",
+    "Bù dịch đường uống hoặc truyền tĩnh mạch tùy tình trạng người bệnh và chỉ định y tế",
+    "Theo dõi huyết áp nhịp tim điện giải chức năng thận và dấu hiệu xuất huyết tiêu hóa",
+    "Điều trị triệu chứng và tổn thương tiêu hóa theo chỉ định của bác sĩ",
+    "Hồi sức tích cực nếu xuất hiện tụt huyết áp kéo dài hoặc sốc",
+    "Chưa có thuốc giải độc đặc hiệu nên điều trị chủ yếu là hỗ trợ và hồi sức"
+   ],
+   "avoid": [
+    "Tiếp tục ăn quả có vị đắng bất thường",
+    "Cho rằng nấu chín có thể loại bỏ hoàn toàn cucurbitacin",
+    "Tự gây nôn",
+    "Tự rửa dạ dày",
+    "Tự sử dụng than hoạt",
+    "Tự dùng thuốc điều trị tiêu chảy hoặc thuốc giải độc",
+    "Cho người lơ mơ hoặc bất tỉnh uống nước hay thức ăn",
+    "Chờ triệu chứng tự hết khi có dấu hiệu mất nước hoặc xuất huyết tiêu hóa"
+   ],
+   "antidote": "",
+   "diagnosis": "",
+   "source": "Poison Control — Toxic squash syndrome: If it is bitter, it is not dinner — https://www.poison.org/articles/toxic-squash-syndrome-if-it-s-bitter-it-s-not-dinner — truy cập 2026-11-13",
+   "severity": "nang"
+  },
+  {
+   "id": "botulinum-toxin-ngo-doc",
+   "name": "Botulinum toxin — Botox dùng trong y tế và thẩm mỹ",
+   "category": "Độc tố Botulinum",
+   "aliases": [
+    "ngộ độc botox",
+    "ngộ độc botulinum toxin",
+    "botulinum type A",
+    "botox thẩm mỹ",
+    "độc tố botulinum"
+   ],
+   "description": "Ngộ độc botulinum do tiêm quá liều, tiêm sai vị trí, sử dụng chế phẩm không rõ nguồn gốc hoặc độc tố lan rộng ngoài vùng tiêm. Có thể gây yếu cơ tiến triển, liệt mềm đối xứng và suy hô hấp.",
+   "cause": "Tiêm quá liều hoặc tiêm nhiều vùng với tổng liều vượt chỉ định, tiêm sai kỹ thuật hoặc sai vị trí, sử dụng sản phẩm giả hoặc không rõ nguồn gốc, độc tố lan ra ngoài vùng tiêm, sai sót trong pha chế và bảo quản chế phẩm",
+   "routes": [
+    "tiem"
+   ],
+   "symptoms": [],
+   "earlySymptoms": [
+    "Sụp mí mắt",
+    "nhìn đôi",
+    "nhìn mờ",
+    "khô miệng",
+    "nói khó",
+    "giọng yếu hoặc khàn",
+    "khó nuốt",
+    "nghẹn khi ăn uống",
+    "yếu cơ cổ",
+    "yếu cơ tay chân",
+    "yếu cơ tiến triển từ vùng đầu mặt xuống thân mình",
+    "khó thở"
+   ],
+   "severeSymptoms": [
+    "suy hô hấp"
+   ],
+   "firstAid": [
+    "Ngừng mọi lần tiêm tiếp theo",
+    "Gọi 115 và chuyển đến bệnh viện ngay khi xuất hiện khó nuốt",
+    "Nói khó",
+    "Yếu cơ lan rộng hoặc khó thở",
+    "Không tự lái xe",
+    "Không ăn uống nếu có biểu hiện nuốt khó để tránh sặc",
+    "Theo dõi sát nhịp thở và khả năng nói",
+    "Mang theo lọ thuốc hoặc thông tin cơ sở tiêm",
+    "Tại bệnh viện cần đánh giá hô hấp sớm",
+    "Hỗ trợ thông khí khi cần và hội chẩn chuyên khoa chống độc",
+    "Kháng độc tố botulinum chỉ được sử dụng theo chỉ định chuyên môn khi phù hợp"
+   ],
+   "avoid": [
+    "Không chờ đến khi khó thở nặng mới đi cấp cứu",
+    "Không tự điều trị bằng thuốc kích thích cơ",
+    "Không tiếp tục tiêm botulinum toxin khi có dấu hiệu yếu cơ bất thường",
+    "Không sử dụng sản phẩm không rõ nguồn gốc"
+   ],
+   "antidote": "Huyết thanh kháng độc tố botulinum (botulinum antitoxin) do nhân viên y tế tại bệnh viện sử dụng theo chỉ định",
+   "diagnosis": "Khai thác loại chế phẩm, liều lượng, vị trí và thời điểm tiêm, khám thần kinh sọ và sức cơ, đánh giá khả năng nuốt và bảo vệ đường thở, đo chức năng hô hấp như dung tích sống gắng sức khi có điều kiện, điện cơ và xét nghiệm chuyên biệt hỗ trợ chẩn đoán, không trì hoãn xử trí để chờ xét nghiệm độc tố",
+   "source": "StatPearls, NCBI Bookshelf — Botulinum toxin — Botox dùng trong y tế và thẩm mỹ — https://www.ncbi.nlm.nih.gov/books/NBK557387/ — truy cập 2026-11-13 | CDC — Clinical Overview of Botulism — https://www.cdc.gov/botulism/hcp/clinical-overview/ — truy cập 2026-11-14",
+   "severity": "nguyhip"
+  },
+  {
+   "id": "ban-ha-ngo-doc",
+   "name": "Bán hạ (Pinellia ternata)",
+   "category": "Vị thuốc chứa hoạt chất cực độc",
+   "aliases": [
+    "Bán hạ sống",
+    "Bán hạ chưa chế biến",
+    "Pinellia ternata",
+    "ngộ độc Bán hạ",
+    "củ Bán hạ"
+   ],
+   "description": "Bán hạ là dược liệu có độc tính khi sử dụng chưa qua chế biến đúng cách. Bán hạ sống chứa tinh thể calci oxalat hình kim và các protein gây kích ứng, có thể làm tổn thương niêm mạc miệng, họng và đường tiêu hóa. Nguy cơ đáng lo ngại là phù nề vùng họng, ảnh hưởng đến đường thở.",
+   "cause": "Ăn hoặc uống nhầm Bán hạ sống hoặc chưa chế biến đạt yêu cầu, Sử dụng dược liệu không rõ nguồn gốc hoặc nhầm lẫn với cây khác, Dùng quá liều Bán hạ đã chế biến, Sắc thuốc không đúng quy trình làm giảm độc tính, Tiếp xúc trực tiếp với bột hoặc dịch cây gây kích ứng da và mắt",
+   "routes": [
+    "anuong",
+    "da",
+    "mat"
+   ],
+   "symptoms": [],
+   "earlySymptoms": [
+    "Cảm giác tê rát hoặc châm chích ở môi và lưỡi",
+    "Đau rát khoang miệng và họng",
+    "Tăng tiết nước bọt",
+    "Khó nuốt hoặc nuốt đau",
+    "Buồn nôn và nôn",
+    "Đau bụng và tiêu chảy",
+    "Khàn tiếng hoặc mất tiếng",
+    "Phù nề họng gây khó thở hoặc thở rít",
+    "Đỏ và đau mắt nếu dính vào mắt",
+    "Da đỏ rát hoặc kích ứng khi tiếp xúc trực tiếp"
+   ],
+   "severeSymptoms": [
+    "Sưng phù môi và lưỡi"
+   ],
+   "firstAid": [
+    "Ngừng ngay việc sử dụng Bán hạ",
+    "Gọi 115 hoặc đưa nạn nhân đến cơ sở cấp cứu nếu có khó nuốt khàn tiếng sưng lưỡi sưng họng hoặc khó thở",
+    "Nếu còn tỉnh táo thì nhổ bỏ phần dược liệu còn trong miệng và súc miệng nhẹ bằng nước rồi nhổ bỏ",
+    "Nếu dược liệu dính vào mắt thì rửa liên tục bằng nước sạch trong ít nhất 15–20 phút và đến cơ sở y tế",
+    "Nếu dính trên da thì tháo bỏ quần áo nhiễm bẩn và rửa vùng da bằng nhiều nước 15 phút",
+    "Giữ nạn nhân ở tư thế dễ thở và theo dõi liên tục",
+    "Nếu nạn nhân khó thở không cho ăn uống và không tự ý gây nôn",
+    "Nếu nạn nhân bất tỉnh nhưng còn thở đặt nằm nghiêng an toàn và theo dõi hô hấp",
+    "Nếu ngừng thở hoặc ngừng tuần hoàn tiến hành hồi sức tim phổi nếu người sơ cứu được huấn luyện",
+    "Mang theo mẫu dược liệu hoặc bao bì đến bệnh viện để hỗ trợ nhận diện"
+   ],
+   "avoid": [
+    "Không tự gây nôn",
+    "Không tự rửa dạ dày",
+    "Không tự cho than hoạt",
+    "Không cố móc họng lấy dược liệu khi không nhìn thấy rõ",
+    "Không cho người khó nuốt uống nước hoặc sữa",
+    "Không tự dùng thuốc giải độc hoặc thuốc chống dị ứng",
+    "Không tiếp tục sử dụng Bán hạ sống hoặc dược liệu chưa rõ quy trình chế biến"
+   ],
+   "antidote": "",
+   "diagnosis": "Khai thác thời điểm và lượng Bán hạ đã sử dụng, Xác định dược liệu sống hay đã qua chế biến, Kiểm tra bao bì và mẫu dược liệu để nhận diện, Đánh giá đường thở và mức độ phù nề miệng họng, Theo dõi nhịp thở và SpO2, Khám niêm mạc miệng và họng, Đánh giá tình trạng mất nước nếu nôn hoặc tiêu chảy nhiều, Xét nghiệm điện giải và chức năng thận khi có triệu chứng nặng hoặc mất nước, Chẩn đoán chủ yếu dựa vào tiền sử phơi nhiễm và biểu hiện lâm sàng",
+   "source": "PMC — Bán hạ (Pinellia ternata) — https://pmc.ncbi.nlm.nih.gov/articles/PMC10696046/ — truy cập 2026-11-13",
+   "severity": "nguyhip"
+  },
+  {
+   "id": "cam-toai-ngo-doc",
+   "name": "Cam toại (Euphorbia kansui)",
+   "category": "Vị thuốc chứa hoạt chất cực độc",
+   "aliases": [
+    "Cam toại",
+    "Kansui",
+    "Euphorbia kansui",
+    "rễ Cam toại",
+    "nhựa Cam toại",
+    "ngộ độc Cam toại"
+   ],
+   "description": "Cam toại là dược liệu thuộc chi Euphorbia, có chứa các hợp chất diterpen và triterpen có hoạt tính sinh học và độc tính. Dược liệu có thể gây kích ứng mạnh da, niêm mạc và đường tiêu hóa. Khi nuốt phải lượng đáng kể, nguy cơ chính là nôn ói, tiêu chảy nhiều, mất nước và rối loạn điện giải.",
+   "cause": "Ăn hoặc uống nhầm rễ Cam toại, Sử dụng dược liệu chưa qua chế biến hoặc chế biến không đúng cách, Dùng quá liều trong bài thuốc hoặc thuốc cổ truyền, Tự ý phối hợp Cam toại với các dược liệu khác, Nhầm lẫn Cam toại với các loại rễ cây khác, Nhựa hoặc dịch cây tiếp xúc trực tiếp với da và mắt, Sử dụng sản phẩm chứa Cam toại không rõ hàm lượng và nguồn gốc",
+   "routes": [
+    "anuong",
+    "da",
+    "mat"
+   ],
+   "symptoms": [],
+   "earlySymptoms": [
+    "Buồn nôn và nôn nhiều lần",
+    "Đau bụng và co thắt bụng",
+    "Phân có thể lẫn máu khi tổn thương đường tiêu hóa nghiêm trọng",
+    "Khát nước và khô miệng",
+    "Mệt mỏi và chóng mặt",
+    "Da đỏ rát hoặc nổi mụn nước khi tiếp xúc với nhựa cây",
+    "Đau rát và đỏ mắt khi dính vào mắt"
+   ],
+   "severeSymptoms": [
+    "Tiêu chảy nhiều lần có thể gây mất nước",
+    "Tiểu ít do mất nước",
+    "Tụt huyết áp và mạch nhanh trong trường hợp mất nước nặng",
+    "Rối loạn ý thức hoặc sốc khi ngộ độc nặng"
+   ],
+   "firstAid": [
+    "Ngừng ngay việc sử dụng Cam toại",
+    "Gọi 115 hoặc đưa nạn nhân đến bệnh viện nếu nôn ói nhiều tiêu chảy liên tục đau bụng dữ dội đi ngoài ra máu chóng mặt hoặc lơ mơ",
+    "Nếu còn tỉnh táo yêu cầu nhổ bỏ phần dược liệu còn trong miệng và súc miệng bằng nước rồi nhổ bỏ",
+    "Không tự gây nôn",
+    "Nếu nhựa cây dính trên da thì tháo bỏ quần áo nhiễm bẩn và rửa kỹ bằng nhiều nước 15 phút",
+    "Nếu dính vào mắt rửa liên tục bằng nước sạch trong ít nhất 15–20 phút và đến cơ sở y tế",
+    "Theo dõi tri giác nhịp thở mạch và huyết áp trong khi chờ cấp cứu",
+    "Không cho người lơ mơ hoặc nôn liên tục uống bất cứ thứ gì",
+    "Nếu nạn nhân tỉnh táo hoàn toàn và không nôn ói có thể hỏi ý kiến nhân viên y tế về việc bù nước đường uống",
+    "Đưa mẫu dược liệu hoặc bao bì đến bệnh viện để hỗ trợ nhận diện",
+    "Tại bệnh viện nhân viên y tế đánh giá mất nước và tiến hành bù dịch điều chỉnh điện giải cùng điều trị triệu chứng theo tình trạng người bệnh"
+   ],
+   "avoid": [
+    "Không tự gây nôn",
+    "Không tự rửa dạ dày",
+    "Không tự cho than hoạt",
+    "Không tự dùng thuốc cầm tiêu chảy hoặc thuốc chống nôn",
+    "Không cho uống rượu bia hoặc các bài thuốc dân gian",
+    "Không tự ý phối hợp Cam toại với các vị thuốc khác",
+    "Không chờ triệu chứng tự hết nếu đã nuốt phải dược liệu",
+    "Không chạm tay trần vào nhựa cây hoặc vùng da nhiễm nhựa"
+   ],
+   "antidote": "",
+   "diagnosis": "Khai thác tiền sử sử dụng dược liệu và thời điểm xuất hiện triệu chứng, Xác định tên cây và bộ phận đã sử dụng, Kiểm tra bao bì hoặc mẫu dược liệu để xác định Cam toại, Đánh giá mức độ đau bụng nôn ói và tiêu chảy, Đánh giá dấu hiệu mất nước và tuần hoàn như mạch huyết áp lượng nước tiểu, Xét nghiệm điện giải đồ và chức năng thận, Xét nghiệm công thức máu khi có tiêu chảy nặng hoặc nghi xuất huyết tiêu hóa, Đánh giá chức năng gan thận khi có biểu hiện toàn thân, Chẩn đoán chủ yếu dựa vào tiền sử phơi nhiễm và triệu chứng lâm sàng kết hợp xét nghiệm đánh giá biến chứng",
+   "source": "PMC — Cam toại (Euphorbia kansui) — https://pmc.ncbi.nlm.nih.gov/articles/PMC9608949/ — truy cập 2026-11-13",
+   "severity": "nguyhip"
+  }
+ ]
 }

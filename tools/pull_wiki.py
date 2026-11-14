@@ -50,8 +50,8 @@ EXIT_NET = 2
 EXIT_UNCHANGED = 3
 
 LIMITATION = (
-    "Doc là 1 file; cần tách thủ công sang tools/raw/*.txt theo "
-    "tools/template_wiki.md trước khi chạy sync_wiki.py"
+    "Doc có thể đang bị Google chặn tạm thời (HTTP 4xx) — chạy lại sau ít phút; "
+    "nếu vẫn lỗi thì kiểm tra quyền chia sẻ của doc"
 )
 
 
@@ -126,9 +126,8 @@ def main() -> int:
             "CHỈ tải, KHÔNG tách thành từng file .txt và KHÔNG chạy sync."
         ),
         epilog=(
-            "GIỚI HẠN: doc là MỘT document tự do, còn tools/raw/ cần NHIỀU file "
-            "đúng schema tools/template_wiki.md. Script này không tự tách được; "
-            "phải tách thủ công rồi mới chạy python tools/sync_wiki.py.\n"
+            "Doc là MỘT document tự do; tools/split_doc.py tách nó thành "
+            "tools/raw/*.txt theo tools/id_map.json, rồi sync_wiki.py dựng assets.\n"
             "Exit: 0 = tải được, 2 = lỗi tải/mạng, 3 = --check và không đổi."
         ),
         formatter_class=argparse.RawDescriptionHelpFormatter,

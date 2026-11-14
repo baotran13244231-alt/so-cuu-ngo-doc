@@ -1,145 +1,194 @@
+## Độc chất môi trường và tác nhân gây dị ứng
+### Ozone mặt đất (O₃)
+- id: ozone-mat-dat
+- aliases: ozone tầng đối lưu, ozone tầng thấp, ground-level ozone, O3, ô nhiễm ozone, khí ozone
+- description: Ozone mặt đất là chất oxy hóa mạnh hình thành trong không khí khi oxit nitơ (NOx) và hợp chất hữu cơ dễ bay hơi (VOCs) phản ứng dưới ánh sáng mặt trời. Nguồn phát sinh gián tiếp thường liên quan đến khí thải giao thông, công nghiệp và hoạt động đốt nhiên liệu. Hít phải ozone gây kích ứng và viêm đường hô hấp, giảm chức năng phổi, làm nặng thêm hen phế quản và các bệnh phổi mạn tính. Trẻ em, người cao tuổi, người mắc bệnh hô hấp và người hoạt động ngoài trời có nguy cơ cao hơn.
+- routes: hohap
+- severity: nang
+- earlySymptoms: ho, đau rát họng, tức ngực, khó thở, khò khè
+- severeSymptoms: khó thở nhiều, tím tái, đau ngực, lú lẫn, giảm ý thức
+- source: US EPA — Health Effects of Ozone Pollution — https://www.epa.gov/ground-level-ozone-pollution/health-effects-ozone-pollution — truy cập 2026-11-13 | US EPA — Ground-level Ozone Basics — https://www.epa.gov/ground-level-ozone-pollution/ground-level-ozone-basics — truy cập 2026-11-13
+- firstAid: Ngừng hoạt động ngoài trời và đưa người bị phơi nhiễm vào nơi có không khí sạch, ưu tiên không gian trong nhà có hệ thống thông khí phù hợp, Theo dõi ho, đau rát họng, tức ngực, khó thở và khò khè, Nếu có tiền sử hen — thực hiện kế hoạch xử trí hen đã được bác sĩ hướng dẫn và sử dụng thuốc cắt cơn theo đơn, Nếu ho hoặc khó thở kéo dài sau khi rời khỏi khu vực ô nhiễm — đến cơ sở y tế để đánh giá, Nếu khó thở nhiều, tím tái, đau ngực, lú lẫn hoặc giảm ý thức — gọi 115 ngay, Nhân viên y tế đánh giá đường thở, nhịp thở, SpO2 và chức năng hô hấp, Điều trị chủ yếu là hỗ trợ hô hấp và kiểm soát co thắt phế quản theo chỉ định, Không có thuốc giải độc đặc hiệu cho ozone
+- avoid: Tiếp tục vận động gắng sức ngoài trời khi nồng độ ozone cao, Tự ý sử dụng thuốc giãn phế quản hoặc corticosteroid khi chưa có chỉ định, Tự cho thở oxy nếu không có hướng dẫn chuyên môn, Chủ quan khi xuất hiện khó thở hoặc cơn hen nặng
+
+## Độc chất môi trường và tác nhân gây dị ứng
+### Bụi mịn (PM2.5, PM10)
+- id: bui-min
+- aliases: bụi mịn, bụi siêu mịn, particulate matter, PM2.5, PM10, bụi ô nhiễm không khí, bụi khói
+- description: Bụi mịn là hỗn hợp các hạt rắn và giọt lỏng lơ lửng trong không khí, có nguồn từ khí thải giao thông, hoạt động công nghiệp, đốt nhiên liệu, cháy rừng, đốt rác và hoạt động xây dựng. PM10 có đường kính khí động học không lớn hơn 10 micromet, PM2.5 không lớn hơn 2,5 micromet và có thể đi sâu vào phổi, một phần có thể đi qua hàng rào phế nang vào tuần hoàn. Phơi nhiễm cấp tính có thể gây kích ứng đường hô hấp, ho, khó thở và làm nặng hen hoặc bệnh tim phổi; phơi nhiễm kéo dài làm tăng nguy cơ bệnh tim mạch, bệnh hô hấp và ung thư phổi.
+- routes: hohap
+- severity: nang
+- earlySymptoms: ho, khó thở, khò khè, tức ngực
+- severeSymptoms: khó thở tăng dần, đau ngực, tím tái, lú lẫn, ngất
+- source: US EPA — Health and Environmental Effects of Particulate Matter (PM) — https://www.epa.gov/pm-pollution/health-and-environmental-effects-particulate-matter-pm — truy cập 2026-11-13
+- firstAid: Đưa người bị phơi nhiễm ra khỏi khu vực có nhiều khói bụi đến nơi có không khí sạch, Hạn chế vận động thể lực và hoạt động ngoài trời khi chất lượng không khí ở mức xấu, Nếu phải ra ngoài trong môi trường ô nhiễm — sử dụng khẩu trang lọc bụi phù hợp và đeo đúng cách, Theo dõi ho, khó thở, khò khè, tức ngực và tình trạng nặng lên của bệnh hen hoặc bệnh tim phổi, Người mắc hen hoặc bệnh phổi mạn tính thực hiện kế hoạch điều trị đã được bác sĩ hướng dẫn, Nếu khó thở tăng dần, đau ngực, tím tái, lú lẫn hoặc ngất — gọi 115 ngay, Tại cơ sở y tế — đánh giá nhịp thở, SpO2, tim mạch và các bệnh nền; thực hiện xét nghiệm hoặc chẩn đoán hình ảnh khi có chỉ định, Điều trị chủ yếu là hỗ trợ và kiểm soát triệu chứng, không có thuốc giải độc đặc hiệu cho bụi mịn
+- avoid: Tiếp tục ở trong khu vực có khói bụi dày đặc, Tập thể dục hoặc lao động nặng ngoài trời khi ô nhiễm cao, Đốt rác hoặc đốt nhiên liệu trong không gian kín, Cho rằng khẩu trang thông thường có thể lọc hoàn toàn PM2.5, Tự ý dùng kháng sinh hoặc corticosteroid để điều trị triệu chứng do bụi mịn
+
+## Độc chất môi trường và tác nhân gây dị ứng
+### Benzen (Benzene, C6H6)
+- id: benzen
+- aliases: benzene, benzen, C6H6, hydrocarbon thơm, dung môi benzen, ngộ độc benzen
+- description: Benzen là hydrocarbon thơm dễ bay hơi, có trong một số nhiên liệu, khói thuốc lá, khí thải và môi trường công nghiệp sử dụng dung môi hoặc hóa chất chứa benzen. Phơi nhiễm chủ yếu qua đường hô hấp, ngoài ra có thể qua da hoặc đường tiêu hóa. Phơi nhiễm nồng độ cao trong thời gian ngắn có thể gây ức chế thần kinh trung ương, chóng mặt, đau đầu, buồn ngủ, rối loạn nhịp tim, co giật và mất ý thức. Phơi nhiễm kéo dài có thể gây tổn thương tủy xương, giảm các dòng tế bào máu, thiếu máu bất sản và tăng nguy cơ bệnh bạch cầu.
+- routes: hohap, da, mat, anuong
+- severity: nguyhip
+- earlySymptoms: chóng mặt, đau đầu, buồn ngủ, buồn nôn
+- severeSymptoms: rối loạn nhịp tim, co giật, mất ý thức, ức chế thần kinh trung ương
+- source: ATSDR — Benzene ToxFAQs — https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=38&toxid=14 — truy cập 2026-11-13 | ATSDR — Toxicological Profile for Benzene — https://wwwn.cdc.gov/TSP/ToxProfiles/ToxProfiles.aspx?id=40&tid=14 — truy cập 2026-11-13
+- firstAid: Bảo đảm an toàn cho người sơ cứu — không đi vào khu vực có hơi benzen nếu không có phương tiện bảo hộ và huấn luyện phù hợp, Đưa nạn nhân ra khỏi nguồn phơi nhiễm đến nơi có không khí sạch nếu thực hiện an toàn, Nếu dính da — cởi bỏ quần áo nhiễm bẩn và rửa da bằng nhiều nước cùng xà phòng, Nếu dính mắt — rửa liên tục bằng nước sạch ít nhất 15 phút và đến cơ sở y tế, Nếu nuốt phải — không gây nôn và không tự cho uống bất cứ thứ gì, Gọi 115 hoặc chuyển đến cơ sở y tế ngay khi nghi ngờ phơi nhiễm đáng kể, Nếu nạn nhân bất tỉnh hoặc khó thở — đánh giá hô hấp và tuần hoàn, không cho uống bất cứ thứ gì, Tại bệnh viện — đánh giá tri giác, nhịp tim, huyết áp, hô hấp và điện tâm đồ; theo dõi rối loạn nhịp tim và co giật, Xét nghiệm công thức máu và các xét nghiệm đánh giá tủy xương khi có chỉ định, Xử trí chủ yếu là điều trị hỗ trợ và kiểm soát biến chứng, không có thuốc giải độc đặc hiệu cho benzen
+- avoid: Tự gây nôn khi nuốt phải benzen, Tự rửa dạ dày, Tiếp tục ở trong khu vực có hơi benzen, Dùng tay trần tiếp xúc với quần áo hoặc chất lỏng nhiễm benzen, Dùng lửa hoặc tạo tia lửa gần khu vực có benzen vì benzen rất dễ cháy, Chủ quan với phơi nhiễm kéo dài dù chưa xuất hiện triệu chứng
+
+## Độc chất môi trường và tác nhân gây dị ứng
+### Phấn hoa (Pollen)
+- id: phan-hoa
+- aliases: pollen, phấn hoa cây, phấn hoa cỏ, phấn hoa cỏ dại, dị ứng phấn hoa, viêm mũi dị ứng theo mùa, hen do phấn hoa
+- description: Phấn hoa là các hạt nhỏ được giải phóng từ cây, cỏ và thực vật có hoa, có thể phát tán trong không khí và xâm nhập đường hô hấp hoặc tiếp xúc với mắt. Ở người mẫn cảm, phấn hoa kích hoạt phản ứng dị ứng qua cơ chế miễn dịch, gây viêm mũi dị ứng, viêm kết mạc dị ứng hoặc khởi phát và làm nặng hen phế quản. Đây không phải là ngộ độc hóa chất. Đa số trường hợp biểu hiện nhẹ hoặc vừa, nhưng cơn hen nặng hoặc phản ứng dị ứng toàn thân có thể đe dọa tính mạng.
+- routes: hohap, mat
+- severity: nang
+- earlySymptoms: ngứa mũi, hắt hơi, chảy nước mũi, khó thở, khò khè, khởi phát cơn hen
+- severeSymptoms: sưng lưỡi, sưng họng, khàn tiếng, khó nuốt, choáng, ngất, tím tái, khó thở nặng
+- source: healthdirect Australia — Pollen Allergy — https://www.healthdirect.gov.au/conditions/allergies/pollen-allergy — truy cập 2026-11-13
+- firstAid: Ngừng tiếp xúc với nguồn phấn hoa và đưa người bệnh đến nơi ít phấn hoa, Nếu ở ngoài trời — thay quần áo, rửa mặt và tay, tắm hoặc gội đầu để loại bỏ phấn hoa bám trên cơ thể, Nếu kích ứng mắt — rửa mắt bằng nước sạch, không dụi mắt, Nếu hắt hơi, ngứa mũi hoặc chảy nước mắt nhẹ — có thể trao đổi với nhân viên y tế hoặc dược sĩ về thuốc chống dị ứng phù hợp, Nếu có hen — thực hiện kế hoạch xử trí hen và sử dụng thuốc theo đơn, Nếu xuất hiện khó thở nhiều, khò khè nặng, sưng lưỡi hoặc họng, khàn tiếng, choáng hoặc ngất — gọi 115 ngay vì có thể là phản ứng dị ứng nghiêm trọng, Nếu người bệnh có bút tiêm adrenaline được kê đơn cho tình huống phản vệ — sử dụng theo kế hoạch cấp cứu đã được hướng dẫn, Tại cơ sở y tế — đánh giá đường thở, hô hấp, tuần hoàn và xác định tình trạng viêm mũi dị ứng, hen hoặc phản vệ, Có thể thực hiện test lẩy da hoặc xét nghiệm IgE đặc hiệu để xác định dị nguyên khi có chỉ định
+- avoid: Tiếp tục tiếp xúc với phấn hoa đã biết gây dị ứng, Dụi mắt hoặc ngoáy mũi khi đang kích ứng, Tự ý dùng nhiều loại thuốc chống dị ứng cùng lúc, Tự ý ngừng thuốc kiểm soát hen, Chỉ sử dụng thuốc kháng histamin để xử trí phản vệ, Trì hoãn gọi cấp cứu khi có sưng họng hoặc khó thở
+
+## Độc chất môi trường và tác nhân gây dị ứng
+### Nấm mốc (Mold / Fungi)
+- id: nam-moc
+- aliases: nấm mốc, bào tử nấm mốc, mold, mould, fungal spores, Aspergillus, Penicillium, Cladosporium, Alternaria, độc tố nấm mốc, mycotoxin
+- description: Nấm mốc phát triển ở môi trường ẩm, trên tường, gỗ, thực phẩm và các vật liệu hữu cơ. Phơi nhiễm bào tử nấm mốc qua đường hô hấp có thể gây nghẹt mũi, hắt hơi, ho, khò khè, kích ứng mắt và phát ban ở người nhạy cảm; có thể làm nặng hen hoặc gây bệnh nhiễm nấm ở người suy giảm miễn dịch. Cần phân biệt phơi nhiễm bào tử nấm mốc với ăn phải thực phẩm nhiễm độc tố nấm mốc (mycotoxin), chẳng hạn aflatoxin. Độc tố nấm mốc có thể gây tổn thương gan hoặc các cơ quan khác tùy loại độc tố và mức phơi nhiễm; một số độc tố có liên quan đến nguy cơ ung thư khi tiếp xúc kéo dài.
+- routes: hohap, da, anuong
+- severity: nang
+- earlySymptoms: nghẹt mũi, hắt hơi, ho, khò khè, kích ứng mắt, phát ban
+- severeSymptoms: khó thở nặng, tím tái, đau ngực, rối loạn ý thức, bệnh nhiễm nấm ở người suy giảm miễn dịch
+- source: US EPA — Mold and Health — https://www.epa.gov/mold/mold-and-health — truy cập 2026-11-13 | US EPA — Can Mold Cause Health Problems? — https://www.epa.gov/mold/can-mold-cause-health-problems — truy cập 2026-11-13
+- firstAid: Ngừng tiếp xúc với khu vực có nấm mốc và đưa người bệnh đến nơi thông thoáng, Nếu có bụi hoặc bào tử bám trên da — rửa vùng da tiếp xúc bằng nước và xà phòng, Nếu kích ứng mắt — rửa mắt bằng nước sạch, Nếu xuất hiện ho, khò khè hoặc khó thở — đánh giá tình trạng hô hấp và đến cơ sở y tế, Người có hen hoặc bệnh phổi mạn tính thực hiện kế hoạch điều trị đã được bác sĩ hướng dẫn, Người suy giảm miễn dịch hoặc mắc bệnh phổi mạn tính cần được khám sớm khi có sốt, ho kéo dài hoặc khó thở, Nếu khó thở nặng, tím tái, đau ngực hoặc rối loạn ý thức — gọi 115 ngay, Nếu nghi ăn phải thực phẩm mốc — ngừng ăn, giữ lại bao bì hoặc thông tin thực phẩm và liên hệ cơ sở y tế khi có triệu chứng hoặc nghi thực phẩm nhiễm độc tố nấm mốc, Tại bệnh viện — khai thác loại thực phẩm hoặc môi trường tiếp xúc, thời gian và triệu chứng; đánh giá hô hấp, dị ứng hoặc nhiễm nấm tùy trường hợp, Xét nghiệm chức năng gan, xét nghiệm hình ảnh hoặc xét nghiệm vi sinh được chỉ định theo biểu hiện lâm sàng, Điều trị tùy thuộc nguyên nhân — dị ứng, hen, nhiễm nấm hay phơi nhiễm độc tố nấm mốc, Không tự gây nôn, không móc họng và không tự cho uống than hoạt hoặc chất trung hòa khi chưa có hướng dẫn của nhân viên y tế
+- avoid: Tiếp tục ở trong phòng ẩm mốc hoặc khu vực có nhiều bào tử nấm, Tự ý cạo hoặc chà nấm mốc diện rộng làm phát tán bào tử, Ăn thực phẩm đã mốc hoặc chỉ cắt bỏ phần mốc rồi tiếp tục ăn khi thực phẩm có nguy cơ nhiễm sâu, Ngửi sát thực phẩm hoặc vật liệu nghi có nấm mốc để nhận diện, Tự dùng thuốc kháng nấm khi chưa có chẩn đoán, Chủ quan với triệu chứng hô hấp ở người suy giảm miễn dịch, Tự gây nôn hoặc móc họng
+
 ## Khí độc và bụi độc đường hô hấp
-
-
 ### Ozone (O3 — nồng độ cao)
 - id: ozone-o3
 - aliases: ozone tầng mặt đất, khí ozone nồng độ cao, O3, ô nhiễm ozone
-- description: Khí oxy hóa mạnh hình thành từ phản ứng quang hóa giữa oxit nitơ và hợp chất hữu cơ bay hơi. Tác động chính là kích ứng đường thở và giảm chức năng phổi khi hít phải. Đây là tác động môi trường và hô hấp, không phải ngộ độc toàn thân cấp tính.
+- description: Ozone ở tầng mặt đất là chất khí oxy hóa mạnh, có thể gây kích ứng và viêm đường hô hấp khi hít phải. Phơi nhiễm nồng độ cao có thể làm giảm chức năng phổi, gây co thắt phế quản và tổn thương phổi.
 - routes: hohap
-- severity: nang
 - earlySymptoms: ho, rát họng, tức ngực, đau rát ngực khi hít sâu, khò khè, khó thở
 - severeSymptoms: tổn thương phổi và suy hô hấp — có thể xuất hiện chậm 12 đến 24 giờ, tím tái
-- antidote: Không có thuốc giải đặc hiệu — đưa ra khỏi nguồn phơi nhiễm và điều trị hỗ trợ
+- severity: nang
 - source: US EPA — Health Effects of Ozone in the General Population — https://www.epa.gov/ozone-pollution-and-your-patients-health/health-effects-ozone-general-population — truy cập 2026-11-13
 - firstAid: Đưa nạn nhân ra khỏi khu vực ô nhiễm đến nơi có không khí sạch nếu thực hiện an toàn, Gọi 115 nếu khó thở nhiều đau ngực tím tái hoặc triệu chứng tăng nhanh, Cho nạn nhân nghỉ ngơi và tránh gắng sức, Nới lỏng quần áo chật và theo dõi nhịp thở ý thức, Hỗ trợ thuốc điều trị hen hoặc bệnh hô hấp theo đơn sẵn có của chính người bệnh nếu phù hợp, Chuyển đến cơ sở y tế nếu ho khó thở khò khè hoặc đau ngực kéo dài, Nhân viên y tế đánh giá oxy máu và chức năng hô hấp đồng thời điều trị hỗ trợ theo tình trạng
 - avoid: Không tiếp tục ở lại khu vực ô nhiễm, Không tự ý quay lại khu vực có nồng độ ozone cao, Không gắng sức khi đang khó thở, Không tự ý sử dụng thuốc giãn phế quản hoặc corticosteroid của người khác
 
-
+## Khí độc và bụi độc đường hô hấp
 ### Bụi Amiăng (Asbestos)
 - id: amiang-asbestos
 - aliases: amiăng, asbestos, bụi sợi amiăng, bệnh bụi phổi amiăng, asbestosis
 - description: Amiăng là nhóm khoáng chất dạng sợi. Hít phải các sợi amiăng có thể khiến chúng lưu lại trong phổi và màng phổi, gây viêm và xơ hóa phổi sau thời gian dài. Phơi nhiễm kéo dài làm tăng nguy cơ ung thư phổi và ung thư trung biểu mô màng phổi. Bệnh thường có thời gian tiềm tàng nhiều năm.
 - routes: hohap
-- severity: nguyhip
 - earlySymptoms: khó thở khi gắng sức, ho khan, tức ngực — xuất hiện muộn 10 đến 20 năm sau phơi nhiễm
 - severeSymptoms: suy hô hấp tiến triển, tăng áp phổi và suy tim phải, ung thư phổi hoặc ung thư màng phổi (mesothelioma)
-- antidote: Không có thuốc giải — ngắt phơi nhiễm và theo dõi y tế lâu dài
+- severity: nguyhip
 - source: StatPearls, NCBI Bookshelf — Asbestosis — https://www.ncbi.nlm.nih.gov/books/NBK555985/ — truy cập 2026-11-13
 - firstAid: Nếu phát hiện bụi amiăng phát tán thì rời khỏi khu vực theo lối an toàn và tránh làm bụi bay thêm, Không tự thu gom hoặc xử lý vật liệu nghi chứa amiăng, Gọi 115 nếu xuất hiện khó thở cấp đau ngực nhiều tím tái hoặc ho ra máu, Nếu đã tiếp xúc nhưng chưa có triệu chứng thì ghi nhận thời gian và hoàn cảnh tiếp xúc, thay quần áo nghi nhiễm và tắm rửa theo hướng dẫn an toàn, Không giũ quần áo nghi nhiễm trong nhà hoặc nơi đông người, Khám chuyên khoa hô hấp hoặc y học lao động để đánh giá nguy cơ và lập kế hoạch theo dõi, Nếu có bệnh phổi liên quan amiăng thì điều trị hỗ trợ và theo dõi biến chứng tại cơ sở chuyên khoa
 - avoid: Không quét khô hoặc dùng chổi làm phát tán bụi, Không dùng máy hút bụi thông thường để hút bụi amiăng, Không khoan cắt phá dỡ hoặc tự lấy mẫu vật liệu nghi chứa amiăng, Không tự kết luận mắc bệnh chỉ dựa trên một lần tiếp xúc, Không hút thuốc lá
 
-
+## Khí độc và bụi độc đường hô hấp
 ### Bụi Silic (Silica)
 - id: silic-silica
 - aliases: bụi silic tinh thể, silica tinh thể hô hấp, silicon dioxide, bệnh bụi phổi silic, silicosis
 - description: Bụi silic tinh thể có thể phát sinh trong một số hoạt động khai thác mỏ, xây dựng và gia công vật liệu. Hít phải bụi mịn trong thời gian dài gây viêm và xơ hóa phổi, dẫn đến bệnh bụi phổi silic. Phơi nhiễm rất cao có thể gây thể bệnh cấp tính tiến triển nhanh; bệnh cũng làm tăng nguy cơ lao phổi và một số bệnh khác.
 - routes: hohap
-- severity: nguyhip
 - earlySymptoms: ho khan, khó thở khi gắng sức — có thể không có triệu chứng nhiều năm
 - severeSymptoms: khó thở nặng và suy hô hấp, tăng áp phổi, suy tim phải, dễ mắc lao phổi
-- antidote: Không có thuốc giải đặc hiệu — ngắt phơi nhiễm và theo dõi y tế
+- severity: nguyhip
 - source: StatPearls, NCBI Bookshelf — Silicosis — https://www.ncbi.nlm.nih.gov/books/NBK594245/ — truy cập 2026-11-13
 - firstAid: Khi xảy ra sự cố phát tán bụi, đưa người bị phơi nhiễm ra nơi có không khí sạch nếu an toàn, Gọi 115 nếu khó thở nặng đau ngực tím tái hoặc giảm ý thức, Cho nghỉ ngơi và theo dõi nhịp thở, Không quay lại khu vực nhiều bụi khi chưa được xác nhận an toàn, Nếu có ho kéo dài khó thở hoặc tiền sử tiếp xúc nghề nghiệp thì khám chuyên khoa hô hấp hoặc y học lao động, Bác sĩ đánh giá bằng khai thác nghề nghiệp chụp X-quang hoặc CT ngực và đo chức năng hô hấp, Người đã được chẩn đoán cần tránh phơi nhiễm tiếp và được theo dõi biến chứng
 - avoid: Không tiếp tục làm việc trong môi trường phát sinh bụi khi chưa kiểm soát phơi nhiễm, Không quét khô hoặc thổi khí nén làm bụi phát tán, Không tự ý xử lý vật liệu tạo bụi, Không hút thuốc lá, Không bỏ qua triệu chứng ho kéo dài hoặc khó thở tiến triển
 
-
+## Khí độc và bụi độc đường hô hấp
 ### Beryllium (Berili)
 - id: beryllium-berili
 - aliases: berili, beryllium, bụi berili, bệnh phổi berili mạn tính, chronic beryllium disease
 - description: Beryllium là kim loại có thể gây mẫn cảm miễn dịch và bệnh phổi dạng u hạt ở người tiếp xúc. Hít phải bụi hoặc khói chứa beryllium có thể gây kích ứng và tổn thương phổi cấp khi phơi nhiễm nặng; phơi nhiễm kéo dài ở người đã mẫn cảm có thể dẫn đến bệnh phổi berili mạn tính, với triệu chứng xuất hiện sau nhiều tháng hoặc nhiều năm.
 - routes: hohap, da
-- severity: nguyhip
 - earlySymptoms: ho, khó thở, mệt mỏi, sụt cân, đau khớp, đổ mồ hôi đêm
 - severeSymptoms: suy hô hấp tiến triển, xơ phổi, tăng áp phổi, suy tim phải
-- antidote: Không có thuốc giải đặc hiệu — corticoid do bác sĩ chỉ định
-- source: ATSDR — Beryllium — ToxFAQs — https://wwwn.cdc.gov/tsp/ToxFAQs/ToxFAQsDetails.aspx?faqid=184&toxid=33 — truy cập 2026-11-13 | PMC — Pathology and Mineralogy of the Pneumoconioses — https://pmc.ncbi.nlm.nih.gov/articles/PMC11617341/ — truy cập 2026-11-13
+- severity: nguyhip
+- source: ATSDR — Beryllium — ToxFAQs — https://wwwn.cdc.gov/tsp/ToxFAQs/ToxFAQsDetails.aspx?faqid=184&toxid=33 — truy cập 2026-11-13PMC — Pathology and Mineralogy of the Pneumoconioses — https://pmc.ncbi.nlm.nih.gov/articles/PMC11617341/ — truy cập 2026-11-13
 - firstAid: Đưa nạn nhân ra khỏi khu vực có bụi hoặc khói chứa beryllium đến nơi có không khí sạch nếu thực hiện an toàn, Gọi 115 nếu khó thở nhiều đau ngực tím tái hoặc rối loạn ý thức, Tránh tiếp xúc trực tiếp với bụi và quần áo nhiễm bẩn, Nếu da tiếp xúc với bụi thì rửa sạch bằng nước và xà phòng khi đã ở nơi an toàn, Không làm phát tán bụi trong quá trình thay quần áo hoặc vệ sinh, Khám chuyên khoa hô hấp hoặc y học lao động khi có tiền sử phơi nhiễm, ho kéo dài hoặc khó thở, Bác sĩ có thể chỉ định xét nghiệm BeLPT đo chức năng hô hấp và chẩn đoán hình ảnh, Điều trị bệnh phổi berili mạn tính do bác sĩ chuyên khoa quyết định và có thể bao gồm corticosteroid khi bệnh ảnh hưởng đáng kể đến chức năng phổi
 - avoid: Không tiếp tục tiếp xúc với bụi hoặc khói chứa beryllium, Không tự vệ sinh khu vực nhiễm bụi, Không giũ quần áo nhiễm bẩn, Không tự ý dùng corticosteroid hoặc thuốc điều trị, Không bỏ qua triệu chứng hô hấp xuất hiện muộn sau phơi nhiễm
 
 ## Khí độc và tác nhân phóng xạ
-
-
 ### Hơi Radon
 - id: radon
 - aliases: khí Radon, Rn-222, khí phóng xạ tự nhiên, phơi nhiễm radon trong nhà
 - description: Radon là khí phóng xạ tự nhiên không màu không mùi không vị, hình thành từ quá trình phân rã phóng xạ của uranium trong đất đá. Khí có thể xâm nhập và tích tụ trong nhà, tầng hầm, hầm mỏ hoặc nơi thông khí kém. Hít phải radon và các sản phẩm phân rã phóng xạ trong thời gian dài làm tăng nguy cơ ung thư phổi. Radon thường không gây triệu chứng cấp tính ngay sau khi hít phải.
 - routes: hohap
-- severity: nguyhip
 - earlySymptoms: không có triệu chứng cấp tính sau phơi nhiễm
 - severeSymptoms: ung thư phổi sau nhiều năm phơi nhiễm — ho kéo dài, ho ra máu, khó thở, sụt cân
-- antidote: Không có thuốc giải — tránh phơi nhiễm lâu dài, cai thuốc lá
+- severity: nguyhip
 - source: WHO — Radon — https://www.who.int/news-room/fact-sheets/detail/radon-and-health — truy cập 2026-11-13
 - firstAid: Nếu nghi ngờ nồng độ radon trong công trình cao thì rời khỏi khu vực và thông báo người phụ trách an toàn, Không tự ý vào hầm hoặc khu vực kín để kiểm tra, Liên hệ đơn vị chuyên môn để đo nồng độ radon trong không khí, Nếu có kết quả radon cao cần thực hiện biện pháp giảm nồng độ như thông khí và hệ thống hút radon dưới nền do đơn vị có chuyên môn thực hiện, Người có tiền sử phơi nhiễm kéo dài cần trao đổi với cơ sở y tế về nguy cơ sức khỏe và theo dõi hô hấp, Nếu xuất hiện khó thở cấp đau ngực hoặc ho ra máu cần khám cấp cứu vì đây không phải biểu hiện đặc hiệu của radon
 - avoid: Không dựa vào mùi hoặc màu sắc để nhận biết radon, Không tự ý đoán nồng độ radon, Không tiếp tục sử dụng khu vực có kết quả đo vượt mức khuyến cáo khi chưa được đánh giá và xử lý, Không tự ý sửa chữa hệ thống thông khí hoặc kết cấu nền móng khi chưa có chuyên môn, Không hút thuốc lá vì hút thuốc làm tăng đáng kể nguy cơ ung thư phổi liên quan radon
 
-
+## Khí độc và tác nhân phóng xạ
 ### Acrolein
 - id: acrolein
 - aliases: acrolein, acraldehyde, propenal, khí acrolein, khói dầu mỡ cháy khét
 - description: Acrolein là hợp chất aldehyde dễ bay hơi có khả năng kích ứng mạnh mắt và đường hô hấp. Chất có thể phát sinh trong khói từ quá trình đốt cháy không hoàn toàn và khi dầu mỡ bị đun quá nóng hoặc cháy. Hít phải có thể gây kích ứng niêm mạc, co thắt đường thở và tổn thương phổi; phơi nhiễm nặng có nguy cơ gây phù phổi xuất hiện muộn.
 - routes: hohap, mat, da, anuong
-- severity: nang
 - earlySymptoms: chảy nước mắt và bỏng rát mắt, ho, ngạt mũi, rát họng, thở chậm lại
 - severeSymptoms: co thắt phế quản, phù phổi, xuất huyết phổi, khó thở dữ dội, ngừng thở
-- antidote: Không có thuốc giải đặc hiệu — đưa ra khỏi nguồn phơi nhiễm và điều trị hỗ trợ
+- severity: nang
 - source: ATSDR — Acrolein — ToxFAQs — https://wwwn.cdc.gov/tsp/ToxFAQs/ToxFAQsDetails.aspx?faqid=555&toxid=102 — truy cập 2026-11-13
 - firstAid: Nhanh chóng rời khỏi khu vực có khói hoặc hơi acrolein đến nơi có không khí sạch nếu thực hiện an toàn, Không quay lại khu vực có khói để lấy đồ hoặc cứu người khi không có bảo hộ phù hợp, Gọi 115 nếu khó thở đau tức ngực ho nhiều khò khè hoặc tiếp xúc với khói đậm đặc, Cho nạn nhân nghỉ ngơi và theo dõi nhịp thở ý thức, Nếu mắt tiếp xúc với hóa chất thì rửa nhẹ nhàng bằng nước sạch liên tục ít nhất 15 phút, Nếu da tiếp xúc với hóa chất thì cởi bỏ quần áo nhiễm bẩn khi an toàn và rửa da bằng nhiều nước, Nhân viên y tế đánh giá đường thở hô hấp tuần hoàn và SpO2, Hỗ trợ oxy và thông khí nếu có chỉ định, Theo dõi tại cơ sở y tế khi phơi nhiễm đáng kể vì tổn thương phổi và phù phổi có thể xuất hiện muộn, Điều trị chủ yếu là hỗ trợ hô hấp và xử trí biến chứng theo chỉ định chuyên môn, Không tự gây nôn, không móc họng và không tự cho uống than hoạt hoặc chất trung hòa khi chưa có hướng dẫn của nhân viên y tế
 - avoid: Không tiếp tục hít khói hoặc hơi hóa chất, Không tự ý quay lại khu vực cháy hoặc nhiều khói, Không dùng khăn ướt hoặc khẩu trang thông thường để xem đó là biện pháp bảo vệ đầy đủ trong môi trường hóa chất, Không tự ý dùng thuốc điều trị hô hấp của người khác, Không trì hoãn khám khi có ho khó thở hoặc đau ngực sau phơi nhiễm, Không hô hấp nhân tạo trực tiếp miệng-miệng khi chưa loại trừ nguy cơ nhiễm bẩn, Tự gây nôn hoặc móc họng
 
 ## Ngộ độc độc tố sinh học và chất phóng xạ
-
-
 ### Ngộ độc Ricin
 - id: ngo-doc-ricin
 - aliases: ngộ độc ricin, ricin poisoning, ricin toxicity, độc tố thầu dầu
 - description: Ricin là độc tố protein có nguồn gốc tự nhiên, có khả năng ức chế quá trình tổng hợp protein trong tế bào, gây tổn thương nhiều cơ quan. Mức độ ngộ độc phụ thuộc vào đường phơi nhiễm và tình trạng người bệnh. Có thể gây tổn thương đường tiêu hóa, phổi, gan, thận và hệ tuần hoàn.
 - routes: anuong, hohap, da, mat
-- severity: nguyhip
-- earlySymptoms: nuốt: nôn, tiêu chảy có thể ra máu, đau quặn bụng, mất nước nặng; hít: ho, sốt, tức ngực, khó thở
+- earlySymptoms: nuốt: nôn, tiêu chảy có thể ra máu, đau quặn bụng, mất nước nặng, hít: ho, sốt, tức ngực, khó thở
 - severeSymptoms: tụt huyết áp và sốc, co giật, tiểu ra máu, suy thận, suy gan, phù phổi, ngừng thở
-- antidote: Không có thuốc giải đặc hiệu — điều trị hỗ trợ tích cực tại bệnh viện
+- severity: nguyhip
 - source: StatPearls, NCBI Bookshelf — Ricin Toxicity — https://www.ncbi.nlm.nih.gov/books/NBK441948/ — truy cập 2026-11-13
 - firstAid: Nhanh chóng gọi 115 khi nghi ngờ phơi nhiễm ricin, Đưa người bệnh rời khỏi khu vực nghi nhiễm nếu có thể thực hiện an toàn, Không chạm tay trần vào bột chất lạ quần áo hoặc vật dụng nghi nhiễm, Không tự gây nôn và không tự cho người bệnh uống bất cứ thứ gì để giải độc, Nếu mắt bị phơi nhiễm cần báo ngay cho nhân viên cấp cứu và thực hiện hướng dẫn rửa mắt an toàn, Nếu người bệnh khó thở tím tái hoặc giảm ý thức cần ưu tiên cấp cứu hô hấp tuần hoàn, Nếu người bệnh bất tỉnh nhưng còn thở bình thường đặt nằm nghiêng an toàn, Giữ lại thông tin về thời điểm và đường phơi nhiễm nhưng không tự thu gom hoặc vận chuyển mẫu nghi nhiễm, Tại bệnh viện đánh giá đường thở hô hấp tuần hoàn và chức năng các cơ quan, Điều trị chủ yếu là hỗ trợ hô hấp tuần hoàn bù dịch và xử trí biến chứng, Hiện chưa có thuốc giải độc đặc hiệu được sử dụng thường quy
 - avoid: Tự gây nôn, Tự rửa dạ dày, Tự dùng than hoạt, Tự thu gom hoặc lau dọn chất nghi nhiễm, Chạm trực tiếp vào bột hoặc vật dụng nghi nhiễm, Tự sử dụng thuốc giải độc, Chờ xuất hiện triệu chứng nặng mới đi cấp cứu
 
-
+## Ngộ độc độc tố sinh học và chất phóng xạ
 ### Ngộ độc Polonium-210
 - id: ngo-doc-polonium
 - aliases: ngộ độc polonium, polonium-210 poisoning, Po-210, nhiễm xạ polonium, nhiễm độc phóng xạ polonium
 - description: Polonium-210 là đồng vị phóng xạ phát ra hạt alpha. Nguy cơ nghiêm trọng chủ yếu xảy ra khi chất phóng xạ đi vào bên trong cơ thể qua đường tiêu hóa, hô hấp hoặc vết thương hở. Chất này có thể gây tổn thương tế bào và cơ quan nội tạng, đặc biệt là tủy xương, gan, thận và đường tiêu hóa.
 - routes: anuong, hohap, da
-- severity: nguyhip
 - earlySymptoms: buồn nôn, nôn, tiêu chảy, chán ăn, sốt, mệt mỏi — xuất hiện trong vài giờ đến vài ngày
 - severeSymptoms: suy tủy xương: nhiễm trùng nặng, xuất huyết dưới da và niêm mạc, mất nước và rối loạn điện giải, sốc, tử vong
-- antidote: Không có thuốc giải đặc hiệu — điều trị hỗ trợ, ghép tủy trong ca nặng
+- severity: nguyhip
 - source: PMC — Polonium 210, exposed — https://pmc.ncbi.nlm.nih.gov/articles/PMC3550089/ — truy cập 2026-11-13
 - firstAid: Gọi 115 và thông báo rõ nghi ngờ phơi nhiễm chất phóng xạ, Không tự tiếp xúc hoặc thu gom vật liệu nghi chứa polonium, Không đưa người khác vào khu vực nghi nhiễm, Không ăn uống hoặc sử dụng vật dụng có khả năng bị nhiễm bẩn, Chờ hướng dẫn của lực lượng ứng phó sự cố phóng xạ và nhân viên y tế, Nếu người bệnh có khó thở giảm ý thức hoặc rối loạn tuần hoàn cần ưu tiên cấp cứu ABC, Không trì hoãn hồi sức chức năng sống để thực hiện các biện pháp xử lý nhiễm bẩn, Tại bệnh viện đánh giá đường thở hô hấp tuần hoàn và tiền sử phơi nhiễm, Chuyển đánh giá đến đơn vị có chuyên môn về y học phóng xạ và chống độc, Xét nghiệm chuyên biệt có thể bao gồm định lượng polonium trong nước tiểu và theo dõi công thức máu, Đánh giá tổn thương tủy xương gan thận và đường tiêu hóa, Điều trị nhiễm bẩn bên trong phải do chuyên gia y học phóng xạ và chống độc quyết định, Không tự gây nôn, không móc họng và không tự cho uống than hoạt hoặc chất trung hòa khi chưa có hướng dẫn của nhân viên y tế
 - avoid: Tự xử lý vật liệu phóng xạ, Tự thu gom hoặc vận chuyển mẫu nghi nhiễm, Tự sử dụng thuốc giải độc hoặc thuốc tạo phức, Tự ý sử dụng kali iodid để điều trị nhiễm polonium, Cho rằng không có triệu chứng ban đầu nghĩa là không bị nhiễm, Đưa người không có bảo hộ vào khu vực nghi nhiễm, Tự gây nôn hoặc móc họng
 
-
+## Ngộ độc độc tố sinh học và chất phóng xạ
 ### Ngộ độc Botulinum toxin
 - id: ngo-doc-botulinum
 - aliases: ngộ độc botulinum, botulism, botulinum toxin poisoning, độc tố thần kinh botulinum, ngộ độc thịt hộp
 - description: Botulinum toxin là độc tố thần kinh do một số vi khuẩn Clostridium sinh ra. Độc tố làm gián đoạn dẫn truyền thần kinh đến cơ, gây liệt mềm đối xứng thường bắt đầu ở các dây thần kinh sọ và có thể lan xuống các cơ hô hấp. Ngộ độc có thể liên quan đến thực phẩm nhiễm độc tố, vết thương nhiễm vi khuẩn hoặc ngộ độc ở trẻ nhỏ.
 - routes: anuong, da
-- severity: nguyhip
 - earlySymptoms: nhìn đôi, sụp mi, khó nuốt, nói khó, khô miệng, liệt dây thần kinh sọ đối xứng
 - severeSymptoms: yếu cơ đối xứng lan từ trên xuống, liệt mềm toàn thân, suy hô hấp, ngừng thở
-- antidote: Kháng độc tố botulinum (huyết thanh ngựa 7 giá với người trên 1 tuổi, immunoglobulin người với trẻ nhỏ) do bác sĩ chỉ định sớm
-- source: StatPearls, NCBI Bookshelf — Botulism — https://www.ncbi.nlm.nih.gov/books/NBK459273/ — truy cập 2026-11-13 | CDC — Clinical Overview of Botulism — https://www.cdc.gov/botulism/hcp/clinical-overview/ — truy cập 2026-11-13
+- severity: nguyhip
+- source: StatPearls, NCBI Bookshelf — Botulism — https://www.ncbi.nlm.nih.gov/books/NBK459273/ — truy cập 2026-11-13CDC — Clinical Overview of Botulism — https://www.cdc.gov/botulism/hcp/clinical-overview/ — truy cập 2026-11-13
 - firstAid: Gọi 115 ngay khi nghi ngờ ngộ độc botulinum, Đưa người bệnh đến cơ sở y tế có khả năng hồi sức hô hấp, Không chờ xuất hiện liệt toàn thân hoặc suy hô hấp mới đi cấp cứu, Không tự gây nôn hoặc tự dùng thuốc điều trị, Không cho người bệnh ăn uống nếu có biểu hiện khó nuốt hoặc giảm ý thức, Nếu người bệnh bất tỉnh nhưng còn thở bình thường đặt nằm nghiêng an toàn, Theo dõi sát khả năng nói nuốt và hô hấp trong khi chờ cấp cứu, Cung cấp thông tin về thực phẩm đã ăn và thời điểm xuất hiện triệu chứng, Không tự xử lý hoặc nếm thực phẩm nghi nhiễm, Tại bệnh viện đánh giá chức năng dây thần kinh sọ sức cơ khả năng nuốt và chức năng hô hấp, Xét nghiệm có thể tìm độc tố trong huyết thanh phân thức ăn hoặc mẫu bệnh phẩm phù hợp, Không chờ kết quả xét nghiệm mới điều trị khi nghi ngờ lâm sàng cao, Bác sĩ chỉ định kháng độc tố botulinum càng sớm càng tốt khi có chỉ định, Hỗ trợ thông khí và hồi sức tích cực nếu xuất hiện suy hô hấp, Theo dõi kéo dài vì tình trạng liệt có thể cần nhiều tuần hoặc nhiều tháng để hồi phục
 - avoid: Tự gây nôn, Tự dùng thuốc giải độc, Tự điều trị tại nhà, Cho người bệnh khó nuốt ăn uống, Chờ kết quả xét nghiệm mới đến bệnh viện, Chủ quan khi người bệnh vẫn tỉnh táo nhưng xuất hiện nói khó hoặc sụp mi
 
-
+## Ngộ độc độc tố sinh học và chất phóng xạ
 ### Ngộ độc Batrachotoxin (BTX)
 - id: ngo-doc-batrachotoxin
 - aliases: ngộ độc batrachotoxin, BTX poisoning, độc tố ếch phi tiêu, độc tố ếch độc, batrachotoxin toxicity
 - description: Batrachotoxin là độc tố alkaloid có trong một số loài ếch phi tiêu độc, đặc biệt thuộc nhóm Phyllobates. Độc tố tác động lên kênh natri phụ thuộc điện thế của tế bào thần kinh và cơ, làm rối loạn hoạt động điện sinh lý. Ngộ độc có thể gây rối loạn thần kinh cơ, rối loạn nhịp tim, suy tuần hoàn và ngừng tim.
 - routes: da, anuong
-- severity: nguyhip
 - earlySymptoms: tê và bỏng rát môi miệng, đắng miệng, buồn nôn, chóng mặt, yếu cơ, vã mồ hôi, chảy nhiều nước bọt
 - severeSymptoms: co giật cơ, rung thất và loạn nhịp tim, ngừng tim, ngừng thở
-- antidote: Không có thuốc giải đặc hiệu — hồi sức tim phổi, điều trị hỗ trợ
+- severity: nguyhip
 - source: PubChem — Batrachotoxin — https://pubchem.ncbi.nlm.nih.gov/compound/Batrachotoxin — truy cập 2026-11-13
 - firstAid: Ngừng tiếp xúc với động vật hoặc vật liệu nghi nhiễm và gọi 115, Không tiếp tục cầm nắm hoặc kiểm tra động vật nghi có độc, Tránh để chất nghi nhiễm tiếp xúc với da mắt miệng và người xung quanh, Không tự gây nôn nếu nghi nuốt phải độc tố, Nếu có tiếp xúc với mắt hoặc da cần báo ngay cho nhân viên cấp cứu và làm theo hướng dẫn xử lý an toàn, Theo dõi ý thức nhịp thở và tuần hoàn trong khi chờ cấp cứu, Nếu người bệnh bất tỉnh nhưng còn thở bình thường đặt nằm nghiêng an toàn, Nếu người bệnh ngừng thở hoặc không có dấu hiệu tuần hoàn gọi cấp cứu và thực hiện hồi sinh tim phổi nếu đã được huấn luyện, Tại bệnh viện đánh giá đường thở hô hấp tuần hoàn và thực hiện điện tâm đồ, Theo dõi liên tục nhịp tim huyết áp và các dấu hiệu rối loạn điện giải, Điều trị chủ yếu là hỗ trợ hô hấp tuần hoàn và xử trí rối loạn nhịp tim, Hiện chưa có thuốc giải độc đặc hiệu được công nhận để điều trị ngộ độc BTX
 - avoid: Tự bắt hoặc cầm nắm ếch nghi có độc, Chạm tay trần vào động vật hoặc vật liệu nghi nhiễm, Tự gây nôn, Tự sử dụng thuốc chống loạn nhịp hoặc thuốc giải độc, Ăn hoặc nếm động vật không rõ nguồn gốc, Trì hoãn cấp cứu khi có tê yếu cơ hoặc hồi hộp bất thường

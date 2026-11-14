@@ -5,9 +5,10 @@
     python tools/split_doc.py --check    # chỉ báo, không ghi
 
 Đầu vào : `tools/raw/_google_doc.txt` (do `tools/pull_wiki.py` tải về).
-Ánh xạ  : `tools/category_map.json`  — nhãn `## ` trong doc  ->  stem file.
-          Nhiều nhãn có thể trỏ về cùng một stem: nội dung được NỐI, không ghi đè.
-Dừng khi: nhãn lạ chưa khai báo, nhóm không có chất nào, hoặc doc thiếu nhóm đang có.
+Vị trí  : chất đã có trong assets/poisons/*.json -> GIỮ NGUYÊN file đó.
+          chất mới -> khai `tools/id_map.json` (id -> stem).
+          Nhãn `## ` trong doc chỉ là category hiển thị, không quyết định file.
+Dừng khi: id mới chưa khai, id trùng, nhóm đang có bị rỗng, hoặc doc mất chất cũ.
 """
 from __future__ import annotations
 
@@ -20,12 +21,57 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 RAW = ROOT / "tools" / "raw"
 DOC = RAW / "_google_doc.txt"
-MAP_FILE = ROOT / "tools" / "category_map.json"
-INDEX = ROOT / "assets" / "poisons" / "index.json"
+ID_MAP = ROOT / "tools" / "id_map.json"
+POISONS = ROOT / "assets" / "poisons"
+INDEX = POISONS / "index.json"
+ID_RE = re.compile(r"^-\s*id\s*:\s*(.+)$")
 
 
-def norm(s: str) -> str:
-    return re.sub(r"\s+", " ", s).strip().lower()
+def parse_doc(text: str) -> list[dict]:
+    """-> [{'label','id','lines'}] theo thứ tự trong doc."""
+    items: list[dict] = []
+    label = None
+    cur = None
+
+    def flush():
+        nonlocal cur
+        if cur is not None:
+            items.append(cur)
+            cur = None
+
+    for line in text.splitlines():
+        if line.startswith("## "):
+            flush()
+            label = line[3:].strip()
+            continue
+        if line.startswith("### "):
+            flush()
+            cur = {"label": label, "id": "", "lines": [f"## {label}", line]}
+            continue
+        if cur is not None:
+            cur["lines"].append(line)
+            if not cur["id"]:
+                m = ID_RE.match(line.strip())
+                if m:
+                    cur["id"] = m.group(1).strip()
+    flush()
+    return items
+
+
+def current_locations() -> dict[str, str]:
+    """id -> stem của file hiện đang chứa chất đó."""
+    out: dict[str, str] = {}
+    for p in sorted(POISONS.glob("*.json")):
+        if p.name in ("index.json", "symptoms.json"):
+            continue
+        try:
+            data = json.loads(p.read_text(encoding="utf-8"))
+        except json.JSONDecodeError:
+            continue
+        for t in data.get("toxins", []):
+            if t.get("id"):
+                out[t["id"]] = p.stem
+    return out
 
 
 def main() -> int:
@@ -39,75 +85,79 @@ def main() -> int:
         print(f"[FAIL] chưa có {doc} — chạy tools/pull_wiki.py trước", file=sys.stderr)
         return 1
 
-    mapping = {norm(k): v for k, v in json.loads(
-        MAP_FILE.read_text(encoding="utf-8")).items() if not k.startswith("_")}
     index = json.loads(INDEX.read_text(encoding="utf-8"))
-    known_stems = {e["file"].removesuffix(".json") for e in index.get("files", [])}
+    known = {e["file"].removesuffix(".json") for e in index.get("files", [])}
+    id_map = {k: v for k, v in json.loads(
+        ID_MAP.read_text(encoding="utf-8")).items() if not k.startswith("_")}
+    loc = current_locations()
 
-    text = doc.read_text(encoding="utf-8").lstrip("\ufeff")
-    sections: list[tuple[str, str]] = []
-    cur_label, body = None, []
-    for line in text.splitlines():
-        if line.startswith("## "):
-            if cur_label is not None:
-                sections.append((cur_label, "\n".join(body)))
-            cur_label, body = line[3:].strip(), [line]
-        elif cur_label is not None:
-            body.append(line)
-    if cur_label is not None:
-        sections.append((cur_label, "\n".join(body)))
-
-    if not sections:
-        print("[FAIL] doc không có dòng `## <nhóm>` nào", file=sys.stderr)
+    items = parse_doc(doc.read_text(encoding="utf-8").lstrip("\ufeff"))
+    if not items:
+        print("[FAIL] doc không có mục `### ` nào", file=sys.stderr)
         return 1
 
     errors: list[str] = []
-    merged: dict[str, list[str]] = {}
-    per_stem_counts: dict[str, int] = {}
-    seen_stems: set[str] = set()
-    unmapped: list[str] = []
-
-    for label, body_txt in sections:
-        stem = mapping.get(norm(label))
+    merged: dict[str, list[list[str]]] = {}
+    seen: dict[str, dict] = {}
+    moved: list[str] = []
+    dup: list[str] = []
+    for it in items:
+        tid = it["id"]
+        name = it["lines"][1][4:].strip()
+        if not tid:
+            errors.append(f'"{name}" thiếu dòng `- id:`')
+            continue
+        if tid in seen:
+            # Bản trùng Y HỆT nhau (lỗi chép trong doc) → bỏ qua, cảnh báo.
+            if seen[tid]["lines"] == it["lines"]:
+                dup.append(tid)
+                continue
+            errors.append(f'id "{tid}" trùng: "{name}" và "{seen[tid]["name"]}"')
+            continue
+        seen[tid] = {"name": name, "lines": it["lines"]}
+        stem = loc.get(tid) or id_map.get(tid)
         if stem is None:
-            unmapped.append(label)
+            errors.append(f'"{name}" (id {tid}) là chất mới — khai tools/id_map.json')
             continue
-        if stem not in known_stems:
-            errors.append(f'"{label}" trỏ tới stem "{stem}" chưa có trong index.json')
+        if stem not in known:
+            errors.append(f'"{name}": stem "{stem}" chưa có trong index.json')
             continue
-        n = sum(1 for l in body_txt.splitlines() if l.startswith("### "))
-        if n == 0:
-            continue  # nhóm rỗng trong doc — bỏ qua, không phải lỗi
-        seen_stems.add(stem)
-        # giữ nguyên dòng "## <nhãn gốc>" để sync_wiki đọc category đúng
-        merged.setdefault(stem, []).append(body_txt.rstrip())
-        per_stem_counts[stem] = per_stem_counts.get(stem, 0) + n
-
-    if unmapped:
-        errors.append("nhãn chưa khai báo trong category_map.json: "
-                      + "; ".join(sorted(set(unmapped))))
+        if tid in loc and loc[tid] != stem:
+            moved.append(f"{tid}: {loc[tid]} -> {stem}")
+        merged.setdefault(stem, []).append(it["lines"])
 
     for e in index.get("files", []):
         stem = e["file"].removesuffix(".json")
-        if stem not in seen_stems:
-            errors.append(f'doc thiếu nhóm cho {e["file"]} — nếu đã bỏ nhóm này, '
-                          f'xoá entry trong index.json trước')
+        if stem not in merged:
+            errors.append(f'doc không còn chất nào cho {e["file"]} — nếu đã bỏ '
+                          f'nhóm này, xoá entry trong index.json trước')
+
+    missing = sorted(k for k in loc if k not in seen)
+    if missing:
+        errors.append(f"doc thiếu {len(missing)} chất đang có trong app: "
+                      + ", ".join(missing[:8]) + ("..." if len(missing) > 8 else ""))
 
     if errors:
-        print("[FAIL] không ghi gì — sửa doc hoặc category_map.json:", file=sys.stderr)
+        print("[FAIL] không ghi gì:", file=sys.stderr)
         for e in errors:
             print(f"  - {e}", file=sys.stderr)
         return 1
 
+    for m in moved:
+        print(f"[move] {m}")
+    if dup:
+        print(f"[warn] bỏ {len(dup)} bản trùng y hệt trong doc: {', '.join(dup)}")
+
     total = 0
-    for stem, chunks in merged.items():
-        body_out = "\n\n".join(chunks).rstrip() + "\n"
+    for entry in index.get("files", []):
+        stem = entry["file"].removesuffix(".json")
+        blocks = merged[stem]
+        body = "\n\n".join("\n".join(b).rstrip() for b in blocks).rstrip() + "\n"
         if not args.check:
-            (RAW / f"{stem}.txt").write_text(body_out, encoding="utf-8")
-        n = per_stem_counts[stem]
-        total += n
-        print(f"[{'check' if args.check else 'write'}] {stem}.txt: {n} chất, "
-              f"{len(body_out.encode('utf-8'))} byte")
+            (RAW / f"{stem}.txt").write_text(body, encoding="utf-8")
+        total += len(blocks)
+        print(f"[{'check' if args.check else 'write'}] {stem}.txt: "
+              f"{len(blocks)} chất, {len(body.encode('utf-8'))} byte")
     print(f"[ok] {len(merged)} nhóm, {total} chất")
     return 0
 

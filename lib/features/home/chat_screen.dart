@@ -4,6 +4,7 @@ import 'package:provider/provider.dart';
 import '../../data/models.dart';
 import '../../data/poison_repo.dart';
 import '../../logic/gemini_service.dart';
+import '../../widgets/glass.dart';
 import '../../widgets/mic_button.dart';
 import '../../theme.dart';
 
@@ -145,39 +146,46 @@ class _ChatScreenState extends State<ChatScreen> {
               toolbarHeight: 56,
               elevation: 0,
               scrolledUnderElevation: 0,
-              backgroundColor: Colors.transparent,
+              backgroundColor: AppColors.surface,
               surfaceTintColor: Colors.transparent,
               titleTextStyle: AppText.title.copyWith(fontSize: 20),
               title: const Text('Hỏi trợ lý AI'),
             ),
       body: SafeArea(
-        child: Column(
-          children: [
-            const _Disclaimer(),
-            Expanded(
-              child: _messages.isEmpty
-                  ? _EmptyState(onPick: _send)
-                  : ListView.builder(
-                      controller: _scroll,
-                      padding: const EdgeInsets.fromLTRB(
-                          AppSpace.screen, 16, AppSpace.screen, 8),
-                      itemCount: _messages.length + (_sending ? 1 : 0),
-                      itemBuilder: (context, i) {
-                        if (i == _messages.length) {
-                          return const _TypingBubble();
-                        }
-                        return _Bubble(message: _messages[i]);
-                      },
-                    ),
-            ),
-            _SuggestionRow(onPick: _send, enabled: !_sending),
-            _InputBar(
-              controller: _input,
-              focus: _focus,
-              sending: _sending,
-              onSend: () => _send(_input.text),
-            ),
-          ],
+        // Nền sáng phía sau chữ — không để chữ nằm thẳng trên ảnh nền.
+        child: GlassSurface(
+          radius: 0,
+          tint: Colors.white,
+          padding: EdgeInsets.zero,
+          border: BorderSide.none,
+          child: Column(
+            children: [
+              const _Disclaimer(),
+              Expanded(
+                child: _messages.isEmpty
+                    ? _EmptyState(onPick: _send)
+                    : ListView.builder(
+                        controller: _scroll,
+                        padding: EdgeInsets.fromLTRB(
+                            AppSpace.screen, 16, AppSpace.screen, 8),
+                        itemCount: _messages.length + (_sending ? 1 : 0),
+                        itemBuilder: (context, i) {
+                          if (i == _messages.length) {
+                            return const _TypingBubble();
+                          }
+                          return _Bubble(message: _messages[i]);
+                        },
+                      ),
+              ),
+              _SuggestionRow(onPick: _send, enabled: !_sending),
+              _InputBar(
+                controller: _input,
+                focus: _focus,
+                sending: _sending,
+                onSend: () => _send(_input.text),
+              ),
+            ],
+          ),
         ),
       ),
     );
@@ -203,7 +211,7 @@ class _Disclaimer extends StatelessWidget {
       child: Row(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          const Padding(
+          Padding(
             padding: EdgeInsets.only(top: 2),
             child: Icon(Icons.info_outline, size: 18, color: AppColors.warnInk),
           ),
@@ -211,7 +219,7 @@ class _Disclaimer extends StatelessWidget {
           Expanded(
             child: Text(
               kChatDisclaimer,
-              style: const TextStyle(
+              style: TextStyle(
                 fontSize: 16,
                 height: 1.45,
                 color: AppColors.warnInk,
@@ -238,11 +246,11 @@ class _EmptyState extends StatelessWidget {
           child: Container(
             width: 60,
             height: 60,
-            decoration: const BoxDecoration(
+            decoration: BoxDecoration(
               color: AppColors.tealBg,
               shape: BoxShape.circle,
             ),
-            child: const Icon(Icons.health_and_safety_outlined,
+            child: Icon(Icons.health_and_safety_outlined,
                 size: 30, color: AppColors.tealDark),
           ),
         ),
@@ -270,7 +278,7 @@ class _EmptyState extends StatelessWidget {
                     const EdgeInsets.symmetric(horizontal: 16, vertical: 16),
                 alignment: Alignment.centerLeft,
                 backgroundColor: AppColors.surfaceCard,
-                side: const BorderSide(color: AppColors.line),
+                side: BorderSide(color: AppColors.line),
                 shape: RoundedRectangleBorder(
                   borderRadius: BorderRadius.circular(AppRadius.button),
                 ),
@@ -281,7 +289,7 @@ class _EmptyState extends StatelessWidget {
                   s,
                   maxLines: 2,
                   overflow: TextOverflow.ellipsis,
-                  style: const TextStyle(
+                  style: TextStyle(
                     fontSize: 16,
                     fontWeight: FontWeight.w500,
                     color: AppColors.ink2,
@@ -317,7 +325,7 @@ class _SuggestionRow extends StatelessWidget {
               label: Text(s),
               onPressed: enabled ? () => onPick(s) : null,
               backgroundColor: AppColors.surfaceCard,
-              side: const BorderSide(color: AppColors.line),
+              side: BorderSide(color: AppColors.line),
               shape: const StadiumBorder(),
               labelStyle: const TextStyle(
                 fontSize: 14,
@@ -437,7 +445,7 @@ class _InputBar extends StatelessWidget {
                 hintText: 'Nhập câu hỏi của bạn…',
                 hintStyle: const TextStyle(
                   fontSize: 16,
-                  color: AppColors.muted,
+                  color: AppColors.ink2,
                 ),
                 isDense: true,
                 contentPadding:
@@ -446,16 +454,16 @@ class _InputBar extends StatelessWidget {
                 filled: true,
                 border: OutlineInputBorder(
                   borderRadius: BorderRadius.circular(AppRadius.button),
-                  borderSide: const BorderSide(color: AppColors.line),
+                  borderSide: BorderSide(color: AppColors.line),
                 ),
                 enabledBorder: OutlineInputBorder(
                   borderRadius: BorderRadius.circular(AppRadius.button),
-                  borderSide: const BorderSide(color: AppColors.line),
+                  borderSide: BorderSide(color: AppColors.line),
                 ),
                 focusedBorder: OutlineInputBorder(
                   borderRadius: BorderRadius.circular(AppRadius.button),
                   borderSide:
-                      const BorderSide(color: AppColors.tealDark, width: 1.6),
+                      BorderSide(color: AppColors.tealDark, width: 1.6),
                 ),
               ),
             ),
@@ -483,7 +491,7 @@ class _InputBar extends StatelessWidget {
                   child: Icon(
                     Icons.send,
                     size: 22,
-                    color: sending ? AppColors.muted : Colors.white,
+                    color: sending ? AppColors.ink2 : Colors.white,
                   ),
                 ),
               ),

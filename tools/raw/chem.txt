@@ -1,167 +1,155 @@
 ## Chất độc hóa học
-
-
 ### Sarin
 - id: sarin
 - aliases: khí Sarin, GB, chất độc thần kinh Sarin, khí độc thần kinh nhân tạo
 - description: Sarin là chất độc thần kinh nhân tạo, ức chế enzym acetylcholinesterase làm acetylcholine tích tụ tại các synap thần kinh. Hậu quả là kích thích quá mức hệ thần kinh, gây tăng tiết dịch, co thắt phế quản, co giật cơ, yếu liệt cơ hô hấp, co giật toàn thân, suy hô hấp và có thể tử vong nếu không được cấp cứu kịp thời.
 - routes: hohap, da, mat, anuong
-- severity: nguyhip
 - earlySymptoms: chảy nhiều nước bọt, chảy nước mắt, vã mồ hôi, co đồng tử, ho, khó thở, nhịp tim chậm, nôn, tiêu chảy, giật bó cơ
 - severeSymptoms: yếu cơ, liệt cơ hô hấp, tăng tiết phế quản nặng, co giật toàn thân, lú lẫn, hôn mê, ngừng thở
-- antidote: Atropin và pralidoxime (2-PAM) do bác sĩ tại cơ sở y tế chỉ định
+- severity: nguyhip
 - source: StatPearls, NCBI Bookshelf — Nerve Agents — https://www.ncbi.nlm.nih.gov/books/NBK493158/ — truy cập 2026-11-13
 - firstAid: Không tiếp cận khu vực nghi có Sarin nếu không được huấn luyện và trang bị bảo hộ chuyên dụng — người cứu hộ có thể bị nhiễm độc thứ phát, Gọi 112 hoặc 115 ngay và thông báo rõ nghi ngờ có chất độc thần kinh Sarin, Đưa người bị nạn ra khỏi khu vực phơi nhiễm chỉ khi có thể thực hiện an toàn, Không chạm trực tiếp vào người hoặc quần áo có thể nhiễm độc khi chưa được hướng dẫn bảo hộ và khử nhiễm, Khi đã ở nơi an toàn và được hướng dẫn, cởi bỏ quần áo nhiễm bẩn và làm theo chỉ dẫn khử nhiễm của lực lượng ứng cứu, Nếu hóa chất dính vào mắt hoặc da thì thông báo ngay cho nhân viên cấp cứu và thực hiện khử nhiễm theo hướng dẫn chuyên môn, Theo dõi ý thức và nhịp thở từ vị trí an toàn, Nếu nạn nhân ngừng thở hoặc suy hô hấp thì cần nhân viên được huấn luyện hỗ trợ hô hấp bằng thiết bị bảo hộ phù hợp, Thuốc giải độc như atropine và pralidoxime chỉ do nhân viên y tế hoặc lực lượng được huấn luyện sử dụng, Chuyển đến cơ sở cấp cứu có khả năng hồi sức và xử trí ngộ độc chất độc thần kinh, Không tự gây nôn, không móc họng và không tự cho uống than hoạt hoặc chất trung hòa khi chưa có hướng dẫn của nhân viên y tế
 - avoid: Không tự ý vào vùng nghi nhiễm độc để cứu người, Không chạm tay trần vào nạn nhân hoặc quần áo và vật dụng nghi nhiễm độc, Không hô hấp nhân tạo trực tiếp miệng-miệng, Không tự ý dùng atropine hoặc pralidoxime, Không chờ xuất hiện triệu chứng nặng mới gọi cấp cứu, Không tự ý vận chuyển người còn nhiễm bẩn mà chưa được hướng dẫn khử nhiễm, Tự gây nôn hoặc móc họng
 
 ## Chất độc thần kinh
-
-
 ### VX (Chất độc thần kinh)
 - id: vx
 - aliases: VX, chất độc thần kinh VX, tác nhân thần kinh nhóm V
 - description: VX là chất độc thần kinh nhân tạo có độc tính rất cao, tồn tại dưới dạng chất lỏng dạng dầu và có khả năng gây nhiễm độc qua da, mắt, đường hô hấp hoặc tiêu hóa. VX ức chế enzym acetylcholinesterase làm acetylcholine tích tụ quá mức tại các synap thần kinh, gây tăng tiết dịch, co thắt phế quản, co giật cơ, yếu liệt cơ hô hấp, co giật và suy hô hấp. Triệu chứng phụ thuộc lượng tiếp xúc và đường phơi nhiễm; tiếp xúc qua da có thể khởi phát chậm.
 - routes: da, mat, hohap, anuong
-- severity: nguyhip
 - earlySymptoms: chảy nhiều nước bọt, chảy nước mắt, vã mồ hôi, co đồng tử, ho, khó thở, nhịp tim chậm, nôn, tiêu chảy, giật bó cơ
 - severeSymptoms: yếu cơ, liệt cơ hô hấp, co giật toàn thân, hôn mê, suy hô hấp, ngừng thở
-- antidote: Atropin và pralidoxime (2-PAM) do bác sĩ tại cơ sở y tế chỉ định
+- severity: nguyhip
 - source: StatPearls, NCBI Bookshelf — Nerve Agents — https://www.ncbi.nlm.nih.gov/books/NBK493158/ — truy cập 2026-11-13
 - firstAid: Không tiếp cận khu vực nghi nhiễm VX nếu không có huấn luyện và trang bị bảo hộ chuyên dụng, Gọi 112 hoặc 115 và thông báo nghi ngờ có chất độc thần kinh VX, Đưa nạn nhân ra khỏi khu vực phơi nhiễm chỉ khi có thể thực hiện an toàn, Không chạm trực tiếp vào nạn nhân quần áo hoặc vật dụng nghi nhiễm độc, Chỉ thực hiện khử nhiễm khi ở khu vực an toàn và theo hướng dẫn của lực lượng ứng cứu, Nếu được hướng dẫn và có điều kiện an toàn thì loại bỏ quần áo nhiễm bẩn và làm sạch da bằng nước và xà phòng, Không để quần áo hoặc vật dụng nghi nhiễm tiếp xúc với người khác, Theo dõi ý thức và hô hấp từ vị trí an toàn, Nhân viên y tế đánh giá ABC và hỗ trợ hô hấp tuần hoàn khi cần, Thuốc giải độc đặc hiệu như atropine và pralidoxime chỉ được sử dụng bởi nhân viên y tế hoặc lực lượng được huấn luyện, Chuyển nạn nhân đến bệnh viện có khả năng hồi sức và theo dõi biến chứng, Không tự gây nôn, không móc họng và không tự cho uống than hoạt hoặc chất trung hòa khi chưa có hướng dẫn của nhân viên y tế
 - avoid: Không tự ý vào vùng nghi nhiễm độc, Không chạm tay trần vào chất lỏng hoặc nạn nhân hoặc quần áo nghi nhiễm, Không tự ý khử nhiễm khi chưa bảo đảm an toàn, Không hô hấp nhân tạo trực tiếp miệng-miệng, Không tự sử dụng atropine hoặc pralidoxime, Không gây nôn nếu nghi nuốt phải, Không trì hoãn gọi cấp cứu vì nạn nhân chưa xuất hiện triệu chứng
 
-
+## Chất độc thần kinh
 ### Novichok (Nhóm chất độc thần kinh thế hệ mới)
 - id: novichok
 - aliases: Novichok, chất độc thần kinh thế hệ mới, tác nhân thần kinh nhóm A, FGA
 - description: Novichok là tên gọi một nhóm tác nhân độc thần kinh nhân tạo. Các chất trong nhóm có thể gây ngộ độc nghiêm trọng thông qua phơi nhiễm qua da, mắt hoặc đường hô hấp. Cơ chế độc tính được biết đến chủ yếu liên quan đến ức chế acetylcholinesterase, làm acetylcholine tích tụ và gây rối loạn hoạt động của hệ thần kinh, cơ và cơ quan hô hấp. Mức độ biểu hiện và đáp ứng điều trị có thể khác nhau tùy từng tác nhân.
 - routes: da, mat, hohap, anuong
-- severity: nguyhip
 - earlySymptoms: chảy nhiều nước bọt, chảy nước mắt, vã mồ hôi, co đồng tử, nôn, tiêu chảy, giật bó cơ, nhịp tim nhanh hoặc chậm, tăng huyết áp
 - severeSymptoms: yếu cơ, liệt cơ hô hấp, co giật, lú lẫn, hôn mê, ngừng thở
-- antidote: Atropin và thuốc tái hoạt hóa cholinesterase (pralidoxime hoặc obidoxime) do bác sĩ tại cơ sở y tế chỉ định
+- severity: nguyhip
 - source: US HHS CHEMM — Fourth Generation Agents (FGA) — https://chemm.hhs.gov/nerveagents/FGA.htm — truy cập 2026-11-13
 - firstAid: Coi mọi nghi ngờ phơi nhiễm Novichok là tình trạng cấp cứu hóa chất nguy hiểm, Không tiếp cận khu vực nghi nhiễm nếu không có huấn luyện và bảo hộ chuyên dụng, Gọi 112 hoặc 115 và thông báo nghi ngờ có chất độc thần kinh thế hệ mới, Đưa nạn nhân ra khỏi khu vực nguy hiểm chỉ khi có thể thực hiện an toàn, Không chạm trực tiếp vào nạn nhân hoặc quần áo và vật dụng nghi nhiễm, Khử nhiễm phải được thực hiện tại khu vực an toàn bởi lực lượng được huấn luyện, Nếu được hướng dẫn và có điều kiện an toàn thì loại bỏ quần áo nhiễm bẩn và làm sạch da bằng nước và xà phòng, Theo dõi tri giác và hô hấp từ vị trí an toàn, Nhân viên y tế đánh giá ABC và hỗ trợ oxy thông khí tuần hoàn khi cần, Thuốc giải độc như atropine và thuốc tái hoạt hóa cholinesterase chỉ được nhân viên y tế sử dụng theo phác đồ chuyên môn, Thuốc chống co giật có thể được chỉ định khi xuất hiện co giật, Chuyển nạn nhân đến bệnh viện có khả năng hồi sức tích cực và theo dõi kéo dài, Không tự gây nôn, không móc họng và không tự cho uống than hoạt hoặc chất trung hòa khi chưa có hướng dẫn của nhân viên y tế
 - avoid: Không tự ý tiếp cận hoặc xử lý nguồn hóa chất, Không chạm tay trần vào nạn nhân hoặc vật dụng nghi nhiễm, Không tự ý khử nhiễm bằng hóa chất, Không hô hấp nhân tạo trực tiếp miệng-miệng, Không tự ý dùng thuốc giải độc, Không gây nôn nếu nghi nuốt phải, Không chờ xét nghiệm xác nhận mới gọi cấp cứu hoặc hồi sức
+
+## Chất độc thần kinh
 ### Aniline
 - id: aniline
 - aliases: Anilin, aminobenzene, benzenamine, phenylamine, aniline oil
 - description: Hóa chất công nghiệp được sử dụng trong sản xuất thuốc nhuộm và một số sản phẩm hóa học. Aniline có thể hấp thu qua da, đường hô hấp và đường tiêu hóa, gây methemoglobin máu và tan máu. Triệu chứng có thể xuất hiện chậm sau phơi nhiễm.
 - routes: da, hohap, anuong, mat
-- severity: nguyhip
 - earlySymptoms: nhức đầu, mệt mỏi, chóng mặt, tim đập nhanh, thở nhanh, xanh tím môi và móng
 - severeSymptoms: lú lẫn, buồn ngủ, nhịp tim chậm, suy hô hấp, rối loạn nhịp tim, co giật, hôn mê, ngừng tim
-- antidote: Xanh methylen (methylene blue) truyền tĩnh mạch do bác sĩ chỉ định
+- severity: nguyhip
 - source: NCBI Bookshelf (AEGL) — Aniline Acute Exposure Guideline Levels — https://www.ncbi.nlm.nih.gov/books/NBK222410/ — truy cập 2026-11-13
 - firstAid: Đảm bảo an toàn hiện trường, không chạm trực tiếp vào hóa chất hoặc quần áo nhiễm aniline, gọi 115 và thông báo nghi phơi nhiễm aniline, đưa nạn nhân đến nơi thoáng khí nếu có thể thực hiện an toàn, tránh để người cứu tiếp xúc với hóa chất hoặc hơi hóa chất, nếu hóa chất dính vào da hoặc mắt thì thực hiện rửa bằng nước sạch khi việc này an toàn và theo hướng dẫn của nhân viên cấp cứu, không tự xử lý quần áo hoặc vật dụng nhiễm hóa chất bằng tay trần, theo dõi tri giác và hô hấp trong khi chờ cấp cứu, không gây nôn nếu nghi nuốt phải, không tự cho uống thuốc hoặc thuốc giải độc, chuyển đến cơ sở y tế khẩn cấp ngay cả khi triệu chứng ban đầu còn nhẹ
 - avoid: Tự gây nôn, Tự rửa dạ dày, Tự dùng xanh methylen hoặc thuốc giải độc, Chạm tay trần vào aniline hoặc quần áo nhiễm hóa chất, Tự xử lý hoặc giặt quần áo nhiễm hóa chất, Cho người bất tỉnh uống bất cứ thứ gì, Chờ xuất hiện xanh tím mới đi cấp cứu
+
+## Chất độc thần kinh
 ### Axit Picric
 - id: axit-picric
 - aliases: Picric acid, 2,4,6-trinitrophenol, trinitrophenol
 - description: Hóa chất công nghiệp màu vàng, được sử dụng trong một số ứng dụng nhuộm và công nghiệp. Có thể xâm nhập cơ thể qua da, đường hô hấp, mắt và đường tiêu hóa. Ngộ độc có thể gây kích ứng da, viêm da dị ứng, rối loạn tiêu hóa, tổn thương gan và thận; da, tóc hoặc nước tiểu có thể chuyển màu vàng.
 - routes: da, mat, hohap, anuong
-- severity: nguyhip
 - earlySymptoms: bỏng rát da và mắt, ho, đau họng, buồn nôn, nôn, đau bụng, da và nước tiểu chuyển màu vàng
 - severeSymptoms: kích động, sốt cao, khó thở, vã mồ hôi, tụt huyết áp, sốc, co giật, hôn mê, ngừng tim
-- antidote: Không có thuốc giải đặc hiệu — điều trị hỗ trợ và hồi sức
+- severity: nguyhip
 - source: CDC — Picric acid — NIOSH Pocket Guide — https://www.cdc.gov/niosh/npg/npgd0515.html — truy cập 2026-11-13
 - firstAid: Bảo đảm an toàn hiện trường — không chạm, di chuyển, mở hoặc tự thu gom hóa chất hay vật chứa nghi có axit picric, gọi 115 khi có người phơi nhiễm và thông báo rõ tên hóa chất nếu biết, nếu nghi có hóa chất dạng rắn hoặc vật chứa không rõ tình trạng thì tránh tiếp cận và báo lực lượng chuyên trách, đưa nạn nhân ra nơi thoáng khí nếu có thể thực hiện an toàn, nếu hóa chất dính vào da hoặc mắt thì rửa ngay bằng nhiều nước sạch khi bảo đảm an toàn và tránh làm lan hóa chất sang vùng da khác, cởi bỏ quần áo nhiễm hóa chất nếu có thể thực hiện an toàn và tránh tiếp xúc trực tiếp với phần nhiễm bẩn, nếu hít phải đưa nạn nhân đến nơi thoáng khí và theo dõi hô hấp, nếu nuốt phải không gây nôn và không tự cho uống thuốc hoặc than hoạt, gọi cấp cứu và chuyển đến bệnh viện để đánh giá tổn thương gan thận, không chờ xuất hiện vàng da hoặc rối loạn tiểu tiện mới đi khám
 - avoid: Tự thu gom hoặc xử lý hóa chất, Chạm hoặc di chuyển vật chứa nghi có axit picric, Tự làm sạch khu vực có hóa chất không rõ tình trạng, Tự gây nôn, Tự rửa dạ dày, Tự dùng thuốc giải độc, Cho người bất tỉnh uống bất cứ thứ gì, Chạm tay trần vào hóa chất hoặc quần áo nhiễm bẩn, Trì hoãn cấp cứu khi đã tiếp xúc với hóa chất
+
+## Chất độc thần kinh
 ### Cadmium
 - id: cadmium
 - aliases: Cadimi, Cadmium, Cd, kim loại nặng cadmium
 - description: Kim loại nặng độc hại có thể phát tán từ hoạt động khai thác, luyện kim, sản xuất pin và chất thải công nghiệp. Con người có thể phơi nhiễm qua thực phẩm, nước uống, đường hô hấp và tiếp xúc với vật liệu nhiễm cadmium. Ngộ độc cấp có thể gây viêm dạ dày ruột hoặc tổn thương phổi cấp; phơi nhiễm kéo dài gây tích lũy trong cơ thể, đặc biệt ở thận và xương.
 - routes: anuong, hohap, da, mat
-- severity: nguyhip
 - earlySymptoms: ho, sốt, ớn lạnh, khó thở (khi hít khói cadmium), buồn nôn, nôn, đau bụng
 - severeSymptoms: phù phổi cấp và suy hô hấp, xuất huyết tiêu hóa, suy thận, đau nhức xương và gãy xương (thể mạn tính)
-- antidote: Không có thuốc giải đặc hiệu — điều trị hỗ trợ, ngắt phơi nhiễm
+- severity: nguyhip
 - source: StatPearls, NCBI Bookshelf — Cadmium Toxicity — https://www.ncbi.nlm.nih.gov/books/NBK536966/ — truy cập 2026-11-13
 - firstAid: Đảm bảo an toàn hiện trường và tránh tiếp xúc trực tiếp với bụi hoặc hóa chất chứa cadmium, ngừng phơi nhiễm và đưa nạn nhân đến nơi thoáng khí nếu có thể thực hiện an toàn, gọi 115 khi nghi ngộ độc hoặc có triệu chứng, nếu hít phải bụi hoặc khói chứa cadmium thì nhanh chóng đến nơi có không khí sạch, nếu dính vào da hoặc mắt thì rửa bằng nhiều nước sạch khi bảo đảm an toàn, nếu nghi nuốt phải thực phẩm hoặc nước nhiễm cadmium thì ngừng sử dụng nguồn nghi nhiễm và đến cơ sở y tế, không tự gây nôn hoặc tự dùng thuốc giải độc, theo dõi hô hấp và tri giác trong khi chờ cấp cứu, cung cấp thông tin về nguồn phơi nhiễm và thời điểm tiếp xúc cho nhân viên y tế
 - avoid: Tự gây nôn, Tự rửa dạ dày, Tự dùng thuốc thải độc hoặc thuốc tạo phức, Tự sử dụng than hoạt, Tiếp tục sử dụng thực phẩm hoặc nguồn nước nghi nhiễm, Chạm tay trần vào bụi hoặc chất thải nghi chứa cadmium, Tự thu gom hoặc xử lý chất thải công nghiệp nhiễm cadmium, Chờ xuất hiện triệu chứng nặng mới đi khám
 
 ## Ngộ độc hóa chất vô cơ và hóa chất công nghiệp
-
-
 ### Hydrogen cyanide (HCN)
 - id: ngo-doc-hcn
 - aliases: hydrogen cyanide, HCN, axit xyanhydric, hydro xyanua
 - description: Hóa chất cyanide độc tính cao, gây ngộ độc toàn thân bằng cách ức chế quá trình tế bào sử dụng oxy, dẫn đến thiếu oxy mô, suy hô hấp, rối loạn tuần hoàn và có thể tử vong nhanh.
 - routes: hohap, da, mat, anuong
-- severity: nguyhip
 - earlySymptoms: nhức đầu, chóng mặt, lú lẫn, khó thở, thở nhanh, buồn nôn, nôn, đau quặn bụng
 - severeSymptoms: co giật, tụt ý thức, tụt huyết áp, rối loạn nhịp thất, ngừng thở, ngừng tim
-- antidote: Hydroxocobalamin (Cyanokit) truyền tĩnh mạch do bác sĩ chỉ định
+- severity: nguyhip
 - source: StatPearls, NCBI Bookshelf — Cyanide Toxicity — https://www.ncbi.nlm.nih.gov/books/NBK507796/ — truy cập 2026-11-13
 - firstAid: Gọi 115 ngay và thông báo nghi phơi nhiễm HCN, Không tự đi vào khu vực có khí độc để cứu người, Rời khỏi khu vực phơi nhiễm đến nơi an toàn nếu có thể thực hiện mà không gây nguy hiểm, Không chạm tay trần vào nạn nhân hoặc quần áo và chất nôn có thể nhiễm hóa chất, Không hô hấp nhân tạo trực tiếp bằng miệng, Chỉ nhân viên được huấn luyện và có phương tiện bảo hộ phù hợp mới thực hiện cứu hộ và khử nhiễm, Đánh giá và hỗ trợ đường thở hô hấp tuần hoàn bởi nhân viên y tế, Chuyển bệnh viện cấp cứu ngay cả khi triệu chứng ban đầu chưa rõ, Thuốc giải độc cyanide chỉ được sử dụng tại cơ sở y tế theo chỉ định của bác sĩ, Không tự gây nôn, không móc họng và không tự cho uống than hoạt hoặc chất trung hòa khi chưa có hướng dẫn của nhân viên y tế
 - avoid: Tự tiếp cận khu vực có khí độc, Ngửi hóa chất để nhận diện, Chạm tay trần vào hóa chất hoặc chất nôn, Hô hấp nhân tạo trực tiếp bằng miệng, Tự dùng thuốc giải độc, Chờ xuất hiện triệu chứng nặng mới đi cấp cứu, Tự gây nôn hoặc móc họng
 
-
+## Ngộ độc hóa chất vô cơ và hóa chất công nghiệp
 ### Natri cyanide và Kali cyanide (NaCN/KCN)
 - id: ngo-doc-nacn-kcn
 - aliases: sodium cyanide, potassium cyanide, natri xyanua, kali xyanua, NaCN, KCN
 - description: Các muối cyanide có độc tính toàn thân rất cao, gây rối loạn khả năng sử dụng oxy ở cấp độ tế bào. Phơi nhiễm có thể xảy ra qua đường tiêu hóa, hô hấp, da và mắt; tình trạng nặng có thể tiến triển nhanh.
 - routes: anuong, hohap, da, mat
-- severity: nguyhip
 - earlySymptoms: nhức đầu, chóng mặt, lú lẫn, khó thở, thở nhanh, buồn nôn, nôn, đau quặn bụng
 - severeSymptoms: co giật, tụt ý thức, sốc, rối loạn nhịp thất, ngừng thở, ngừng tim
-- antidote: Hydroxocobalamin (Cyanokit) truyền tĩnh mạch do bác sĩ chỉ định
+- severity: nguyhip
 - source: StatPearls, NCBI Bookshelf — Cyanide Toxicity — https://www.ncbi.nlm.nih.gov/books/NBK507796/ — truy cập 2026-11-13
 - firstAid: Gọi 115 ngay và thông báo rõ nghi phơi nhiễm NaCN hoặc KCN, Không tự tiếp cận khu vực hóa chất rò rỉ hoặc nơi nghi có khí độc, Rời khỏi khu vực phơi nhiễm đến nơi an toàn nếu có thể thực hiện an toàn, Không chạm tay trần vào hóa chất hoặc quần áo và chất nôn nhiễm độc, Không hô hấp nhân tạo trực tiếp bằng miệng, Khử nhiễm da và mắt do nhân viên được huấn luyện thực hiện bằng phương tiện bảo hộ phù hợp, Đánh giá đường thở hô hấp tuần hoàn và hỗ trợ chức năng sống tại cơ sở y tế, Chuyển bệnh viện cấp cứu ngay không chờ kết quả xét nghiệm, Thuốc giải độc cyanide chỉ được nhân viên y tế sử dụng theo chỉ định, Không tự gây nôn, không móc họng và không tự cho uống than hoạt hoặc chất trung hòa khi chưa có hướng dẫn của nhân viên y tế
 - avoid: Tự tiếp cận khu vực nhiễm độc, Tự xử lý hóa chất rò rỉ, Chạm tay trần vào hóa chất hoặc chất nôn, Hô hấp nhân tạo trực tiếp bằng miệng, Tự gây nôn, Tự cho than hoạt, Tự dùng thuốc giải độc, Chờ xét nghiệm mới cấp cứu
 
-
+## Ngộ độc hóa chất vô cơ và hóa chất công nghiệp
 ### Thủy ngân(II) clorid (HgCl2)
 - id: ngo-doc-hgcl2
 - aliases: mercuric chloride, mercury(II) chloride, thủy ngân clorid, thủy ngân hai clorid, HgCl2
 - description: Muối thủy ngân vô cơ có độc tính cao và tính ăn mòn. Ngộ độc cấp thường gây tổn thương đường tiêu hóa, có thể dẫn đến sốc tuần hoàn và suy thận cấp; tiếp xúc qua da và mắt cũng có thể gây tổn thương tại chỗ.
 - routes: anuong, hohap, da, mat
-- severity: nguyhip
 - earlySymptoms: vị kim loại trong miệng, chảy nhiều nước bọt, bỏng rát miệng và họng, đau bụng dữ dội, nôn ra máu, tiêu chảy
 - severeSymptoms: xuất huyết tiêu hóa, họai tử ống thận cấp, vô niệu, sốc, hôn mê
-- antidote: Dimercaprol (BAL) tiêm bắp thịt rồi chuyển sang succimer (DMSA) uống — do bác sĩ chỉ định
+- severity: nguyhip
 - source: StatPearls, NCBI Bookshelf — Mercury Toxicity — https://www.ncbi.nlm.nih.gov/books/NBK499935/ — truy cập 2026-11-13
 - firstAid: Gọi 115 hoặc đưa người bệnh đến cơ sở y tế ngay khi nghi nuốt phải hoặc phơi nhiễm đáng kể, Ngừng tiếp xúc và rời khỏi khu vực nhiễm độc nếu an toàn, Không chạm trực tiếp vào hóa chất hoặc quần áo nhiễm bẩn, Nếu dính da cần loại bỏ quần áo nhiễm bẩn an toàn và rửa kỹ vùng da bằng nước sạch, Nếu bắn vào mắt rửa liên tục bằng nước sạch và đi khám khẩn cấp, Nếu nuốt phải súc miệng rồi nhổ bỏ và không tự gây nôn, Theo dõi dấu hiệu tổn thương tiêu hóa tuần hoàn và thận tại bệnh viện, Xét nghiệm chức năng thận và đánh giá thủy ngân theo chỉ định, Điều trị hỗ trợ và thuốc tạo phức chỉ được thực hiện theo chỉ định của bác sĩ
 - avoid: Tự gây nôn, Tự rửa dạ dày, Tự cho than hoạt, Chạm tay trần vào hóa chất, Tự dùng thuốc tạo phức hoặc thuốc giải độc, Trì hoãn cấp cứu khi chưa có triệu chứng
 
-
+## Ngộ độc hóa chất vô cơ và hóa chất công nghiệp
 ### Dimethyl sulfate (Me2SO4)
 - id: ngo-doc-dimethyl-sulfate
 - aliases: dimethyl sulfate, dimethyl sulphate, đimetyl sulfat, Me2SO4, DMS
 - description: Hóa chất công nghiệp độc tính cao, gây kích ứng và ăn mòn mắt, da, đường hô hấp và tiêu hóa. Có thể hấp thu qua da và gây tổn thương hô hấp xuất hiện muộn; cần đánh giá y tế khẩn cấp sau phơi nhiễm nghi ngờ.
 - routes: hohap, da, mat, anuong
-- severity: nguyhip
 - earlySymptoms: ho, đau rát họng, chảy nước mắt, bỏng rát mắt, khó thở, nhức đầu, chóng mặt, buồn nôn
 - severeSymptoms: phù phổi cấp với khó thở dữ dội và tím tái — có thể xuất hiện chậm 12 đến 48 giờ, hôn mê
-- antidote: Không có thuốc giải đặc hiệu — theo dõi y tế 24-48 giờ và điều trị hỗ trợ
+- severity: nguyhip
 - source: CDC — Dimethyl sulfate — NIOSH Pocket Guide — https://www.cdc.gov/niosh/npg/npgd0229.html — truy cập 2026-11-13
 - firstAid: Gọi 115 và thông báo nghi phơi nhiễm dimethyl sulfate, Rời khỏi khu vực nhiễm hóa chất đến nơi an toàn nếu có thể thực hiện an toàn, Không tự vào khu vực rò rỉ để cứu người, Nếu dính da cần loại bỏ quần áo nhiễm bẩn an toàn và rửa kỹ vùng da bằng nhiều nước sạch, Nếu bắn vào mắt rửa liên tục bằng nước sạch ít nhất 15–20 phút và đến cơ sở y tế ngay, Nếu hít phải đưa nạn nhân đến nơi thoáng khí an toàn và gọi cấp cứu, Nếu nuốt phải không gây nôn và chuyển viện ngay, Theo dõi y tế ngay cả khi chưa xuất hiện triệu chứng vì tổn thương hô hấp có thể khởi phát muộn, Điều trị hỗ trợ hô hấp và tổn thương cơ quan tại bệnh viện
 - avoid: Tự tiếp cận khu vực rò rỉ hóa chất, Chạm tay trần vào hóa chất hoặc quần áo nhiễm bẩn, Dụi mắt sau khi tiếp xúc, Tự gây nôn, Tự dùng thuốc giải độc, Tự ý trì hoãn theo dõi y tế khi chưa có triệu chứng
 
-
+## Ngộ độc hóa chất vô cơ và hóa chất công nghiệp
 ### Lidocaine
 - id: ngo-doc-lidocaine
 - aliases: ngộ độc lidocaine, lignocaine, thuốc gây tê lidocaine, LAST do lidocaine
 - description: Lidocaine là thuốc gây tê tại chỗ thuộc nhóm amide, đồng thời có tác dụng chống loạn nhịp. Ngộ độc toàn thân xảy ra khi thuốc hấp thu quá mức hoặc đi vào tuần hoàn, gây độc thần kinh trung ương và tim mạch. Biểu hiện có thể từ tê quanh miệng, ù tai, chóng mặt đến co giật, rối loạn dẫn truyền tim, loạn nhịp và ngừng tim.
 - routes: tiem, da, anuong
-- severity: nguyhip
 - earlySymptoms: tê quanh miệng, vị kim loại, ù tai, nói nhếu, chóng mặt, run tay, nhìn mờ
 - severeSymptoms: co giật, lú lẫn, buồn ngủ, tụt ý thức, ngừng thở, tụt huyết áp, rối loạn nhịp tim, ngừng tim
-- antidote: Nhũ tương lipid 20% truyền tĩnh mạch — thuốc giải độc đường đầu tiên do bác sĩ chỉ định
-- source: StatPearls, NCBI Bookshelf — Lidocaine — https://www.ncbi.nlm.nih.gov/books/NBK539881/ — truy cập 2026-11-13 | StatPearls, NCBI Bookshelf — Topical, Local, and Regional Anesthesia and Anesthetics — https://www.ncbi.nlm.nih.gov/books/NBK430894/ — truy cập 2026-11-13
+- severity: nguyhip
+- source: StatPearls, NCBI Bookshelf — Lidocaine — https://www.ncbi.nlm.nih.gov/books/NBK539881/ — truy cập 2026-11-13StatPearls, NCBI Bookshelf — Topical, Local, and Regional Anesthesia and Anesthetics — https://www.ncbi.nlm.nih.gov/books/NBK430894/ — truy cập 2026-11-13
 - firstAid: Ngừng ngay tiêm hoặc truyền lidocaine khi nghi ngờ ngộ độc, Gọi cấp cứu và kích hoạt quy trình xử trí LAST, Đánh giá đường thở hô hấp tuần hoàn và tri giác, Hỗ trợ oxy và thông khí phù hợp để phòng thiếu oxy và toan máu, Theo dõi liên tục ECG SpO2 và huyết áp, Nhân viên y tế kiểm soát co giật bằng thuốc phù hợp theo phác đồ, Nhân viên y tế sử dụng nhũ tương lipid 20 phần trăm khi có chỉ định trong LAST nặng, Hồi sức tim phổi và hỗ trợ tuần hoàn theo phác đồ LAST nếu có suy tuần hoàn hoặc ngừng tim, Hội chẩn hồi sức tích cực và độc chất khi tình trạng không ổn định, Tiếp tục theo dõi sau khi triệu chứng cải thiện, Không tự gây nôn, không móc họng và không tự cho uống than hoạt hoặc chất trung hòa khi chưa có hướng dẫn của nhân viên y tế
 - avoid: Tiếp tục tiêm hoặc truyền lidocaine khi có dấu hiệu nghi ngộ độc, Tự dùng thuốc chống co giật hoặc thuốc tim mạch, Tự truyền nhũ tương lipid, Trì hoãn cấp cứu để chờ xét nghiệm, Tự ý sử dụng thêm thuốc gây tê khác, Tự gây nôn hoặc móc họng
 
-
+## Ngộ độc hóa chất vô cơ và hóa chất công nghiệp
 ### Bupivacaine
 - id: ngo-doc-bupivacaine
 - aliases: ngộ độc bupivacaine, thuốc gây tê bupivacaine, LAST do bupivacaine, ngộ độc thuốc tê nhóm amide
 - description: Bupivacaine là thuốc gây tê tại chỗ tác dụng kéo dài thuộc nhóm amide. Ngộ độc toàn thân có thể gây độc thần kinh trung ương và đặc biệt nguy hiểm do độc tính tim mạch, gây rối loạn dẫn truyền, loạn nhịp thất, hạ huyết áp và ngừng tim. Một số trường hợp có thể xuất hiện biểu hiện tim mạch đột ngột mà không có triệu chứng thần kinh báo trước.
 - routes: tiem, da, anuong
-- severity: nguyhip
 - earlySymptoms: tê quanh miệng, lưỡi tê rần, vị kim loại, ù tai, nhìn mờ, bồn chồn, lo âu, nói nhếu, run và giật cơ
 - severeSymptoms: co giật, hôn mê, suy hô hấp, tụt huyết áp, rối loạn nhịp tim nặng, ngừng tim (độc tính tim cao hơn lidocain)
-- antidote: Nhũ tương lipid 20% truyền tĩnh mạch — thuốc giải độc đường đầu tiên do bác sĩ chỉ định
-- source: StatPearls, NCBI Bookshelf — Bupivacaine — https://www.ncbi.nlm.nih.gov/books/NBK532883/ — truy cập 2026-11-13 | StatPearls, NCBI Bookshelf — Topical, Local, and Regional Anesthesia and Anesthetics — https://www.ncbi.nlm.nih.gov/books/NBK430894/ — truy cập 2026-11-13
+- severity: nguyhip
+- source: StatPearls, NCBI Bookshelf — Bupivacaine — https://www.ncbi.nlm.nih.gov/books/NBK532883/ — truy cập 2026-11-13StatPearls, NCBI Bookshelf — Topical, Local, and Regional Anesthesia and Anesthetics — https://www.ncbi.nlm.nih.gov/books/NBK430894/ — truy cập 2026-11-13
 - firstAid: Ngừng ngay tiêm hoặc truyền bupivacaine khi nghi ngờ ngộ độc, Gọi cấp cứu và kích hoạt quy trình xử trí LAST, Đánh giá đường thở hô hấp tuần hoàn và tri giác ngay, Hỗ trợ oxy và thông khí phù hợp để phòng thiếu oxy tăng CO2 và toan máu, Theo dõi liên tục ECG SpO2 và huyết áp, Nhân viên y tế xử trí co giật bằng thuốc phù hợp theo phác đồ, Nhân viên y tế sử dụng nhũ tương lipid 20 phần trăm sớm khi có chỉ định trong LAST nặng, Hồi sức tim phổi theo phác đồ LAST có điều chỉnh khi xuất hiện loạn nhịp hoặc ngừng tim, Hội chẩn hồi sức tích cực tim mạch và độc chất nếu suy tuần hoàn kéo dài, Cân nhắc hỗ trợ tuần hoàn nâng cao tại cơ sở chuyên sâu khi không đáp ứng điều trị, Tiếp tục theo dõi tim mạch và thần kinh sau ổn định, Không tự gây nôn, không móc họng và không tự cho uống than hoạt hoặc chất trung hòa khi chưa có hướng dẫn của nhân viên y tế
 - avoid: Tiếp tục tiêm hoặc truyền bupivacaine khi có dấu hiệu nghi ngộ độc, Tự dùng thuốc chống loạn nhịp hoặc thuốc chống co giật, Tự truyền nhũ tương lipid, Áp dụng máy móc phác đồ hồi sức ngừng tim thông thường mà không lưu ý đặc điểm LAST, Trì hoãn cấp cứu để chờ xét nghiệm, Tự ý sử dụng thêm thuốc gây tê khác, Tự gây nôn hoặc móc họng

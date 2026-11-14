@@ -221,14 +221,24 @@ class GeminiService {
   /// Bắt buộc với bản web vì file `.env` không được đóng gói vào build web.
   static const String _definedKey = String.fromEnvironment('GEMINI_API_KEY');
 
-  /// Đọc key: ưu tiên dart-define, sau đó `.env` (Android/iOS/desktop).
+  /// Key mặc định đi kèm app (bản miễn phí). Người dùng đổi được ở Cài đặt.
+  static const String kDefaultGeminiKey =
+      'AQ.Ab8RN6KD3YfZj7STQGIRKdHHicc2DBHq__yxsG7LgErW5HGo1g';
+
+  /// Ghi đè từ Cài đặt (do `main.dart` gán khi người dùng tự nhập key).
+  static String customKey = '';
+
+  /// Đọc key: key người dùng nhập → dart-define → `.env` → key mặc định.
   static String _readKey() {
+    if (customKey.trim().isNotEmpty) return customKey.trim();
     if (_definedKey.trim().isNotEmpty) return _definedKey.trim();
     try {
-      return (dotenv.maybeGet('GEMINI_API_KEY') ?? '').trim();
+      final env = (dotenv.maybeGet('GEMINI_API_KEY') ?? '').trim();
+      if (env.isNotEmpty) return env;
     } catch (_) {
-      return '';
+      // chưa nạp .env — rơi xuống key mặc định
     }
+    return kDefaultGeminiKey;
   }
 
   /// Hỏi trợ lý. Luôn trả String; lỗi → câu tiếng Việt dễ hiểu.

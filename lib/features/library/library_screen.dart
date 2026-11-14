@@ -33,12 +33,10 @@ class _LibraryScreenState extends State<LibraryScreen> {
       child: InkWell(
         borderRadius: BorderRadius.circular(AppRadius.pill),
         onTap: onTap,
-        child: Container(
+        child: GlassSurface(
+          radius: AppRadius.pill,
+          tint: active ? AppColors.teal : Colors.white,
           padding: const EdgeInsets.symmetric(horizontal: 13, vertical: 8),
-          decoration: BoxDecoration(
-            color: active ? AppColors.teal : AppColors.neutral,
-            borderRadius: BorderRadius.circular(AppRadius.pill),
-          ),
           child: ConstrainedBox(
             constraints: const BoxConstraints(maxWidth: 190),
             child: Text(
@@ -81,23 +79,23 @@ class _LibraryScreenState extends State<LibraryScreen> {
         children: [
           Padding(
             padding:
-                const EdgeInsets.fromLTRB(AppSpace.screen, 4, AppSpace.screen, 4),
+                EdgeInsets.fromLTRB(AppSpace.screen, 4, AppSpace.screen, 4),
             child: SizedBox(
               height: 48,
               child: TextField(
                 controller: _q,
                 textAlignVertical: TextAlignVertical.center,
-                style: const TextStyle(
+                style: TextStyle(
                   fontSize: 14,
                   fontWeight: FontWeight.w500,
                   color: AppColors.ink,
                 ),
-                decoration: const InputDecoration(
+                decoration: InputDecoration(
                   hintText: 'Tìm tên chất độc...',
                   isDense: true,
                   contentPadding: EdgeInsets.only(right: 16),
                   prefixIcon:
-                      Icon(Icons.search, size: 20, color: AppColors.muted),
+                      Icon(Icons.search, size: 20, color: AppColors.ink2),
                   prefixIconConstraints:
                       BoxConstraints(minWidth: 44, minHeight: 44),
                 ),
@@ -125,7 +123,7 @@ class _LibraryScreenState extends State<LibraryScreen> {
                 : list.isEmpty
                     ? Center(
                         child: Padding(
-                          padding: const EdgeInsets.all(AppSpace.section),
+                          padding: EdgeInsets.all(AppSpace.section),
                           child: Text(
                             'Không tìm thấy chất độc nào khớp "${_q.text}".',
                             textAlign: TextAlign.center,
@@ -134,7 +132,7 @@ class _LibraryScreenState extends State<LibraryScreen> {
                         ),
                       )
                     : ListView(
-                        padding: const EdgeInsets.only(bottom: AppSpace.section),
+                        padding: EdgeInsets.only(bottom: AppSpace.navClear),
                         children: [
                           for (final e in groups.entries) ...[
                             SectionLabel(e.key),
@@ -163,9 +161,6 @@ class _LibraryScreenState extends State<LibraryScreen> {
     return Padding(
       padding: const EdgeInsets.fromLTRB(AppSpace.screen, 0, AppSpace.screen, 8),
       child: GlassPanel(
-        tintAlpha: 0.58,
-        blur: false,
-        shadow: false,
         radius: AppRadius.card,
         onTap: () => Navigator.push(
           context,
@@ -197,7 +192,7 @@ class _LibraryScreenState extends State<LibraryScreen> {
                           t.name,
                           maxLines: 1,
                           overflow: TextOverflow.ellipsis,
-                          style: const TextStyle(
+                          style: TextStyle(
                             fontSize: 14,
                             fontWeight: FontWeight.w600,
                             color: AppColors.ink,
@@ -211,7 +206,7 @@ class _LibraryScreenState extends State<LibraryScreen> {
                           overflow: TextOverflow.ellipsis,
                           style: const TextStyle(
                             fontSize: 11.5,
-                            color: AppColors.muted,
+                            color: AppColors.ink2,
                             height: 1.2,
                           ),
                         ),

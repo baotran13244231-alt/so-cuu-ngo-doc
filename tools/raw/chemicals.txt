@@ -1,18 +1,105 @@
 ## Hóa chất gia dụng
-
-
 ### Cloramin B / nước tẩy clo
 - id: cloramin
-- aliases: chloramin B, tosylchloramide, cloramin T, tẩy trắng, nước tẩy clo, bleach
-- description: Chloramin B là hợp chất clo hữu cơ dạng bột, dùng khử khuẩn nước và bề mặt. Đây không phải nước tẩy gia dụng chứa sodium hypochlorite và không phải chloramine tạo ra khi trộn hypochlorite với ammonia. Nuốt phải gây kích ứng và bỏng ăn mòn miệng, thực quản, dạ dày; bột hoặc hơi gây kích ứng mắt và đường hô hấp.
+- aliases: chloramine, tẩy trắng, bleach
+- description: Chất tẩy rửa phổ biến; gây bỏng ăn/da, hơi khí kích ứng hô hấp.
 - routes: anuong, da, mat, hohap
 - severity: nang
-- antidote: Không có thuốc giải đặc hiệu — điều trị hỗ trợ
-- source: CDC — Medical Management Guidelines for Chlorine — https://wwwn.cdc.gov/TSP/MMG/MMGDetails.aspx?mmgid=202&toxid=35 — truy cập 2026-11-13 | Poison Control — Chlorine gas — https://www.poison.org/articles/chlorine-gas — truy cập 2026-11-13 | StatPearls, NCBI Bookshelf NBK557442 — Caustic Ingestions — https://www.ncbi.nlm.nih.gov/books/NBK557442/ — truy cập 2026-11-13
+- source: US EPA — Drinking Water Health Criteria Document: Chloramines — https://www.epa.gov/dwreginfo/drinking-water-health-criteria-document-chloramines — truy cập 2026-11-13 | US EPA — Chloramines in Drinking Water — https://www.epa.gov/dwreginfo/chloramines-drinking-water — truy cập 2026-11-13
 - earlySymptoms: bỏng rát miệng, nôn, sặc, ho, chảy nước mắt
 - severeSymptoms: khó thở, mất tiếng, ho ra máu, đau bụng dữ dội, hôn mê
-- name: Cloramin B (chloramin B)
-- cause: Nuốt nhầm bột hoặc dung dịch khử khuẩn pha sai nồng độ; đựng hóa chất trong chai nước uống; hít bột khi pha; để trẻ em tiếp cận.
-- diagnosis: Khai thác tên sản phẩm nồng độ và lượng nuốt; khám miệng họng; nội soi khi đau khi nuốt hoặc chảy nước bọt nhiều; đánh giá đường thở nếu hít bột. Trộn hypochlorite với acid giải phóng khí chlorine, trộn với ammonia tạo chloramine; đây là hai tình huống khí độc riêng, không gộp chung với chloramin B.
-- firstAid: Cởi bỏ quần áo nhiễm và rửa da bằng nhiều nước sạch, Rửa mắt liên tục bằng nước sạch ít nhất 15 phút rồi đi khám, Nếu hít phải thì đưa ra nơi thoáng khí, Gọi 115 hoặc trung tâm chống độc, Không gây nôn, Không tự cho uống nước sữa hoặc than hoạt khi chưa có hướng dẫn của nhân viên y tế, Không cho bất cứ thứ gì qua miệng nếu người bệnh lơ mơ co giật khó nuốt hoặc có nguy cơ sặc
-- avoid: Gây nôn, Tự cho uống nước hoặc sữa để pha loãng, Tự cho than hoạt, Uống giấm hoặc chanh để trung hòa, Trộn với acid hoặc ammonia hoặc chất tẩy khác, Cho uống khi đang lơ mơ hoặc nôn nhiều
+- firstAid: Nếu dính da thì xả ngay nước sạch 15–20 phút, Nếu dính mắt thì rửa mắt nước sạch liên tục 15 phút rồi đến viện, Nếu uống thì KHÔNG gây nôn và cho uống một ít nước để loãng (nếu tỉnh), Gọi 115 hoặc đưa ngay cơ sở y tế
+- avoid: Gây nôn, Uống giấm/chanh trung hòa, Uống nước khi hôn mê
+
+## Hóa chất và nhiên liệu
+### Dầu hỏa (Kerosene)
+- id: dau-hoa
+- aliases: dầu hỏa, kerosene, dầu đèn, paraffin, ngộ độc dầu hỏa, ngộ độc hydrocarbon
+- description: Dầu hỏa là hỗn hợp hydrocarbon lỏng được sử dụng làm nhiên liệu. Ngộ độc thường xảy ra khi nuốt nhầm, hít phải hơi hoặc tiếp xúc trực tiếp với dầu. Nguy cơ nghiêm trọng nhất là dầu đi vào đường hô hấp gây viêm phổi hóa học, tổn thương phổi và suy hô hấp.
+- cause: Nuốt nhầm dầu hỏa do đựng trong chai hoặc bình không có nhãn, trẻ em uống nhầm dầu hỏa chứa trong chai nước giải khát, hít phải hơi dầu trong khu vực kín hoặc thông khí kém, dầu hỏa đi vào đường hô hấp khi bị sặc hoặc nôn sau khi nuốt, tiếp xúc trực tiếp với da hoặc mắt khi dầu bị đổ hoặc bắn vào cơ thể
+- routes: anuong, hohap, da, mat
+- severity: nang
+- symptoms: 
+- diagnosis: Khai thác tiền sử tiếp xúc với dầu hỏa, xác định đường phơi nhiễm và thời điểm xảy ra, đánh giá đường thở và nhịp thở, kiểm tra mạch và huyết áp, đánh giá tri giác, đo độ bão hòa oxy máu SpO2, khám phổi phát hiện ran phổi hoặc dấu hiệu suy hô hấp, chụp X-quang ngực khi có chỉ định để đánh giá tổn thương phổi, xét nghiệm khí máu khi có suy hô hấp, theo dõi hô hấp vì tổn thương phổi có thể xuất hiện muộn
+- firstAid: Đảm bảo an toàn cho người sơ cứu và tránh nguồn lửa, đưa nạn nhân ra nơi thoáng khí nếu hít phải hơi dầu, gọi 115 hoặc đưa nạn nhân đến cơ sở y tế khi nghi ngộ độc, nếu nuốt phải dầu hỏa thì không gây nôn và không tự ý cho uống bất cứ thứ gì, nếu nạn nhân nôn thì đặt nằm nghiêng để hạn chế sặc vào đường hô hấp, nếu dầu dính vào da thì cởi bỏ quần áo nhiễm dầu và rửa sạch bằng nước cùng xà phòng, nếu dầu bắn vào mắt thì rửa nhẹ nhàng bằng nước sạch liên tục ít nhất 15 phút, theo dõi nhịp thở và tri giác trong khi chờ cấp cứu, nếu nạn nhân khó thở hoặc bất tỉnh thì thực hiện hỗ trợ cấp cứu theo hướng dẫn của nhân viên cấp cứu, giữ lại bao bì hoặc nhãn sản phẩm để cung cấp cho nhân viên y tế, tại bệnh viện ưu tiên bảo đảm đường thở và hô hấp, hỗ trợ oxy và thông khí khi cần thiết, theo dõi và điều trị viêm phổi hóa học theo chỉ định chuyên môn
+- avoid: Không tự gây nôn, không tự rửa dạ dày, không tự cho uống than hoạt, không cho uống sữa hoặc dầu ăn, không cho uống rượu, không cho người bất tỉnh uống bất cứ thứ gì, không tự dùng kháng sinh hoặc corticosteroid, không để nạn nhân tiếp tục tiếp xúc với hơi dầu, không sử dụng lửa hoặc hút thuốc gần khu vực có dầu hỏa
+- source: UK Health Security Agency — Kerosene: General Information — https://www.gov.uk/government/publications/kerosene-properties-incident-management-and-toxicology/kerosene-general-information — truy cập 2026-11-13 | MedlinePlus — Kerosene Poisoning — https://medlineplus.gov/ency/article/002807.htm — truy cập 2026-11-13
+
+- earlySymptoms: Buồn nôn, nôn, đau bụng, ho, sặc, nghẹn sau khi nuốt, đau rát họng, kích ứng mũi họng, đau đầu, chóng mặt, buồn ngủ, kích ứng da và mắt, ho kéo dài, thở nhanh, khó thở, khò khè, đau tức ngực, tím tái, giảm oxy máu, viêm phổi hóa học
+- severeSymptoms: phù phổi, suy hô hấp, rối loạn ý thức, co giật, hôn mê trong trường hợp nặng
+## Hóa chất bảo quản và thực vật có độc tính
+### Methylisothiazolinone (MI)
+- id: methylisothiazolinone
+- aliases: MI, methylisothiazolinone, methylisothiazolone, chất bảo quản MI, dị ứng MI, viêm da tiếp xúc do MI
+- description: Methylisothiazolinone (MI) là chất bảo quản thuộc nhóm isothiazolinone, được sử dụng trong một số mỹ phẩm, dầu gội, sữa tắm, khăn ướt, chất tẩy rửa, sơn và keo công nghiệp. MI là chất gây mẫn cảm da mạnh, có thể gây viêm da tiếp xúc dị ứng ở người đã mẫn cảm; tiếp xúc trực tiếp cũng có thể gây kích ứng da và mắt. Hơi hoặc aerosol từ sản phẩm chứa MI có thể gây phản ứng da tiếp xúc qua không khí. Mức độ nguy hiểm phụ thuộc nồng độ, dạng sản phẩm, thời gian và đường phơi nhiễm. Đây chủ yếu là độc tính kích ứng và dị ứng tiếp xúc, không đồng nghĩa với ngộ độc toàn thân.
+- routes: da, mat, hohap, anuong
+- severity: nang
+- earlySymptoms: đỏ da, ngứa, phát ban, sưng mí mắt
+- severeSymptoms: khó thở, sưng môi/lưỡi, choáng, ngất
+- source: DermNet NZ — Methylisothiazolinone Allergy — https://dermnetnz.org/topics/methylisothiazolinone-allergy — truy cập 2026-11-13 | DermNet NZ — Isothiazolinone Mix Allergy — https://dermnetnz.org/topics/isothiazolinone-mix-allergy — truy cập 2026-11-13
+- firstAid: Ngừng tiếp xúc với sản phẩm chứa MI và đưa người bị phơi nhiễm ra khỏi khu vực tiếp xúc, Nếu dính da — cởi bỏ quần áo nhiễm bẩn và rửa vùng da bằng nhiều nước sạch, Nếu dính mắt — rửa mắt liên tục bằng nước sạch trong ít nhất 15 phút và tháo kính áp tròng nếu dễ thực hiện, Nếu hít phải hơi hoặc aerosol — đưa người bệnh đến nơi thoáng khí, Nếu nuốt phải — súc miệng, không gây nôn và liên hệ cơ sở y tế hoặc trung tâm chống độc để được hướng dẫn, Theo dõi đỏ da, ngứa, phát ban, sưng mí mắt hoặc tổn thương da lan rộng, Nếu xuất hiện khó thở, sưng môi hoặc lưỡi, choáng hoặc ngất — gọi 115 ngay, Tại cơ sở y tế — đánh giá đường thở, hô hấp, tuần hoàn và mức độ tổn thương da hoặc mắt, Chẩn đoán dị ứng MI dựa trên bệnh sử tiếp xúc và khám da; bác sĩ da liễu có thể chỉ định test áp da để xác định dị nguyên, Điều trị chủ yếu là tránh tiếp xúc và điều trị viêm da theo chỉ định, không có thuốc giải độc đặc hiệu
+- avoid: Tiếp tục sử dụng sản phẩm đã gây dị ứng, Tự gây nôn khi nuốt phải, Dùng hóa chất hoặc dung môi để tẩy MI khỏi da, Chà xát vùng da kích ứng, Tự ý sử dụng corticosteroid kéo dài, Chủ quan khi có sưng mặt hoặc khó thở
+
+## Dung dịch sát khuẩn ngoài da
+### Povidone-iodine
+- id: povidone-iodine-ngo-doc
+- aliases: ngộ độc povidone iodine, Betadine, dung dịch sát khuẩn iod
+- description: Ngộ độc do uống nhầm dung dịch povidone-iodine hoặc sử dụng quá mức trên diện tích da rộng và kéo dài, có thể gây tổn thương tiêu hóa, rối loạn chức năng tuyến giáp và tổn thương thận.
+- routes: da, anuong, mat
+- severity: nang
+- source: StatPearls, NCBI Bookshelf — Povidone-iodine — https://www.ncbi.nlm.nih.gov/books/NBK560770/ — truy cập 2026-11-13
+- cause: Trẻ em uống nhầm dung dịch, người lớn nuốt nhầm, dùng dung dịch nồng độ cao trên vết thương rộng hoặc bỏng, sử dụng kéo dài trên diện tích da lớn, tiếp xúc với mắt
+- symptoms: 
+- diagnosis: Xác định nồng độ, lượng dung dịch và diện tích da tiếp xúc, khám vùng da và niêm mạc, đánh giá dấu hiệu sinh tồn, xét nghiệm chức năng thận và điện giải, kiểm tra chức năng tuyến giáp khi phơi nhiễm lớn hoặc kéo dài, đánh giá tổn thương mắt nếu có tiếp xúc
+- firstAid: Nếu dính trên da thì tháo bỏ quần áo nhiễm dung dịch và rửa vùng da bằng nhiều nước sạch, nếu dính vào mắt thì rửa liên tục bằng nước sạch ít nhất 15 phút và đến cơ sở y tế, nếu nuốt nhầm thì súc miệng và nhổ bỏ phần còn lại, không tự gây nôn, gọi 115 khi khó thở, nôn liên tục, đau bụng dữ dội, lơ mơ hoặc uống lượng lớn, mang theo chai dung dịch để xác định nồng độ, tại bệnh viện đánh giá tổn thương tiêu hóa, chức năng thận, điện giải và tuyến giáp theo mức độ phơi nhiễm
+- avoid: Không tự gây nôn, không dùng acid hoặc kiềm để trung hòa, không tự uống thuốc giải độc iod, không bôi tiếp lên vùng da rộng hoặc tổn thương khi chưa được hướng dẫn
+
+- earlySymptoms: Nóng rát miệng họng, buồn nôn, nôn, đau bụng, tiêu chảy, kích ứng da, phát ban, viêm da tiếp xúc, đau mắt, rối loạn chức năng tuyến giáp
+- severeSymptoms: tổn thương thận và rối loạn tuần hoàn trong trường hợp nặng
+## Dung dịch sát khuẩn ngoài da
+### Chlorhexidine
+- id: chlorhexidine-ngo-doc
+- aliases: ngộ độc chlorhexidine, dung dịch sát khuẩn chlorhexidine, Hibitane
+- description: Ngộ độc do uống nhầm dung dịch chlorhexidine, tiếp xúc mắt hoặc sử dụng chế phẩm nồng độ cao không đúng mục đích, có thể gây kích ứng, tổn thương mô và phản ứng dị ứng nghiêm trọng.
+- routes: da, anuong, mat
+- severity: nguyhip
+- source: StatPearls, NCBI Bookshelf — Chlorhexidine — https://www.ncbi.nlm.nih.gov/books/NBK507853/ — truy cập 2026-11-13
+- cause: Uống nhầm dung dịch sát khuẩn, trẻ em nuốt phải, dùng nhầm chế phẩm nồng độ cao, bôi trên diện tích rộng hoặc vết thương lớn, tiếp xúc mắt, dị ứng với thành phần chlorhexidine
+- symptoms: 
+- diagnosis: Xác định nồng độ, thành phần phụ và lượng tiếp xúc, khám da, mắt và niêm mạc, đánh giá đường thở, huyết áp và dấu hiệu dị ứng, đánh giá tổn thương tiêu hóa nếu nuốt phải, xét nghiệm bổ sung theo biểu hiện lâm sàng
+- firstAid: Nếu dính trên da thì tháo bỏ quần áo nhiễm dung dịch và rửa kỹ bằng nhiều nước sạch, nếu dính vào mắt thì rửa liên tục bằng nước sạch ít nhất 15–20 phút và đi khám, nếu nuốt nhầm thì súc miệng và nhổ bỏ phần còn lại, không gây nôn, gọi 115 ngay nếu phù môi lưỡi, khò khè, khó thở, choáng hoặc ngất, không cho người bệnh lơ mơ uống bất cứ thứ gì, mang theo chai sản phẩm đến bệnh viện, tại bệnh viện xử trí phản vệ nếu có và đánh giá tổn thương
+- avoid: Không tự gây nôn, không dùng chất khác để trung hòa, không để dung dịch tiếp xúc mắt, không trì hoãn cấp cứu khi có dấu hiệu phản vệ
+
+- earlySymptoms: Đỏ da, đau rát, ngứa, kích ứng niêm mạc, buồn nôn, nôn, đau bụng khi nuốt, đau và đỏ mắt khi tiếp xúc, nổi mề đay, khò khè, khó thở
+- severeSymptoms: phù môi lưỡi, tụt huyết áp hoặc sốc phản vệ
+## Dung dịch sát khuẩn ngoài da
+### Cồn y tế
+- id: con-y-te-ngo-doc
+- aliases: ngộ độc cồn y tế, ethanol sát khuẩn, isopropyl alcohol, cồn 70 độ, cồn sát khuẩn
+- description: Ngộ độc do uống nhầm cồn sát khuẩn hoặc tiếp xúc với cồn công nghiệp không rõ thành phần. Cần phân biệt ethanol, isopropanol và methanol vì methanol có nguy cơ gây tổn thương thần kinh thị giác và toan chuyển hóa nghiêm trọng.
+- routes: da, hohap, anuong
+- severity: nguyhip
+- source: MedlinePlus — Cồn y tế — https://www.medlineplus.gov/ency/article/002644.htm — truy cập 2026-11-13
+- cause: Uống nhầm cồn sát khuẩn, trẻ em uống phải, sử dụng cồn công nghiệp hoặc cồn không rõ nguồn gốc, hít hơi cồn trong không gian kín, tiếp xúc da diện rộng hoặc kéo dài
+- symptoms: 
+- diagnosis: Xác định chính xác tên sản phẩm và thành phần, đánh giá tri giác, hô hấp, tuần hoàn, đường huyết và thân nhiệt, xét nghiệm khí máu, điện giải, khoảng trống anion, khoảng trống thẩm thấu, chức năng thận và nồng độ alcohol nếu có, đánh giá thị lực khẩn cấp khi nghi methanol
+- firstAid: Gọi 115 ngay nếu người bệnh uống nhầm cồn sát khuẩn hoặc cồn không rõ nguồn gốc, không chờ xuất hiện triệu chứng vì ngộ độc methanol có thể biểu hiện muộn, nếu dính trên da thì tháo bỏ quần áo nhiễm cồn và rửa da bằng nước, nếu hít phải hơi cồn thì đưa ra nơi thoáng khí khi bảo đảm an toàn, không gây nôn và không cho uống rượu hoặc chất khác để giải độc, nếu bất tỉnh nhưng còn thở thì đặt nằm nghiêng an toàn, mang theo chai sản phẩm hoặc ảnh nhãn thành phần, tại bệnh viện kiểm soát đường thở, đường huyết và toan chuyển hóa, điều trị giải độc đặc hiệu khi có chỉ định
+- avoid: Không uống rượu hoặc cồn để giải độc, không tự gây nôn, không sử dụng cồn không rõ nguồn gốc, không đánh giá mức độ nguy hiểm chỉ dựa vào việc người bệnh còn tỉnh
+
+- earlySymptoms: Với ethanol có thể say, nói khó, mất phối hợp vận động, nôn, với isopropanol có thể đau bụng, nôn, viêm dạ dày, với methanol có thể đau đầu, nôn, nhìn mờ, nhìn như có tuyết, mất thị lực
+- severeSymptoms: hạ đường huyết, hạ thân nhiệt và hôn mê, tụt huyết áp và hôn mê, co giật, toan chuyển hóa và hôn mê
+## Dung dịch sát khuẩn ngoài da
+### Oxy già
+- id: oxy-gia-ngo-doc
+- aliases: ngộ độc oxy già, hydrogen peroxide, dung dịch sát khuẩn hydrogen peroxide
+- description: Ngộ độc do nuốt oxy già hoặc tiếp xúc với dung dịch nồng độ cao, có thể gây bỏng hóa chất niêm mạc và giải phóng khí oxy trong đường tiêu hóa, hiếm khi gây tắc mạch khí.
+- routes: da, mat, anuong, hohap
+- severity: nang
+- source: StatPearls, NCBI Bookshelf — Oxy già — https://www.ncbi.nlm.nih.gov/books/NBK585102/ — truy cập 2026-11-13
+- cause: Uống nhầm dung dịch oxy già, nhầm dung dịch nồng độ cao dùng trong công nghiệp hoặc làm đẹp, trẻ em uống phải, tiếp xúc mắt, hít phải sương dung dịch
+- symptoms: 
+- diagnosis: Xác định nồng độ hydrogen peroxide và lượng tiếp xúc, khám miệng họng, bụng và mắt, đánh giá hô hấp, tuần hoàn và tri giác, nội soi tiêu hóa khi nghi bỏng đường tiêu hóa, chẩn đoán hình ảnh khi nghi chướng bụng nặng hoặc tắc mạch khí, xét nghiệm theo mức độ tổn thương
+- firstAid: Nếu dính trên da thì tháo bỏ quần áo nhiễm dung dịch và rửa nhiều nước sạch, nếu dính vào mắt thì rửa liên tục bằng nước sạch ít nhất 15–20 phút và đến cơ sở y tế, nếu nuốt nhầm thì súc miệng và nhổ bỏ phần còn lại, không gây nôn, không tự trung hòa bằng acid hoặc kiềm, gọi 115 ngay khi nuốt dung dịch nồng độ cao, đau bụng dữ dội, nôn ra máu, khó thở, co giật hoặc lơ mơ, mang theo chai sản phẩm để xác định nồng độ, tại bệnh viện đánh giá tổn thương đường tiêu hóa, hô hấp và nguy cơ tắc mạch khí
+- avoid: Không tự gây nôn, không tự trung hòa bằng acid hoặc kiềm, không tự cho than hoạt, không xem oxy già nồng độ cao là dung dịch sát khuẩn thông thường
+- earlySymptoms: Đau rát miệng họng, buồn nôn, nôn, đau bụng, chướng bụng, tiêu chảy, đau mắt, tổn thương giác mạc, ho, khó thở
+- severeSymptoms: nôn ra máu, co giật hoặc rối loạn ý thức khi phơi nhiễm nặng

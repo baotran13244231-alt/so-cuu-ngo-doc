@@ -30,10 +30,31 @@ void main() {
   });
 
   test('ResolvingWikiSource rơi về asset khi đĩa trống', () async {
-    final src = ResolvingWikiSource(disk: DiskWikiSource(tmp));
+    final src = ResolvingWikiSource(root: tmp);
     final raw = await src.read('index.json');
     final map = json.decode(raw) as Map<String, dynamic>;
     expect(map['files'], isNotEmpty);
+  });
+
+  test('ResolvingWikiSource đọc bản mới sau khi current.json đổi', () async {
+    // Bản cũ trên đĩa.
+    await Directory('${tmp.path}/wiki/2026-01-01').create(recursive: true);
+    await File('${tmp.path}/wiki/2026-01-01/index.json')
+        .writeAsString('{"version":"2026-01-01"}');
+    await File('${tmp.path}/wiki/current.json')
+        .writeAsString('{"version":"2026-01-01"}');
+
+    final src = ResolvingWikiSource(root: tmp);
+    expect(await src.read('index.json'), contains('2026-01-01'));
+
+    // "Cập nhật": thư mục mới + current.json trỏ sang đó.
+    await Directory('${tmp.path}/wiki/2026-02-02').create(recursive: true);
+    await File('${tmp.path}/wiki/2026-02-02/index.json')
+        .writeAsString('{"version":"2026-02-02"}');
+    await File('${tmp.path}/wiki/current.json')
+        .writeAsString('{"version":"2026-02-02"}');
+
+    expect(await src.read('index.json'), contains('2026-02-02'));
   });
 
   test('PoisonRepo đọc từ đĩa khi có đủ gói', () async {

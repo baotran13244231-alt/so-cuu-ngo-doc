@@ -27,13 +27,13 @@ class NoVomitBanner extends StatelessWidget {
       child: Row(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          const Icon(Icons.block, size: 20, color: AppColors.danger),
+          Icon(Icons.block, size: 20, color: AppColors.danger),
           const SizedBox(width: 10),
           Expanded(
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                const Text(
+                Text(
                   'KHÔNG GÂY NÔN',
                   style: TextStyle(
                     fontSize: 13.5,
@@ -45,7 +45,7 @@ class NoVomitBanner extends StatelessWidget {
                 const SizedBox(height: 3),
                 Text(
                   reason,
-                  style: const TextStyle(
+                  style: TextStyle(
                     fontSize: 13,
                     height: 1.4,
                     color: AppColors.dangerInk,

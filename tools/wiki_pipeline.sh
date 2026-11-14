@@ -34,18 +34,31 @@ step() { printf '\n=== %s ===\n' "$1"; }
 
 echo "pipeline: $(date '+%Y-%m-%d %H:%M:%S %z') · python: $("$PY" --version 2>&1)"
 
-step "1/4 pull_wiki.py — tải Google Doc"
-"$PY" tools/pull_wiki.py
+step "1/5 pull_wiki.py — tải Google Doc"
+"$PY" tools/pull_wiki.py || { [[ -s tools/raw/_google_doc.txt ]] && echo "[warn] pull lỗi — dùng bản _google_doc.txt đã lưu"; }
 
-step "2/4 split_doc.py — tách thành tools/raw/<danh mục>.txt"
+step "2/5 split_doc.py — tách thành tools/raw/<danh mục>.txt"
 "$PY" tools/split_doc.py
+"$PY" tools/add_symptoms.py
+"$PY" tools/restore_symptoms.py
 
-step "3/4 sync_wiki.py — txt -> assets/poisons/*.json"
+step "3/5 fix_sources*.py + fix_no_vomit.py — nguồn & cảnh báo gây nôn"
+"$PY" tools/fix_sources.py
+"$PY" tools/fix_sources_full.py
+"$PY" tools/fix_sources_new.py
+"$PY" tools/fix_sources_extra.py
+"$PY" tools/fix_no_vomit.py
+"$PY" tools/fix_symptoms.py
+"$PY" tools/split_severe.py
+
+step "4/5 sync_wiki.py — txt -> assets/poisons/*.json"
 "$PY" tools/sync_wiki.py
+"$PY" tools/check_wiki.py
 
-step "4/4 publish_wiki.py — kiểm tra / đóng gói"
+step "5/5 publish_wiki.py — kiểm tra / đóng gói"
 if [[ -n "$PUBLISH_DIR" ]]; then
-  "$PY" tools/publish_wiki.py --out "$PUBLISH_DIR" --min-app 1.1.0 --stamp
+  "$PY" tools/publish_wiki.py --out "$PUBLISH_DIR" --min-app 2.8.0 --stamp --rev
+  "$PY" tools/make_demo_json.py --out "$(dirname "$PUBLISH_DIR")/assets/demo/poisons.json"
   echo "[ok] bundle ghi vào $PUBLISH_DIR"
 else
   "$PY" tools/publish_wiki.py --check

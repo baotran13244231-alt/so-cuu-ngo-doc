@@ -6,6 +6,7 @@ import 'package:url_launcher/url_launcher.dart';
 
 import '../../data/emergency_contacts.dart';
 import '../../theme.dart';
+import '../../widgets/glass.dart';
 
 /// Danh bạ khẩn cấp: 115 + trung tâm chống độc (dữ liệu tĩnh, có nguồn)
 /// và danh bạ người thân do người dùng tự nhập (lưu máy, không gửi đi đâu).
@@ -46,8 +47,11 @@ class _EmergencyContactsScreenState extends State<EmergencyContactsScreen> {
       final prefs = await SharedPreferences.getInstance();
       final raw = prefs.getStringList(EmergencyContactsScreen.prefsKey) ?? [];
       return raw
-          .map((s) => EmergencyContact.fromJson(
-              json.decode(s) as Map<String, dynamic>))
+          .map(
+            (s) => EmergencyContact.fromJson(
+              json.decode(s) as Map<String, dynamic>,
+            ),
+          )
           .toList(growable: false);
     } catch (_) {
       return const [];
@@ -77,8 +81,7 @@ class _EmergencyContactsScreenState extends State<EmergencyContactsScreen> {
   }
 
   void _snack(String msg) {
-    ScaffoldMessenger.of(context)
-        .showSnackBar(SnackBar(content: Text(msg)));
+    ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(msg)));
   }
 
   Future<void> _addPersonal() async {
@@ -146,51 +149,70 @@ class _EmergencyContactsScreenState extends State<EmergencyContactsScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: const Text('Danh bạ khẩn cấp')),
+      appBar: AppBar(
+        backgroundColor: AppColors.surface,
+        title: const Text('Danh bạ khẩn cấp'),
+      ),
       body: _loading
           ? const Center(child: CircularProgressIndicator())
-          : ListView(
-              padding: const EdgeInsets.fromLTRB(16, 8, 16, 28),
-              children: [
-                const Text(
-                  'Khi 115 quá tải, gọi trung tâm chống độc gần nhất. '
-                  'Máy bận thì thử số khác — đừng chờ.',
-                  style: AppText.bodyMuted,
-                ),
-                const SectionLabel('Cấp cứu & chống độc',
-                    padding: EdgeInsets.fromLTRB(0, 18, 0, 8)),
-                for (final c in _official) _contactCard(c),
-                const SectionLabel('Người thân',
-                    padding: EdgeInsets.fromLTRB(0, 18, 0, 8)),
-                if (_personal.isEmpty)
-                  Padding(
-                    padding: const EdgeInsets.only(bottom: 8),
+          : GlassSurface(
+              radius: 0,
+              tint: Color(0xF2FFFFFF),
+              padding: EdgeInsets.zero,
+              border: BorderSide.none,
+              child: ListView(
+                padding: const EdgeInsets.fromLTRB(16, 8, 16, 28),
+                children: [
+                  ContentCard(
+                    padding: const EdgeInsets.all(14),
                     child: Text(
-                      'Chưa có ai. Thêm số người thân để gọi nhanh khi cần.',
-                      style: AppText.small,
+                      'Khi 115 quá tải, gọi trung tâm chống độc gần nhất. '
+                      'Máy bận thì thử số khác — đừng chờ.',
+                      style: AppText.bodyMuted,
                     ),
                   ),
-                for (final c in _personal)
-                  _contactCard(c, onDelete: () => _removePersonal(c)),
-                OutlinedButton.icon(
-                  onPressed: _addPersonal,
-                  icon: const Icon(Icons.person_add_alt, size: 18),
-                  label: const Text('Thêm người thân'),
-                ),
-                const SizedBox(height: 18),
-                Container(
-                  padding: const EdgeInsets.all(14),
-                  decoration: BoxDecoration(
-                    color: AppColors.warnBg,
-                    borderRadius: BorderRadius.circular(12),
+                  const SectionLabel(
+                    'Cấp cứu & chống độc',
+                    padding: EdgeInsets.fromLTRB(0, 18, 0, 8),
                   ),
-                  child: const Text(
-                    'Số của bệnh viện có thể thay đổi. Danh bạ này là thông tin '
-                    'tham khảo, không phải tổng đài cấp cứu 24/7 trừ khi ghi rõ.',
-                    style: TextStyle(fontSize: 12, color: AppColors.warnInk),
+                  for (final c in _official) _contactCard(c),
+                  const SectionLabel(
+                    'Người thân',
+                    padding: EdgeInsets.fromLTRB(0, 18, 0, 8),
                   ),
-                ),
-              ],
+                  if (_personal.isEmpty)
+                    Padding(
+                      padding: const EdgeInsets.only(bottom: 8),
+                      child: ContentCard(
+                        padding: const EdgeInsets.all(14),
+                        child: Text(
+                          'Chưa có ai. Thêm số người thân để gọi nhanh khi cần.',
+                          style: AppText.small,
+                        ),
+                      ),
+                    ),
+                  for (final c in _personal)
+                    _contactCard(c, onDelete: () => _removePersonal(c)),
+                  OutlinedButton.icon(
+                    onPressed: _addPersonal,
+                    icon: const Icon(Icons.person_add_alt, size: 18),
+                    label: const Text('Thêm người thân'),
+                  ),
+                  const SizedBox(height: 18),
+                  Container(
+                    padding: const EdgeInsets.all(14),
+                    decoration: BoxDecoration(
+                      color: AppColors.warnBg,
+                      borderRadius: BorderRadius.circular(12),
+                    ),
+                    child: Text(
+                      'Số của bệnh viện có thể thay đổi. Danh bạ này là thông tin '
+                      'tham khảo, không phải tổng đài cấp cứu 24/7 trừ khi ghi rõ.',
+                      style: TextStyle(fontSize: 12, color: AppColors.warnInk),
+                    ),
+                  ),
+                ],
+              ),
             ),
     );
   }
@@ -208,11 +230,14 @@ class _EmergencyContactsScreenState extends State<EmergencyContactsScreen> {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    Text(c.name,
-                        style: const TextStyle(
-                            fontSize: 14.5,
-                            fontWeight: FontWeight.w600,
-                            color: AppColors.ink)),
+                    Text(
+                      c.name,
+                      style: TextStyle(
+                        fontSize: 14.5,
+                        fontWeight: FontWeight.w600,
+                        color: AppColors.ink,
+                      ),
+                    ),
                     const SizedBox(height: 2),
                     Text(c.phone, style: AppText.bodyMuted),
                     if (c.note.isNotEmpty) ...[

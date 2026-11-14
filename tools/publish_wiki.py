@@ -33,6 +33,8 @@ def main() -> int:
     ap.add_argument("--check", action="store_true", help="chỉ kiểm tra")
     ap.add_argument("--stamp", action="store_true",
                     help="cập nhật index.json version = hôm nay trước khi đóng gói")
+    ap.add_argument("--rev", action="store_true",
+                    help="thêm hậu tố .N cho bản vá trong ngày (app cũ từ chối .N)")
     args = ap.parse_args()
 
     idx_path = POISONS / "index.json"
@@ -42,11 +44,25 @@ def main() -> int:
     index = json.loads(idx_path.read_text(encoding="utf-8"))
     if args.stamp:
         today = datetime.now().strftime("%Y-%m-%d")
-        if index.get("version") != today:
+        cur = str(index.get("version", ""))
+        # ponytail: app đã phát hành chỉ nhận YYYY-MM-DD; .N chỉ dùng khi
+        # mọi bản cài đã là bản có regex nới (xem wiki_updater.dart).
+        if args.rev:
+            rev = 1
+            if cur.startswith(today + "."):
+                tail = cur.split(".", 1)[1]
+                rev = int(tail) + 1 if tail.isdigit() else 1
+            elif cur == today:
+                rev = 1
+            index["version"] = f"{today}.{rev}"
+        else:
             index["version"] = today
+        if cur != index["version"]:
             body = json.dumps(index, ensure_ascii=False, indent=2) + "\n"
             idx_path.write_text(body, encoding="utf-8")
-            print(f"[stamp] index.json version = {today}")
+            print(f"[stamp] index.json version {cur or '(trống)'} -> {index['version']}")
+        else:
+            print(f"[stamp] version giữ nguyên {cur}")
     version = index.get("version", "")
     if not version:
         fail("index.json thiếu version")

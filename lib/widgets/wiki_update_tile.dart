@@ -74,7 +74,7 @@ class WikiUpdateTile extends StatelessWidget {
             const SizedBox(height: 8),
             Row(
               children: [
-                const Icon(Icons.check_circle, size: 16, color: AppColors.safe),
+                Icon(Icons.check_circle, size: 16, color: AppColors.safe),
                 const SizedBox(width: 6),
                 Expanded(
                   child: Text(
@@ -132,7 +132,7 @@ class WikiUpdateTile extends StatelessWidget {
             ? AppColors.danger
             : s == WikiUpdateState.applied
                 ? AppColors.safe
-                : AppColors.muted,
+                : AppColors.ink2,
       );
 
   String _errorText(String? code) => switch (code) {
@@ -173,12 +173,12 @@ class WikiUpdateChip extends StatelessWidget {
             child: Row(
               mainAxisSize: MainAxisSize.min,
               children: [
-                const Icon(Icons.cloud_download_outlined,
+                Icon(Icons.cloud_download_outlined,
                     size: 15, color: AppColors.info),
                 const SizedBox(width: 6),
                 Text(
                   'Có dữ liệu mới (${u.remoteVersion}) — tải',
-                  style: const TextStyle(
+                  style: TextStyle(
                     fontSize: 12,
                     fontWeight: FontWeight.w600,
                     color: AppColors.info,

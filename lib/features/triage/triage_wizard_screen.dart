@@ -6,6 +6,7 @@ import '../../data/models.dart';
 import '../../data/poison_repo.dart';
 import '../../logic/triage.dart';
 import '../../theme.dart';
+import '../../widgets/glass.dart';
 import 'triage_result_screen.dart';
 
 /// M4 — Màn khai triệu chứng từng bước (offline, không gọi AI).
@@ -185,7 +186,7 @@ class _TriageWizardScreenState extends State<TriageWizardScreen> {
   }
 
   Widget _buildLoading() {
-    return const Center(
+    return Center(
       child: Column(
         mainAxisSize: MainAxisSize.min,
         children: [
@@ -211,7 +212,7 @@ class _TriageWizardScreenState extends State<TriageWizardScreen> {
     final total = _active.length;
 
     return Padding(
-      padding: const EdgeInsets.fromLTRB(AppSpace.screen, 8, AppSpace.screen, 12),
+      padding: EdgeInsets.fromLTRB(AppSpace.screen, 8, AppSpace.screen, 12),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
@@ -235,7 +236,7 @@ class _TriageWizardScreenState extends State<TriageWizardScreen> {
               value: total == 0 ? 0 : step / total,
               minHeight: 4,
               backgroundColor: AppColors.neutral,
-              valueColor: const AlwaysStoppedAnimation<Color>(AppColors.info),
+              valueColor: AlwaysStoppedAnimation<Color>(AppColors.info),
             ),
           ),
           const SizedBox(height: 24),
@@ -289,7 +290,7 @@ class _TriageWizardScreenState extends State<TriageWizardScreen> {
           filled: true,
           onTap: () => _answerYesNo(q, true),
         ),
-        const SizedBox(height: AppSpace.gap),
+        SizedBox(height: AppSpace.gap),
         _BigAnswerButton(
           label: 'KHÔNG',
           icon: Icons.cancel_outlined,
@@ -310,35 +311,35 @@ class _TriageWizardScreenState extends State<TriageWizardScreen> {
           for (final opt in q.options)
             Padding(
               padding: const EdgeInsets.only(bottom: 8),
-              child: Material(
-                color: chosen == opt ? AppColors.infoBg : AppColors.surface,
-                borderRadius: BorderRadius.circular(AppRadius.button),
-                child: Container(
-                  decoration: BoxDecoration(
-                    borderRadius: BorderRadius.circular(AppRadius.button),
-                    border: Border.all(
-                      color: chosen == opt ? AppColors.info : AppColors.line,
-                    ),
-                  ),
-                  child: RadioListTile<String>(
-                    value: opt,
-                    activeColor: AppColors.info,
-                    contentPadding:
-                        const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
-                    shape: RoundedRectangleBorder(
-                      borderRadius: BorderRadius.circular(AppRadius.button),
-                    ),
-                    title: Text(
-                      opt,
-                      style: AppText.body.copyWith(
-                        fontWeight:
-                            chosen == opt ? FontWeight.w600 : FontWeight.w500,
+                child: PressableGlass(
+                  radius: AppRadius.button,
+                  tint: chosen == opt ? AppColors.teal : Colors.white,
+                  // Đáp án được chọn là nút teal PHẢI NÉT → nền đặc, chữ trắng.
+                  liquid: false,
+                  child: Material(
+                    color: Colors.transparent,
+                    child: RadioListTile<String>(
+                      value: opt,
+                      activeColor:
+                          chosen == opt ? Colors.white : AppColors.info,
+                      contentPadding:
+                          const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
+                      shape: RoundedRectangleBorder(
+                        borderRadius: BorderRadius.circular(AppRadius.button),
+                      ),
+                      title: Text(
+                        opt,
+                        style: AppText.body.copyWith(
+                          // Chữ trắng trên nút teal đặc, chữ mực trên nút sáng.
+                          color: chosen == opt ? Colors.white : AppColors.ink,
+                          fontWeight:
+                              chosen == opt ? FontWeight.w600 : FontWeight.w500,
+                        ),
                       ),
                     ),
                   ),
                 ),
               ),
-            ),
         ],
       ),
     );

@@ -41,7 +41,7 @@ class CallScript extends StatelessWidget {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            const Row(
+            Row(
               children: [
                 Icon(Icons.phone_in_talk, color: AppColors.emergencyInk),
                 SizedBox(width: 8),

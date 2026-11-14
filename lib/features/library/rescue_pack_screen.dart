@@ -100,10 +100,11 @@ class _RescuePackScreenState extends State<RescuePackScreen> with WidgetsBinding
   Widget build(BuildContext context) {
     final repo = context.watch<PoisonRepo>();
     return Scaffold(
-      backgroundColor: Colors.transparent,
+      // Nền sáng đủ trắng: các card nội dung không nằm trực tiếp trên ảnh nền.
+      backgroundColor: AppColors.canvas,
       appBar: AppBar(title: const Text('Cứu hộ khẩn cấp')),
       body: ListView(
-        padding: const EdgeInsets.fromLTRB(AppSpace.screen, 8, AppSpace.screen, 24),
+        padding: EdgeInsets.fromLTRB(AppSpace.screen, 8, AppSpace.screen, 24),
         children: [
           _locationBlock(),
           const SizedBox(height: 14),
@@ -113,10 +114,10 @@ class _RescuePackScreenState extends State<RescuePackScreen> with WidgetsBinding
           const SizedBox(height: 18),
           _callBlock(),
           const SizedBox(height: 12),
-          const Text(
+          Text(
             'Cứu hộ không thay thế bác sĩ. Tin nhắn chỉ được soạn sẵn — '
             'app không tự gửi, bạn bấm Gửi trong ứng dụng tin nhắn.',
-            style: TextStyle(fontSize: 11.5, height: 1.45, color: AppColors.muted),
+            style: TextStyle(fontSize: 11.5, height: 1.45, color: AppColors.ink2),
           ),
         ],
       ),
@@ -166,14 +167,14 @@ class _RescuePackScreenState extends State<RescuePackScreen> with WidgetsBinding
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Text(status, style: const TextStyle(fontSize: 13, color: AppColors.muted)),
+          Text(status, style: TextStyle(fontSize: 13, color: AppColors.ink2)),
           const SizedBox(height: 6),
           if (loc != null)
             Text(
               loc.hasAddress
                   ? loc.address
                   : '${loc.lat.toStringAsFixed(5)}, ${loc.lng.toStringAsFixed(5)}',
-              style: const TextStyle(fontSize: 15, height: 1.4, color: AppColors.ink),
+              style: TextStyle(fontSize: 15, height: 1.4, color: AppColors.ink),
             ),
           if (_kit.state == RescueState.denied || _kit.state == RescueState.failed || _showManual) ...[
             const SizedBox(height: 10),
@@ -236,7 +237,7 @@ class _RescuePackScreenState extends State<RescuePackScreen> with WidgetsBinding
               borderRadius: BorderRadius.circular(10),
             ),
             child: Text(_message,
-                style: const TextStyle(fontSize: 13.5, height: 1.5, color: AppColors.ink)),
+                style: TextStyle(fontSize: 13.5, height: 1.5, color: AppColors.ink)),
           ),
           const SizedBox(height: 12),
           Row(
@@ -283,7 +284,7 @@ class _RescuePackScreenState extends State<RescuePackScreen> with WidgetsBinding
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           Text(_script,
-              style: const TextStyle(fontSize: 13, height: 1.5, color: AppColors.ink2)),
+              style: TextStyle(fontSize: 13, height: 1.5, color: AppColors.ink2)),
           const SizedBox(height: 12),
           Row(
             children: [
@@ -306,7 +307,7 @@ class _RescuePackScreenState extends State<RescuePackScreen> with WidgetsBinding
             ],
           ),
           if (_kit.error == 'tts-unsupported')
-            const Padding(
+            Padding(
               padding: EdgeInsets.only(top: 8),
               child: Text('Máy chưa có giọng đọc tiếng Việt. Vẫn dùng được SMS và 115.',
                   style: TextStyle(fontSize: 11.5, color: AppColors.danger)),
@@ -333,7 +334,7 @@ class _RescuePackScreenState extends State<RescuePackScreen> with WidgetsBinding
             Column(
               mainAxisAlignment: MainAxisAlignment.center,
               crossAxisAlignment: CrossAxisAlignment.start,
-              children: const [
+              children: [
                 Text('GỌI 115',
                     style: TextStyle(fontSize: 26, fontWeight: FontWeight.w800, color: Colors.white)),
                 Text('Đọc tên chất và thời điểm tiếp xúc',

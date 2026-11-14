@@ -24,7 +24,10 @@ void main() {
     await tester.pump();
 
     expect(find.text('GỌI 115 NGAY'), findsOneWidget);
-    // Nhãn phụ nằm trong câu dài hơn: 'KHAI TRIỆU CHỨNG · app gợi ý hướng xử trí'.
+    // Khối phơi nhiễm nằm dưới khối tra cứu — danh sách cuộn lazy nên phải cuộn tới.
+    await tester.scrollUntilVisible(
+        find.textContaining('KHAI TRIỆU CHỨNG'), 200,
+        scrollable: find.byType(Scrollable).first);
     expect(find.textContaining('KHAI TRIỆU CHỨNG'), findsOneWidget);
     expect(find.byIcon(Icons.call), findsWidgets);
 

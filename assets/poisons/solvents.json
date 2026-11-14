@@ -1,1688 +1,1677 @@
 {
-  "toxins": [
-    {
-      "id": "cyanid",
-      "name": "Cyanid (HCN và các muối cyanid)",
-      "category": "Dung môi, khí, kim loại",
-      "aliases": [
-        "cyanide",
-        "axit xyanhydric",
-        "xyanua",
-        "kali xyanua",
-        "natri xyanua"
-      ],
-      "description": "Ức chế cytochrome c oxidase gây thiếu oxy tế bào và toan lactic nặng. Gặp trong mạ kim loại, luyện quặng, khói cháy vật liệu chứa nitơ và một số hạt thực vật có glycosid sinh cyanid.",
-      "cause": "",
-      "routes": [
-        "hohap",
-        "anuong",
-        "da"
-      ],
-      "symptoms": [],
-      "earlySymptoms": [
-        "đau đầu",
-        "chóng mặt",
-        "lo lắng",
-        "buồn nôn",
-        "nôn",
-        "thở nhanh"
-      ],
-      "severeSymptoms": [
-        "rối loạn tri giác",
-        "co giật",
-        "tụt huyết áp",
-        "loạn nhịp",
-        "suy hô hấp",
-        "hôn mê",
-        "ngừng tuần hoàn",
-        "toan lactic nặng"
-      ],
-      "firstAid": [
-        "Gọi 115 và báo nghi ngộ độc cyanid",
-        "Chỉ tiếp cận khi đã có phương tiện bảo hộ và đưa nạn nhân ra khỏi vùng nhiễm",
-        "Không chạm trực tiếp vào quần áo hoặc dịch tiết nhiễm độc",
-        "Cởi bỏ quần áo nhiễm và rửa da bằng nhiều nước sạch",
-        "Hỗ trợ đường thở và cho thở oxy nếu có",
-        "Đưa ngay cơ sở y tế để dùng thuốc giải độc",
-        "Không tự gây nôn",
-        "không móc họng và không tự cho uống than hoạt hoặc chất trung hòa khi chưa có hướng dẫn của nhân viên y tế"
-      ],
-      "avoid": [
-        "Tự pha hoặc dùng bộ thuốc giải độc cyanid tại nhà",
-        "Chạm trực tiếp vào dịch tiết của nạn nhân",
-        "Chờ triệu chứng nặng mới đi viện",
-        "Tự gây nôn hoặc móc họng"
-      ],
-      "antidote": "Hydroxocobalamin hoặc phác đồ giải độc khác do nhân viên y tế quyết định",
-      "diagnosis": "",
-      "source": "StatPearls, NCBI Bookshelf NBK507796 — Cyanide Toxicity — https://www.ncbi.nlm.nih.gov/books/NBK507796/ — truy cập 2026-11-13",
-      "severity": "nguyhip"
-    },
-    {
-      "id": "ethanol",
-      "name": "Ethanol (ngộ độc rượu)",
-      "category": "Dung môi, khí, kim loại",
-      "aliases": [
-        "rượu etylic",
-        "cồn",
-        "alcohol",
-        "ngộ độc rượu",
-        "rượu mạnh"
-      ],
-      "description": "Ức chế thần kinh trung ương gây hạ đường huyết, hạ thân nhiệt và nguy cơ sặc. Nặng hơn khi phối hợp với opioid, barbiturat hoặc benzodiazepin.",
-      "cause": "",
-      "routes": [
-        "anuong",
-        "hohap"
-      ],
-      "symptoms": [],
-      "earlySymptoms": [
-        "nói nhiều",
-        "mất ức chế",
-        "giảm phối hợp vận động",
-        "đi loạng choạng",
-        "rung giật nhãn cầu",
-        "buồn nôn",
-        "nôn"
-      ],
-      "severeSymptoms": [
-        "ngủ gà",
-        "hôn mê",
-        "mất phản xạ bảo vệ đường thở",
-        "thở chậm",
-        "hạ thân nhiệt",
-        "hạ đường huyết",
-        "tụt huyết áp",
-        "suy hô hấp"
-      ],
-      "firstAid": [
-        "Đặt nạn nhân ở tư thế an toàn nếu còn tỉnh và không có chấn thương",
-        "Gọi cấp cứu nếu lơ mơ hoặc bất tỉnh và tuyệt đối không cho uống",
-        "Không để người say một mình",
-        "Theo dõi đường thở và nhịp thở liên tục",
-        "Báo nhân viên y tế về lượng và thời điểm uống cùng chất uống kèm",
-        "Đưa đi viện để kiểm tra đường huyết và điện giải",
-        "Không tự gây nôn",
-        "không móc họng và không tự cho uống than hoạt hoặc chất trung hòa khi chưa có hướng dẫn của nhân viên y tế"
-      ],
-      "avoid": [
-        "Để người say một mình",
-        "Cố làm tỉnh bằng cà phê",
-        "Tắm lạnh hoặc ép vận động",
-        "Cho ăn uống khi lơ mơ",
-        "Tự gây nôn hoặc móc họng"
-      ],
-      "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
-      "diagnosis": "",
-      "source": "StatPearls, NCBI Bookshelf NBK557381 — Ethanol Toxicity — https://www.ncbi.nlm.nih.gov/books/NBK557381/ — truy cập 2026-11-13",
-      "severity": "nang"
-    },
-    {
-      "id": "methanol",
-      "name": "Methanol (cồn công nghiệp)",
-      "category": "Dung môi, khí, kim loại",
-      "aliases": [
-        "methyl alcohol",
-        "cồn công nghiệp",
-        "rượu pha methanol",
-        "cồn tẩy"
-      ],
-      "description": "Chuyển hóa thành formate gây toan chuyển hóa và tổn thương thị giác. Triệu chứng có thể xuất hiện muộn nên không được chờ biểu hiện ở mắt mới đi cấp cứu.",
-      "cause": "",
-      "routes": [
-        "anuong",
-        "hohap",
-        "da"
-      ],
-      "symptoms": [],
-      "earlySymptoms": [
-        "đau đầu",
-        "chóng mặt",
-        "buồn nôn",
-        "nôn",
-        "đau bụng",
-        "buồn ngủ"
-      ],
-      "severeSymptoms": [
-        "nhìn mờ",
-        "nhìn như có màn sương",
-        "giảm thị lực đến mù",
-        "thở nhanh sâu",
-        "rối loạn tri giác",
-        "co giật",
-        "hôn mê"
-      ],
-      "firstAid": [
-        "Cấp cứu ngay cả khi chưa có triệu chứng rõ",
-        "Ghi nhớ nguồn rượu hoặc dung môi và thời gian đã uống",
-        "Mang theo chai rượu hoặc dung môi còn lại",
-        "Không tự gây nôn",
-        "Báo nhân viên y tế nghi ngộ độc methanol để xử trí kịp",
-        "Không chờ triệu chứng mắt xuất hiện"
-      ],
-      "avoid": [
-        "Tự dùng ethanol để giải độc",
-        "Tự gây nôn",
-        "Chờ tự hết",
-        "Chờ đến khi nhìn mờ mới đi cấp cứu"
-      ],
-      "antidote": "Fomepizole hoặc ethanol theo phác đồ của bác sĩ, kèm bicarbonat và folinic acid khi có chỉ định",
-      "diagnosis": "",
-      "source": "StatPearls, NCBI Bookshelf NBK482121 — Methanol Toxicity — https://www.ncbi.nlm.nih.gov/books/NBK482121/ — truy cập 2026-11-13",
-      "severity": "nguyhip"
-    },
-    {
-      "id": "opioid",
-      "name": "Thuốc phiện và opioid",
-      "category": "Dung môi, khí, kim loại",
-      "aliases": [
-        "thuốc phiện",
-        "heroin",
-        "morphin",
-        "ma túy",
-        "fentanyl",
-        "opioid tổng hợp"
-      ],
-      "description": "Ức chế hô hấp là nguy cơ tử vong chính. Bộ ba gợi ý gồm giảm ý thức, thở chậm và đồng tử co nhỏ nhưng không phải lúc nào cũng đủ cả ba.",
-      "cause": "",
-      "routes": [
-        "anuong",
-        "hohap",
-        "tiem"
-      ],
-      "symptoms": [],
-      "earlySymptoms": [
-        "buồn ngủ",
-        "giảm ý thức",
-        "thở chậm",
-        "đồng tử co nhỏ"
-      ],
-      "severeSymptoms": [
-        "hôn mê",
-        "suy hô hấp",
-        "ngừng thở",
-        "tụt huyết áp",
-        "hạ thân nhiệt",
-        "tím tái",
-        "phù phổi"
-      ],
-      "firstAid": [
-        "Gọi 115 ngay",
-        "Hỗ trợ hô hấp và thông khí là ưu tiên",
-        "Cho dùng naloxone theo hướng dẫn nếu có sẵn",
-        "Không để nạn nhân một mình",
-        "Không cho ăn uống khi lơ mơ",
-        "Theo dõi sát vì tác dụng giải độc có thể ngắn hơn tác dụng của thuốc",
-        "Không tự gây nôn",
-        "không móc họng và không tự cho uống than hoạt hoặc chất trung hòa khi chưa có hướng dẫn của nhân viên y tế"
-      ],
-      "avoid": [
-        "Để nạn nhân một mình",
-        "Cho ăn uống khi lơ mơ",
-        "Dùng thuốc hoặc chất không rõ nguồn gốc",
-        "Tự gây nôn hoặc móc họng"
-      ],
-      "antidote": "Naloxone do người được huấn luyện hoặc nhân viên y tế sử dụng theo hướng dẫn",
-      "diagnosis": "",
-      "source": "StatPearls, NCBI Bookshelf NBK470415 — Opioid Toxicity — https://www.ncbi.nlm.nih.gov/books/NBK470415/ — truy cập 2026-11-13",
-      "severity": "nguyhip"
-    },
-    {
-      "id": "cocain-amphetamin",
-      "name": "Cocain và amphetamin / MDMA",
-      "category": "Dung môi, khí, kim loại",
-      "aliases": [
-        "cocain",
-        "amphetamin",
-        "MDMA",
-        "ecstasy",
-        "ma túy đá",
-        "chất kích thích"
-      ],
-      "description": "Nhóm chất kích thích gây kích động, tăng thân nhiệt và biến chứng tim mạch, thần kinh. Sản phẩm bất hợp pháp thường không rõ thành phần.",
-      "cause": "",
-      "routes": [
-        "hohap",
-        "anuong",
-        "tiem"
-      ],
-      "symptoms": [],
-      "earlySymptoms": [
-        "kích động",
-        "bồn chồn",
-        "mất ngủ",
-        "giãn đồng tử",
-        "vã mồ hôi",
-        "tim đập nhanh",
-        "tăng huyết áp"
-      ],
-      "severeSymptoms": [
-        "tăng thân nhiệt",
-        "đau ngực",
-        "loạn nhịp",
-        "co giật",
-        "hoang tưởng",
-        "rối loạn tâm thần",
-        "đột quỵ",
-        "tiêu cơ vân"
-      ],
-      "firstAid": [
-        "Gọi 115",
-        "Giảm ánh sáng và tiếng ồn quanh nạn nhân",
-        "Theo dõi thân nhiệt và nhịp tim",
-        "Làm mát cơ thể nếu thân nhiệt tăng cao",
-        "Không giữ chặt hoặc trói nạn nhân đang kích động",
-        "Đưa đi viện để xử trí co giật và biến chứng tim mạch",
-        "Không tự gây nôn",
-        "không móc họng và không tự cho uống than hoạt hoặc chất trung hòa khi chưa có hướng dẫn của nhân viên y tế"
-      ],
-      "avoid": [
-        "Tự dùng thuốc an thần",
-        "Tự dùng thuốc tim mạch",
-        "Để nạn nhân một mình khi đang kích động",
-        "Ủ ấm hoặc để nơi nóng",
-        "Tự gây nôn hoặc móc họng"
-      ],
-      "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
-      "diagnosis": "",
-      "source": "StatPearls, NCBI Bookshelf NBK430976 — Cocaine Toxicity — https://www.ncbi.nlm.nih.gov/books/NBK430976/ — truy cập 2026-11-13 | StatPearls, NCBI Bookshelf NBK470276 — Amphetamine Toxicity — https://www.ncbi.nlm.nih.gov/books/NBK470276/ — truy cập 2026-11-13",
-      "severity": "nang"
-    },
-    {
-      "id": "atropin",
-      "name": "Atropin và alcaloid kháng muscarin",
-      "category": "Dung môi, khí, kim loại",
-      "aliases": [
-        "cà độc dược",
-        "datura",
-        "scopamin",
-        "alcaloid kháng muscarin",
-        "cây họ Cà"
-      ],
-      "description": "Có trong một số cây họ Cà như cà độc dược và các loài liên quan. Ngộ độc do ăn hoặc uống nhầm bộ phận cây hay quá liều thuốc chứa atropin.",
-      "cause": "",
-      "routes": [
-        "anuong"
-      ],
-      "symptoms": [],
-      "earlySymptoms": [
-        "khô miệng",
-        "khát",
-        "da nóng và khô",
-        "đỏ bừng",
-        "đồng tử giãn",
-        "nhìn mờ",
-        "tim nhanh"
-      ],
-      "severeSymptoms": [
-        "bí tiểu",
-        "giảm nhu động ruột",
-        "kích động",
-        "lú lẫn",
-        "mê sảng",
-        "ảo giác",
-        "co giật",
-        "hôn mê",
-        "rối loạn thân nhiệt"
-      ],
-      "firstAid": [
-        "Ngừng ngay việc ăn hoặc uống nghi ngờ",
-        "Gọi 115",
-        "Đưa nạn nhân đến nơi thoáng mát",
-        "Theo dõi tri giác và nhịp tim",
-        "Mang theo mẫu cây hoặc phần cây đã ăn",
-        "Không tự gây nôn"
-      ],
-      "avoid": [
-        "Tự gây nôn",
-        "Tự dùng thuốc an thần",
-        "Phơi nắng hoặc ủ ấm",
-        "Cho uống thêm nước khi đã lú lẫn"
-      ],
-      "antidote": "Thuốc giải độc đặc hiệu chỉ dùng khi bác sĩ đánh giá và theo dõi",
-      "diagnosis": "",
-      "source": "StatPearls, NCBI Bookshelf NBK534798 — Anticholinergic Toxicity — https://www.ncbi.nlm.nih.gov/books/NBK534798/ — truy cập 2026-11-13",
-      "severity": "nang"
-    },
-    {
-      "id": "aconitin",
-      "name": "Aconitin (phụ tử và cây Aconitum)",
-      "category": "Dung môi, khí, kim loại",
-      "aliases": [
-        "phụ tử",
-        "ô đầu",
-        "aconitum",
-        "củ ấu tàu",
-        "thuốc nam chứa aconitin"
-      ],
-      "description": "Alcaloid có trong một số loài Aconitum và phụ tử. Ngộ độc do dùng nhầm cây, chế biến dược liệu không đúng hoặc dùng quá liều.",
-      "cause": "",
-      "routes": [
-        "anuong"
-      ],
-      "symptoms": [],
-      "earlySymptoms": [
-        "tê ran ở miệng",
-        "tê lưỡi",
-        "tê đầu chi",
-        "dị cảm",
-        "chóng mặt",
-        "buồn nôn",
-        "nôn"
-      ],
-      "severeSymptoms": [
-        "hạ thân nhiệt",
-        "tụt huyết áp",
-        "rối loạn nhịp tim nguy hiểm",
-        "suy hô hấp",
-        "ngừng tuần hoàn"
-      ],
-      "firstAid": [
-        "Gọi cấp cứu ngay",
-        "Cho nạn nhân nằm yên và tránh vận động",
-        "Theo dõi mạch và nhịp thở liên tục",
-        "Mang theo mẫu dược liệu hoặc thang thuốc đã dùng",
-        "Không tự dùng thêm thuốc nam",
-        "Đưa đi viện để theo dõi tim mạch liên tục",
-        "Không tự gây nôn",
-        "không móc họng và không tự cho uống than hoạt hoặc chất trung hòa khi chưa có hướng dẫn của nhân viên y tế"
-      ],
-      "avoid": [
-        "Tự dùng thêm thuốc nam",
-        "Tự uống chất gọi là giải độc tại nhà",
-        "Chờ hết tê mới đi viện",
-        "Ép nạn nhân vận động",
-        "Tự gây nôn hoặc móc họng"
-      ],
-      "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
-      "diagnosis": "",
-      "source": "PMC8314510 — The toxicology and detoxification of Aconitum: traditional and modern views — https://pmc.ncbi.nlm.nih.gov/articles/PMC8314510/ — truy cập 2026-11-13",
-      "severity": "nguyhip"
-    },
-    {
-      "id": "co",
-      "name": "Carbon monoxide (CO)",
-      "category": "Dung môi, khí, kim loại",
-      "aliases": [
-        "carbon monoxide",
-        "khí than",
-        "khí lò",
-        "khí ủ than",
-        "CO"
-      ],
-      "description": "Tạo carboxyhemoglobin làm giảm vận chuyển và sử dụng oxy. Khí không màu không mùi nên rất khó nhận biết; SpO₂ thông thường có thể không phản ánh đúng mức độ ngộ độc.",
-      "cause": "",
-      "routes": [
-        "hohap"
-      ],
-      "symptoms": [],
-      "earlySymptoms": [
-        "đau đầu",
-        "chóng mặt",
-        "hoa mắt",
-        "buồn nôn",
-        "nôn",
-        "mệt",
-        "thở nhanh"
-      ],
-      "severeSymptoms": [
-        "lú lẫn",
-        "kích động",
-        "mất định hướng",
-        "ngất",
-        "co giật",
-        "hôn mê",
-        "nhịp tim nhanh hoặc loạn nhịp",
-        "tụt huyết áp",
-        "suy hô hấp",
-        "di chứng trí nhớ và vận động"
-      ],
-      "firstAid": [
-        "Rời khỏi khu vực nhiễm khí ngay và đưa nạn nhân ra nơi thoáng khí",
-        "Gọi 115",
-        "Không quay lại vùng nghi nhiễm để tắt nguồn đốt hoặc mở cửa",
-        "Không quay lại cho đến khi lực lượng chuyên trách xác nhận an toàn",
-        "Cho thở oxy nồng độ cao nếu có và làm được an toàn",
-        "Đưa đi viện kể cả khi đã tỉnh táo"
-      ],
-      "avoid": [
-        "Vào phòng kín để cứu người khi không có bảo hộ",
-        "Tin vào chỉ số SpO₂ bình thường",
-        "Đốt than hoặc lò sưởi trong phòng kín",
-        "Ngủ lại trong phòng có nguồn đốt"
-      ],
-      "antidote": "Oxy nồng độ cao và oxy cao áp theo chỉ định",
-      "diagnosis": "Chẩn đoán dựa trên bệnh sử phơi nhiễm và định lượng carboxyhemoglobin (COHb) bằng co-oximetry. SpO₂ đo bằng pulse oximeter đầu ngón tay không phát hiện và không loại trừ ngộ độc CO. Ca nặng cần điện tâm đồ, troponin và đánh giá thần kinh. Di chứng thần kinh muộn có thể xuất hiện sau khi hồi phục ban đầu.",
-      "source": "StatPearls, NCBI Bookshelf NBK557888 — Carboxyhemoglobin Toxicity — https://www.ncbi.nlm.nih.gov/books/NBK557888/ — truy cập 2026-11-13",
-      "severity": "nguyhip"
-    },
-    {
-      "id": "nox",
-      "name": "Nitrogen oxides (NOx: NO và NO₂)",
-      "category": "Dung môi, khí, kim loại",
-      "aliases": [
-        "nitrogen oxides",
-        "NO",
-        "NO2",
-        "khí nitơ",
-        "hơi acid nitric",
-        "khói hàn"
-      ],
-      "description": "Hỗn hợp nitric oxide (NO) và nitrogen dioxide (NO₂) sinh ra từ khói thải, đốt nhiên liệu, hàn hồ quang và sản xuất acid nitric. Hai khí có độc tính trọng tâm khác nhau: NO gây methemoglobinemia nhanh và mạnh; NO₂ gây kích ứng và tổn thương phổi, có thể tiến triển muộn sau vài giờ đến vài ngày.",
-      "cause": "",
-      "routes": [
-        "hohap"
-      ],
-      "symptoms": [],
-      "earlySymptoms": [
-        "ho",
-        "khó thở",
-        "đau ngực",
-        "khàn tiếng",
-        "nhức đầu",
-        "buồn nôn",
-        "mệt",
-        "tím tái không đáp ứng oxy khi ngộ độc NO do methemoglobinemia"
-      ],
-      "severeSymptoms": [
-        "viêm phổi",
-        "co thắt phế quản",
-        "giảm oxy máu",
-        "phù phổi không do tim xuất hiện muộn",
-        "tím tái",
-        "suy hô hấp",
-        "rối loạn tri giác",
-        "trụy tuần hoàn",
-        "methemoglobinemia"
-      ],
-      "firstAid": [
-        "Đưa nạn nhân ra khỏi khu vực nhiễm khí",
-        "Gọi 115",
-        "Cho thở oxy và hỗ trợ hô hấp theo tình trạng",
-        "Theo dõi sát vì tổn thương phổi có thể xuất hiện muộn",
-        "Đưa đi viện để đánh giá phù phổi",
-        "Khai báo nghề nghiệp và thời gian phơi nhiễm"
-      ],
-      "avoid": [
-        "Quay lại khu vực nhiễm khí để cứu người khi không có trang bị chuyên dụng",
-        "Coi nhẹ khi thấy đỡ ho",
-        "Tự dùng thuốc giãn phế quản",
-        "Về nhà ngay sau khi hết triệu chứng"
-      ],
-      "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
-      "diagnosis": "Khai thác nguồn phơi nhiễm và thời gian tiếp xúc; khí máu động mạch và SpO₂; đo methemoglobin bằng co-oximetry khi nghi ngộ độc NO; X-quang ngực. Người có triệu chứng cần theo dõi hô hấp trong môi trường kiểm soát vì phù phổi có thể xuất hiện muộn. Nitrit và nitrat niệu không có giá trị quyết định điều trị.",
-      "source": "ATSDR — Medical Management Guidelines for Nitrogen Oxides — https://wwwn.cdc.gov/TSP/MMG/MMGDetails.aspx?mmgid=394&toxid=69 — truy cập 2026-11-13",
-      "severity": "nang"
-    },
-    {
-      "id": "ngo-doc-hydrogen-sulfide",
-      "name": "Hydrogen sulfide (H₂S)",
-      "category": "Dung môi, khí, kim loại",
-      "aliases": [
-        "hydro sulfua",
-        "hydro sunfua",
-        "khí H2S",
-        "khí trứng thối"
-      ],
-      "description": "Hydrogen sulfide là khí không màu, có mùi trứng thối ở nồng độ thấp, gây độc chủ yếu qua đường hô hấp. Khí có thể làm suy giảm nhanh chức năng thần kinh và hô hấp. Khứu giác có thể mất khả năng nhận biết khí khi phơi nhiễm, vì vậy không được dựa vào mùi để đánh giá mức độ an toàn.",
-      "cause": "Phơi nhiễm tại cống rãnh, hầm chứa, hệ thống xử lý nước thải, khu vực phân hủy chất hữu cơ, chăn nuôi, khai thác dầu khí, công nghiệp hóa chất, không gian kín hoặc thông khí kém, sự cố rò rỉ khí trong môi trường lao động",
-      "routes": [
-        "hohap",
-        "mat",
-        "da"
-      ],
-      "symptoms": [],
-      "earlySymptoms": [
-        "Cay mắt",
-        "kích ứng mũi họng",
-        "ho",
-        "khó thở",
-        "đau đầu",
-        "chóng mặt",
-        "buồn nôn",
-        "yếu cơ",
-        "mất phối hợp vận động",
-        "lú lẫn"
-      ],
-      "severeSymptoms": [
-        "rối loạn tri giác",
-        "co giật",
-        "hôn mê",
-        "suy hô hấp",
-        "rối loạn nhịp tim",
-        "ngừng tuần hoàn trong trường hợp nặng"
-      ],
-      "firstAid": [
-        "Đảm bảo an toàn người cứu hộ — tuyệt đối không tự đi vào cống rãnh hoặc không gian kín nghi có H2S",
-        "Gọi 115 và lực lượng cứu hộ chuyên trách",
-        "Chỉ di chuyển nạn nhân ra nơi thoáng khí khi có thể thực hiện an toàn từ khu vực không nhiễm khí",
-        "Đặt nạn nhân ở nơi an toàn và đánh giá ABC",
-        "Nếu nạn nhân bất tỉnh hoặc khó thở gọi cấp cứu ngay và hỗ trợ hô hấp tuần hoàn theo hướng dẫn của nhân viên cấp cứu",
-        "Chỉ người được huấn luyện và có thiết bị bảo hộ hô hấp phù hợp mới được tiếp cận khu vực nguy hiểm",
-        "Nhân viên y tế đánh giá oxy hóa máu và điều trị hỗ trợ hô hấp tuần hoàn",
-        "Chuyển đến bệnh viện ngay cả khi nạn nhân có vẻ hồi phục sau phơi nhiễm đáng kể vì tổn thương phổi có thể xuất hiện muộn"
-      ],
-      "avoid": [
-        "Không dựa vào mùi để xác định khí đã hết",
-        "Không tự ý vào hầm giếng cống rãnh để cứu người",
-        "Không dùng khẩu trang thông thường thay cho thiết bị bảo hộ chuyên dụng",
-        "Không tự ý sử dụng thuốc giải độc hoặc thuốc điều trị tại nhà",
-        "Không trì hoãn cấp cứu khi có rối loạn tri giác hoặc khó thở"
-      ],
-      "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
-      "diagnosis": "Khai thác hoàn cảnh phơi nhiễm và thời gian tiếp xúc, đánh giá tri giác và dấu hiệu sinh tồn, đánh giá đường thở và hô hấp, đo SpO2, khí máu động mạch và lactate để đánh giá tình trạng thiếu oxy và toan chuyển hóa, điện tâm đồ để phát hiện rối loạn nhịp, X-quang ngực khi nghi tổn thương phổi, chẩn đoán chủ yếu dựa vào tiền sử phơi nhiễm và biểu hiện lâm sàng",
-      "source": "ATSDR — Hydrogen Sulfide — Medical Management Guidelines — https://wwwn.cdc.gov/TSP/MMG/MMGDetails.aspx?mmgid=387&toxid=67 — truy cập 2026-11-13",
-      "severity": "nguyhip"
-    },
-    {
-      "id": "ngo-doc-ammonia",
-      "name": "Ammonia (NH₃)",
-      "category": "Dung môi, khí, kim loại",
-      "aliases": [
-        "amoniac",
-        "khí amoniac",
-        "NH3",
-        "ammonia"
-      ],
-      "description": "Ammonia là khí không màu, có mùi khai và tính kiềm mạnh, gây kích ứng và ăn mòn mô tiếp xúc. Phơi nhiễm có thể gây tổn thương mắt, da và đường hô hấp; trường hợp nặng có thể dẫn đến phù nề đường thở và tổn thương phổi.",
-      "cause": "Rò rỉ hệ thống làm lạnh công nghiệp, sự cố trong nhà máy sản xuất hoặc sử dụng phân bón, tiếp xúc với dung dịch ammonia đậm đặc, tai nạn trong bảo quản và vận chuyển hóa chất, sử dụng hoặc trộn chất tẩy rửa không đúng cách, phơi nhiễm trong khu vực thông khí kém",
-      "routes": [
-        "hohap",
-        "mat",
-        "da",
-        "anuong"
-      ],
-      "symptoms": [],
-      "earlySymptoms": [
-        "Cay xót mắt",
-        "chảy nước mắt",
-        "kích ứng mũi họng",
-        "ho",
-        "khàn tiếng",
-        "đau tức ngực",
-        "khó thở",
-        "khò khè",
-        "buồn nôn",
-        "nôn",
-        "đau đầu",
-        "bỏng hóa chất ở mắt hoặc da",
-        "co thắt phế quản"
-      ],
-      "severeSymptoms": [
-        "phù nề đường thở",
-        "phù phổi",
-        "suy hô hấp trong trường hợp nặng"
-      ],
-      "firstAid": [
-        "Đưa nạn nhân rời khỏi khu vực nhiễm khí đến nơi có không khí trong lành nếu có thể thực hiện an toàn",
-        "Gọi 115 khi có khó thở đau ngực ho nhiều hoặc tổn thương mắt da",
-        "Không cho người không có bảo hộ đi vào khu vực rò rỉ",
-        "Nếu hóa chất lỏng dính vào quần áo hoặc da thì người hỗ trợ phải tránh tiếp xúc trực tiếp và thực hiện loại bỏ quần áo nhiễm bẩn khi an toàn",
-        "Rửa vùng da tiếp xúc bằng nhiều nước sạch",
-        "Nếu mắt tiếp xúc với hóa chất rửa liên tục bằng nước sạch ít nhất 15 phút và chuyển đi khám khẩn cấp",
-        "Giữ nạn nhân nghỉ ngơi và theo dõi hô hấp",
-        "Nhân viên y tế hỗ trợ oxy và thông khí khi cần",
-        "Chuyển viện khẩn cấp nếu có khàn tiếng khó thở khò khè đau ngực hoặc bỏng hóa chất",
-        "Không tự gây nôn",
-        "không móc họng và không tự cho uống than hoạt hoặc chất trung hòa khi chưa có hướng dẫn của nhân viên y tế"
-      ],
-      "avoid": [
-        "Không trộn ammonia với thuốc tẩy hoặc các chất tẩy rửa khác",
-        "Không tự ý trung hòa hóa chất bằng acid",
-        "Không dụi mắt hoặc chà xát vùng da tổn thương",
-        "Không tự bôi hóa chất hoặc thuốc lên vùng bỏng",
-        "Không gây nôn nếu nuốt phải dung dịch ammonia",
-        "Không tự ý sử dụng thuốc giải độc",
-        "Không quay lại khu vực rò rỉ khi chưa được xác nhận an toàn"
-      ],
-      "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
-      "diagnosis": "Khai thác nguồn hóa chất và đường phơi nhiễm, đánh giá ABC và dấu hiệu sinh tồn, khám mắt da và niêm mạc, đo SpO2, khí máu động mạch khi có suy hô hấp, X-quang ngực khi nghi tổn thương phổi, đánh giá phù nề đường thở và co thắt phế quản, theo dõi diễn biến hô hấp vì tổn thương phổi có thể tiến triển sau phơi nhiễm",
-      "source": "ATSDR — Ammonia — Medical Management Guidelines — https://wwwn.cdc.gov/TSP/MMG/MMGDetails.aspx?mmgid=7&toxid=2 — truy cập 2026-11-13",
-      "severity": "nguyhip"
-    },
-    {
-      "id": "ngo-doc-luu-huynh-dioxit",
-      "name": "Lưu huỳnh đioxit (SO₂)",
-      "category": "Dung môi, khí, kim loại",
-      "aliases": [
-        "sulfur dioxide",
-        "sulfurous anhydride",
-        "khí SO2",
-        "khí lưu huỳnh dioxit"
-      ],
-      "description": "Lưu huỳnh đioxit là khí không màu, có mùi hắc gây kích ứng mạnh niêm mạc mắt và đường hô hấp. Phơi nhiễm có thể gây co thắt phế quản, đặc biệt ở người mắc hen, và có thể dẫn đến phù phổi khi tiếp xúc nghiêm trọng.",
-      "cause": "Khói và khí thải từ quá trình đốt nhiên liệu chứa lưu huỳnh, sự cố trong nhà máy hóa chất và công nghiệp luyện kim, hoạt động sản xuất hoặc sử dụng hóa chất chứa lưu huỳnh, rò rỉ từ thiết bị chứa khí nén, phơi nhiễm trong khu vực công nghiệp hoặc nơi thông khí kém",
-      "routes": [
-        "hohap",
-        "mat",
-        "da"
-      ],
-      "symptoms": [],
-      "earlySymptoms": [
-        "Cay mắt",
-        "chảy nước mắt",
-        "kích ứng mũi họng",
-        "chảy nước mũi",
-        "ho",
-        "khàn tiếng",
-        "đau họng",
-        "tức ngực",
-        "khó thở",
-        "khò khè",
-        "co thắt phế quản",
-        "buồn nôn",
-        "đau đầu"
-      ],
-      "severeSymptoms": [
-        "phù phổi",
-        "suy hô hấp trong trường hợp nặng"
-      ],
-      "firstAid": [
-        "Đưa nạn nhân ra khỏi khu vực có khí đến nơi thoáng khí nếu có thể thực hiện an toàn",
-        "Gọi 115 khi có khó thở đau ngực ho kéo dài hoặc khò khè",
-        "Không để người cứu hộ tiếp xúc với khu vực nhiễm khí khi chưa có bảo hộ phù hợp",
-        "Nếu tiếp xúc với khí đơn thuần và không có hóa chất lỏng bám trên người thì ưu tiên đưa ra nơi an toàn và đánh giá hô hấp",
-        "Nếu tiếp xúc với lưu huỳnh đioxit dạng lỏng hoặc quần áo bị nhiễm hóa chất thì tránh tiếp xúc trực tiếp và thực hiện loại bỏ quần áo nhiễm bẩn khi an toàn",
-        "Rửa da hoặc mắt bị tiếp xúc với hóa chất lỏng bằng nhiều nước sạch",
-        "Giữ nạn nhân nghỉ ngơi và theo dõi tình trạng hô hấp",
-        "Nhân viên y tế hỗ trợ oxy thuốc giãn phế quản và thông khí khi có chỉ định",
-        "Chuyển viện để theo dõi nếu có triệu chứng hô hấp sau phơi nhiễm đáng kể"
-      ],
-      "avoid": [
-        "Không tự ý vào khu vực rò rỉ để cứu người",
-        "Không dựa vào mùi để đánh giá mức độ an toàn",
-        "Không tự ý dùng thuốc xịt hen hoặc thuốc khác của người khác",
-        "Không tự ý sử dụng thuốc giải độc",
-        "Không trì hoãn cấp cứu khi có khó thở hoặc đau ngực"
-      ],
-      "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
-      "diagnosis": "Khai thác hoàn cảnh và thời gian phơi nhiễm, đánh giá ABC và dấu hiệu sinh tồn, khám mắt và đường hô hấp, đo SpO2, khí máu động mạch khi có biểu hiện suy hô hấp, X-quang ngực khi nghi tổn thương phổi hoặc phù phổi, đánh giá co thắt phế quản và tình trạng hen, theo dõi diễn biến hô hấp vì tổn thương phổi có thể tiến triển sau phơi nhiễm",
-      "source": "ATSDR — Sulfur Dioxide — Medical Management Guidelines — https://wwwn.cdc.gov/TSP/MMG/MMGDetails.aspx?mmgid=249&toxid=46 — truy cập 2026-11-13",
-      "severity": "nang"
-    },
-    {
-      "id": "methemoglobin",
-      "name": "Chất gây methemoglobin",
-      "category": "Dung môi, khí, kim loại",
-      "aliases": [
-        "metHb",
-        "methemoglobin",
-        "nitrit",
-        "nitrat",
-        "anilin",
-        "dẫn xuất nitro thơm",
-        "clorat"
-      ],
-      "description": "Sắt trong hemoglobin bị oxy hóa từ Fe2+ thành Fe3+ nên hemoglobin giảm khả năng vận chuyển oxy. Tác nhân thường gặp gồm nitrit, nitrat, anilin và dẫn xuất nitro thơm, clorat và một số chất oxy hóa mạnh.",
-      "cause": "",
-      "routes": [
-        "anuong",
-        "hohap",
-        "da"
-      ],
-      "symptoms": [],
-      "earlySymptoms": [
-        "da môi và đầu chi tím tái",
-        "đau đầu",
-        "chóng mặt",
-        "mệt mỏi",
-        "buồn nôn",
-        "khó thở",
-        "tim đập nhanh"
-      ],
-      "severeSymptoms": [
-        "lú lẫn",
-        "rối loạn ý thức",
-        "co giật",
-        "hôn mê",
-        "thiếu oxy mô nghiêm trọng"
-      ],
-      "firstAid": [
-        "Gọi 115 hoặc đưa ngay đến cơ sở cấp cứu",
-        "Đưa nạn nhân ra khỏi khu vực nhiễm độc nếu làm được an toàn",
-        "Cởi bỏ quần áo nhiễm bẩn khi an toàn",
-        "Rửa vùng da tiếp xúc bằng nhiều nước",
-        "Không tự gây nôn và không tự dùng thuốc giải độc",
-        "Theo dõi hô hấp và ý thức trong khi chờ cấp cứu"
-      ],
-      "avoid": [
-        "Tự gây nôn",
-        "Tự dùng methylene blue",
-        "Chạm trực tiếp vào hóa chất dính trên da nạn nhân",
-        "Cho uống khi đã rối loạn ý thức"
-      ],
-      "antidote": "Methylene blue do bác sĩ chỉ định và cần lưu ý chống chỉ định như thiếu G6PD và tương tác thuốc",
-      "diagnosis": "Đo methemoglobin bằng co-oximetry, dùng máy khí máu có co-oximetry hoặc máy đo methemoglobin chuyên dụng. Pulse oximeter thường cho SpO₂ giả bình thường nên không loại trừ. Khai thác tác nhân oxy hóa như nitrit, nitrat, anilin, dẫn xuất nitro thơm, clorat, benzocain, dapsone; đánh giá thiếu oxy mô và khí máu. Methylene blue là quyết định điều trị của bác sĩ, không dùng cho mọi trường hợp tím tái; phải cân nhắc thiếu G6PD, bệnh lý mạch vành và tương tác thuốc.",
-      "source": "StatPearls, NCBI Bookshelf NBK537317 — Methemoglobinemia — https://www.ncbi.nlm.nih.gov/books/NBK537317/ — truy cập 2026-11-13",
-      "severity": "nang"
-    },
-    {
-      "id": "chi",
-      "name": "Chì (Pb)",
-      "category": "Dung môi, khí, kim loại",
-      "aliases": [
-        "lead",
-        "Pb",
-        "nhiễm chì",
-        "sơn chì",
-        "ắc quy chì"
-      ],
-      "description": "Kim loại nặng tích lũy trong xương và mô mềm. Chì vô cơ (sơn, bụi, ắc quy, luyện kim, nước nhiễm) hấp thu qua đường hô hấp và tiêu hóa. Chì hữu cơ (tetraethyl chì trong xăng cũ) hấp thu cả qua da và gây độc thần kinh trung ương nặng hơn. Trẻ em có nguy cơ tổn thương phát triển thần kinh ngay ở mức chì máu thấp và không có ngưỡng an toàn.",
-      "cause": "",
-      "routes": [
-        "hohap",
-        "anuong",
-        "da"
-      ],
-      "symptoms": [],
-      "earlySymptoms": [
-        "đau bụng",
-        "nôn",
-        "mệt",
-        "thiếu máu",
-        "giảm khả năng tập trung"
-      ],
-      "severeSymptoms": [
-        "đau bụng quặn",
-        "táo bón",
-        "thiếu máu",
-        "bệnh lý thần kinh ngoại biên",
-        "tổn thương thận",
-        "biểu hiện thần kinh nặng",
-        "ảnh hưởng phát triển thần kinh và học tập ở trẻ"
-      ],
-      "firstAid": [
-        "Ngừng phơi nhiễm ngay",
-        "Tìm và loại bỏ nguồn chì trong nhà hoặc nơi làm việc",
-        "Rửa tay và vệ sinh nhà bằng khăn ẩm thay vì quét khô",
-        "Đưa đến cơ sở y tế để định lượng chì máu",
-        "Mang theo vật hoặc mẫu nghi chứa chì",
-        "Không tự dùng thuốc chelat",
-        "Không tự gây nôn",
-        "không móc họng và không tự cho uống than hoạt hoặc chất trung hòa khi chưa có hướng dẫn của nhân viên y tế"
-      ],
-      "avoid": [
-        "Tự dùng thuốc chelat",
-        "Hút bụi khô hoặc quét bụi sơn chì",
-        "Cho trẻ chơi ở khu vực có bụi sơn cũ",
-        "Ăn uống tại nơi làm việc có bụi chì",
-        "Tự gây nôn hoặc móc họng"
-      ],
-      "antidote": "EDTA calci dinatri hoặc DMSA do bác sĩ chỉ định theo nồng độ chì và triệu chứng",
-      "diagnosis": "Định lượng chì trong máu toàn phần; công thức máu tìm thiếu máu hồng cầu nhỏ và hồng cầu có hạt base ưa kiềm; đánh giá chức năng thận và thần kinh. Chẩn đoán phơi nhiễm mạn dựa trên chì máu, không dựa trên triệu chứng. Ca có triệu chứng thần kinh cần xử trí cấp cứu. Chelat do bác sĩ chỉ định theo mức chì máu và triệu chứng.",
-      "source": "StatPearls, NCBI Bookshelf NBK541097 — Lead Toxicity — https://www.ncbi.nlm.nih.gov/books/NBK541097/ — truy cập 2026-11-13",
-      "severity": "nang"
-    },
-    {
-      "id": "arsen",
-      "name": "Arsen (As)",
-      "category": "Dung môi, khí, kim loại",
-      "aliases": [
-        "arsenic",
-        "As",
-        "thạch tín",
-        "asen",
-        "arsen vô cơ"
-      ],
-      "description": "Có trong nước ngầm, đất, thực phẩm và môi trường bị nhiễm, trong khai khoáng, luyện kim và một số hóa chất bảo vệ thực vật cũ. Dạng vô cơ độc hơn dạng hữu cơ từ hải sản.",
-      "cause": "",
-      "routes": [
-        "anuong",
-        "hohap",
-        "da"
-      ],
-      "symptoms": [],
-      "earlySymptoms": [
-        "đau bụng",
-        "nôn",
-        "tiêu chảy nhiều",
-        "mất nước",
-        "mệt"
-      ],
-      "severeSymptoms": [
-        "tụt huyết áp",
-        "rối loạn nhịp",
-        "tổn thương gan",
-        "tổn thương thận",
-        "tổn thương thần kinh",
-        "thay đổi sắc tố da",
-        "dày sừng lòng bàn tay và bàn chân",
-        "thiếu máu"
-      ],
-      "firstAid": [
-        "Ngừng phơi nhiễm ngay",
-        "Gọi 115 nếu nôn nhiều đau bụng dữ dội hoặc li bì",
-        "Đánh giá đường thở hô hấp tuần hoàn trước",
-        "Đưa đi viện để xét nghiệm arsen nước tiểu và đánh giá điện giải",
-        "Không cho uống bất cứ thứ gì nếu người bệnh lơ mơ co giật nôn liên tục khó nuốt hoặc có nguy cơ sặc",
-        "Bù dịch do cơ sở y tế quyết định",
-        "Giữ ấm và theo dõi nhịp tim",
-        "Mang theo mẫu nước hoặc thực phẩm nghi nhiễm",
-        "Không tự gây nôn",
-        "không móc họng và không tự cho uống than hoạt hoặc chất trung hòa khi chưa có hướng dẫn của nhân viên y tế"
-      ],
-      "avoid": [
-        "Tự dùng thuốc chelat",
-        "Tự gây nôn khi đã nôn nhiều",
-        "Tự bù nước bằng oresol khi còn nôn liên tục hoặc rối loạn ý thức",
-        "Cho uống khi đang lơ mơ hoặc co giật",
-        "Uống nước giếng nghi nhiễm chưa được xét nghiệm",
-        "Chờ đỡ đau bụng mới đi viện"
-      ],
-      "antidote": "Dimercaprol (BAL) hoặc DMSA do chuyên gia chống độc cân nhắc tùy dạng arsen và thời điểm",
-      "diagnosis": "Định lượng arsen trong nước tiểu 24 giờ và trong máu khi cấp; đánh giá điện giải, chức năng gan thận, điện tâm đồ. Arsen hữu cơ từ hải sản làm arsen niệu tăng mà không phản ánh ngộ độc, nên diễn giải kết quả do chuyên gia chống độc thực hiện. Chelat do bác sĩ chỉ định.",
-      "source": "StatPearls, NCBI Bookshelf NBK541125 — Arsenic Toxicity — https://www.ncbi.nlm.nih.gov/books/NBK541125/ — truy cập 2026-11-13",
-      "severity": "nguyhip"
-    },
-    {
-      "id": "thuy-ngan",
-      "name": "Thủy ngân (Hg)",
-      "category": "Dung môi, khí, kim loại",
-      "aliases": [
-        "mercury",
-        "Hg",
-        "thủy ngân kim loại",
-        "muối thủy ngân vô cơ",
-        "methylmercury",
-        "nhiệt kế vỡ"
-      ],
-      "description": "Thủy ngân kim loại trong nhiệt kế và bóng đèn gây độc chủ yếu qua hơi hít vào; muối vô cơ gây bỏng tiêu hóa; methylmercury tích lũy trong chuỗi thức ăn thủy sản.",
-      "cause": "",
-      "routes": [
-        "hohap",
-        "anuong",
-        "da"
-      ],
-      "symptoms": [],
-      "earlySymptoms": [
-        "ho",
-        "khó thở",
-        "đau rát miệng",
-        "nôn",
-        "tiêu chảy",
-        "run tay",
-        "đau đầu",
-        "mất ngủ",
-        "dễ kích thích"
-      ],
-      "severeSymptoms": [
-        "viêm phổi",
-        "xuất huyết tiêu hóa",
-        "sốc",
-        "suy thận cấp",
-        "viêm lợi",
-        "tăng tiết nước bọt",
-        "giảm trí nhớ",
-        "rối loạn phối hợp vận động và nói nghe",
-        "tổn thương phát triển thần kinh thai nhi"
-      ],
-      "firstAid": [
-        "Đưa nạn nhân ra khỏi vùng có hơi thủy ngân",
-        "Gọi 115 nếu khó thở hoặc đau ngực",
-        "Cởi bỏ quần áo nhiễm và rửa da bằng nhiều nước",
-        "Mở cửa thông khí và không hút bụi thủy ngân tràn",
-        "Thu gom thủy ngân theo hướng dẫn môi trường hoặc y tế",
-        "Đưa đi viện để đánh giá hô hấp và thận",
-        "Không tự gây nôn",
-        "không móc họng và không tự cho uống than hoạt hoặc chất trung hòa khi chưa có hướng dẫn của nhân viên y tế"
-      ],
-      "avoid": [
-        "Hút bụi hoặc quét thủy ngân đổ tràn bằng dụng cụ gia đình",
-        "Tự dùng BAL",
-        "Đun nóng hoặc đốt thủy ngân",
-        "Mang thai mà ăn nhiều cá lớn ăn thịt nghi nhiễm",
-        "Tự gây nôn hoặc móc họng"
-      ],
-      "antidote": "DMSA hoặc thuốc tạo phức khác do chuyên khoa cân nhắc; không dùng BAL với hơi thủy ngân và thủy ngân hữu cơ",
-      "diagnosis": "",
-      "source": "StatPearls, NCBI Bookshelf NBK499935 — Mercury Toxicity — https://www.ncbi.nlm.nih.gov/books/NBK499935/ — truy cập 2026-11-13",
-      "severity": "nang"
-    },
-    {
-      "id": "acid-vo-co",
-      "name": "Acid vô cơ ăn mòn",
-      "category": "Dung môi, khí, kim loại",
-      "aliases": [
-        "acid sulfuric",
-        "acid nitric",
-        "acid clohydric",
-        "acid flohydric",
-        "H2SO4",
-        "HNO3",
-        "HCl",
-        "HF",
-        "nước ắc quy"
-      ],
-      "description": "Gồm acid sulfuric, nitric, clohydric và hydrofluoric trong công nghiệp phân bón, ắc quy, tẩy rửa và xử lý kim loại. Gây bỏng ăn mòn đường tiêu hóa, da, mắt và đường thở. Acid flohydric (HF) khác các acid khác: dung dịch loãng vẫn ngấm sâu vào mô, gắn calci và magnesi, gây hạ calci máu, hạ magnesi máu, tăng kali máu và rối loạn nhịp tim có thể đe dọa tính mạng; biểu hiện toàn thân có thể xuất hiện chậm sau nhiều giờ.",
-      "cause": "",
-      "routes": [
-        "anuong",
-        "hohap",
-        "da",
-        "mat"
-      ],
-      "symptoms": [],
-      "earlySymptoms": [
-        "đau rát miệng và họng",
-        "đau rát ngực và bụng",
-        "khó nuốt",
-        "nôn",
-        "với HF: đau da dữ dội",
-        "da nhợt",
-        "tê vùng tiếp xúc"
-      ],
-      "severeSymptoms": [
-        "nôn ra máu",
-        "thủng đường tiêu hóa",
-        "sốc",
-        "suy hô hấp",
-        "phù phổi",
-        "bỏng và loét da",
-        "tổn thương giác mạc",
-        "giảm thị lực",
-        "với HF: hạ calci máu",
-        "hạ magnesi máu",
-        "tăng kali máu",
-        "khoảng QT kéo dài",
-        "loạn nhịp thất"
-      ],
-      "firstAid": [
-        "Cởi bỏ ngay quần áo nhiễm và rửa da bằng nhiều nước sạch",
-        "Rửa mắt liên tục bằng nước sạch ít nhất 15 phút",
-        "Nếu hít phải thì đưa ra nơi thoáng khí và gọi 115",
-        "Nếu nuốt phải thì KHÔNG gây nôn và KHÔNG cho uống chất trung hòa",
-        "Không tự rửa dạ dày và không cho uống thêm bất kỳ chất nào",
-        "Đưa ngay cơ sở y tế để đánh giá bỏng và biến chứng"
-      ],
-      "avoid": [
-        "Gây nôn",
-        "Trung hòa bằng kiềm hoặc bằng nước vôi",
-        "Tự rửa dạ dày",
-        "Cho uống sữa hoặc nước chanh",
-        "Chờ đỡ đau mới đi viện"
-      ],
-      "antidote": "Không có chất trung hòa an toàn. Với HF, calci là điều trị đặc hiệu và chỉ thực hiện tại cơ sở y tế, không tự làm tại nhà.",
-      "diagnosis": "Đánh giá ABC và nội soi tiêu hóa khi có chỉ định. Với HF phải đo calci, magnesi, kali máu và làm điện tâm đồ, theo dõi tim mạch liên tục vì điện giải có thể còn bình thường lúc đầu dù nguy cơ loạn nhịp đã có.",
-      "source": "StatPearls, NCBI Bookshelf NBK557442 — Caustic Ingestions — https://www.ncbi.nlm.nih.gov/books/NBK557442/ — truy cập 2026-11-13",
-      "severity": "nguyhip"
-    },
-    {
-      "id": "kiem-an-mon",
-      "name": "Kiềm ăn mòn",
-      "category": "Dung môi, khí, kim loại",
-      "aliases": [
-        "NaOH",
-        "KOH",
-        "amoniac",
-        "xút",
-        "nước tẩy",
-        "kiềm ăn mòn",
-        "xi măng",
-        "hóa chất hồ bơi"
-      ],
-      "description": "Gồm NaOH, KOH, amoniac và các chất tẩy rửa, tẩy trắng, sản phẩm vệ sinh công nghiệp, hóa chất hồ bơi và xi măng. Kiềm ăn mòn gây tổn thương sâu và lan rộng hơn acid vì ngấm sâu vào mô. Hóa chất hồ bơi và xi măng là nguồn thường gặp ở trẻ em. Không dùng acid hoặc giấm để trung hòa.",
-      "cause": "",
-      "routes": [
-        "anuong",
-        "hohap",
-        "da",
-        "mat"
-      ],
-      "symptoms": [],
-      "earlySymptoms": [
-        "đau rát miệng và họng",
-        "đau rát ngực và bụng",
-        "chảy nước bọt",
-        "khó nuốt",
-        "khàn tiếng"
-      ],
-      "severeSymptoms": [
-        "nôn",
-        "xuất huyết tiêu hóa",
-        "ho",
-        "thở rít",
-        "khó thở",
-        "bỏng da",
-        "phồng rộp",
-        "loét",
-        "tổn thương giác mạc"
-      ],
-      "firstAid": [
-        "Cởi bỏ ngay quần áo nhiễm và rửa da bằng nhiều nước sạch",
-        "Rửa mắt liên tục bằng nước sạch ít nhất 15 phút",
-        "Nếu hít phải thì đưa ra nơi thoáng khí và gọi 115",
-        "Nếu nuốt phải thì KHÔNG gây nôn và KHÔNG dùng acid để trung hòa",
-        "Không tự rửa dạ dày và không cho uống thêm bất kỳ chất nào",
-        "Đưa ngay cơ sở y tế để bảo vệ đường thở và đánh giá tổn thương thực quản dạ dày"
-      ],
-      "avoid": [
-        "Gây nôn",
-        "Dùng acid hoặc giấm chanh để trung hòa",
-        "Tự rửa dạ dày",
-        "Cho uống nước khi đang nôn nhiều hoặc lơ mơ",
-        "Nằm ngửa khi đang chảy nước bọt nhiều"
-      ],
-      "antidote": "Không có chất trung hòa an toàn; điều trị đặc hiệu tại bệnh viện",
-      "diagnosis": "",
-      "source": "StatPearls, NCBI Bookshelf NBK557442 — Caustic Ingestions — https://www.ncbi.nlm.nih.gov/books/NBK557442/ — truy cập 2026-11-13",
-      "severity": "nguyhip"
-    },
-    {
-      "id": "kien-lua-dot",
-      "name": "Kiến lửa đốt",
-      "category": "Dung môi, khí, kim loại",
-      "aliases": [
-        "kiến lửa",
-        "fire ant",
-        "kiến lửa đỏ",
-        "Solenopsis"
-      ],
-      "description": "Kiến lửa thường đốt nhiều lần khi tổ bị động chạm. Nọc gây đau rát, sẩn phù và mụn mủ tại chỗ; một số trường hợp có phản ứng dị ứng toàn thân hoặc phản vệ.",
-      "cause": "",
-      "routes": [
-        "da",
-        "tiem"
-      ],
-      "symptoms": [],
-      "earlySymptoms": [
-        "đau rát đột ngột",
-        "đỏ da",
-        "sưng",
-        "ngứa",
-        "nổi sẩn hoặc mụn nước/mụn mủ nhỏ tại vị trí đốt"
-      ],
-      "severeSymptoms": [
-        "mề đay lan rộng",
-        "phù môi hoặc lưỡi",
-        "khàn tiếng",
-        "khó thở",
-        "khò khè",
-        "nôn đau bụng",
-        "chóng mặt",
-        "tụt huyết áp",
-        "ngất"
-      ],
-      "firstAid": [
-        "Rời khỏi khu vực có kiến và tránh bị đốt thêm",
-        "Phủi kiến khỏi da và rửa vùng đốt bằng xà phòng cùng nước sạch",
-        "Chườm mát bọc khăn để giảm đau và sưng",
-        "Không gãi hoặc làm vỡ mụn mủ",
-        "Theo dõi dấu hiệu dị ứng toàn thân",
-        "Gọi 115 ngay nếu khó thở phù lưỡi họng choáng hoặc ngất",
-        "Nếu người bệnh có bút adrenalin đã được kê thì sử dụng theo kế hoạch cấp cứu đã được hướng dẫn và vẫn gọi cấp cứu"
-      ],
-      "avoid": [
-        "Đắp hóa chất hoặc lá không rõ nguồn gốc",
-        "Chọc vỡ mụn mủ",
-        "Bóp hoặc cào xát vùng đốt",
-        "Trì hoãn cấp cứu khi có dấu hiệu phản vệ"
-      ],
-      "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
-      "diagnosis": "",
-      "source": "CDC — Insects and Scorpions at Work — https://www.cdc.gov/niosh/outdoor-workers/about/insects-and-scorpions.html — truy cập 2026-11-13",
-      "severity": "nang"
-    },
-    {
-      "id": "kien-ba-khoang",
-      "name": "Viêm da tiếp xúc do kiến ba khoang",
-      "category": "Dung môi, khí, kim loại",
-      "aliases": [
-        "kiến ba khoang",
-        "Paederus",
-        "rove beetle",
-        "viêm da Paederus"
-      ],
-      "description": "Dịch cơ thể kiến ba khoang chứa pederin gây viêm da tiếp xúc kích ứng/độc tế bào. Tổn thương thường xuất hiện sau khi nghiền hoặc chà xát côn trùng lên da; không phải do kiến đốt hay truyền nọc qua vết cắn.",
-      "cause": "",
-      "routes": [
-        "da",
-        "mat"
-      ],
-      "symptoms": [],
-      "earlySymptoms": [
-        "nóng rát",
-        "đỏ da",
-        "dát hoặc mảng đỏ thành vệt",
-        "mụn nước hoặc mụn mủ nhỏ",
-        "tổn thương có thể thành hai dải đối xứng ở vùng da tiếp xúc"
-      ],
-      "severeSymptoms": [
-        "phỏng rộp rộng",
-        "đau nhiều",
-        "tổn thương vùng mặt hoặc sinh dục",
-        "sưng đau mắt",
-        "đỏ mắt",
-        "chảy nước mắt",
-        "nhìn mờ hoặc tổn thương giác mạc"
-      ],
-      "firstAid": [
-        "Không dùng tay đập hoặc nghiền côn trùng trên da",
-        "Nếu vừa tiếp xúc thì rửa vùng da bằng nhiều nước và xà phòng",
-        "Thay và giặt riêng quần áo có thể dính dịch côn trùng",
-        "Không dụi mắt nếu nghi tay đã tiếp xúc dịch côn trùng",
-        "Nếu dính mắt thì rửa liên tục bằng nước sạch hoặc NaCl 0.9% và đến cơ sở y tế",
-        "Khám y tế nếu phỏng rộp nhiều đau tăng hoặc tổn thương ở mắt"
-      ],
-      "avoid": [
-        "Chà xát hoặc gãi vùng da tổn thương",
-        "Nghiền côn trùng bằng tay trần",
-        "Tự bôi hóa chất tẩy rửa hoặc thuốc không rõ thành phần",
-        "Tự chọc vỡ bóng nước"
-      ],
-      "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
-      "diagnosis": "",
-      "source": "DermNet — Paederus dermatitis — https://dermnetnz.org/topics/paederus-dermatitis — truy cập 2026-11-13",
-      "severity": "nang"
-    },
-    {
-      "id": "nhen-can",
-      "name": "Nhện cắn",
-      "category": "Dung môi, khí, kim loại",
-      "aliases": [
-        "nhện độc",
-        "spider bite",
-        "nhện góa phụ",
-        "nhện ẩn sĩ"
-      ],
-      "description": "Đa số vết nhện cắn chỉ gây phản ứng tại chỗ; một số loài có nọc gây đau cơ, co cứng cơ, triệu chứng thần kinh hoặc hoại tử da. Nhận diện loài thường không chắc chắn, không dựa riêng vào hình dạng vết thương để kết luận.",
-      "cause": "",
-      "routes": [
-        "da",
-        "tiem"
-      ],
-      "symptoms": [],
-      "earlySymptoms": [
-        "đau hoặc châm chích tại chỗ",
-        "đỏ",
-        "sưng",
-        "ngứa",
-        "đôi khi có hai dấu chấm nhỏ"
-      ],
-      "severeSymptoms": [
-        "đau cơ lan tỏa hoặc co thắt cơ",
-        "vã mồ hôi",
-        "đau bụng",
-        "buồn nôn nôn",
-        "tăng huyết áp",
-        "đau ngực",
-        "khó thở",
-        "sốt",
-        "vùng da phồng rộp hoặc hoại tử tiến triển",
-        "rối loạn ý thức"
-      ],
-      "firstAid": [
-        "Rời khỏi nơi có nhện và giữ người bệnh bình tĩnh",
-        "Rửa nhẹ vùng cắn bằng xà phòng và nước",
-        "Tháo nhẫn hoặc vật bó chặt gần vùng sưng",
-        "Có thể chườm mát bọc khăn từng đợt ngắn",
-        "Giữ lại ảnh con nhện chụp từ khoảng cách an toàn nếu có",
-        "Đến cơ sở y tế nếu đau tăng sưng lan hoặc có triệu chứng toàn thân",
-        "Gọi 115 nếu khó thở đau ngực co giật hoặc rối loạn ý thức"
-      ],
-      "avoid": [
-        "Rạch vết cắn hoặc hút nọc",
-        "Garô chi",
-        "Đắp lá hoặc hóa chất",
-        "Chườm đá trực tiếp kéo dài",
-        "Cố bắt nhện bằng tay"
-      ],
-      "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ; thuốc giải nọc nhện chỉ dùng trong ca nặng tại cơ sở có sẵn",
-      "diagnosis": "",
-      "source": "CDC — Venomous Spiders at Work — https://www.cdc.gov/niosh/outdoor-workers/about/venomous-spiders.html — truy cập 2026-11-13",
-      "severity": "nang"
-    },
-    {
-      "id": "bo-cap-dot",
-      "name": "Bò cạp đốt",
-      "category": "Dung môi, khí, kim loại",
-      "aliases": [
-        "bò cạp",
-        "bọ cạp",
-        "scorpion sting",
-        "nọc bò cạp"
-      ],
-      "description": "Nọc bò cạp tác động lên kênh ion thần kinh. Đa số gây đau và dị cảm tại chỗ; một số loài hoặc trường hợp, nhất là trẻ nhỏ, có thể gây kích thích thần kinh tự chủ, rối loạn tim mạch và suy hô hấp.",
-      "cause": "",
-      "routes": [
-        "da",
-        "tiem"
-      ],
-      "symptoms": [],
-      "earlySymptoms": [
-        "đau buốt hoặc bỏng rát tại chỗ",
-        "tê ran",
-        "dị cảm",
-        "sưng nhẹ",
-        "vã mồ hôi hoặc bồn chồn"
-      ],
-      "severeSymptoms": [
-        "co giật cơ hoặc giật nhãn cầu",
-        "tăng tiết nước bọt",
-        "nôn",
-        "tim nhanh hoặc loạn nhịp",
-        "tăng hoặc tụt huyết áp",
-        "khó thở",
-        "phù phổi",
-        "rối loạn ý thức"
-      ],
-      "firstAid": [
-        "Đưa người bệnh ra khỏi khu vực có bò cạp",
-        "Rửa nhẹ vị trí đốt bằng nước sạch và xà phòng",
-        "Giữ chi tương đối bất động và tháo vật bó chặt",
-        "Có thể chườm mát bọc khăn để giảm đau",
-        "Đưa trẻ em hoặc người có triệu chứng toàn thân đến bệnh viện ngay",
-        "Gọi 115 nếu khó thở co giật rối loạn ý thức hoặc bất thường tuần hoàn",
-        "Chụp ảnh con vật từ xa nếu an toàn"
-      ],
-      "avoid": [
-        "Rạch hoặc hút nọc",
-        "Garô",
-        "Đốt hoặc chườm nóng vết đốt",
-        "Tự tiêm thuốc hoặc tự dùng thuốc giải nọc",
-        "Cố bắt bò cạp bằng tay"
-      ],
-      "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
-      "diagnosis": "",
-      "source": "PMC — Management of scorpion envenoming — systematic review and meta-analysis — https://pmc.ncbi.nlm.nih.gov/articles/PMC5385045/ — truy cập 2026-11-13",
-      "severity": "nguyhip"
-    },
-    {
-      "id": "dong-cu",
-      "name": "Ngộ độc đồng (Cu)",
-      "category": "Dung môi, khí, kim loại",
-      "aliases": [
-        "copper",
-        "Cu",
-        "muối đồng",
-        "đồng sulfate",
-        "phèn xanh"
-      ],
-      "description": "Phơi nhiễm đồng có thể xảy ra khi nuốt muối đồng, tiếp xúc nghề nghiệp hoặc dùng nguồn nước nhiễm đồng. Nuốt lượng lớn muối đồng có thể gây kích ứng tiêu hóa, tan máu và tổn thương gan thận.",
-      "cause": "",
-      "routes": [
-        "anuong",
-        "hohap",
-        "da"
-      ],
-      "symptoms": [],
-      "earlySymptoms": [
-        "vị kim loại trong miệng",
-        "buồn nôn",
-        "nôn",
-        "đau bụng",
-        "tiêu chảy",
-        "đau đầu"
-      ],
-      "severeSymptoms": [
-        "nôn dịch xanh hoặc xanh lam",
-        "tan máu",
-        "vàng da",
-        "thiếu máu",
-        "tiểu sẫm màu",
-        "suy thận cấp",
-        "tổn thương gan",
-        "tụt huyết áp",
-        "rối loạn ý thức"
-      ],
-      "firstAid": [
-        "Ngừng phơi nhiễm và đưa người bệnh khỏi nguồn hóa chất",
-        "Nếu dính da thì cởi bỏ quần áo nhiễm và rửa bằng nhiều nước",
-        "Nếu dính mắt thì rửa liên tục bằng nước sạch hoặc NaCl 0.9%",
-        "Không gây nôn khi nuốt phải",
-        "Gọi 115 hoặc đến cơ sở y tế ngay nếu nuốt muối đồng hoặc có triệu chứng",
-        "Mang theo nhãn hóa chất hoặc ảnh bao bì",
-        "Việc xét nghiệm và điều trị thải kim loại do bác sĩ hoặc chuyên gia chống độc quyết định"
-      ],
-      "avoid": [
-        "Tự gây nôn",
-        "Tự dùng thuốc tạo phức/chelat",
-        "Tự trung hòa hóa chất",
-        "Cho uống sữa hoặc chất dân gian để giải độc"
-      ],
-      "antidote": "D-penicillamin hoặc DMPS (chất tạo phức kim loại) do bác sĩ chỉ định",
-      "diagnosis": "",
-      "source": "ATSDR — Copper — Toxicological Profile — https://wwwn.cdc.gov/TSP/ToxProfiles/ToxProfiles.aspx?id=206&tid=37 — truy cập 2026-11-13",
-      "severity": "nang"
-    },
-    {
-      "id": "kem-zn",
-      "name": "Ngộ độc kẽm (Zn)",
-      "category": "Dung môi, khí, kim loại",
-      "aliases": [
-        "zinc",
-        "Zn",
-        "muối kẽm",
-        "zinc sulfate",
-        "zinc chloride",
-        "khói oxit kẽm"
-      ],
-      "description": "Ngộ độc kẽm cấp thường do nuốt lượng lớn muối kẽm hoặc hít khói oxit kẽm khi hàn mạ kim loại. Khói oxit kẽm có thể gây sốt khói kim loại; nuốt muối kẽm gây kích ứng tiêu hóa và trường hợp nặng có thể gây tổn thương toàn thân.",
-      "cause": "",
-      "routes": [
-        "anuong",
-        "hohap",
-        "da"
-      ],
-      "symptoms": [],
-      "earlySymptoms": [
-        "buồn nôn",
-        "nôn",
-        "đau bụng",
-        "tiêu chảy",
-        "vị kim loại",
-        "ho",
-        "sốt",
-        "rét run",
-        "đau cơ sau phơi nhiễm khói"
-      ],
-      "severeSymptoms": [
-        "nôn tiêu chảy dữ dội",
-        "mất nước",
-        "tụt huyết áp",
-        "khó thở",
-        "tổn thương phổi",
-        "rối loạn ý thức",
-        "tổn thương tụy hoặc thận trong trường hợp nặng"
-      ],
-      "firstAid": [
-        "Đưa người hít khói ra nơi thoáng khí nếu bảo đảm an toàn",
-        "Cởi bỏ quần áo nhiễm và rửa da bằng nước",
-        "Rửa mắt liên tục nếu bị bắn hóa chất",
-        "Không gây nôn",
-        "Gọi 115 hoặc đưa đến cơ sở y tế khi nuốt lượng lớn hoặc có khó thở nôn nhiều hay rối loạn ý thức",
-        "Cung cấp tên hợp chất và đường phơi nhiễm cho nhân viên y tế"
-      ],
-      "avoid": [
-        "Tự gây nôn",
-        "Tự dùng thuốc chelat",
-        "Tiếp tục làm việc trong vùng có khói kim loại",
-        "Coi sốt sau hàn mạ là cảm cúm thông thường mà không khai báo phơi nhiễm"
-      ],
-      "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
-      "diagnosis": "",
-      "source": "ATSDR — Zinc — Toxicological Profile — https://wwwn.cdc.gov/TSP/ToxProfiles/ToxProfiles.aspx?id=302&tid=54 — truy cập 2026-11-13",
-      "severity": "nang"
-    },
-    {
-      "id": "crom-hexavalent",
-      "name": "Crom hóa trị sáu (Cr VI)",
-      "category": "Dung môi, khí, kim loại",
-      "aliases": [
-        "chromium VI",
-        "Cr(VI)",
-        "crom hexavalent",
-        "chromate",
-        "dichromate",
-        "cromat"
-      ],
-      "description": "Hợp chất crom hóa trị sáu có trong một số quy trình mạ, hàn thép không gỉ, sản xuất pigment và xử lý kim loại. Có thể gây bỏng/kích ứng da mắt, tổn thương đường hô hấp và độc tính toàn thân; phơi nhiễm nghề nghiệp kéo dài làm tăng nguy cơ ung thư phổi.",
-      "cause": "",
-      "routes": [
-        "hohap",
-        "da",
-        "mat",
-        "anuong"
-      ],
-      "symptoms": [],
-      "earlySymptoms": [
-        "kích ứng mũi họng",
-        "ho",
-        "khó thở",
-        "đau rát da",
-        "viêm loét da",
-        "đỏ mắt",
-        "đau mắt",
-        "buồn nôn hoặc đau bụng nếu nuốt phải"
-      ],
-      "severeSymptoms": [
-        "co thắt phế quản",
-        "phù phổi",
-        "bỏng hóa chất",
-        "loét vách ngăn mũi",
-        "tổn thương thận hoặc gan",
-        "sốc",
-        "rối loạn ý thức"
-      ],
-      "firstAid": [
-        "Bảo đảm an toàn người cứu và tránh tiếp xúc thứ cấp",
-        "Đưa người hít phải bụi/khói ra nơi thoáng khí",
-        "Cởi bỏ quần áo nhiễm bẩn và rửa da bằng nhiều nước",
-        "Rửa mắt liên tục bằng nước sạch hoặc NaCl 0.9% và chuyển khám mắt",
-        "Không gây nôn nếu nuốt phải",
-        "Gọi 115 hoặc chuyển viện khẩn nếu khó thở bỏng rộng hoặc triệu chứng toàn thân",
-        "Khai báo rõ phơi nhiễm Cr(VI) và mang nhãn hóa chất nếu an toàn"
-      ],
-      "avoid": [
-        "Quét khô hoặc thổi bụi crom",
-        "Chạm tay trần vào hóa chất",
-        "Tự trung hòa acid/kiềm",
-        "Tự dùng thuốc giải độc hoặc thuốc chelat",
-        "Tự gây nôn hoặc móc họng"
-      ],
-      "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
-      "diagnosis": "",
-      "source": "ATSDR — Chromium — Toxicological Profile — https://wwwn.cdc.gov/TSP/ToxProfiles/ToxProfiles.aspx?id=62&tid=17 — truy cập 2026-11-13 | OSHA — Hexavalent Chromium — Overview — https://www.osha.gov/hexavalent-chromium — truy cập 2026-11-13",
-      "severity": "nguyhip"
-    },
-    {
-      "id": "nhom-al",
-      "name": "Ngộ độc nhôm (Al)",
-      "category": "Dung môi, khí, kim loại",
-      "aliases": [
-        "aluminium",
-        "aluminum",
-        "Al",
-        "muối nhôm",
-        "phosphua nhôm"
-      ],
-      "description": "Độc tính phụ thuộc hợp chất và đường phơi nhiễm. Muối nhôm có thể gây kích ứng tiêu hóa; phơi nhiễm nghề nghiệp hoặc tích lũy ở người suy thận có thể liên quan độc tính thần kinh, xương và thiếu máu. Phosphua nhôm là độc chất riêng đã có mục trong nhóm thuốc BVTV và diệt chuột.",
-      "cause": "",
-      "routes": [
-        "anuong",
-        "hohap",
-        "da"
-      ],
-      "symptoms": [],
-      "earlySymptoms": [
-        "buồn nôn",
-        "nôn",
-        "đau bụng",
-        "táo bón hoặc tiêu chảy tùy hợp chất",
-        "mệt mỏi"
-      ],
-      "severeSymptoms": [
-        "lú lẫn",
-        "co giật",
-        "bệnh lý thần kinh",
-        "thiếu máu",
-        "đau xương hoặc bệnh xương do tích lũy kéo dài",
-        "suy thận hoặc rối loạn đa cơ quan"
-      ],
-      "firstAid": [
-        "Xác định tên hợp chất nhôm và đường phơi nhiễm",
-        "Ngừng phơi nhiễm và đưa khỏi khu vực bụi/khói nếu an toàn",
-        "Rửa da hoặc mắt bằng nhiều nước khi tiếp xúc",
-        "Không gây nôn",
-        "Đến cơ sở y tế nếu nuốt lượng lớn hoặc có triệu chứng",
-        "Người bệnh suy thận hoặc phơi nhiễm kéo dài cần được bác sĩ đánh giá riêng",
-        "Không nhầm muối nhôm thông thường với phosphua nhôm"
-      ],
-      "avoid": [
-        "Tự dùng thuốc chelat",
-        "Tự gây nôn",
-        "Tự xử trí phosphua nhôm như ngộ độc nhôm thông thường",
-        "Tiếp tục phơi nhiễm nghề nghiệp không bảo hộ"
-      ],
-      "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
-      "diagnosis": "",
-      "source": "ATSDR — Aluminum — Toxicological Profile — https://wwwn.cdc.gov/TSP/ToxProfiles/ToxProfiles.aspx?id=191&tid=34 — truy cập 2026-11-13",
-      "severity": "nang"
-    },
-    {
-      "id": "thiec-sn",
-      "name": "Ngộ độc thiếc (Sn)",
-      "category": "Dung môi, khí, kim loại",
-      "aliases": [
-        "tin",
-        "Sn",
-        "muối thiếc",
-        "organotin",
-        "thiếc hữu cơ"
-      ],
-      "description": "Độc tính thay đổi đáng kể theo dạng thiếc vô cơ hay hữu cơ. Muối thiếc vô cơ thường gây kích ứng tiêu hóa; một số hợp chất thiếc hữu cơ có thể gây độc thần kinh, gan và da.",
-      "cause": "",
-      "routes": [
-        "anuong",
-        "hohap",
-        "da"
-      ],
-      "symptoms": [],
-      "earlySymptoms": [
-        "buồn nôn",
-        "nôn",
-        "đau bụng",
-        "tiêu chảy",
-        "kích ứng da hoặc mắt"
-      ],
-      "severeSymptoms": [
-        "đau đầu",
-        "chóng mặt",
-        "lú lẫn",
-        "co giật",
-        "yếu cơ",
-        "tổn thương gan",
-        "rối loạn ý thức hoặc suy hô hấp trong phơi nhiễm nặng"
-      ],
-      "firstAid": [
-        "Ngừng phơi nhiễm và đưa người bệnh ra khỏi nguồn hóa chất",
-        "Rửa da và mắt bằng nhiều nước nếu bị tiếp xúc",
-        "Không gây nôn",
-        "Gọi 115 hoặc đến cơ sở y tế nếu nuốt phải hóa chất công nghiệp hoặc có triệu chứng thần kinh",
-        "Mang nhãn sản phẩm để xác định dạng thiếc",
-        "Điều trị và đánh giá độc tính phụ thuộc chính xác hợp chất"
-      ],
-      "avoid": [
-        "Tự gây nôn",
-        "Tự dùng thuốc chelat",
-        "Cho rằng mọi hợp chất thiếc có độc tính giống nhau",
-        "Tiếp tục tiếp xúc với hóa chất không rõ thành phần"
-      ],
-      "antidote": "Không có thuốc giải đặc hiệu — điều trị hỗ trợ",
-      "diagnosis": "",
-      "source": "ATSDR — Tin and Compounds — Toxicological Profile — https://wwwn.cdc.gov/TSP/ToxProfiles/ToxProfiles.aspx?id=543&tid=98 — truy cập 2026-11-13",
-      "severity": "nang"
-    },
-    {
-      "id": "thallium-tl",
-      "name": "Ngộ độc thallium (Tl)",
-      "category": "Dung môi, khí, kim loại",
-      "aliases": [
-        "thallium",
-        "Tl",
-        "tali",
-        "muối thallium"
-      ],
-      "description": "Kim loại nặng rất độc, có thể hấp thu qua tiêu hóa, hô hấp hoặc da. Thallium phân bố rộng và gây độc thần kinh, tiêu hóa, tim mạch; rụng tóc có thể xuất hiện muộn.",
-      "cause": "",
-      "routes": [
-        "anuong",
-        "hohap",
-        "da"
-      ],
-      "symptoms": [],
-      "earlySymptoms": [
-        "đau bụng",
-        "buồn nôn",
-        "nôn",
-        "tiêu chảy hoặc táo bón",
-        "đau rát đầu chi",
-        "dị cảm",
-        "đau cơ",
-        "mệt mỏi"
-      ],
-      "severeSymptoms": [
-        "bệnh lý thần kinh ngoại biên đau dữ dội",
-        "yếu liệt",
-        "rối loạn ý thức",
-        "co giật",
-        "loạn nhịp",
-        "suy đa cơ quan",
-        "rụng tóc muộn"
-      ],
-      "firstAid": [
-        "Gọi 115 hoặc chuyển viện khẩn khi nghi phơi nhiễm",
-        "Ngừng tiếp xúc và bảo vệ người sơ cứu khỏi bụi hoặc chất nhiễm",
-        "Cởi bỏ quần áo nhiễm và rửa da bằng nước cùng xà phòng",
-        "Không gây nôn và không tự cho than hoạt",
-        "Giữ lại bao bì hoặc mẫu nghi nhiễm trong điều kiện an toàn",
-        "Báo rõ nghi thallium để cơ sở y tế liên hệ chuyên gia chống độc và xét nghiệm chuyên biệt"
-      ],
-      "avoid": [
-        "Chờ rụng tóc mới đi viện",
-        "Tự dùng thuốc giải độc hoặc thuốc chelat",
-        "Chạm trực tiếp vào bột/chất nghi nhiễm",
-        "Tự thu gom chất độc không có bảo hộ",
-        "Tự gây nôn hoặc móc họng"
-      ],
-      "antidote": "Phổ xanh Berlin (Prussian blue) uống 250 mg/kg/ngày chia 2 đến 4 lần — thuốc giải chọn lọc do bác sĩ chỉ định",
-      "diagnosis": "",
-      "source": "ATSDR — Thallium — Toxicological Profile — https://wwwn.cdc.gov/TSP/ToxProfiles/ToxProfiles.aspx?id=309&tid=49 — truy cập 2026-11-13 | StatPearls, NCBI Bookshelf — Thallium Toxicity — https://www.ncbi.nlm.nih.gov/books/NBK513240/ — truy cập 2026-11-13",
-      "severity": "nguyhip"
-    },
-    {
-      "id": "antimon-sb",
-      "name": "Ngộ độc antimon (Sb)",
-      "category": "Dung môi, khí, kim loại",
-      "aliases": [
-        "antimony",
-        "Sb",
-        "stibium",
-        "hợp chất antimon"
-      ],
-      "description": "Antimon và hợp chất của nó có thể gây kích ứng da, mắt và đường hô hấp; nuốt phải lượng lớn có thể gây triệu chứng tiêu hóa, tim mạch và tổn thương gan thận. Độc tính phụ thuộc dạng hóa học.",
-      "cause": "",
-      "routes": [
-        "anuong",
-        "hohap",
-        "da",
-        "mat"
-      ],
-      "symptoms": [],
-      "earlySymptoms": [
-        "kích ứng mắt mũi họng",
-        "ho",
-        "đau đầu",
-        "buồn nôn",
-        "nôn",
-        "đau bụng",
-        "tiêu chảy"
-      ],
-      "severeSymptoms": [
-        "khó thở",
-        "viêm phổi",
-        "rối loạn nhịp tim",
-        "tụt huyết áp",
-        "tổn thương gan thận",
-        "rối loạn ý thức"
-      ],
-      "firstAid": [
-        "Đưa người bệnh khỏi vùng phơi nhiễm nếu an toàn",
-        "Cởi bỏ quần áo nhiễm và rửa da bằng nước",
-        "Rửa mắt liên tục nếu bị bắn hóa chất",
-        "Không gây nôn",
-        "Gọi 115 hoặc đến cơ sở y tế khi nuốt phải hợp chất antimon hoặc có triệu chứng toàn thân",
-        "Mang nhãn hóa chất để xác định dạng hợp chất"
-      ],
-      "avoid": [
-        "Tự gây nôn",
-        "Tự dùng thuốc chelat",
-        "Quét hoặc thổi bụi hóa chất",
-        "Tự trung hòa hóa chất"
-      ],
-      "antidote": "Dimercaprol (BAL) tiêm bắp hoặc DMPS do bác sĩ chỉ định",
-      "diagnosis": "",
-      "source": "ATSDR — Antimony — Toxicological Profile — https://wwwn.cdc.gov/TSP/ToxProfiles/ToxProfiles.aspx?id=332&tid=58 — truy cập 2026-11-13",
-      "severity": "nang"
-    }
-  ]
+ "toxins": [
+  {
+   "id": "kien-lua-dot",
+   "name": "Kiến lửa đốt",
+   "category": "Ngộ độc thực vật và độc tố tự nhiên",
+   "aliases": [
+    "kiến lửa",
+    "fire ant",
+    "kiến lửa đỏ",
+    "Solenopsis"
+   ],
+   "description": "Kiến lửa thường đốt nhiều lần khi tổ bị động chạm. Nọc gây đau rát, sẩn phù và mụn mủ tại chỗ; một số trường hợp có phản ứng dị ứng toàn thân hoặc phản vệ.",
+   "cause": "",
+   "routes": [
+    "da",
+    "tiem"
+   ],
+   "symptoms": [],
+   "earlySymptoms": [
+    "đau rát đột ngột",
+    "đỏ da",
+    "sưng",
+    "ngứa",
+    "nổi sẩn hoặc mụn nước/mụn mủ nhỏ tại vị trí đốt"
+   ],
+   "severeSymptoms": [
+    "mề đay lan rộng",
+    "phù môi hoặc lưỡi",
+    "khàn tiếng",
+    "khó thở",
+    "khò khè",
+    "nôn đau bụng",
+    "chóng mặt",
+    "tụt huyết áp",
+    "ngất"
+   ],
+   "firstAid": [
+    "Rời khỏi khu vực có kiến và tránh bị đốt thêm",
+    "Phủi kiến khỏi da và rửa vùng đốt bằng xà phòng cùng nước sạch 15 phút",
+    "Chườm mát bọc khăn để giảm đau và sưng",
+    "Không gãi hoặc làm vỡ mụn mủ",
+    "Theo dõi dấu hiệu dị ứng toàn thân",
+    "Gọi 115 ngay nếu khó thở phù lưỡi họng choáng hoặc ngất",
+    "Nếu người bệnh có bút adrenalin đã được kê thì sử dụng theo kế hoạch cấp cứu đã được hướng dẫn và vẫn gọi cấp cứu"
+   ],
+   "avoid": [
+    "Đắp hóa chất hoặc lá không rõ nguồn gốc",
+    "Chọc vỡ mụn mủ",
+    "Bóp hoặc cào xát vùng đốt",
+    "Trì hoãn cấp cứu khi có dấu hiệu phản vệ"
+   ],
+   "antidote": "",
+   "diagnosis": "",
+   "source": "CDC — Insects and Scorpions at Work — https://www.cdc.gov/niosh/outdoor-workers/about/insects-and-scorpions.html — truy cập 2026-11-13",
+   "severity": "nang"
+  },
+  {
+   "id": "kien-ba-khoang",
+   "name": "Viêm da tiếp xúc do kiến ba khoang",
+   "category": "Ngộ độc thực vật và độc tố tự nhiên",
+   "aliases": [
+    "kiến ba khoang",
+    "Paederus",
+    "rove beetle",
+    "viêm da Paederus"
+   ],
+   "description": "Dịch cơ thể kiến ba khoang chứa pederin gây viêm da tiếp xúc kích ứng/độc tế bào. Tổn thương thường xuất hiện sau khi nghiền hoặc chà xát côn trùng lên da; không phải do kiến đốt hay truyền nọc qua vết cắn.",
+   "cause": "",
+   "routes": [
+    "da",
+    "mat"
+   ],
+   "symptoms": [],
+   "earlySymptoms": [
+    "nóng rát",
+    "đỏ da",
+    "dát hoặc mảng đỏ thành vệt",
+    "mụn nước hoặc mụn mủ nhỏ",
+    "tổn thương có thể thành hai dải đối xứng ở vùng da tiếp xúc"
+   ],
+   "severeSymptoms": [
+    "phỏng rộp rộng",
+    "đau nhiều",
+    "tổn thương vùng mặt hoặc sinh dục",
+    "sưng đau mắt",
+    "đỏ mắt",
+    "chảy nước mắt",
+    "nhìn mờ hoặc tổn thương giác mạc"
+   ],
+   "firstAid": [
+    "Không dùng tay đập hoặc nghiền côn trùng trên da",
+    "Nếu vừa tiếp xúc thì rửa vùng da bằng nhiều nước và xà phòng 15 phút",
+    "Thay và giặt riêng quần áo có thể dính dịch côn trùng",
+    "Không dụi mắt nếu nghi tay đã tiếp xúc dịch côn trùng",
+    "Nếu dính mắt thì rửa liên tục bằng nước sạch 15–20 phút, mở mí, tháo kính áp tròng và đến cơ sở y tế",
+    "Khám y tế nếu phỏng rộp nhiều đau tăng hoặc tổn thương ở mắt"
+   ],
+   "avoid": [
+    "Chà xát hoặc gãi vùng da tổn thương",
+    "Nghiền côn trùng bằng tay trần",
+    "Tự bôi hóa chất tẩy rửa hoặc thuốc không rõ thành phần",
+    "Tự chọc vỡ bóng nước"
+   ],
+   "antidote": "",
+   "diagnosis": "",
+   "source": "DermNet — Paederus dermatitis — https://dermnetnz.org/topics/paederus-dermatitis — truy cập 2026-11-13",
+   "severity": "nang"
+  },
+  {
+   "id": "nhen-can",
+   "name": "Nhện cắn",
+   "category": "Ngộ độc thực vật và độc tố tự nhiên",
+   "aliases": [
+    "nhện độc",
+    "spider bite",
+    "nhện góa phụ",
+    "nhện ẩn sĩ"
+   ],
+   "description": "Đa số vết nhện cắn chỉ gây phản ứng tại chỗ; một số loài có nọc gây đau cơ, co cứng cơ, triệu chứng thần kinh hoặc hoại tử da. Nhận diện loài thường không chắc chắn, không dựa riêng vào hình dạng vết thương để kết luận.",
+   "cause": "",
+   "routes": [
+    "da",
+    "tiem"
+   ],
+   "symptoms": [],
+   "earlySymptoms": [
+    "đau hoặc châm chích tại chỗ",
+    "đỏ",
+    "sưng",
+    "ngứa",
+    "đôi khi có hai dấu chấm nhỏ"
+   ],
+   "severeSymptoms": [
+    "đau cơ lan tỏa hoặc co thắt cơ",
+    "vã mồ hôi",
+    "đau bụng",
+    "buồn nôn nôn",
+    "tăng huyết áp",
+    "đau ngực",
+    "khó thở",
+    "sốt",
+    "vùng da phồng rộp hoặc hoại tử tiến triển",
+    "rối loạn ý thức"
+   ],
+   "firstAid": [
+    "Rời khỏi nơi có nhện và giữ người bệnh bình tĩnh",
+    "Rửa nhẹ vùng cắn bằng xà phòng và nước",
+    "Tháo nhẫn hoặc vật bó chặt gần vùng sưng",
+    "Có thể chườm mát bọc khăn từng đợt ngắn",
+    "Giữ lại ảnh con nhện chụp từ khoảng cách an toàn nếu có",
+    "Đến cơ sở y tế nếu đau tăng sưng lan hoặc có triệu chứng toàn thân",
+    "Gọi 115 nếu khó thở đau ngực co giật hoặc rối loạn ý thức"
+   ],
+   "avoid": [
+    "Rạch vết cắn hoặc hút nọc",
+    "Garô chi",
+    "Đắp lá hoặc hóa chất",
+    "Chườm đá trực tiếp kéo dài",
+    "Cố bắt nhện bằng tay"
+   ],
+   "antidote": "",
+   "diagnosis": "",
+   "source": "CDC — Venomous Spiders at Work — https://www.cdc.gov/niosh/outdoor-workers/about/venomous-spiders.html — truy cập 2026-11-13",
+   "severity": "nang"
+  },
+  {
+   "id": "bo-cap-dot",
+   "name": "Bò cạp đốt",
+   "category": "Ngộ độc thực vật và độc tố tự nhiên",
+   "aliases": [
+    "bò cạp",
+    "bọ cạp",
+    "scorpion sting",
+    "nọc bò cạp"
+   ],
+   "description": "Nọc bò cạp tác động lên kênh ion thần kinh. Đa số gây đau và dị cảm tại chỗ; một số loài hoặc trường hợp, nhất là trẻ nhỏ, có thể gây kích thích thần kinh tự chủ, rối loạn tim mạch và suy hô hấp.",
+   "cause": "",
+   "routes": [
+    "da",
+    "tiem"
+   ],
+   "symptoms": [],
+   "earlySymptoms": [
+    "đau buốt hoặc bỏng rát tại chỗ",
+    "tê ran",
+    "dị cảm",
+    "sưng nhẹ",
+    "vã mồ hôi hoặc bồn chồn"
+   ],
+   "severeSymptoms": [
+    "co giật cơ hoặc giật nhãn cầu",
+    "tăng tiết nước bọt",
+    "nôn",
+    "tim nhanh hoặc loạn nhịp",
+    "tăng hoặc tụt huyết áp",
+    "khó thở",
+    "phù phổi",
+    "rối loạn ý thức"
+   ],
+   "firstAid": [
+    "Đưa người bệnh ra khỏi khu vực có bò cạp",
+    "Rửa nhẹ vị trí đốt bằng nước sạch và xà phòng",
+    "Giữ chi tương đối bất động và tháo vật bó chặt",
+    "Có thể chườm mát bọc khăn để giảm đau",
+    "Đưa trẻ em hoặc người có triệu chứng toàn thân đến bệnh viện ngay",
+    "Gọi 115 nếu khó thở co giật rối loạn ý thức hoặc bất thường tuần hoàn",
+    "Chụp ảnh con vật từ xa nếu an toàn"
+   ],
+   "avoid": [
+    "Rạch hoặc hút nọc",
+    "Garô",
+    "Đốt hoặc chườm nóng vết đốt",
+    "Tự tiêm thuốc hoặc tự dùng thuốc giải nọc",
+    "Cố bắt bò cạp bằng tay"
+   ],
+   "antidote": "",
+   "diagnosis": "",
+   "source": "PMC — Management of scorpion envenoming — systematic review and meta-analysis — https://pmc.ncbi.nlm.nih.gov/articles/PMC5385045/ — truy cập 2026-11-13",
+   "severity": "nguyhip"
+  },
+  {
+   "id": "cyanid",
+   "name": "Cyanid (HCN và các muối cyanid)",
+   "category": "Dung môi, khí, kim loại",
+   "aliases": [
+    "cyanide",
+    "axit xyanhydric",
+    "xyanua",
+    "kali xyanua",
+    "natri xyanua"
+   ],
+   "description": "Ức chế cytochrome c oxidase gây thiếu oxy tế bào và toan lactic nặng. Gặp trong mạ kim loại, luyện quặng, khói cháy vật liệu chứa nitơ và một số hạt thực vật có glycosid sinh cyanid.",
+   "cause": "",
+   "routes": [
+    "hohap",
+    "anuong",
+    "da"
+   ],
+   "symptoms": [],
+   "earlySymptoms": [
+    "đau đầu",
+    "chóng mặt",
+    "lo lắng",
+    "buồn nôn",
+    "nôn",
+    "thở nhanh"
+   ],
+   "severeSymptoms": [
+    "rối loạn tri giác",
+    "co giật",
+    "tụt huyết áp",
+    "loạn nhịp",
+    "suy hô hấp",
+    "hôn mê",
+    "ngừng tuần hoàn",
+    "toan lactic nặng"
+   ],
+   "firstAid": [
+    "Gọi 115 và báo nghi ngộ độc cyanid",
+    "Chỉ tiếp cận khi đã có phương tiện bảo hộ và đưa nạn nhân ra khỏi vùng nhiễm",
+    "Không chạm trực tiếp vào quần áo hoặc dịch tiết nhiễm độc",
+    "Cởi bỏ quần áo nhiễm và rửa da bằng nhiều nước sạch 15 phút khi làm được an toàn",
+    "Hỗ trợ đường thở và cho thở oxy nếu có",
+    "Đưa ngay cơ sở y tế để dùng thuốc giải độc",
+    "Không tự gây nôn",
+    "không móc họng và không tự cho uống than hoạt hoặc chất trung hòa khi chưa có hướng dẫn của nhân viên y tế"
+   ],
+   "avoid": [
+    "Tự pha hoặc dùng bộ thuốc giải độc cyanid tại nhà",
+    "Chạm trực tiếp vào dịch tiết của nạn nhân",
+    "Chờ triệu chứng nặng mới đi viện",
+    "Tự gây nôn hoặc móc họng"
+   ],
+   "antidote": "Hydroxocobalamin hoặc phác đồ giải độc khác do nhân viên y tế quyết định",
+   "diagnosis": "",
+   "source": "StatPearls, NCBI Bookshelf NBK507796 — Cyanide Toxicity — https://www.ncbi.nlm.nih.gov/books/NBK507796/ — truy cập 2026-11-13",
+   "severity": "nguyhip"
+  },
+  {
+   "id": "ethanol",
+   "name": "Ethanol (ngộ độc rượu)",
+   "category": "Độc chất môi trường và tác nhân gây dị ứng",
+   "aliases": [
+    "rượu etylic",
+    "cồn",
+    "alcohol",
+    "ngộ độc rượu",
+    "rượu mạnh"
+   ],
+   "description": "Ức chế thần kinh trung ương gây hạ đường huyết, hạ thân nhiệt và nguy cơ sặc. Nặng hơn khi phối hợp với opioid, barbiturat hoặc benzodiazepin.",
+   "cause": "",
+   "routes": [
+    "anuong",
+    "hohap"
+   ],
+   "symptoms": [],
+   "earlySymptoms": [
+    "nói nhiều",
+    "mất ức chế",
+    "giảm phối hợp vận động",
+    "đi loạng choạng",
+    "rung giật nhãn cầu",
+    "buồn nôn",
+    "nôn"
+   ],
+   "severeSymptoms": [
+    "ngủ gà",
+    "hôn mê",
+    "mất phản xạ bảo vệ đường thở",
+    "thở chậm",
+    "hạ thân nhiệt",
+    "hạ đường huyết",
+    "tụt huyết áp",
+    "suy hô hấp"
+   ],
+   "firstAid": [
+    "Đặt nạn nhân ở tư thế an toàn nếu còn tỉnh và không có chấn thương",
+    "Gọi cấp cứu nếu lơ mơ hoặc bất tỉnh và tuyệt đối không cho uống",
+    "Không để người say một mình",
+    "Theo dõi đường thở và nhịp thở liên tục",
+    "Báo nhân viên y tế về lượng và thời điểm uống cùng chất uống kèm",
+    "Đưa đi viện để kiểm tra đường huyết và điện giải",
+    "Không tự gây nôn",
+    "không móc họng và không tự cho uống than hoạt hoặc chất trung hòa khi chưa có hướng dẫn của nhân viên y tế"
+   ],
+   "avoid": [
+    "Để người say một mình",
+    "Cố làm tỉnh bằng cà phê",
+    "Tắm lạnh hoặc ép vận động",
+    "Cho ăn uống khi lơ mơ",
+    "Tự gây nôn hoặc móc họng"
+   ],
+   "antidote": "",
+   "diagnosis": "",
+   "source": "StatPearls, NCBI Bookshelf NBK557381 — Ethanol Toxicity — https://www.ncbi.nlm.nih.gov/books/NBK557381/ — truy cập 2026-11-13",
+   "severity": "nang"
+  },
+  {
+   "id": "methanol",
+   "name": "Methanol (cồn công nghiệp)",
+   "category": "Độc chất môi trường và tác nhân gây dị ứng",
+   "aliases": [
+    "methyl alcohol",
+    "cồn công nghiệp",
+    "rượu pha methanol",
+    "cồn tẩy"
+   ],
+   "description": "Chuyển hóa thành formate gây toan chuyển hóa và tổn thương thị giác. Triệu chứng có thể xuất hiện muộn nên không được chờ biểu hiện ở mắt mới đi cấp cứu.",
+   "cause": "",
+   "routes": [
+    "anuong",
+    "hohap",
+    "da"
+   ],
+   "symptoms": [],
+   "earlySymptoms": [
+    "đau đầu",
+    "chóng mặt",
+    "buồn nôn",
+    "nôn",
+    "đau bụng",
+    "buồn ngủ"
+   ],
+   "severeSymptoms": [
+    "nhìn mờ",
+    "nhìn như có màn sương",
+    "giảm thị lực đến mù",
+    "thở nhanh sâu",
+    "rối loạn tri giác",
+    "co giật",
+    "hôn mê"
+   ],
+   "firstAid": [
+    "Cấp cứu ngay cả khi chưa có triệu chứng rõ",
+    "Ghi nhớ nguồn rượu hoặc dung môi và thời gian đã uống",
+    "Mang theo chai rượu hoặc dung môi còn lại",
+    "Không tự gây nôn",
+    "Báo nhân viên y tế nghi ngộ độc methanol để xử trí kịp",
+    "Không chờ triệu chứng mắt xuất hiện"
+   ],
+   "avoid": [
+    "Tự dùng ethanol để giải độc",
+    "Tự gây nôn",
+    "Chờ tự hết",
+    "Chờ đến khi nhìn mờ mới đi cấp cứu"
+   ],
+   "antidote": "Fomepizole hoặc ethanol theo phác đồ của bác sĩ, kèm bicarbonat và folinic acid khi có chỉ định",
+   "diagnosis": "",
+   "source": "StatPearls, NCBI Bookshelf NBK482121 — Methanol Toxicity — https://www.ncbi.nlm.nih.gov/books/NBK482121/ — truy cập 2026-11-13",
+   "severity": "nguyhip"
+  },
+  {
+   "id": "opioid",
+   "name": "Thuốc phiện và opioid",
+   "category": "Độc chất môi trường và tác nhân gây dị ứng",
+   "aliases": [
+    "thuốc phiện",
+    "heroin",
+    "morphin",
+    "ma túy",
+    "fentanyl",
+    "opioid tổng hợp"
+   ],
+   "description": "Ức chế hô hấp là nguy cơ tử vong chính. Bộ ba gợi ý gồm giảm ý thức, thở chậm và đồng tử co nhỏ nhưng không phải lúc nào cũng đủ cả ba.",
+   "cause": "",
+   "routes": [
+    "anuong",
+    "hohap",
+    "tiem"
+   ],
+   "symptoms": [],
+   "earlySymptoms": [
+    "buồn ngủ",
+    "giảm ý thức",
+    "thở chậm",
+    "đồng tử co nhỏ"
+   ],
+   "severeSymptoms": [
+    "hôn mê",
+    "suy hô hấp",
+    "ngừng thở",
+    "tụt huyết áp",
+    "hạ thân nhiệt",
+    "tím tái",
+    "phù phổi"
+   ],
+   "firstAid": [
+    "Gọi 115 ngay",
+    "Hỗ trợ hô hấp và thông khí là ưu tiên",
+    "Nếu có naloxone xịt mũi hoặc dạng tiêm và biết cách dùng thì dùng ngay; lặp lại sau 2–3 phút nếu người bệnh chưa thở bình thường; luôn gọi 115",
+    "Không để nạn nhân một mình",
+    "Không cho ăn uống khi lơ mơ",
+    "Theo dõi sát vì tác dụng của naloxone có thể ngắn hơn tác dụng của opioid",
+    "Không tự gây nôn",
+    "không móc họng và không tự cho uống than hoạt hoặc chất trung hòa khi chưa có hướng dẫn của nhân viên y tế"
+   ],
+   "avoid": [
+    "Để nạn nhân một mình",
+    "Cho ăn uống khi lơ mơ",
+    "Dùng thuốc hoặc chất không rõ nguồn gốc",
+    "Tự gây nôn hoặc móc họng"
+   ],
+   "antidote": "Naloxone xịt mũi hoặc dạng tiêm do người được huấn luyện hoặc nhân viên y tế sử dụng; lặp lại sau 2–3 phút nếu chưa thở bình thường; luôn gọi 115 vì tác dụng có thể ngắn hơn opioid",
+   "diagnosis": "",
+   "source": "StatPearls, NCBI Bookshelf NBK470415 — Opioid Toxicity — https://www.ncbi.nlm.nih.gov/books/NBK470415/ — truy cập 2026-11-13",
+   "severity": "nguyhip"
+  },
+  {
+   "id": "cocain-amphetamin",
+   "name": "Cocain và amphetamin / MDMA",
+   "category": "Độc chất môi trường và tác nhân gây dị ứng",
+   "aliases": [
+    "cocain",
+    "amphetamin",
+    "MDMA",
+    "ecstasy",
+    "ma túy đá",
+    "chất kích thích"
+   ],
+   "description": "Nhóm chất kích thích gây kích động, tăng thân nhiệt và biến chứng tim mạch, thần kinh. Sản phẩm bất hợp pháp thường không rõ thành phần.",
+   "cause": "",
+   "routes": [
+    "hohap",
+    "anuong",
+    "tiem"
+   ],
+   "symptoms": [],
+   "earlySymptoms": [
+    "kích động",
+    "bồn chồn",
+    "mất ngủ",
+    "giãn đồng tử",
+    "vã mồ hôi",
+    "tim đập nhanh",
+    "tăng huyết áp"
+   ],
+   "severeSymptoms": [
+    "tăng thân nhiệt",
+    "đau ngực",
+    "loạn nhịp",
+    "co giật",
+    "hoang tưởng",
+    "rối loạn tâm thần",
+    "đột quỵ",
+    "tiêu cơ vân"
+   ],
+   "firstAid": [
+    "Gọi 115",
+    "Giảm ánh sáng và tiếng ồn quanh nạn nhân",
+    "Theo dõi thân nhiệt và nhịp tim",
+    "Làm mát cơ thể nếu thân nhiệt tăng cao",
+    "Không giữ chặt hoặc trói nạn nhân đang kích động",
+    "Đưa đi viện để xử trí co giật và biến chứng tim mạch",
+    "Không tự gây nôn",
+    "không móc họng và không tự cho uống than hoạt hoặc chất trung hòa khi chưa có hướng dẫn của nhân viên y tế"
+   ],
+   "avoid": [
+    "Tự dùng thuốc an thần",
+    "Tự dùng thuốc tim mạch",
+    "Để nạn nhân một mình khi đang kích động",
+    "Ủ ấm hoặc để nơi nóng",
+    "Tự gây nôn hoặc móc họng"
+   ],
+   "antidote": "",
+   "diagnosis": "",
+   "source": "StatPearls, NCBI Bookshelf NBK430976 — Cocaine Toxicity — https://www.ncbi.nlm.nih.gov/books/NBK430976/ — truy cập 2026-11-13 | StatPearls, NCBI Bookshelf NBK470276 — Amphetamine Toxicity — https://www.ncbi.nlm.nih.gov/books/NBK470276/ — truy cập 2026-11-13",
+   "severity": "nang"
+  },
+  {
+   "id": "atropin",
+   "name": "Atropin và alcaloid kháng muscarin",
+   "category": "Độc chất môi trường và tác nhân gây dị ứng",
+   "aliases": [
+    "cà độc dược",
+    "datura",
+    "scopamin",
+    "alcaloid kháng muscarin",
+    "cây họ Cà"
+   ],
+   "description": "Có trong một số cây họ Cà như cà độc dược và các loài liên quan. Ngộ độc do ăn hoặc uống nhầm bộ phận cây hay quá liều thuốc chứa atropin.",
+   "cause": "",
+   "routes": [
+    "anuong"
+   ],
+   "symptoms": [],
+   "earlySymptoms": [
+    "khô miệng",
+    "khát",
+    "da nóng và khô",
+    "đỏ bừng",
+    "đồng tử giãn",
+    "nhìn mờ",
+    "tim nhanh"
+   ],
+   "severeSymptoms": [
+    "bí tiểu",
+    "giảm nhu động ruột",
+    "kích động",
+    "lú lẫn",
+    "mê sảng",
+    "ảo giác",
+    "co giật",
+    "hôn mê",
+    "rối loạn thân nhiệt"
+   ],
+   "firstAid": [
+    "Ngừng ngay việc ăn hoặc uống nghi ngờ",
+    "Gọi 115",
+    "Đưa nạn nhân đến nơi thoáng mát",
+    "Theo dõi tri giác và nhịp tim",
+    "Mang theo mẫu cây hoặc phần cây đã ăn",
+    "Không tự gây nôn"
+   ],
+   "avoid": [
+    "Tự gây nôn",
+    "Tự dùng thuốc an thần",
+    "Phơi nắng hoặc ủ ấm",
+    "Cho uống thêm nước khi đã lú lẫn"
+   ],
+   "antidote": "Physostigmine do bác sĩ tại bệnh viện chỉ định trong trường hợp độc kháng cholin nặng có chỉ định; không tự sử dụng tại nhà",
+   "diagnosis": "",
+   "source": "StatPearls, NCBI Bookshelf NBK534798 — Anticholinergic Toxicity — https://www.ncbi.nlm.nih.gov/books/NBK534798/ — truy cập 2026-11-13 | StatPearls, NCBI Bookshelf — Anticholinergic Toxicity — https://www.ncbi.nlm.nih.gov/books/NBK534798/ — truy cập 2026-11-14",
+   "severity": "nang"
+  },
+  {
+   "id": "aconitin",
+   "name": "Aconitin (phụ tử và cây Aconitum)",
+   "category": "Cây độc và độc chất thực vật",
+   "aliases": [
+    "phụ tử",
+    "ô đầu",
+    "aconitum",
+    "củ ấu tàu",
+    "thuốc nam chứa aconitin"
+   ],
+   "description": "Alcaloid có trong một số loài Aconitum và phụ tử. Ngộ độc do dùng nhầm cây, chế biến dược liệu không đúng hoặc dùng quá liều.",
+   "cause": "",
+   "routes": [
+    "anuong"
+   ],
+   "symptoms": [],
+   "earlySymptoms": [
+    "tê ran ở miệng",
+    "tê lưỡi",
+    "tê đầu chi",
+    "dị cảm",
+    "chóng mặt",
+    "buồn nôn",
+    "nôn"
+   ],
+   "severeSymptoms": [
+    "hạ thân nhiệt",
+    "tụt huyết áp",
+    "rối loạn nhịp tim nguy hiểm",
+    "suy hô hấp",
+    "ngừng tuần hoàn"
+   ],
+   "firstAid": [
+    "Gọi cấp cứu ngay",
+    "Cho nạn nhân nằm yên và tránh vận động",
+    "Theo dõi mạch và nhịp thở liên tục",
+    "Mang theo mẫu dược liệu hoặc thang thuốc đã dùng",
+    "Không tự dùng thêm thuốc nam",
+    "Đưa đi viện để theo dõi tim mạch liên tục",
+    "Không tự gây nôn",
+    "không móc họng và không tự cho uống than hoạt hoặc chất trung hòa khi chưa có hướng dẫn của nhân viên y tế"
+   ],
+   "avoid": [
+    "Tự dùng thêm thuốc nam",
+    "Tự uống chất gọi là giải độc tại nhà",
+    "Chờ hết tê mới đi viện",
+    "Ép nạn nhân vận động",
+    "Tự gây nôn hoặc móc họng"
+   ],
+   "antidote": "",
+   "diagnosis": "",
+   "source": "PMC8314510 — The toxicology and detoxification of Aconitum: traditional and modern views — https://pmc.ncbi.nlm.nih.gov/articles/PMC8314510/ — truy cập 2026-11-13",
+   "severity": "nguyhip"
+  },
+  {
+   "id": "co",
+   "name": "Carbon monoxide (CO)",
+   "category": "Cây độc và độc chất thực vật",
+   "aliases": [
+    "carbon monoxide",
+    "khí than",
+    "khí lò",
+    "khí ủ than",
+    "CO"
+   ],
+   "description": "Tạo carboxyhemoglobin làm giảm vận chuyển và sử dụng oxy. Khí không màu không mùi nên rất khó nhận biết; SpO₂ thông thường có thể không phản ánh đúng mức độ ngộ độc.",
+   "cause": "",
+   "routes": [
+    "hohap"
+   ],
+   "symptoms": [],
+   "earlySymptoms": [
+    "đau đầu",
+    "chóng mặt",
+    "hoa mắt",
+    "buồn nôn",
+    "nôn",
+    "mệt",
+    "thở nhanh"
+   ],
+   "severeSymptoms": [
+    "lú lẫn",
+    "kích động",
+    "mất định hướng",
+    "ngất",
+    "co giật",
+    "hôn mê",
+    "nhịp tim nhanh hoặc loạn nhịp",
+    "tụt huyết áp",
+    "suy hô hấp",
+    "di chứng trí nhớ và vận động"
+   ],
+   "firstAid": [
+    "Mở cửa và tắt nguồn đốt nếu làm được an toàn",
+    "Chỉ vào vùng nhiễm khi đã có bảo hộ và huấn luyện",
+    "Đưa nạn nhân ra nơi thoáng khí",
+    "Gọi 115 ngay",
+    "Cho thở oxy nồng độ cao nếu có",
+    "Đưa đi viện kể cả khi đã tỉnh táo"
+   ],
+   "avoid": [
+    "Vào phòng kín để cứu người khi không có bảo hộ",
+    "Tin vào chỉ số SpO₂ bình thường",
+    "Đốt than hoặc lò sưởi trong phòng kín",
+    "Ngủ lại trong phòng có nguồn đốt"
+   ],
+   "antidote": "Oxy nồng độ cao và oxy cao áp theo chỉ định",
+   "diagnosis": "",
+   "source": "StatPearls, NCBI Bookshelf NBK557888 — Carboxyhemoglobin Toxicity — https://www.ncbi.nlm.nih.gov/books/NBK557888/ — truy cập 2026-11-13",
+   "severity": "nguyhip"
+  },
+  {
+   "id": "nox",
+   "name": "Nitrogen oxides (NOx: NO và NO₂)",
+   "category": "Cây độc và độc chất thực vật",
+   "aliases": [
+    "nitrogen oxides",
+    "NO",
+    "NO2",
+    "khí nitơ",
+    "hơi acid nitric",
+    "khói hàn"
+   ],
+   "description": "Sinh ra từ khói thải xe cộ, đốt nhiên liệu, hàn hồ quang và sản xuất acid nitric. NO₂ gây kích ứng và tổn thương phổi, có thể tiến triển muộn sau vài giờ đến vài ngày.",
+   "cause": "",
+   "routes": [
+    "hohap"
+   ],
+   "symptoms": [],
+   "earlySymptoms": [
+    "ho",
+    "khó thở",
+    "đau ngực",
+    "khàn tiếng",
+    "nhức đầu",
+    "buồn nôn",
+    "mệt"
+   ],
+   "severeSymptoms": [
+    "viêm phổi",
+    "co thắt phế quản",
+    "giảm oxy máu",
+    "phù phổi",
+    "tím tái",
+    "suy hô hấp",
+    "rối loạn tri giác",
+    "trụy tuần hoàn"
+   ],
+   "firstAid": [
+    "Đưa nạn nhân ra khỏi khu vực nhiễm khí",
+    "Gọi 115",
+    "Cho thở oxy và hỗ trợ hô hấp theo tình trạng",
+    "Theo dõi sát vì tổn thương phổi có thể xuất hiện muộn",
+    "Đưa đi viện để đánh giá phù phổi",
+    "Khai báo nghề nghiệp và thời gian phơi nhiễm"
+   ],
+   "avoid": [
+    "Quay lại khu vực nhiễm khí để cứu người khi không có trang bị chuyên dụng",
+    "Coi nhẹ khi thấy đỡ ho",
+    "Tự dùng thuốc giãn phế quản",
+    "Về nhà ngay sau khi hết triệu chứng"
+   ],
+   "antidote": "",
+   "diagnosis": "",
+   "source": "ATSDR — Medical Management Guidelines for Nitrogen Oxides — https://wwwn.cdc.gov/TSP/MMG/MMGDetails.aspx?mmgid=394&toxid=69 — truy cập 2026-11-13",
+   "severity": "nang"
+  },
+  {
+   "id": "ngo-doc-hydrogen-sulfide",
+   "name": "Hydrogen sulfide (H₂S)",
+   "category": "Cây độc và độc chất thực vật",
+   "aliases": [
+    "hydro sulfua",
+    "hydro sunfua",
+    "khí H2S",
+    "khí trứng thối"
+   ],
+   "description": "Hydrogen sulfide là khí không màu, có mùi trứng thối ở nồng độ thấp, gây độc chủ yếu qua đường hô hấp. Khí có thể làm suy giảm nhanh chức năng thần kinh và hô hấp. Khứu giác có thể mất khả năng nhận biết khí khi phơi nhiễm, vì vậy không được dựa vào mùi để đánh giá mức độ an toàn.",
+   "cause": "Phơi nhiễm tại cống rãnh, hầm chứa, hệ thống xử lý nước thải, khu vực phân hủy chất hữu cơ, chăn nuôi, khai thác dầu khí, công nghiệp hóa chất, không gian kín hoặc thông khí kém, sự cố rò rỉ khí trong môi trường lao động",
+   "routes": [
+    "hohap",
+    "mat",
+    "da"
+   ],
+   "symptoms": [],
+   "earlySymptoms": [
+    "Cay mắt",
+    "kích ứng mũi họng",
+    "ho",
+    "khó thở",
+    "đau đầu",
+    "chóng mặt",
+    "buồn nôn",
+    "yếu cơ",
+    "mất phối hợp vận động",
+    "lú lẫn"
+   ],
+   "severeSymptoms": [
+    "rối loạn tri giác",
+    "co giật",
+    "hôn mê",
+    "suy hô hấp",
+    "rối loạn nhịp tim",
+    "ngừng tuần hoàn trong trường hợp nặng"
+   ],
+   "firstAid": [
+    "Đảm bảo an toàn người cứu hộ — tuyệt đối không tự đi vào cống rãnh hoặc không gian kín nghi có H2S",
+    "Gọi 115 và lực lượng cứu hộ chuyên trách",
+    "Chỉ di chuyển nạn nhân ra nơi thoáng khí khi có thể thực hiện an toàn từ khu vực không nhiễm khí",
+    "Nếu H2S lỏng hoặc hóa chất dính vào da/mắt: cởi bỏ quần áo nhiễm bẩn và rửa liên tục bằng nhiều nước sạch 15–20 phút, mở mí, tháo kính áp tròng khi làm được an toàn",
+    "Đặt nạn nhân ở nơi an toàn và đánh giá ABC",
+    "Nếu nạn nhân bất tỉnh hoặc khó thở gọi cấp cứu ngay và hỗ trợ hô hấp tuần hoàn theo hướng dẫn của nhân viên cấp cứu",
+    "Chỉ người được huấn luyện và có thiết bị bảo hộ hô hấp phù hợp mới được tiếp cận khu vực nguy hiểm",
+    "Nhân viên y tế đánh giá oxy hóa máu và điều trị hỗ trợ hô hấp tuần hoàn",
+    "Chuyển đến bệnh viện ngay cả khi nạn nhân có vẻ hồi phục sau phơi nhiễm đáng kể vì tổn thương phổi có thể xuất hiện muộn"
+   ],
+   "avoid": [
+    "Không dựa vào mùi để xác định khí đã hết",
+    "Không tự ý vào hầm giếng cống rãnh để cứu người",
+    "Không dùng khẩu trang thông thường thay cho thiết bị bảo hộ chuyên dụng",
+    "Không tự ý sử dụng thuốc giải độc hoặc thuốc điều trị tại nhà",
+    "Không trì hoãn cấp cứu khi có rối loạn tri giác hoặc khó thở"
+   ],
+   "antidote": "",
+   "diagnosis": "Khai thác hoàn cảnh phơi nhiễm và thời gian tiếp xúc, đánh giá tri giác và dấu hiệu sinh tồn, đánh giá đường thở và hô hấp, đo SpO2, khí máu động mạch và lactate để đánh giá tình trạng thiếu oxy và toan chuyển hóa, điện tâm đồ để phát hiện rối loạn nhịp, X-quang ngực khi nghi tổn thương phổi, chẩn đoán chủ yếu dựa vào tiền sử phơi nhiễm và biểu hiện lâm sàng",
+   "source": "ATSDR — Hydrogen Sulfide — Medical Management Guidelines — https://wwwn.cdc.gov/TSP/MMG/MMGDetails.aspx?mmgid=387&toxid=67 — truy cập 2026-11-13",
+   "severity": "nguyhip"
+  },
+  {
+   "id": "ngo-doc-ammonia",
+   "name": "Ammonia (NH₃)",
+   "category": "Cây độc và độc chất thực vật",
+   "aliases": [
+    "amoniac",
+    "khí amoniac",
+    "NH3",
+    "ammonia"
+   ],
+   "description": "Ammonia là khí không màu, có mùi khai và tính kiềm mạnh, gây kích ứng và ăn mòn mô tiếp xúc. Phơi nhiễm có thể gây tổn thương mắt, da và đường hô hấp; trường hợp nặng có thể dẫn đến phù nề đường thở và tổn thương phổi.",
+   "cause": "Rò rỉ hệ thống làm lạnh công nghiệp, sự cố trong nhà máy sản xuất hoặc sử dụng phân bón, tiếp xúc với dung dịch ammonia đậm đặc, tai nạn trong bảo quản và vận chuyển hóa chất, sử dụng hoặc trộn chất tẩy rửa không đúng cách, phơi nhiễm trong khu vực thông khí kém",
+   "routes": [
+    "hohap",
+    "mat",
+    "da",
+    "anuong"
+   ],
+   "symptoms": [],
+   "earlySymptoms": [
+    "Cay xót mắt",
+    "chảy nước mắt",
+    "kích ứng mũi họng",
+    "ho",
+    "khàn tiếng",
+    "đau tức ngực",
+    "khó thở",
+    "khò khè",
+    "buồn nôn",
+    "nôn",
+    "đau đầu",
+    "bỏng hóa chất ở mắt hoặc da",
+    "co thắt phế quản"
+   ],
+   "severeSymptoms": [
+    "phù nề đường thở",
+    "phù phổi",
+    "suy hô hấp trong trường hợp nặng"
+   ],
+   "firstAid": [
+    "Đưa nạn nhân rời khỏi khu vực nhiễm khí đến nơi có không khí trong lành nếu có thể thực hiện an toàn",
+    "Gọi 115 khi có khó thở đau ngực ho nhiều hoặc tổn thương mắt da",
+    "Không cho người không có bảo hộ đi vào khu vực rò rỉ",
+    "Nếu hóa chất lỏng dính vào quần áo hoặc da thì người hỗ trợ phải tránh tiếp xúc trực tiếp và thực hiện loại bỏ quần áo nhiễm bẩn khi an toàn",
+    "Rửa vùng da tiếp xúc bằng nhiều nước sạch 15–20 phút",
+    "Nếu mắt tiếp xúc với hóa chất rửa liên tục bằng nước sạch 15–20 phút, mở mí, tháo kính áp tròng và chuyển đi khám khẩn cấp",
+    "Giữ nạn nhân nghỉ ngơi và theo dõi hô hấp",
+    "Nhân viên y tế hỗ trợ oxy và thông khí khi cần",
+    "Chuyển viện khẩn cấp nếu có khàn tiếng khó thở khò khè đau ngực hoặc bỏng hóa chất",
+    "Không tự gây nôn",
+    "Không móc họng và không tự cho uống than hoạt hoặc chất trung hòa khi chưa có hướng dẫn của nhân viên y tế"
+   ],
+   "avoid": [
+    "Không trộn ammonia với thuốc tẩy hoặc các chất tẩy rửa khác",
+    "Không tự ý trung hòa hóa chất bằng acid",
+    "Không dụi mắt hoặc chà xát vùng da tổn thương",
+    "Không tự bôi hóa chất hoặc thuốc lên vùng bỏng",
+    "Không gây nôn nếu nuốt phải dung dịch ammonia",
+    "Không tự ý sử dụng thuốc giải độc",
+    "Không quay lại khu vực rò rỉ khi chưa được xác nhận an toàn"
+   ],
+   "antidote": "",
+   "diagnosis": "Khai thác nguồn hóa chất và đường phơi nhiễm, đánh giá ABC và dấu hiệu sinh tồn, khám mắt da và niêm mạc, đo SpO2, khí máu động mạch khi có suy hô hấp, X-quang ngực khi nghi tổn thương phổi, đánh giá phù nề đường thở và co thắt phế quản, theo dõi diễn biến hô hấp vì tổn thương phổi có thể tiến triển sau phơi nhiễm",
+   "source": "ATSDR — Ammonia — Medical Management Guidelines — https://wwwn.cdc.gov/TSP/MMG/MMGDetails.aspx?mmgid=7&toxid=2 — truy cập 2026-11-13",
+   "severity": "nguyhip"
+  },
+  {
+   "id": "ngo-doc-luu-huynh-dioxit",
+   "name": "Lưu huỳnh đioxit (SO₂)",
+   "category": "Cây độc và độc chất thực vật",
+   "aliases": [
+    "sulfur dioxide",
+    "sulfurous anhydride",
+    "khí SO2",
+    "khí lưu huỳnh dioxit"
+   ],
+   "description": "Lưu huỳnh đioxit là khí không màu, có mùi hắc gây kích ứng mạnh niêm mạc mắt và đường hô hấp. Phơi nhiễm có thể gây co thắt phế quản, đặc biệt ở người mắc hen, và có thể dẫn đến phù phổi khi tiếp xúc nghiêm trọng.",
+   "cause": "Khói và khí thải từ quá trình đốt nhiên liệu chứa lưu huỳnh, sự cố trong nhà máy hóa chất và công nghiệp luyện kim, hoạt động sản xuất hoặc sử dụng hóa chất chứa lưu huỳnh, rò rỉ từ thiết bị chứa khí nén, phơi nhiễm trong khu vực công nghiệp hoặc nơi thông khí kém",
+   "routes": [
+    "hohap",
+    "mat",
+    "da"
+   ],
+   "symptoms": [],
+   "earlySymptoms": [
+    "Cay mắt",
+    "chảy nước mắt",
+    "kích ứng mũi họng",
+    "chảy nước mũi",
+    "ho",
+    "khàn tiếng",
+    "đau họng",
+    "tức ngực",
+    "khó thở",
+    "khò khè",
+    "co thắt phế quản",
+    "buồn nôn",
+    "đau đầu"
+   ],
+   "severeSymptoms": [
+    "phù phổi",
+    "suy hô hấp trong trường hợp nặng"
+   ],
+   "firstAid": [
+    "Đưa nạn nhân ra khỏi khu vực có khí đến nơi thoáng khí nếu có thể thực hiện an toàn",
+    "Gọi 115 khi có khó thở đau ngực ho kéo dài hoặc khò khè",
+    "Không để người cứu hộ tiếp xúc với khu vực nhiễm khí khi chưa có bảo hộ phù hợp",
+    "Nếu tiếp xúc với khí đơn thuần và không có hóa chất lỏng bám trên người thì ưu tiên đưa ra nơi an toàn và đánh giá hô hấp",
+    "Nếu tiếp xúc với lưu huỳnh đioxit dạng lỏng hoặc quần áo bị nhiễm hóa chất thì tránh tiếp xúc trực tiếp và thực hiện loại bỏ quần áo nhiễm bẩn khi an toàn",
+    "Nếu dính da: rửa bằng nhiều nước sạch 15 phút; nếu dính mắt: rửa liên tục bằng nước sạch 15–20 phút, mở mí, tháo kính áp tròng",
+    "Giữ nạn nhân nghỉ ngơi và theo dõi tình trạng hô hấp",
+    "Nhân viên y tế hỗ trợ oxy thuốc giãn phế quản và thông khí khi có chỉ định",
+    "Chuyển viện để theo dõi nếu có triệu chứng hô hấp sau phơi nhiễm đáng kể"
+   ],
+   "avoid": [
+    "Không tự ý vào khu vực rò rỉ để cứu người",
+    "Không dựa vào mùi để đánh giá mức độ an toàn",
+    "Không tự ý dùng thuốc xịt hen hoặc thuốc khác của người khác",
+    "Không tự ý sử dụng thuốc giải độc",
+    "Không trì hoãn cấp cứu khi có khó thở hoặc đau ngực"
+   ],
+   "antidote": "",
+   "diagnosis": "Khai thác hoàn cảnh và thời gian phơi nhiễm, đánh giá ABC và dấu hiệu sinh tồn, khám mắt và đường hô hấp, đo SpO2, khí máu động mạch khi có biểu hiện suy hô hấp, X-quang ngực khi nghi tổn thương phổi hoặc phù phổi, đánh giá co thắt phế quản và tình trạng hen, theo dõi diễn biến hô hấp vì tổn thương phổi có thể tiến triển sau phơi nhiễm",
+   "source": "ATSDR — Sulfur Dioxide — Medical Management Guidelines — https://wwwn.cdc.gov/TSP/MMG/MMGDetails.aspx?mmgid=249&toxid=46 — truy cập 2026-11-13",
+   "severity": "nang"
+  },
+  {
+   "id": "methemoglobin",
+   "name": "Chất gây methemoglobin",
+   "category": "Cây độc và độc chất thực vật",
+   "aliases": [
+    "metHb",
+    "methemoglobin",
+    "nitrit",
+    "nitrat",
+    "anilin",
+    "dẫn xuất nitro thơm",
+    "clorat"
+   ],
+   "description": "Sắt trong hemoglobin bị oxy hóa từ Fe2+ thành Fe3+ nên hemoglobin giảm khả năng vận chuyển oxy. Tác nhân thường gặp gồm nitrit, nitrat, anilin và dẫn xuất nitro thơm, clorat và một số chất oxy hóa mạnh.",
+   "cause": "",
+   "routes": [
+    "anuong",
+    "hohap",
+    "da"
+   ],
+   "symptoms": [],
+   "earlySymptoms": [
+    "da môi và đầu chi tím tái",
+    "đau đầu",
+    "chóng mặt",
+    "mệt mỏi",
+    "buồn nôn",
+    "khó thở",
+    "tim đập nhanh"
+   ],
+   "severeSymptoms": [
+    "lú lẫn",
+    "rối loạn ý thức",
+    "co giật",
+    "hôn mê",
+    "thiếu oxy mô nghiêm trọng"
+   ],
+   "firstAid": [
+    "Gọi 115 hoặc đưa ngay đến cơ sở cấp cứu",
+    "Đưa nạn nhân ra khỏi khu vực nhiễm độc nếu làm được an toàn",
+    "Cởi bỏ quần áo nhiễm bẩn khi an toàn",
+    "Rửa vùng da tiếp xúc bằng nhiều nước và xà phòng 15 phút",
+    "Không tự gây nôn và không tự dùng thuốc giải độc",
+    "Theo dõi hô hấp và ý thức trong khi chờ cấp cứu"
+   ],
+   "avoid": [
+    "Tự gây nôn",
+    "Tự dùng methylene blue",
+    "Chạm trực tiếp vào hóa chất dính trên da nạn nhân",
+    "Cho uống khi đã rối loạn ý thức"
+   ],
+   "antidote": "Methylene blue do bác sĩ chỉ định và cần lưu ý chống chỉ định như thiếu G6PD và tương tác thuốc",
+   "diagnosis": "",
+   "source": "StatPearls, NCBI Bookshelf NBK537317 — Methemoglobinemia — https://www.ncbi.nlm.nih.gov/books/NBK537317/ — truy cập 2026-11-13",
+   "severity": "nang"
+  },
+  {
+   "id": "chi",
+   "name": "Chì (Pb)",
+   "category": "Cây độc và độc chất thực vật",
+   "aliases": [
+    "lead",
+    "Pb",
+    "nhiễm chì",
+    "sơn chì",
+    "ắc quy chì"
+   ],
+   "description": "Nguồn phơi nhiễm gồm sản xuất và tái chế ắc quy, luyện kim, hàn, sơn và vật liệu chứa chì, bụi đất và nước nhiễm chì. Trẻ em có nguy cơ tổn thương phát triển thần kinh.",
+   "cause": "",
+   "routes": [
+    "hohap",
+    "anuong",
+    "da"
+   ],
+   "symptoms": [],
+   "earlySymptoms": [
+    "đau bụng",
+    "nôn",
+    "mệt",
+    "xanh xao, mệt mỏi",
+    "giảm khả năng tập trung"
+   ],
+   "severeSymptoms": [
+    "đau bụng quặn",
+    "táo bón",
+    "thiếu máu",
+    "bệnh lý thần kinh ngoại biên",
+    "tổn thương thận",
+    "biểu hiện thần kinh nặng",
+    "ảnh hưởng phát triển thần kinh và học tập ở trẻ"
+   ],
+   "firstAid": [
+    "Ngừng phơi nhiễm ngay",
+    "Tìm và loại bỏ nguồn chì trong nhà hoặc nơi làm việc",
+    "Rửa tay và vệ sinh nhà bằng khăn ẩm thay vì quét khô",
+    "Gọi 115 nếu đau bụng dữ dội, nôn nhiều, co giật hoặc lơ mơ",
+    "Đưa đến cơ sở y tế để định lượng chì máu",
+    "Mang theo vật hoặc mẫu nghi chứa chì",
+    "Không tự dùng thuốc chelat",
+    "Không tự gây nôn",
+    "Không móc họng và không tự cho uống than hoạt hoặc chất trung hòa khi chưa có hướng dẫn của nhân viên y tế"
+   ],
+   "avoid": [
+    "Tự dùng thuốc chelat",
+    "Hút bụi khô hoặc quét bụi sơn chì",
+    "Cho trẻ chơi ở khu vực có bụi sơn cũ",
+    "Ăn uống tại nơi làm việc có bụi chì",
+    "Tự gây nôn hoặc móc họng"
+   ],
+   "antidote": "EDTA calci dinatri hoặc DMSA do bác sĩ chỉ định theo nồng độ chì và triệu chứng",
+   "diagnosis": "",
+   "source": "StatPearls, NCBI Bookshelf NBK541097 — Lead Toxicity — https://www.ncbi.nlm.nih.gov/books/NBK541097/ — truy cập 2026-11-13",
+   "severity": "nang"
+  },
+  {
+   "id": "arsen",
+   "name": "Arsen (As)",
+   "category": "Cây độc và độc chất thực vật",
+   "aliases": [
+    "arsenic",
+    "As",
+    "thạch tín",
+    "asen",
+    "arsen vô cơ"
+   ],
+   "description": "Có trong nước ngầm, đất, thực phẩm và môi trường bị nhiễm, trong khai khoáng, luyện kim và một số hóa chất bảo vệ thực vật cũ. Dạng vô cơ độc hơn dạng hữu cơ từ hải sản.",
+   "cause": "",
+   "routes": [
+    "anuong",
+    "hohap",
+    "da"
+   ],
+   "symptoms": [],
+   "earlySymptoms": [
+    "đau bụng",
+    "nôn",
+    "tiêu chảy nhiều",
+    "mất nước",
+    "mệt"
+   ],
+   "severeSymptoms": [
+    "tụt huyết áp",
+    "rối loạn nhịp",
+    "tổn thương gan",
+    "tổn thương thận",
+    "tổn thương thần kinh",
+    "thay đổi sắc tố da",
+    "dày sừng lòng bàn tay và bàn chân",
+    "thiếu máu"
+   ],
+   "firstAid": [
+    "Ngừng phơi nhiễm ngay",
+    "Gọi 115 nếu nôn nhiều hoặc li bì",
+    "Không tự cho uống Oresol; nếu tỉnh hoàn toàn, nuốt tốt và không nôn thì chỉ cho từng ngụm nhỏ, ưu tiên bù dịch tại cơ sở y tế",
+    "Giữ ấm và theo dõi nhịp tim",
+    "Mang theo mẫu nước hoặc thực phẩm nghi nhiễm",
+    "Đưa đi viện để xét nghiệm arsen nước tiểu",
+    "Không tự gây nôn",
+    "không móc họng và không tự cho uống than hoạt hoặc chất trung hòa khi chưa có hướng dẫn của nhân viên y tế"
+   ],
+   "avoid": [
+    "Tự dùng thuốc chelat",
+    "Tự gây nôn khi đã nôn nhiều",
+    "Uống nước giếng nghi nhiễm chưa được xét nghiệm",
+    "Chờ đỡ đau bụng mới đi viện"
+   ],
+   "antidote": "Dimercaprol (BAL) hoặc DMSA do chuyên gia chống độc cân nhắc tùy dạng arsen và thời điểm",
+   "diagnosis": "",
+   "source": "StatPearls, NCBI Bookshelf NBK541125 — Arsenic Toxicity — https://www.ncbi.nlm.nih.gov/books/NBK541125/ — truy cập 2026-11-13",
+   "severity": "nguyhip"
+  },
+  {
+   "id": "thuy-ngan",
+   "name": "Thủy ngân (Hg)",
+   "category": "Cây độc và độc chất thực vật",
+   "aliases": [
+    "mercury",
+    "Hg",
+    "thủy ngân kim loại",
+    "muối thủy ngân vô cơ",
+    "methylmercury",
+    "nhiệt kế vỡ"
+   ],
+   "description": "Thủy ngân kim loại trong nhiệt kế và bóng đèn gây độc chủ yếu qua hơi hít vào; muối vô cơ gây bỏng tiêu hóa; methylmercury tích lũy trong chuỗi thức ăn thủy sản.",
+   "cause": "",
+   "routes": [
+    "hohap",
+    "anuong",
+    "da"
+   ],
+   "symptoms": [],
+   "earlySymptoms": [
+    "ho",
+    "khó thở",
+    "đau rát miệng",
+    "nôn",
+    "tiêu chảy",
+    "run tay",
+    "đau đầu",
+    "mất ngủ",
+    "dễ kích thích"
+   ],
+   "severeSymptoms": [
+    "viêm phổi",
+    "xuất huyết tiêu hóa",
+    "sốc",
+    "suy thận cấp",
+    "viêm lợi",
+    "tăng tiết nước bọt",
+    "giảm trí nhớ",
+    "rối loạn phối hợp vận động và nói nghe",
+    "tổn thương phát triển thần kinh thai nhi"
+   ],
+   "firstAid": [
+    "Đưa nạn nhân ra khỏi vùng có hơi thủy ngân",
+    "Gọi 115 nếu khó thở hoặc đau ngực",
+    "Cởi bỏ quần áo nhiễm và rửa da bằng nhiều nước 15 phút",
+    "Mở cửa thông khí và không hút bụi thủy ngân tràn",
+    "Thu gom thủy ngân theo hướng dẫn môi trường hoặc y tế",
+    "Đưa đi viện để đánh giá hô hấp và thận",
+    "Không tự gây nôn",
+    "Không móc họng và không tự cho uống than hoạt hoặc chất trung hòa khi chưa có hướng dẫn của nhân viên y tế"
+   ],
+   "avoid": [
+    "Hút bụi hoặc quét thủy ngân đổ tràn bằng dụng cụ gia đình",
+    "Tự dùng BAL",
+    "Đun nóng hoặc đốt thủy ngân",
+    "Mang thai mà ăn nhiều cá lớn ăn thịt nghi nhiễm",
+    "Tự gây nôn hoặc móc họng"
+   ],
+   "antidote": "DMSA hoặc thuốc tạo phức khác do chuyên khoa cân nhắc; không dùng BAL với hơi thủy ngân và thủy ngân hữu cơ",
+   "diagnosis": "",
+   "source": "StatPearls, NCBI Bookshelf NBK499935 — Mercury Toxicity — https://www.ncbi.nlm.nih.gov/books/NBK499935/ — truy cập 2026-11-13",
+   "severity": "nang"
+  },
+  {
+   "id": "acid-vo-co",
+   "name": "Acid vô cơ ăn mòn",
+   "category": "Cây độc và độc chất thực vật",
+   "aliases": [
+    "acid sulfuric",
+    "acid nitric",
+    "acid clohydric",
+    "acid flohydric",
+    "H2SO4",
+    "HNO3",
+    "HCl",
+    "HF",
+    "nước ắc quy"
+   ],
+   "description": "Gồm acid sulfuric, nitric, clohydric và hydrofluoric có trong công nghiệp phân bón, ắc quy, tẩy rửa và xử lý kim loại. Gây bỏng ăn mòn đường tiêu hóa, da, mắt và đường thở.",
+   "cause": "",
+   "routes": [
+    "anuong",
+    "hohap",
+    "da",
+    "mat"
+   ],
+   "symptoms": [],
+   "earlySymptoms": [
+    "đau rát miệng và họng",
+    "đau rát ngực và bụng",
+    "khó nuốt",
+    "nôn"
+   ],
+   "severeSymptoms": [
+    "nôn ra máu",
+    "thủng đường tiêu hóa",
+    "sốc",
+    "suy hô hấp",
+    "phù phổi",
+    "bỏng và loét da",
+    "tổn thương giác mạc",
+    "giảm thị lực",
+    "hạ calci và rối loạn nhịp khi ngộ độc HF"
+   ],
+   "firstAid": [
+    "Cởi bỏ ngay quần áo nhiễm và rửa da bằng nhiều nước sạch ít nhất 20 phút, không trung hòa",
+    "Rửa mắt liên tục bằng nước sạch 15–20 phút, mở mí, tháo kính áp tròng",
+    "Nếu hít phải thì đưa ra nơi thoáng khí và gọi 115",
+    "Nếu nuốt phải thì KHÔNG gây nôn và KHÔNG cho uống chất trung hòa",
+    "Không tự rửa dạ dày và không cho uống thêm bất kỳ chất nào",
+    "Đưa ngay cơ sở y tế để đánh giá bỏng và biến chứng"
+   ],
+   "avoid": [
+    "Gây nôn",
+    "Trung hòa bằng kiềm hoặc bằng nước vôi",
+    "Tự rửa dạ dày",
+    "Cho uống sữa hoặc nước chanh",
+    "Chờ đỡ đau mới đi viện"
+   ],
+   "antidote": "Không có chất trung hòa an toàn; điều trị đặc hiệu tại bệnh viện tùy loại acid",
+   "diagnosis": "",
+   "source": "StatPearls, NCBI Bookshelf NBK557442 — Caustic Ingestions — https://www.ncbi.nlm.nih.gov/books/NBK557442/ — truy cập 2026-11-13",
+   "severity": "nguyhip"
+  },
+  {
+   "id": "kiem-an-mon",
+   "name": "Kiềm ăn mòn",
+   "category": "Cây độc và độc chất thực vật",
+   "aliases": [
+    "NaOH",
+    "KOH",
+    "amoniac",
+    "xút",
+    "nước tẩy",
+    "kiềm ăn mòn",
+    "xi măng",
+    "hóa chất hồ bơi"
+   ],
+   "description": "Gồm NaOH, KOH, amoniac và các chất tẩy rửa, tẩy trắng, sản phẩm vệ sinh công nghiệp, hóa chất hồ bơi và xi măng. Kiềm ăn mòn gây tổn thương sâu và lan rộng.",
+   "cause": "",
+   "routes": [
+    "anuong",
+    "hohap",
+    "da",
+    "mat"
+   ],
+   "symptoms": [],
+   "earlySymptoms": [
+    "đau rát miệng và họng",
+    "đau rát ngực và bụng",
+    "chảy nước bọt",
+    "khó nuốt",
+    "khàn tiếng"
+   ],
+   "severeSymptoms": [
+    "nôn",
+    "xuất huyết tiêu hóa",
+    "ho",
+    "thở rít",
+    "khó thở",
+    "bỏng da",
+    "phồng rộp",
+    "loét",
+    "tổn thương giác mạc"
+   ],
+   "firstAid": [
+    "Cởi bỏ ngay quần áo nhiễm và rửa da bằng nhiều nước sạch ít nhất 20 phút, không trung hòa",
+    "Rửa mắt liên tục bằng nước sạch 15–20 phút, mở mí, tháo kính áp tròng",
+    "Nếu hít phải thì đưa ra nơi thoáng khí và gọi 115",
+    "Nếu nuốt phải thì KHÔNG gây nôn và KHÔNG dùng acid để trung hòa",
+    "Không tự rửa dạ dày và không cho uống thêm bất kỳ chất nào",
+    "Đưa ngay cơ sở y tế để bảo vệ đường thở và đánh giá tổn thương thực quản dạ dày"
+   ],
+   "avoid": [
+    "Gây nôn",
+    "Dùng acid hoặc giấm chanh để trung hòa",
+    "Tự rửa dạ dày",
+    "Cho uống nước khi đang nôn nhiều hoặc lơ mơ",
+    "Nằm ngửa khi đang chảy nước bọt nhiều"
+   ],
+   "antidote": "Không có chất trung hòa an toàn; điều trị đặc hiệu tại bệnh viện",
+   "diagnosis": "",
+   "source": "StatPearls, NCBI Bookshelf NBK557442 — Caustic Ingestions — https://www.ncbi.nlm.nih.gov/books/NBK557442/ — truy cập 2026-11-13",
+   "severity": "nguyhip"
+  },
+  {
+   "id": "dong-cu",
+   "name": "Ngộ độc đồng (Cu)",
+   "category": "Dung môi, khí, kim loại",
+   "aliases": [
+    "copper",
+    "Cu",
+    "muối đồng",
+    "đồng sulfate",
+    "phèn xanh"
+   ],
+   "description": "Phơi nhiễm đồng có thể xảy ra khi nuốt muối đồng, tiếp xúc nghề nghiệp hoặc dùng nguồn nước nhiễm đồng. Nuốt lượng lớn muối đồng có thể gây kích ứng tiêu hóa, tan máu và tổn thương gan thận.",
+   "cause": "",
+   "routes": [
+    "anuong",
+    "hohap",
+    "da"
+   ],
+   "symptoms": [],
+   "earlySymptoms": [
+    "vị kim loại trong miệng",
+    "buồn nôn",
+    "nôn",
+    "đau bụng",
+    "tiêu chảy",
+    "đau đầu"
+   ],
+   "severeSymptoms": [
+    "nôn dịch xanh hoặc xanh lam",
+    "tan máu",
+    "vàng da",
+    "thiếu máu",
+    "tiểu sẫm màu",
+    "suy thận cấp",
+    "tổn thương gan",
+    "tụt huyết áp",
+    "rối loạn ý thức"
+   ],
+   "firstAid": [
+    "Ngừng phơi nhiễm và đưa người bệnh khỏi nguồn hóa chất",
+    "Nếu dính da thì cởi bỏ quần áo nhiễm và rửa da bằng nhiều nước 15 phút",
+    "Nếu dính mắt thì rửa liên tục bằng nước sạch 15–20 phút, mở mí, tháo kính áp tròng",
+    "Không gây nôn khi nuốt phải",
+    "Gọi 115 hoặc đến cơ sở y tế ngay nếu nuốt muối đồng hoặc có triệu chứng",
+    "Mang theo nhãn hóa chất hoặc ảnh bao bì",
+    "Việc xét nghiệm và điều trị thải kim loại do bác sĩ hoặc chuyên gia chống độc quyết định"
+   ],
+   "avoid": [
+    "Tự gây nôn",
+    "Tự dùng thuốc tạo phức/chelat",
+    "Tự trung hòa hóa chất",
+    "Cho uống sữa hoặc chất dân gian để giải độc"
+   ],
+   "antidote": "Penicillamine hoặc trientine do bác sĩ tại bệnh viện chỉ định khi có chỉ định tạo phức cho ngộ độc đồng",
+   "diagnosis": "",
+   "source": "ATSDR — Copper — Toxicological Profile — https://wwwn.cdc.gov/TSP/ToxProfiles/ToxProfiles.aspx?id=206&tid=37 — truy cập 2026-11-13 | StatPearls, NCBI Bookshelf — Penicillamine — https://www.ncbi.nlm.nih.gov/books/NBK513316/ — truy cập 2026-11-14",
+   "severity": "nang"
+  },
+  {
+   "id": "kem-zn",
+   "name": "Ngộ độc kẽm (Zn)",
+   "category": "Dung môi, khí, kim loại",
+   "aliases": [
+    "zinc",
+    "Zn",
+    "muối kẽm",
+    "zinc sulfate",
+    "zinc chloride",
+    "khói oxit kẽm"
+   ],
+   "description": "Ngộ độc kẽm cấp thường do nuốt lượng lớn muối kẽm hoặc hít khói oxit kẽm khi hàn mạ kim loại. Khói oxit kẽm có thể gây sốt khói kim loại; nuốt muối kẽm gây kích ứng tiêu hóa và trường hợp nặng có thể gây tổn thương toàn thân.",
+   "cause": "",
+   "routes": [
+    "anuong",
+    "hohap",
+    "da"
+   ],
+   "symptoms": [],
+   "earlySymptoms": [
+    "buồn nôn",
+    "nôn",
+    "đau bụng",
+    "tiêu chảy",
+    "vị kim loại",
+    "ho",
+    "sốt",
+    "rét run",
+    "đau cơ sau phơi nhiễm khói"
+   ],
+   "severeSymptoms": [
+    "nôn tiêu chảy dữ dội",
+    "mất nước",
+    "tụt huyết áp",
+    "khó thở",
+    "tổn thương phổi",
+    "rối loạn ý thức",
+    "tổn thương tụy hoặc thận trong trường hợp nặng"
+   ],
+   "firstAid": [
+    "Đưa người hít khói ra nơi thoáng khí nếu bảo đảm an toàn",
+    "Cởi bỏ quần áo nhiễm và rửa da bằng nước 15 phút",
+    "Nếu bị bắn vào mắt thì rửa liên tục bằng nước sạch 15–20 phút, mở mí, tháo kính áp tròng",
+    "Không gây nôn",
+    "Gọi 115 hoặc đưa đến cơ sở y tế khi nuốt lượng lớn hoặc có khó thở nôn nhiều hay rối loạn ý thức",
+    "Cung cấp tên hợp chất và đường phơi nhiễm cho nhân viên y tế"
+   ],
+   "avoid": [
+    "Tự gây nôn",
+    "Tự dùng thuốc chelat",
+    "Tiếp tục làm việc trong vùng có khói kim loại",
+    "Coi sốt sau hàn mạ là cảm cúm thông thường mà không khai báo phơi nhiễm"
+   ],
+   "antidote": "",
+   "diagnosis": "",
+   "source": "ATSDR — Zinc — Toxicological Profile — https://wwwn.cdc.gov/TSP/ToxProfiles/ToxProfiles.aspx?id=302&tid=54 — truy cập 2026-11-13",
+   "severity": "nang"
+  },
+  {
+   "id": "crom-hexavalent",
+   "name": "Crom hóa trị sáu (Cr VI)",
+   "category": "Dung môi, khí, kim loại",
+   "aliases": [
+    "chromium VI",
+    "Cr(VI)",
+    "crom hexavalent",
+    "chromate",
+    "dichromate",
+    "cromat"
+   ],
+   "description": "Hợp chất crom hóa trị sáu có trong một số quy trình mạ, hàn thép không gỉ, sản xuất pigment và xử lý kim loại. Có thể gây bỏng/kích ứng da mắt, tổn thương đường hô hấp và độc tính toàn thân; phơi nhiễm nghề nghiệp kéo dài làm tăng nguy cơ ung thư phổi.",
+   "cause": "",
+   "routes": [
+    "hohap",
+    "da",
+    "mat",
+    "anuong"
+   ],
+   "symptoms": [],
+   "earlySymptoms": [
+    "kích ứng mũi họng",
+    "ho",
+    "khó thở",
+    "đau rát da",
+    "viêm loét da",
+    "đỏ mắt",
+    "đau mắt",
+    "buồn nôn hoặc đau bụng nếu nuốt phải"
+   ],
+   "severeSymptoms": [
+    "co thắt phế quản",
+    "phù phổi",
+    "bỏng hóa chất",
+    "loét vách ngăn mũi",
+    "tổn thương thận hoặc gan",
+    "sốc",
+    "rối loạn ý thức"
+   ],
+   "firstAid": [
+    "Bảo đảm an toàn người cứu và tránh tiếp xúc thứ cấp",
+    "Đưa người hít phải bụi/khói ra nơi thoáng khí",
+    "Cởi bỏ quần áo nhiễm bẩn và rửa da bằng nhiều nước 15–20 phút",
+    "Nếu dính mắt: rửa liên tục bằng nước sạch hoặc NaCl 0.9% 15–20 phút, mở mí, tháo kính áp tròng và chuyển khám mắt",
+    "Không gây nôn nếu nuốt phải",
+    "Gọi 115 hoặc chuyển viện khẩn nếu khó thở bỏng rộng hoặc triệu chứng toàn thân",
+    "Khai báo rõ phơi nhiễm Cr(VI) và mang nhãn hóa chất nếu an toàn"
+   ],
+   "avoid": [
+    "Quét khô hoặc thổi bụi crom",
+    "Chạm tay trần vào hóa chất",
+    "Tự trung hòa acid/kiềm",
+    "Tự dùng thuốc giải độc hoặc thuốc chelat",
+    "Tự gây nôn hoặc móc họng"
+   ],
+   "antidote": "",
+   "diagnosis": "",
+   "source": "ATSDR — Chromium — Toxicological Profile — https://wwwn.cdc.gov/TSP/ToxProfiles/ToxProfiles.aspx?id=62&tid=17 — truy cập 2026-11-13 | OSHA — Hexavalent Chromium — Overview — https://www.osha.gov/hexavalent-chromium — truy cập 2026-11-13",
+   "severity": "nguyhip"
+  },
+  {
+   "id": "nhom-al",
+   "name": "Ngộ độc nhôm (Al)",
+   "category": "Dung môi, khí, kim loại",
+   "aliases": [
+    "aluminium",
+    "aluminum",
+    "Al",
+    "muối nhôm",
+    "phosphua nhôm"
+   ],
+   "description": "Độc tính phụ thuộc hợp chất và đường phơi nhiễm. Muối nhôm có thể gây kích ứng tiêu hóa; phơi nhiễm nghề nghiệp hoặc tích lũy ở người suy thận có thể liên quan độc tính thần kinh, xương và thiếu máu. Phosphua nhôm là độc chất riêng đã có mục trong nhóm thuốc BVTV và diệt chuột.",
+   "cause": "",
+   "routes": [
+    "anuong",
+    "hohap",
+    "da"
+   ],
+   "symptoms": [],
+   "earlySymptoms": [
+    "buồn nôn",
+    "nôn",
+    "đau bụng",
+    "táo bón hoặc tiêu chảy tùy hợp chất",
+    "mệt mỏi"
+   ],
+   "severeSymptoms": [
+    "lú lẫn",
+    "co giật",
+    "bệnh lý thần kinh",
+    "thiếu máu",
+    "đau xương hoặc bệnh xương do tích lũy kéo dài",
+    "suy thận hoặc rối loạn đa cơ quan"
+   ],
+   "firstAid": [
+    "Xác định tên hợp chất nhôm và đường phơi nhiễm",
+    "Ngừng phơi nhiễm và đưa khỏi khu vực bụi/khói nếu an toàn",
+    "Rửa da bằng nhiều nước 15 phút nếu tiếp xúc; nếu dính vào mắt thì rửa liên tục bằng nước sạch 15–20 phút, mở mí, tháo kính áp tròng",
+    "Không gây nôn",
+    "Đến cơ sở y tế nếu nuốt lượng lớn hoặc có triệu chứng",
+    "Người bệnh suy thận hoặc phơi nhiễm kéo dài cần được bác sĩ đánh giá riêng",
+    "Không nhầm muối nhôm thông thường với phosphua nhôm"
+   ],
+   "avoid": [
+    "Tự dùng thuốc chelat",
+    "Tự gây nôn",
+    "Tự xử trí phosphua nhôm như ngộ độc nhôm thông thường",
+    "Tiếp tục phơi nhiễm nghề nghiệp không bảo hộ"
+   ],
+   "antidote": "",
+   "diagnosis": "",
+   "source": "ATSDR — Aluminum — Toxicological Profile — https://wwwn.cdc.gov/TSP/ToxProfiles/ToxProfiles.aspx?id=191&tid=34 — truy cập 2026-11-13",
+   "severity": "nang"
+  },
+  {
+   "id": "thiec-sn",
+   "name": "Ngộ độc thiếc (Sn)",
+   "category": "Dung môi, khí, kim loại",
+   "aliases": [
+    "tin",
+    "Sn",
+    "muối thiếc",
+    "organotin",
+    "thiếc hữu cơ"
+   ],
+   "description": "Độc tính thay đổi đáng kể theo dạng thiếc vô cơ hay hữu cơ. Muối thiếc vô cơ thường gây kích ứng tiêu hóa; một số hợp chất thiếc hữu cơ có thể gây độc thần kinh, gan và da.",
+   "cause": "",
+   "routes": [
+    "anuong",
+    "hohap",
+    "da"
+   ],
+   "symptoms": [],
+   "earlySymptoms": [
+    "buồn nôn",
+    "nôn",
+    "đau bụng",
+    "tiêu chảy",
+    "kích ứng da hoặc mắt"
+   ],
+   "severeSymptoms": [
+    "đau đầu",
+    "chóng mặt",
+    "lú lẫn",
+    "co giật",
+    "yếu cơ",
+    "tổn thương gan",
+    "rối loạn ý thức hoặc suy hô hấp trong phơi nhiễm nặng"
+   ],
+   "firstAid": [
+    "Ngừng phơi nhiễm và đưa người bệnh ra khỏi nguồn hóa chất",
+    "Rửa da bằng nhiều nước 15 phút nếu bị tiếp xúc",
+    "Nếu bị bắn vào mắt thì rửa liên tục bằng nước sạch 15–20 phút, mở mí, tháo kính áp tròng",
+    "Gọi 115 hoặc đến cơ sở y tế nếu nuốt phải hóa chất công nghiệp hoặc có triệu chứng thần kinh",
+    "Mang nhãn sản phẩm để xác định dạng thiếc",
+    "Điều trị và đánh giá độc tính phụ thuộc chính xác hợp chất"
+   ],
+   "avoid": [
+    "Tự gây nôn",
+    "Tự dùng thuốc chelat",
+    "Cho rằng mọi hợp chất thiếc có độc tính giống nhau",
+    "Tiếp tục tiếp xúc với hóa chất không rõ thành phần"
+   ],
+   "antidote": "",
+   "diagnosis": "",
+   "source": "ATSDR — Tin and Compounds — Toxicological Profile — https://wwwn.cdc.gov/TSP/ToxProfiles/ToxProfiles.aspx?id=543&tid=98 — truy cập 2026-11-13",
+   "severity": "nang"
+  },
+  {
+   "id": "thallium-tl",
+   "name": "Ngộ độc thallium (Tl)",
+   "category": "Dung môi, khí, kim loại",
+   "aliases": [
+    "thallium",
+    "Tl",
+    "tali",
+    "muối thallium"
+   ],
+   "description": "Kim loại nặng rất độc, có thể hấp thu qua tiêu hóa, hô hấp hoặc da. Thallium phân bố rộng và gây độc thần kinh, tiêu hóa, tim mạch; rụng tóc có thể xuất hiện muộn.",
+   "cause": "",
+   "routes": [
+    "anuong",
+    "hohap",
+    "da"
+   ],
+   "symptoms": [],
+   "earlySymptoms": [
+    "đau bụng",
+    "buồn nôn",
+    "nôn",
+    "tiêu chảy hoặc táo bón",
+    "đau rát đầu chi",
+    "dị cảm",
+    "đau cơ",
+    "mệt mỏi"
+   ],
+   "severeSymptoms": [
+    "bệnh lý thần kinh ngoại biên đau dữ dội",
+    "yếu liệt",
+    "rối loạn ý thức",
+    "co giật",
+    "loạn nhịp",
+    "suy đa cơ quan",
+    "rụng tóc muộn"
+   ],
+   "firstAid": [
+    "Gọi 115 hoặc chuyển viện khẩn khi nghi phơi nhiễm",
+    "Ngừng tiếp xúc và bảo vệ người sơ cứu khỏi bụi hoặc chất nhiễm",
+    "Cởi bỏ quần áo nhiễm và rửa da bằng nước cùng xà phòng 15 phút",
+    "Không gây nôn và không tự cho than hoạt",
+    "Giữ lại bao bì hoặc mẫu nghi nhiễm trong điều kiện an toàn",
+    "Báo rõ nghi thallium để cơ sở y tế liên hệ chuyên gia chống độc và xét nghiệm chuyên biệt"
+   ],
+   "avoid": [
+    "Chờ rụng tóc mới đi viện",
+    "Tự dùng thuốc giải độc hoặc thuốc chelat",
+    "Chạm trực tiếp vào bột/chất nghi nhiễm",
+    "Tự thu gom chất độc không có bảo hộ",
+    "Tự gây nôn hoặc móc họng"
+   ],
+   "antidote": "Thẩm lam (Prussian blue) do bác sĩ tại bệnh viện chỉ định; kết hợp các biện pháp bù trừ theo hướng dẫn chuyên môn",
+   "diagnosis": "",
+   "source": "ATSDR — Thallium — Toxicological Profile — https://wwwn.cdc.gov/TSP/ToxProfiles/ToxProfiles.aspx?id=309&tid=49 — truy cập 2026-11-13 | StatPearls, NCBI Bookshelf — Thallium Toxicity — https://www.ncbi.nlm.nih.gov/books/NBK513240/ — truy cập 2026-11-13 | WHO/IPCS INCHEM — Thallium (PIM 525) — https://www.inchem.org/documents/pims/chemical/pim525.htm — truy cập 2026-11-14",
+   "severity": "nguyhip"
+  },
+  {
+   "id": "antimon-sb",
+   "name": "Ngộ độc antimon (Sb)",
+   "category": "Dung môi, khí, kim loại",
+   "aliases": [
+    "antimony",
+    "Sb",
+    "stibium",
+    "hợp chất antimon"
+   ],
+   "description": "Antimon và hợp chất của nó có thể gây kích ứng da, mắt và đường hô hấp; nuốt phải lượng lớn có thể gây triệu chứng tiêu hóa, tim mạch và tổn thương gan thận. Độc tính phụ thuộc dạng hóa học.",
+   "cause": "",
+   "routes": [
+    "anuong",
+    "hohap",
+    "da",
+    "mat"
+   ],
+   "symptoms": [],
+   "earlySymptoms": [
+    "kích ứng mắt mũi họng",
+    "ho",
+    "đau đầu",
+    "buồn nôn",
+    "nôn",
+    "đau bụng",
+    "tiêu chảy"
+   ],
+   "severeSymptoms": [
+    "khó thở",
+    "viêm phổi",
+    "rối loạn nhịp tim",
+    "tụt huyết áp",
+    "tổn thương gan thận",
+    "rối loạn ý thức"
+   ],
+   "firstAid": [
+    "Đưa người bệnh khỏi vùng phơi nhiễm nếu an toàn",
+    "Cởi bỏ quần áo nhiễm và rửa da bằng nước 15 phút",
+    "Nếu bị bắn vào mắt thì rửa liên tục bằng nước sạch 15–20 phút, mở mí, tháo kính áp tròng",
+    "Không gây nôn",
+    "Gọi 115 hoặc đến cơ sở y tế khi nuốt phải hợp chất antimon hoặc có triệu chứng toàn thân",
+    "Mang nhãn hóa chất để xác định dạng hợp chất"
+   ],
+   "avoid": [
+    "Tự gây nôn",
+    "Tự dùng thuốc chelat",
+    "Quét hoặc thổi bụi hóa chất",
+    "Tự trung hòa hóa chất"
+   ],
+   "antidote": "Dimercaprol (BAL) hoặc thuốc tạo phức khác do bác sĩ tại bệnh viện chỉ định theo mức độ ngộ độc",
+   "diagnosis": "",
+   "source": "ATSDR — Antimony — Toxicological Profile — https://wwwn.cdc.gov/TSP/ToxProfiles/ToxProfiles.aspx?id=332&tid=58 — truy cập 2026-11-13 | PubChem — Dimercaprol — https://pubchem.ncbi.nlm.nih.gov/compound/dimercaprol — truy cập 2026-11-14",
+   "severity": "nang"
+  }
+ ]
 }

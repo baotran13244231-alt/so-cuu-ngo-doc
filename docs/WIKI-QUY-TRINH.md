@@ -217,13 +217,16 @@ Mở app → **Cài đặt → Dữ liệu wiki → Kiểm tra → Tải**. Sau 
 ## 5. Checklist trước khi bấm deploy
 
 - [ ] `sync_wiki.py` exit 0, không có dòng `LỖI`.
-- [ ] `check_wiki.py` exit 0 (147 chất, 0 lỗi).
+- [ ] `check_wiki.py` exit 0 (168 chất, 0 lỗi).
 - [ ] Mọi chất đều có `source` thật kèm URL và ngày truy cập.
 - [ ] `publish_wiki.py --check` báo hợp lệ.
 - [ ] `flutter test test/poison_repo_assets_test.dart` xanh.
 - [ ] Số chất không giảm bất thường (vd từ 44 xuống 30 → kiểm lại doc trước khi deploy).
-- [ ] `version` trong `index.json` là **ngày hôm nay** và **mới hơn** bản đang phát hành.
+- [ ] `version` trong `index.json` đúng dạng **`YYYY-MM-DD`** hoặc **`YYYY-MM-DD.N`**
+      (app ≥ 2.1.0 nhận cả hai; app ≤ 2.0.0 chỉ nhận `YYYY-MM-DD`).
+- [ ] `minAppVersion` khớp `kAppVersion` trong `lib/data/wiki_updater.dart`.
 - [ ] Sau deploy: `manifest.json` trả 200 với đúng số file.
+- [ ] Trên điện thoại: Cài đặt → Dữ liệu wiki → **Kiểm tra** → **Tải** → đóng/mở lại app.
 
 ---
 

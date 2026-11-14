@@ -7,6 +7,7 @@ import '../../data/poison_repo.dart';
 import '../../export/case_share.dart';
 import '../library/library_detail_screen.dart';
 import '../../theme.dart';
+import '../../widgets/glass.dart';
 
 String _time(DateTime d) {
   String two(int v) => v.toString().padLeft(2, '0');
@@ -102,7 +103,7 @@ class HistoryScreen extends StatelessWidget {
               toolbarHeight: 56,
               elevation: 0,
               scrolledUnderElevation: 0,
-              backgroundColor: Colors.transparent,
+              backgroundColor: AppColors.surface,
               surfaceTintColor: Colors.transparent,
               titleTextStyle: AppText.title.copyWith(fontSize: 20),
               title: const Text('Lịch sử ca'),
@@ -110,32 +111,39 @@ class HistoryScreen extends StatelessWidget {
                 if (cases.isNotEmpty)
                   IconButton(
                     tooltip: 'Xóa tất cả',
-                    icon: const Icon(Icons.delete_sweep_outlined,
+                    icon: Icon(Icons.delete_sweep_outlined,
                         color: AppColors.ink2),
                     onPressed: () => _confirmClearAll(context),
                   ),
                 const SizedBox(width: 4),
               ],
             ),
-      body: cases.isEmpty
-          ? const Center(
-              child: Padding(
-                padding: EdgeInsets.symmetric(horizontal: AppSpace.screen),
-                child: _EmptyHistory(),
-              ),
-            )
-          : ListView(
-              padding: const EdgeInsets.only(bottom: AppSpace.section),
-              children: [
-                for (final g in groups.entries) ...[
-                  SectionLabel(_dayLabel(g.key)),
-                  for (var i = 0; i < g.value.length; i++) ...[
-                    if (i > 0) const _RowDivider(),
-                    _row(context, repo, g.value[i]),
+      body: GlassSurface(
+        // Nền sáng phía sau chữ — không để chữ nằm thẳng trên ảnh nền.
+        radius: 0,
+        tint: Colors.white,
+        padding: EdgeInsets.zero,
+        border: BorderSide.none,
+        child: cases.isEmpty
+            ? Center(
+                child: Padding(
+                  padding: EdgeInsets.symmetric(horizontal: AppSpace.screen),
+                  child: _EmptyHistory(),
+                ),
+              )
+            : ListView(
+                padding: EdgeInsets.only(bottom: AppSpace.navClear),
+                children: [
+                  for (final g in groups.entries) ...[
+                    SectionLabel(_dayLabel(g.key)),
+                    for (var i = 0; i < g.value.length; i++) ...[
+                      if (i > 0) const _RowDivider(),
+                      _row(context, repo, g.value[i]),
+                    ],
                   ],
-                ],
               ],
             ),
+      ),
     );
   }
 
@@ -166,7 +174,7 @@ class HistoryScreen extends StatelessWidget {
                       c.summary,
                       maxLines: 2,
                       overflow: TextOverflow.ellipsis,
-                      style: const TextStyle(
+                      style: TextStyle(
                         fontSize: 16,
                         fontWeight: FontWeight.w600,
                         color: AppColors.ink,
@@ -187,17 +195,17 @@ class HistoryScreen extends StatelessWidget {
                 Expanded(
                   child: Row(
                     children: [
-                      const Icon(Icons.schedule,
-                          size: 14, color: AppColors.muted),
+                      Icon(Icons.schedule,
+                          size: 14, color: AppColors.ink2),
                       const SizedBox(width: 5),
                       Flexible(
                         child: Text(
                           _time(c.created),
                           maxLines: 1,
                           overflow: TextOverflow.ellipsis,
-                          style: const TextStyle(
+                          style: TextStyle(
                             fontSize: 14,
-                            color: AppColors.muted,
+                            color: AppColors.ink2,
                             height: 1.3,
                           ),
                         ),
@@ -211,7 +219,7 @@ class HistoryScreen extends StatelessWidget {
                             overflow: TextOverflow.ellipsis,
                             style: TextStyle(
                               fontSize: 13,
-                              color: AppColors.muted,
+                              color: AppColors.ink2,
                             ),
                           ),
                         ),
@@ -368,7 +376,7 @@ class _EmptyHistory extends StatelessWidget {
                 color: AppColors.neutral,
                 shape: BoxShape.circle,
               ),
-              child: const Icon(Icons.history, size: 24, color: AppColors.muted),
+              child: Icon(Icons.history, size: 24, color: AppColors.ink2),
             ),
             const SizedBox(height: 12),
             const Text(
@@ -377,7 +385,7 @@ class _EmptyHistory extends StatelessWidget {
               style: TextStyle(
                 fontSize: 16,
                 height: 1.5,
-                color: AppColors.muted,
+                color: AppColors.ink2,
               ),
             ),
           ],

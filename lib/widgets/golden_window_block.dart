@@ -83,7 +83,7 @@ class _GoldenWindowBlockState extends State<GoldenWindowBlock> {
 
     if (!gw.showsCountdown) {
       return Padding(
-        padding: const EdgeInsets.fromLTRB(AppSpace.screen, 4, AppSpace.screen, 10),
+        padding: EdgeInsets.fromLTRB(AppSpace.screen, 4, AppSpace.screen, 10),
         child: Container(
           padding: const EdgeInsets.all(14),
           decoration: BoxDecoration(
@@ -95,7 +95,7 @@ class _GoldenWindowBlockState extends State<GoldenWindowBlock> {
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               Row(
-                children: const [
+                children: [
                   Icon(Icons.schedule, size: 17, color: AppColors.warnInk),
                   SizedBox(width: 6),
                   Text('Thời gian vàng',
@@ -116,7 +116,7 @@ class _GoldenWindowBlockState extends State<GoldenWindowBlock> {
               if (gw.antidote.isNotEmpty) ...[
                 const SizedBox(height: 4),
                 Text('Thuốc giải độc: ${gw.antidote}',
-                    style: const TextStyle(fontSize: 12, color: AppColors.ink2)),
+                    style: TextStyle(fontSize: 12, color: AppColors.ink2)),
               ],
             ],
           ),
@@ -130,7 +130,7 @@ class _GoldenWindowBlockState extends State<GoldenWindowBlock> {
       WindowUrgency.safe => AppColors.safe,
       WindowUrgency.warn => AppColors.warnInk,
       WindowUrgency.danger || WindowUrgency.expired => AppColors.danger,
-      WindowUrgency.none => AppColors.muted,
+      WindowUrgency.none => AppColors.ink2,
     };
     final bg = switch (urgency) {
       WindowUrgency.safe => AppColors.safeBg,
@@ -165,7 +165,7 @@ class _GoldenWindowBlockState extends State<GoldenWindowBlock> {
                 ),
                 Text(
                   'tiếp xúc ${_exposure.hour.toString().padLeft(2, '0')}:${_exposure.minute.toString().padLeft(2, '0')}',
-                  style: const TextStyle(fontSize: 11, color: AppColors.muted),
+                  style: TextStyle(fontSize: 11, color: AppColors.ink2),
                 ),
               ],
             ),
@@ -183,12 +183,12 @@ class _GoldenWindowBlockState extends State<GoldenWindowBlock> {
               urgency == WindowUrgency.expired
                   ? 'Vẫn tới viện ngay — muộn vẫn cần điều trị.'
                   : 'Còn khoảng ${formatRemaining(remaining ?? Duration.zero)} để tới viện có ${gw.antidote}.',
-              style: const TextStyle(fontSize: 12.5, height: 1.45, color: AppColors.ink2),
+              style: TextStyle(fontSize: 12.5, height: 1.45, color: AppColors.ink2),
             ),
             if (gw.note.isNotEmpty) ...[
               const SizedBox(height: 4),
               Text(gw.note,
-                  style: const TextStyle(fontSize: 11.5, height: 1.4, color: AppColors.muted)),
+                  style: TextStyle(fontSize: 11.5, height: 1.4, color: AppColors.ink2)),
             ],
             const SizedBox(height: 8),
             Row(
@@ -207,9 +207,9 @@ class _GoldenWindowBlockState extends State<GoldenWindowBlock> {
             ),
             Divider(height: 12, color: color.withValues(alpha: 0.25)),
             Text('Nguồn: ${gw.source}',
-                style: const TextStyle(fontSize: 10, color: AppColors.muted)),
+                style: TextStyle(fontSize: 10, color: AppColors.ink2)),
             if (gw.needsReview)
-              const Padding(
+              Padding(
                 padding: EdgeInsets.only(top: 4),
                 child: Text('Dữ liệu đã quá 12 tháng — cần xác minh lại.',
                     style: TextStyle(fontSize: 10.5, color: AppColors.danger)),

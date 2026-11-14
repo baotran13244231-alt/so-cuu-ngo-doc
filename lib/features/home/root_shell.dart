@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 
-import '../../theme.dart';
 import '../../widgets/glass.dart';
 import '../library/library_screen.dart';
 import 'chat_screen.dart';
@@ -11,6 +10,9 @@ import 'home_screen.dart';
 /// Bố cục rộng (>= 900px) không dùng thanh này — Home tự dựng hai khung.
 class RootShell extends StatefulWidget {
   const RootShell({super.key});
+
+  /// Tab đang chọn có phải Trang chủ không — nền sắc nét chỉ ở tab này.
+  static bool isHomeTab = true;
 
   @override
   State<RootShell> createState() => _RootShellState();
@@ -31,10 +33,12 @@ class _RootShellState extends State<RootShell> {
     final wide = MediaQuery.sizeOf(context).width >= HomeScreen.wideBreakpoint;
     if (wide) return const HomeScreen();
 
+    // Đổi tab → nền: Trang chủ nét, các tab khác blur (chữ dễ đọc).
+    RootShell.isHomeTab = _index == 0;
+    gBackdropSharp.value = RootShell.isHomeTab;
+
     return Scaffold(
-      // Nền không gian nằm ở đây, không ở từng tab — kính của thanh điều hướng
-      // cần nhoè chính nội dung đang chạy phía sau nó.
-      // Nền không gian do main.dart dựng sau Navigator — ở đây không lặp lại.
+      // Nền không gian do main.dart dựng sau Navigator.
       body: SafeArea(
         bottom: false,
         child: IndexedStack(
@@ -47,56 +51,32 @@ class _RootShellState extends State<RootShell> {
           ],
         ),
       ),
-      extendBody: true,
+      extendBody: false,
       bottomNavigationBar: _navBar(),
     );
   }
 
-  /// Thanh điều hướng kính: nội dung tab trôi phía sau, nhoè xuyên qua.
+  /// Tab bar chuẩn (HIG: top-level navigation luôn hiện, không phải pill trôi).
+  /// Nền đặc + viền trên hairline — không kính ở lớp này vì nội dung không
+  /// trôi phía sau (extendBody: false).
   Widget _navBar() {
-    return Padding(
-      padding: const EdgeInsets.fromLTRB(14, 0, 14, 10),
-      child: GlassPanel(
-        radius: AppRadius.hero,
-        tintAlpha: 0.72,
-        blurSigma: 26,
-        padding: const EdgeInsets.symmetric(vertical: 6, horizontal: 4),
-        child: SafeArea(
-          top: false,
-          child: SizedBox(
-            height: 54,
-            child: Row(
-              children: [
-                for (var i = 0; i < _tabs.length; i++)
-                  Expanded(
-                    child: InkWell(
-                      borderRadius: BorderRadius.circular(AppRadius.button),
-                      onTap: () => setState(() => _index = i),
-                      child: Column(
-                        mainAxisAlignment: MainAxisAlignment.center,
-                        children: [
-                          Icon(
-                            _index == i ? _tabs[i].active : _tabs[i].icon,
-                            size: 21,
-                            color: _index == i ? AppColors.tealDark : AppColors.muted,
-                          ),
-                          const SizedBox(height: 3),
-                          Text(
-                            _tabs[i].label,
-                            style: TextStyle(
-                              fontSize: 10.5,
-                              fontWeight:
-                                  _index == i ? FontWeight.w700 : FontWeight.w500,
-                              color: _index == i ? AppColors.tealDark : AppColors.muted,
-                            ),
-                          ),
-                        ],
-                      ),
-                    ),
-                  ),
-              ],
-            ),
-          ),
+    return GlassSurface(
+      radius: 0,
+      tint: Colors.white,
+      border: const BorderSide(color: Color(0x40FFFFFF), width: 1),
+      child: SafeArea(
+        top: false,
+        child: NavigationBar(
+          selectedIndex: _index,
+          onDestinationSelected: (i) => setState(() => _index = i),
+          destinations: [
+            for (final t in _tabs)
+              NavigationDestination(
+                icon: Icon(t.icon, size: 22),
+                selectedIcon: Icon(t.active, size: 24),
+                label: t.label,
+              ),
+          ],
         ),
       ),
     );

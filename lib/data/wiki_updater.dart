@@ -18,7 +18,7 @@ const kWikiManifestUrl = String.fromEnvironment(
 );
 
 /// Phiên bản app, dùng để so `minAppVersion` của gói.
-const kAppVersion = '1.2.0';
+const kAppVersion = '2.17.0';
 
 enum WikiUpdateState {
   idle,
@@ -59,7 +59,7 @@ class WikiManifest {
   static const maxTotalBytes = 5 * 1024 * 1024;
   static const maxFiles = 20;
 
-  static final _versionRe = RegExp(r'^\d{4}-\d{2}-\d{2}$');
+  static final _versionRe = RegExp(r'^\d{4}-\d{2}-\d{2}(\.\d+)?$');
   static final _nameRe = RegExp(r'^[a-z0-9][a-z0-9\-]*\.json$');
 
   /// Parse + kiểm tra cấu trúc. Ném `FormatException` nếu không hợp lệ.
@@ -177,20 +177,27 @@ class WikiUpdater extends ChangeNotifier {
       if (v.isEmpty) return const AssetWikiSource();
       final dir = Directory('${root.path}/wiki/$v');
       if (!await dir.exists()) return const AssetWikiSource();
-      return ResolvingWikiSource(disk: DiskWikiSource(dir));
+      return ResolvingWikiSource(root: root);
     } catch (_) {
       return const AssetWikiSource();
     }
   }
 
-  static final _dateRe = RegExp(r'^\d{4}-\d{2}-\d{2}$');
+  static final _dateRe = RegExp(r'^(\d{4}-\d{2}-\d{2})(?:\.(\d+))?$');
 
-  /// `remote` có mới hơn `current` không. Version dạng ngày so theo chuỗi,
-  /// version dạng x.y.z so theo số. `current` rỗng → luôn coi là mới.
+  /// `remote` có mới hơn `current` không. Version dạng ngày (kèm hậu tố `.N`
+  /// cho bản vá trong cùng ngày) so theo ngày rồi theo số bản vá. Version dạng
+  /// x.y.z so theo số. `current` rỗng → luôn coi là mới.
   static bool _isNewer(String remote, String current) {
     if (current.isEmpty) return true;
-    if (_dateRe.hasMatch(remote) && _dateRe.hasMatch(current)) {
-      return remote.compareTo(current) > 0;
+    final r = _dateRe.firstMatch(remote);
+    final c = _dateRe.firstMatch(current);
+    if (r != null && c != null) {
+      final cmp = r.group(1)!.compareTo(c.group(1)!);
+      if (cmp != 0) return cmp > 0;
+      final rv = int.tryParse(r.group(2) ?? '0') ?? 0;
+      final cv = int.tryParse(c.group(2) ?? '0') ?? 0;
+      return rv > cv;
     }
     return compareVersions(remote, current) > 0;
   }

@@ -21,13 +21,13 @@ class DisclaimerBanner extends StatelessWidget {
       child: Row(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          const Icon(Icons.warning_amber_rounded,
+          Icon(Icons.warning_amber_rounded,
               size: 18, color: AppColors.warnInk),
           const SizedBox(width: 8),
           Expanded(
             child: Text(
               kDisclaimer,
-              style: const TextStyle(
+              style: TextStyle(
                 fontSize: 11.5,
                 height: 1.4,
                 color: AppColors.warnInk,

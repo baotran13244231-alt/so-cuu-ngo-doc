@@ -1,3 +1,4 @@
+import 'dart:convert';
 import 'dart:io';
 
 import 'package:flutter/services.dart' show rootBundle;
@@ -40,18 +41,30 @@ class DiskWikiSource implements WikiSource {
 }
 
 /// Đọc bản trên đĩa nếu dùng được; lỗi bất kỳ → quay về asset.
+///
+/// Giải quyết lại `current.json` MỖI lần đọc: sau khi wiki cập nhật, thư mục
+/// version đổi nhưng nguồn này vẫn chỉ vào bản mới nhất.
 class ResolvingWikiSource implements WikiSource {
-  final WikiSource disk;
+  final Directory root;
   final WikiSource fallback;
 
-  const ResolvingWikiSource({required this.disk, this.fallback = const AssetWikiSource()});
+  const ResolvingWikiSource({required this.root, this.fallback = const AssetWikiSource()});
 
-  @override
-  Future<String> read(String name) async {
+  Future<WikiSource> _resolve() async {
     try {
-      return await disk.read(name);
+      final f = File('${root.path}/wiki/current.json');
+      if (!await f.exists()) return fallback;
+      final m = json.decode(await f.readAsString()) as Map<String, dynamic>;
+      final v = m['version'] as String? ?? '';
+      if (v.isEmpty) return fallback;
+      final dir = Directory('${root.path}/wiki/$v');
+      if (!await dir.exists()) return fallback;
+      return DiskWikiSource(dir);
     } catch (_) {
-      return fallback.read(name);
+      return fallback;
     }
   }
+
+  @override
+  Future<String> read(String name) async => (await _resolve()).read(name);
 }
